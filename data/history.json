@@ -1,6 +1,157 @@
 {
- "updated": "2026-11-29T04:13+05:30",
+ "updated": "2026-11-29T05:10+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T05:00+05:30",
+   "generatedAt": "2026-11-29T05:10+05:30",
+   "feeds": 16,
+   "headlines": 135,
+   "stories": [
+    {
+     "title": "ENE Repeat Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "FlipItMoney",
+      "Gulte",
+      "India Today",
+      "Koimoi",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-11-29T01:27+05:30",
+     "score": 11.5,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "ENE Repeat Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+       "publishedAt": "2026-11-29T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ESPN India",
+      "FIDE",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T02:12+05:30",
+     "score": 7.0,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+       "publishedAt": "2026-11-29T02:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "The Thiruparankundram row | The lamp on the hill",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
+     "source": "The Hindu",
+     "sources": [
+      "DW.com",
+      "Frontline Magazine",
+      "The Hindu",
+      "The News Minute",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-28T23:47+05:30",
+     "score": 6.6,
+     "summary": "A long-standing dispute over where the Karthigai Deepam should be lit has turned Thiruparankundram hill into a flashpoint for communal tensions in Madurai",
+     "image": "https://th-i.thgim.com/public/incoming/3j79hg/article71755558.ece/alternates/LANDSCAPE_1200/20261128277L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "The Thiruparankundram row | The lamp on the hill",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
+       "publishedAt": "2026-11-28T23:42+05:30"
+      },
+      {
+       "source": "DW.com",
+       "title": "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5",
+       "publishedAt": "2026-11-28T23:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sonia Gandhi in '80 voter roll when she wasn’t an Indian, Delhi Police informs court",
+     "link": "https://timesofindia.indiatimes.com/india/sonia-gandhi-in-80-voter-roll-when-she-wasnt-an-indian-delhi-police-informs-court/articleshow/136257175.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T03:43+05:30",
+     "score": 6.13,
+     "summary": "The Delhi Police has reported to the court regarding Sonia Gandhi's citizenship, revealing that she held Italian nationality until April 30, 1983. This information arises from concerns about her voter registration prior to acquiring Indian citizenship. The inquiry has now been delegated to the Tughlak Road police station for a thorough investigation, and the court has extended the deadline for the police to finalize…",
+     "image": "https://static.toiimg.com/photo/msid-136257257,imgsize-65768.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Sonia Gandhi in '80 voter roll when she wasn’t an Indian, Delhi Police informs court",
+       "link": "https://timesofindia.indiatimes.com/india/sonia-gandhi-in-80-voter-roll-when-she-wasnt-an-indian-delhi-police-informs-court/articleshow/136257175.cms",
+       "publishedAt": "2026-11-29T03:43+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Sonia Gandhi in '80 voter roll when she wasn’t an Indian, Delhi Police informs court",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTEhBOFNQN2g1WFlacm5fbmhTVHF1bUhmbHdPOThPMXpoSk5Sc0p3SGkyeEo4eFNLdjV3b1NhcURXM1Z0MWZIOFdWVkdIUmExYU5RWlRlSmRPYTJoZ2RhTEIxWEp1dU91STFYQXRVdm0ycmZ1UXU3S3h2TUtwRldadEVJbU1WV1RGaEFRM0I4dzhDUHI5bHp2T0w2UmljNDd2RlJ1aW5OTW52WmNGaHBEM3NkcnpYOWNUd1AtQ0xmRWp3alAzV1BuOUVrWnpwSXRuY002MFNIUW43cWtNLWZXdTlmUQ?oc=5",
+       "publishedAt": "2026-11-29T03:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
+     "source": "CNET",
+     "sources": [
+      "CNET",
+      "Forbes",
+      "The Economic Times",
+      "Yahoo Tech"
+     ],
+     "sourceCount": 4,
+     "publishedAt": "2026-11-29T02:30+05:30",
+     "score": 6.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CNET",
+       "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
+       "publishedAt": "2026-11-29T02:30+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T04:00+05:30",
    "generatedAt": "2026-11-29T04:13+05:30",
@@ -28790,209 +28941,6 @@
        "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
        "publishedAt": "2026-11-20T23:02+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T03:00+05:30",
-   "generatedAt": "2026-11-21T03:17+05:30",
-   "feeds": 17,
-   "headlines": 241,
-   "stories": [
-    {
-     "title": "Trump threatens tax on US tech firms building AI data centres abroad",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/aje-onl-nf_trump-tax-us-tech-firms-ai-data-centres-abroad-201126?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "CNBC",
-      "CNN",
-      "Mint",
-      "Reuters",
-      "The New York Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-21T02:40+05:30",
-     "score": 9.93,
-     "summary": "US President Donald Trump warned US tech companies will face “a tremendous tax” if they build AI data centres abroad.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eb0/live/a9cadc20-e529-11f1-99a1-253766e7ad8b.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Trump threatens tax on US tech firms building AI data centres abroad",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/aje-onl-nf_trump-tax-us-tech-firms-ai-data-centres-abroad-201126?traffic_source=rss",
-       "publishedAt": "2026-11-21T02:40+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Trump threatens ban on US firms building AI data centres overseas",
-       "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T02:24+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Trump warns US tech firms of ‘tremendous tax’ if they build AI data centres overseas",
-       "link": "https://www.livemint.com/news/us-news/trump-warns-us-tech-firms-of-tremendous-tax-if-they-build-ai-data-centres-overseas-11795197681638.html",
-       "publishedAt": "2026-11-20T23:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'China will take all of them': Trump says won't let US firms build data centres abroad",
-       "link": "https://timesofindia.indiatimes.com/world/us/china-will-take-all-of-them-trump-says-wont-let-us-firms-build-data-centres-abroad/articleshow/136036408.cms",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Trump says US to penalize firms building data centers abroad",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hEcEp0SWhZNmU0eXhJUEU3ekVWWkQ3SVp1ZWlQeUZPRVBKUkx6R08yMkVGSWo5S3JWelR4STNQN2pCanZjaTE2ZWl0anlHQjJjWExCVFBVaVF4Uy1HNEZrRWZoNnVhVmx0WFBQNUg5cTA2UEpxZHpHcTRZSXctTU9jMHhPclFTdUQ3NktmbkJNS203N0dVeHA4R1pTRFRieHY3NnZWNA?oc=5",
-       "publishedAt": "2026-11-21T00:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-     "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Scroll.in",
-      "The Guardian",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T01:10+05:30",
-     "score": 9.4,
-     "summary": "Nikhil Gupta jailed for conspiring to hire a hitman to kill New York-based Sikh leader, Gurpatwant Singh Pannun.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a37e/live/01b2ac80-e505-11f1-b40b-5f46e8cf687c.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-       "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-       "publishedAt": "2026-11-21T01:10+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-       "link": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T00:57+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
-       "link": "https://www.theguardian.com/us-news/2026/nov/20/indian-man-sentenced-prison-murder-plot-sikh-separatist",
-       "publishedAt": "2026-11-20T23:54+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Nikhil Gupta sentenced to 19.5 years in US jail for plot to kill Khalistani separatist Pannun",
-       "link": "https://indianexpress.com/article/world/us-court-sentences-indian-national-nikhil-gupta-235-months-jail-gurpatwant-singh-pannun-murder-plot-10971983/",
-       "publishedAt": "2026-11-20T22:39+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Indian man gets 19-plus years in assassination plot of Sikh leader",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45al9WaFg3Q25ScnRCQ2hPSGZ3VE1YQlhIaDFtbFhkWlJTNzRHWXlFZ0ptUm1fVW4tUkF3cFFSSVVSeGs1djlPX1ZLT05vVXJLLWdoYWV1QVUxWUE?oc=5",
-       "publishedAt": "2026-11-21T00:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Pee on your brain, rip your heart out': How Jensen Huang 'tortured' employees repeatedly",
-     "link": "https://timesofindia.indiatimes.com/business/international-business/pee-on-your-brain-rip-your-heart-out-how-jensen-huang-tortured-employees-repeatedly/articleshow/136036264.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "New York Post",
-      "The Business Times",
-      "The New York Times",
-      "The Times of India",
-      "Times of India",
-      "marketscreener.com"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-20T23:22+05:30",
-     "score": 7.72,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136036462,imgsize-484531.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Pee on your brain, rip your heart out': How Jensen Huang 'tortured' employees repeatedly",
-       "link": "https://timesofindia.indiatimes.com/business/international-business/pee-on-your-brain-rip-your-heart-out-how-jensen-huang-tortured-employees-repeatedly/articleshow/136036264.cms",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Pee on your brain, rip your heart out': How Jensen Huang 'tortured' employees repeatedly",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRjZ4bGVxZVlKLTN2cG5McnpRSVBtVUNiNEUwenZXcGhacEhtQkwyaGhvclBXLU5jUHVNQWdsaU1WTmtDS2VHdG9UQTctYnVWb3UxeWhyOWNFZ1FKc25JWjNKMUUwV1Jmek1uVFFVeHcyNFhIZmZDYUVjOU1sM01ILVVPM25uRnlrWDl2dXlXcEo0cGJXNHRjbU1KRmJGY0RWRXZsajJ1NXR4Z1dZZFFqaFlzWk16NEF1UUM1Sl93NVQxVElNcTFRcExwbW9Ya3JOWmhNT2hCdUtWN1JYbDA0dzUwaVZlbW5MQTR6X3o4ak84OHVDT0FlMkdzbm1WV3ZGMWVjZ191NnjSAY4CQVVfeXFMT1JEVjVLWk9iQk4yM3Rkd0Nob2MxSzVZRUZRN1dsZUw4dDU2ZDYyQXlkN1VrMkhKblhqdFNNRHpUeDJCSGQzTFVrR3E2VS02UGlYZldrd1hFbVp2cmZ6V1I2djNMazhjZlB1R2FEMDA1cjFXSlIwWmhOS28yR0U1X212bG5QTi1lTmw2d2tiSjl5MHpGQzBSNWZXeVFWT2JRWmdic0F0NmZQU2pSVnBwRVpRSVE4blFmek9KdGVOcHhka0c1eWhRNURDX01RZXd1dGV3Rzc2R3BmUzBLOE8ySmxfRmoyZG9XWDlwblhqdVVhaFlCTFRFNWdVY0YwYnNrZHd4TzFheGdUZjF1V3JB?oc=5",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-20T23:02+05:30",
-     "score": 6.79,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-       "publishedAt": "2026-11-20T23:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Britain's 'mistake of the century'? UK moves closer to EU, but return won't be easy",
-     "link": "https://timesofindia.indiatimes.com/world/uk/britains-mistake-of-the-century-10-years-after-brexit-uk-moves-closer-to-eu-but-rejoining-wont-be-easy/articleshow/136035143.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "CNN",
-      "The Hindu",
-      "The New York Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-20T22:52+05:30",
-     "score": 6.48,
-     "summary": "Britain is reevaluating the implications of its exit from the European Union, a decade after the decisive vote. Prime Minister Andy Burnham is questioning if the alleged benefits of Brexit indeed outweigh the associated economic costs. Recent agreements between the UK and EU emphasize trade improvements, youth exchanges, and climate cooperation.",
-     "image": "https://static.toiimg.com/photo/msid-136035213,imgsize-97188.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Britain's 'mistake of the century'? UK moves closer to EU, but return won't be easy",
-       "link": "https://timesofindia.indiatimes.com/world/uk/britains-mistake-of-the-century-10-years-after-brexit-uk-moves-closer-to-eu-but-rejoining-wont-be-easy/articleshow/136035143.cms",
-       "publishedAt": "2026-11-20T22:52+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Britain's 'mistake of the century'? 10 years after Brexit, UK moves closer to EU, but rejoining won't be",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVmRVVTYxaUJYR1pBb1hiNlNYS2ZvQ1FxM1d0YWN5YTdJOXlSR1dQbEt4T2tnZkJZNFdIZmRYSzlvckNnNDZxZjVGUFFtODl2M0RyZk1OdFU0eWhicEpnZzVOYVU2SE0yRDZibGdDdU41X3R0ODNvM3VmeFppZ1kzblhSbUt3bEtvRWFSSjBuOTVITHJhQXo5dUZxbHJ4MkFaZWYxODZVWnBCZ2ZQb3NLb2NDLXl6ZGJFT3NPbGs2VWp5eF9KV2JyZTBrSE56UVBTQ2hDaDhUUnJfZUdFUUFENUFPMlpsaDhZSFJMd2FBY2wwajVnVW1wbGtSa19PUGFJOEdn?oc=5",
-       "publishedAt": "2026-11-20T22:52+05:30"
       }
      ]
     }
