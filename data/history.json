@@ -1,6 +1,180 @@
 {
- "updated": "2026-11-29T02:16+05:30",
+ "updated": "2026-11-29T03:15+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T03:00+05:30",
+   "generatedAt": "2026-11-29T03:15+05:30",
+   "feeds": 17,
+   "headlines": 196,
+   "stories": [
+    {
+     "title": "ENE Repeat Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "FlipItMoney",
+      "Gulte",
+      "India Today",
+      "Koimoi",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-11-29T01:27+05:30",
+     "score": 11.79,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "ENE Repeat Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+       "publishedAt": "2026-11-29T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh’s preparation catches Sindarov by surprise, but Game 4 ends in a draw",
+     "link": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/",
+     "source": "The Indian Express",
+     "sources": [
+      "Chess.com",
+      "ESPN India",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T02:12+05:30",
+     "score": 8.33,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/11/Gukesh-Game-4.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Gukesh’s preparation catches Sindarov by surprise, but Game 4 ends in a draw",
+       "link": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/",
+       "publishedAt": "2026-11-29T00:12+05:30"
+      },
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+       "publishedAt": "2026-11-29T02:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "source": "The Guardian",
+     "sources": [
+      "BBC",
+      "CNN",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T01:34+05:30",
+     "score": 7.47,
+     "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu’s party said he would meet Eisenkot for coalition talks…",
+     "image": "https://i.guim.co.uk/img/media/92fb2499439ae67fe5cdbbb54d4ac0153bd599e0/1072_115_3332_2665/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=139c4471b3d94550aac9d5cf28f36d67",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+       "publishedAt": "2026-11-29T01:34+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
+       "publishedAt": "2026-11-28T22:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "India Today",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-28T22:53+05:30",
+     "score": 7.34,
+     "summary": "A military airstrike in Myanmar resulted in the deaths of at least 30 individuals, including an infant and schoolchildren. The attack occurred during a religious ceremony in a rebel-controlled village and involved multiple aerial bombs. Opposition authorities condemned the action, calling it unprovoked and a potential war crime. Additionally, a separate airstrike during a wedding in another area killed several…",
+     "image": "https://static.toiimg.com/photo/msid-136252359,imgsize-114742.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
+       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms",
+       "publishedAt": "2026-11-28T22:53+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+       "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-11-28T22:23+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdFRTV2wxNHg1LXk3c09EUzlyWUZ5TzZ2ejRWaTFZZm9WSlJuU2ZieGNJY0xpRVVuU25BRTBGdjU3Vlg4Zm55dktZZ0tfWDBETlFHdEgwa094eUxUal9Sd1J2ZjJJYWhGM1VYbjFPcVNkdDkwdVJiV1VxVnVvV3BsdzBMbEREWkZ4VVNZZWVwbTR0ZmRPMUc0TkdpUkZDNnpJaHViVXVmektxempiaEZwTGlFUjhCUjVtNDE2aHJNYUpXUjRLMnA2Q2VBWC1sVEFFdkFWOVpfSFpQYXM2c1JmZHB5LVBYcFpOWjhMN3c3X25Ya3BzTDR3Y0RoWQ?oc=5",
+       "publishedAt": "2026-11-28T22:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "The Thiruparankundram row | The lamp on the hill",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
+     "source": "The Hindu",
+     "sources": [
+      "DW.com",
+      "Frontline Magazine",
+      "The Hindu",
+      "The Indian Express",
+      "The News Minute",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-28T23:47+05:30",
+     "score": 7.17,
+     "summary": "A long-standing dispute over where the Karthigai Deepam should be lit has turned Thiruparankundram hill into a flashpoint for communal tensions in Madurai",
+     "image": "https://th-i.thgim.com/public/incoming/3j79hg/article71755558.ece/alternates/LANDSCAPE_1200/20261128277L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "The Thiruparankundram row | The lamp on the hill",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
+       "publishedAt": "2026-11-28T23:42+05:30"
+      },
+      {
+       "source": "DW.com",
+       "title": "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5",
+       "publishedAt": "2026-11-28T23:47+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T02:00+05:30",
    "generatedAt": "2026-11-29T02:16+05:30",
@@ -28867,181 +29041,6 @@
        "title": "Trump: Getting Close To Deal With Mexico: More Work To Be Done With Canada",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTdJcnI2T1NLVDV3QVVzcEZpcy03MjJfME1QNWdrTTVzeWxzc3NXVEo3S2pJa2VnM3YzMWFSLURqWFBwaDNzdzB6SjBrak1vbG9yLTdYdDZHODN3dDdPdVdGTXNMZmtmOXg2aHY1UWptaUVMUDhRX0ZlekFzSW05TzlnTU9zcEI0UkRiajBkRdIBlAFBVV95cUxOUjdVWGctUjhDbDBIR1VfeEd1NVBpTU85cVVjc0x5LV9Wb2otNHFuM2YyTFRhSkIwZGNXQVd0NUYyQlNqYllILW1yYkVQa3ZYeVA4SldIMEZ1NHZIMFI3RHdmLU5lbXp4RUVZQnVMWkZEODRYTTNsaEtTcDhGSVZtNXdTVzFEanVfSmVXVnV5ZFB1VjZE?oc=5",
        "publishedAt": "2026-11-20T23:21+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T01:00+05:30",
-   "generatedAt": "2026-11-21T01:27+05:30",
-   "feeds": 16,
-   "headlines": 261,
-   "stories": [
-    {
-     "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-     "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T01:10+05:30",
-     "score": 8.14,
-     "summary": "Nikhil Gupta jailed for conspiring to hire a hitman to kill New York-based Sikh leader, Gurpatwant Singh Pannun.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a37e/live/01b2ac80-e505-11f1-b40b-5f46e8cf687c.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-       "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-       "publishedAt": "2026-11-21T01:10+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-       "link": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T00:57+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
-       "link": "https://www.theguardian.com/us-news/2026/nov/20/indian-man-sentenced-prison-murder-plot-sikh-separatist",
-       "publishedAt": "2026-11-20T23:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Indian Man Gets Over 19 Years In US Jail Over Plot To Kill Khalistani Terrorist Gurpatwant Pannun",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSng3ZmtWWC1GWUowUmZURjhtcTMwTEtRcTNOYWNGSHdWLUFNODNpUU1UMVRUWWRHdVBBSldPOEk1dDh5YkdDTzJVWUl1OXVoTDlEajV1Y2Ywdjh2N1VpeGpXS2kxSE5XclQ3dUYtUF9CSFFiZzcxNFU1Y0dTOGhxeHlJTDBfSVZzOXFmaXAxYjM4UDd5X1IxMzBfWUNxZ1RyNDdfYkNjM09Gb2ZjSVgtQjhTQ3piOFlRNFRTd0RvLW0wNGNwVEtZZUs3NmlpYVp2YVI1cTF1X29Xb2xDZFp4cE55MVY0cDhGY2pyRjNDbFhPZ2pwTGpv?oc=5",
-       "publishedAt": "2026-11-20T22:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump warns US tech firms of ‘tremendous tax’ if they build AI data centres overseas",
-     "link": "https://www.livemint.com/news/us-news/trump-warns-us-tech-firms-of-tremendous-tax-if-they-build-ai-data-centres-overseas-11795197681638.html",
-     "source": "Mint",
-     "sources": [
-      "CNBC",
-      "CNN",
-      "Mint",
-      "The New York Times",
-      "The Times of India",
-      "The Verge",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-20T23:50+05:30",
-     "score": 7.76,
-     "summary": "The Republican leader urged Americans to view data centre projects as an opportunity for their local communities rather than oppose their construction",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/20/1600x900/logo/Untitled_design_-_2026-11-20T233833.331_1795198129398_JJss_1795198139026_xvyE_628782ca-846d-4d2e-ab5b-eae4c27eadc1_eZnZ.png",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Trump warns US tech firms of ‘tremendous tax’ if they build AI data centres overseas",
-       "link": "https://www.livemint.com/news/us-news/trump-warns-us-tech-firms-of-tremendous-tax-if-they-build-ai-data-centres-overseas-11795197681638.html",
-       "publishedAt": "2026-11-20T23:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'China will take all of them': Trump says won't let US firms build data centres abroad",
-       "link": "https://timesofindia.indiatimes.com/world/us/china-will-take-all-of-them-trump-says-wont-let-us-firms-build-data-centres-abroad/articleshow/136036408.cms",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'China will take all of them': Trump says won't let US firms build data centres abroad",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOczh3WFlILWE3c3JIY2E0ZHRkVGQ4TVd0MVFaWFZrdXA3NEFtZm56Q2xyWDV5cDVGTFlNNEwxNTBNMENCWm1DN1huMVRZcHJTWDVZM0hSbEthc281TVJhTlc0emJiZkRMV3FNT0l0SC1nTHZCbXYwVFV4WkdnZFpNS0JaS0l6amE4RGsyMkNna1pCaGt0VmFvZ19VSDZpOXFJemxjZXlwN0xwbHdhS1NPOW1CYnB2aFRxNVEzd0N4dEJtNzNOcjVSSEdCdElXaHpKbjI2TW9kVUMxZFMwbmNBemlCWnBGb2Nh?oc=5",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0lzRER0Sk5vZE1aMUUzc0Q1MW05TC1sTjZkRG1OM2Z2cTlwN0NjcnVsQmw4ZmRabnV1MnBMNklKVXFpSkxqMERfbm5MclFkcHZKVjg5U2JFQ0diUG45aDBOdDBjWldvZm9fT2NfRUZ5MDZyLVJ0dE1tXzVDSFJlSXNJdlluRF9SRXNrVTg3YnhpcGZHM1JxTUZubw?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Sportstar",
-      "The Shillong Times",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-20T21:48+05:30",
-     "score": 7.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0lzRER0Sk5vZE1aMUUzc0Q1MW05TC1sTjZkRG1OM2Z2cTlwN0NjcnVsQmw4ZmRabnV1MnBMNklKVXFpSkxqMERfbm5MclFkcHZKVjg5U2JFQ0diUG45aDBOdDBjWldvZm9fT2NfRUZ5MDZyLVJ0dE1tXzVDSFJlSXNJdlluRF9SRXNrVTg3YnhpcGZHM1JxTUZubw?oc=5",
-       "publishedAt": "2026-11-20T21:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-20T23:02+05:30",
-     "score": 7.1,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-       "publishedAt": "2026-11-20T23:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Watch: Paper bombs, firecrackers hurled at edu ministry in Italy as protests intensify",
-     "link": "https://timesofindia.indiatimes.com/world/europe/watch-paper-bombs-hurled-firecrackers-bursted-outside-education-ministry-in-italy-as-protests-intensify/articleshow/136032887.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "India Today",
-      "The Hindu",
-      "The Independent",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-20T21:47+05:30",
-     "score": 6.43,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136033183,imgsize-8374165.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Paper bombs, firecrackers hurled at edu ministry in Italy as protests intensify",
-       "link": "https://timesofindia.indiatimes.com/world/europe/watch-paper-bombs-hurled-firecrackers-bursted-outside-education-ministry-in-italy-as-protests-intensify/articleshow/136032887.cms",
-       "publishedAt": "2026-11-20T21:47+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Paper bombs hurled, firecrackers bursted outside education ministry in Italy as protests intensify",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ3NEU0lQX3pjQ1FNN1VIVVNDd1hsTkczNGtBaEY5ajg5d0c5NGpLTlNqYVhhajQzVk1jRmtqNEpRZnFnSzFUeW0zM2pVRERoU2JRS1R5bUVNNWNLWm4wYzJDWmI3Z0dJNkdtNnhQeWtRM1dVT3JwZy02emEzbFJMeTRLODJfeFBPdnRGeW80MEJSTTJzQTdTZzFFZnBWM0g0Szh2eGt1ZEp2MlJUNC03QnlQeDR2WFc1TkNFV2p1Ty1qY2tWamNJLW13YTJXSVpZOThRVGxrZmUzQlNmUDYzU0lCMmhxWkxFQ1d1aTY5MUhwSDJnOXkwM0JHVl83bi12WE5EcTVMUlJaUQ?oc=5",
-       "publishedAt": "2026-11-20T21:47+05:30"
       }
      ]
     }
