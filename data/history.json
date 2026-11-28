@@ -1,6 +1,159 @@
 {
- "updated": "2026-11-29T03:15+05:30",
+ "updated": "2026-11-29T04:13+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T04:00+05:30",
+   "generatedAt": "2026-11-29T04:13+05:30",
+   "feeds": 16,
+   "headlines": 185,
+   "stories": [
+    {
+     "title": "ENE Repeat Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "FlipItMoney",
+      "Gulte",
+      "India Today",
+      "Koimoi",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-11-29T01:27+05:30",
+     "score": 11.65,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "ENE Repeat Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
+       "publishedAt": "2026-11-29T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
+     "link": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The News Minute",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-28T22:51+05:30",
+     "score": 7.61,
+     "summary": "The NDA government has called a special session of Parliament to discuss crucial matters, including the Delimitation Bill. This move has put opposition unity on trial as key members reassess their stance on the legislation. Significant support has emerged from the Nationalist Congress Party and Dravida Munnetra Kazhagam, while Rahul Gandhi remains a vocal advocate for preserving democracy. The growing discord within…",
+     "image": "https://static.toiimg.com/photo/msid-136253155,imgsize-102948.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
+       "link": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
+       "publishedAt": "2026-11-28T22:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "After SIR unity, the delimitation divide: How BJP punctured Congress’s opposition unity claims",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOclJzUEs5eGp3cGYyZXgtdTdfTFp6S2tDa0FzQTlkYmpRaGJCdHMwZkJTaVBBbEdpZVhvMlhTa09ucXM0WkRJVElydF9VWXMwaTNiQU16UGdPQ0ppMlZFZDBzejhtOGNWclg1VWJEQ2p1VDczeHdZcmRBZkF2b2pLR2dvWEZFWWZUS2xONWFoVWdOSTFzRWZWcjRiRzJsc1czY0hrMWNJb0pEVjU2T01PaTMtdi1zSGhWWGpyTUhQbEdIT1FzZ2JxTlduLVZEdE5DYXBKOERLbVFadnlJTnFJajJ3ZDFGRnYtYlFUMnFBWHk?oc=5",
+       "publishedAt": "2026-11-28T22:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNN",
+      "The Guardian",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T01:34+05:30",
+     "score": 7.31,
+     "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu’s party said he would meet Eisenkot for coalition talks…",
+     "image": "https://i.guim.co.uk/img/media/92fb2499439ae67fe5cdbbb54d4ac0153bd599e0/1072_115_3332_2665/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=139c4471b3d94550aac9d5cf28f36d67",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+       "publishedAt": "2026-11-29T01:34+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
+       "publishedAt": "2026-11-28T22:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ESPN India",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T02:12+05:30",
+     "score": 7.16,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+       "publishedAt": "2026-11-29T02:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "The Best Black Friday Laptop Deals Still Live: Up To 50% Off MacBooks And More",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlEY2JiUWRCUmlSRDFJSmxzWmhFSnl2RlEwdTVpaVY0NU43Q0M5enBwNGtnUFhHckg4dE13MGl4d3hJdmhOd2VhSXRvRWJGbVMwYmpMZTBfZzF0WnBmWnZyeko1Q3hLZFRpMWlzSnQ2OE4xZXBjUWtsQ1hMR0djaXBmWGdJanlQdk5qTGc0SVVsTmN1?oc=5",
+     "source": "Forbes",
+     "sources": [
+      "Forbes",
+      "IGN",
+      "PC Guide",
+      "PCMag",
+      "ZDNET"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T03:04+05:30",
+     "score": 5.87,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Forbes",
+       "title": "The Best Black Friday Laptop Deals Still Live: Up To 50% Off MacBooks And More",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlEY2JiUWRCUmlSRDFJSmxzWmhFSnl2RlEwdTVpaVY0NU43Q0M5enBwNGtnUFhHckg4dE13MGl4d3hJdmhOd2VhSXRvRWJGbVMwYmpMZTBfZzF0WnBmWnZyeko1Q3hLZFRpMWlzSnQ2OE4xZXBjUWtsQ1hMR0djaXBmWGdJanlQdk5qTGc0SVVsTmN1?oc=5",
+       "publishedAt": "2026-11-29T03:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T03:00+05:30",
    "generatedAt": "2026-11-29T03:15+05:30",
@@ -28840,207 +28993,6 @@
        "title": "Britain's 'mistake of the century'? 10 years after Brexit, UK moves closer to EU, but rejoining won't be",
        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVmRVVTYxaUJYR1pBb1hiNlNYS2ZvQ1FxM1d0YWN5YTdJOXlSR1dQbEt4T2tnZkJZNFdIZmRYSzlvckNnNDZxZjVGUFFtODl2M0RyZk1OdFU0eWhicEpnZzVOYVU2SE0yRDZibGdDdU41X3R0ODNvM3VmeFppZ1kzblhSbUt3bEtvRWFSSjBuOTVITHJhQXo5dUZxbHJ4MkFaZWYxODZVWnBCZ2ZQb3NLb2NDLXl6ZGJFT3NPbGs2VWp5eF9KV2JyZTBrSE56UVBTQ2hDaDhUUnJfZUdFUUFENUFPMlpsaDhZSFJMd2FBY2wwajVnVW1wbGtSa19PUGFJOEdn?oc=5",
        "publishedAt": "2026-11-20T22:52+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T02:00+05:30",
-   "generatedAt": "2026-11-21T02:19+05:30",
-   "feeds": 17,
-   "headlines": 273,
-   "stories": [
-    {
-     "title": "Scene Box Office Collection Day 15",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03eUx1ay1wWG9JWDdmd3pIR3lGdVJMREJVXzFmLUpBdEdmMDJQSEcyTkxic3pPT0lCWHNYTzd6Qk1Uc05lSjdKY01BRGgza0tmWTc0dFVVNVk3RUpNVnlrZlJRYTlvaXRyVTVTQkgxQmJfcWIxWVVFQ0ktZmV2UQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "IMDb",
-      "Koimoi",
-      "NDTV",
-      "NDTV Profit",
-      "Nikkei Asia",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-21T00:26+05:30",
-     "score": 12.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Scene Box Office Collection Day 15",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03eUx1ay1wWG9JWDdmd3pIR3lGdVJMREJVXzFmLUpBdEdmMDJQSEcyTkxic3pPT0lCWHNYTzd6Qk1Uc05lSjdKY01BRGgza0tmWTc0dFVVNVk3RUpNVnlrZlJRYTlvaXRyVTVTQkgxQmJfcWIxWVVFQ0ktZmV2UQ?oc=5",
-       "publishedAt": "2026-11-21T00:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-     "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T01:10+05:30",
-     "score": 9.56,
-     "summary": "Nikhil Gupta jailed for conspiring to hire a hitman to kill New York-based Sikh leader, Gurpatwant Singh Pannun.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a37e/live/01b2ac80-e505-11f1-b40b-5f46e8cf687c.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-       "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-       "publishedAt": "2026-11-21T01:10+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-       "link": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T00:57+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
-       "link": "https://www.theguardian.com/us-news/2026/nov/20/indian-man-sentenced-prison-murder-plot-sikh-separatist",
-       "publishedAt": "2026-11-20T23:54+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Nikhil Gupta sentenced to 19.5 years in US jail for plot to kill Khalistani separatist Pannun",
-       "link": "https://indianexpress.com/article/world/us-court-sentences-indian-national-nikhil-gupta-235-months-jail-gurpatwant-singh-pannun-murder-plot-10971983/",
-       "publishedAt": "2026-11-20T22:39+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45al9WaFg3Q25ScnRCQ2hPSGZ3VE1YQlhIaDFtbFhkWlJTNzRHWXlFZ0ptUm1fVW4tUkF3cFFSSVVSeGs1djlPX1ZLT05vVXJLLWdoYWV1QVUxWUE?oc=5",
-       "publishedAt": "2026-11-20T22:42+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Indian Man Gets Over 19 Years In US Jail Over Plot To Kill Khalistani Terrorist Gurpatwant Pannun",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSng3ZmtWWC1GWUowUmZURjhtcTMwTEtRcTNOYWNGSHdWLUFNODNpUU1UMVRUWWRHdVBBSldPOEk1dDh5YkdDTzJVWUl1OXVoTDlEajV1Y2Ywdjh2N1VpeGpXS2kxSE5XclQ3dUYtUF9CSFFiZzcxNFU1Y0dTOGhxeHlJTDBfSVZzOXFmaXAxYjM4UDd5X1IxMzBfWUNxZ1RyNDdfYkNjM09Gb2ZjSVgtQjhTQ3piOFlRNFRTd0RvLW0wNGNwVEtZZUs3NmlpYVp2YVI1cTF1X29Xb2xDZFp4cE55MVY0cDhGY2pyRjNDbFhPZ2pwTGpv?oc=5",
-       "publishedAt": "2026-11-20T22:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump threatens ban on US firms building AI data centres overseas",
-     "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC News",
-      "CNBC",
-      "CNN",
-      "Mint",
-      "The New York Times",
-      "The Times of India",
-      "Times of India",
-      "Yahoo"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T02:05+05:30",
-     "score": 8.99,
-     "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09a4/live/7e18d7e0-e514-11f1-b40b-5f46e8cf687c.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Trump threatens ban on US firms building AI data centres overseas",
-       "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T02:05+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Trump warns US tech firms of ‘tremendous tax’ if they build AI data centres overseas",
-       "link": "https://www.livemint.com/news/us-news/trump-warns-us-tech-firms-of-tremendous-tax-if-they-build-ai-data-centres-overseas-11795197681638.html",
-       "publishedAt": "2026-11-20T23:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'China will take all of them': Trump says won't let US firms build data centres abroad",
-       "link": "https://timesofindia.indiatimes.com/world/us/china-will-take-all-of-them-trump-says-wont-let-us-firms-build-data-centres-abroad/articleshow/136036408.cms",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'China will take all of them': Trump says won't let US firms build data centres abroad",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOczh3WFlILWE3c3JIY2E0ZHRkVGQ4TVd0MVFaWFZrdXA3NEFtZm56Q2xyWDV5cDVGTFlNNEwxNTBNMENCWm1DN1huMVRZcHJTWDVZM0hSbEthc281TVJhTlc0emJiZkRMV3FNT0l0SC1nTHZCbXYwVFV4WkdnZFpNS0JaS0l6amE4RGsyMkNna1pCaGt0VmFvZ19VSDZpOXFJemxjZXlwN0xwbHdhS1NPOW1CYnB2aFRxNVEzd0N4dEJtNzNOcjVSSEdCdElXaHpKbjI2TW9kVUMxZFMwbmNBemlCWnBGb2Nh?oc=5",
-       "publishedAt": "2026-11-20T23:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-20T23:02+05:30",
-     "score": 6.95,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "SCO meeting highlights: ‘Suffered a great deal’, says Pak minister on terrorism, seeks evidence-based talks | Hindustan Times",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY09mQkdzSE9pMnJteW5KaUhpUWdaemlncFpZNTIxa3pCV0N3Nm5JdDhJZV9id3RiVDUzUEw0SmRNNjliT3ZJMmp1Um9JQVpCVVJLSHhoOWU3cktNMFFEbDRJYU9maG1hb2NadDJjSTZINkF0RzYwSk9tSl9VMGFYb1FuVmRwbW5NY1N2ZWdXeUIwU2lPaUpiNEFIcWJ2SVZlQVVpeHpsSW5jeHB0Nlg3akZJS09RWVg0UjdfQXFFTm5QdzJQT3AtbEkxdTJQRzl2bnBJTWdOb2V2WC1Zc1ZuQm5zYVVXVHBGM3VkdEFkR3JHdGQ0WFVjQ1pzVjJEQWVtOUNiNEJhM3jSAY4CQVVfeXFMUGp4OW9fbHNvTlphd0hUTlRObUpXeTR5NGlJOWlLbWp4NHpZLVVOMWtXMFlzenZGdTFjeE44emZaSkpsM1FoWEJLX3BKX2FzX1dqYWgxVmt6QmxCMnBUZ29RaVg2bk91Y1Q2TVVnRzk0RXo0SEo3ZjhCdmcwYXlycXMyakRPQ3pabnk2WThmYnJJVGpEUzZpUnpFUl9aR2Ywd0tMdmN0UWpCZU9WOEFtTXRqMXdxRkJUQTl2Ylk1WUdIdllKY3M1aVUtNGxhOG5IWk85TVBsdGtJOG9VUnVTNmdzeHY1TmFjVUxIVDVzYVRDZ2dTanJCS196VzR3aGpGU2YxeEQtejlSNTlmRGd3?oc=5",
-       "publishedAt": "2026-11-20T23:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump Says US Close to Mexico Trade Deal, Less So With Canada",
-     "link": "https://www.livemint.com/news/us-news/trump-says-us-close-to-mexico-trade-deal-less-so-with-canada-11795199854274.html",
-     "source": "Mint",
-     "sources": [
-      "Bloomberg.com",
-      "CBC",
-      "Forex Factory",
-      "Global News",
-      "Mint",
-      "Reuters"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T00:07+05:30",
-     "score": 6.71,
-     "summary": "President Donald Trump said the US is closing in on a trade deal with Mexico, while indicating that separate negotiations with Canada are not as far along.",
-     "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news_3_1733464427658_1733464446564.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Trump Says US Close to Mexico Trade Deal, Less So With Canada",
-       "link": "https://www.livemint.com/news/us-news/trump-says-us-close-to-mexico-trade-deal-less-so-with-canada-11795199854274.html",
-       "publishedAt": "2026-11-21T00:07+05:30"
-      },
-      {
-       "source": "Forex Factory",
-       "title": "Trump: Getting Close To Deal With Mexico: More Work To Be Done With Canada",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTdJcnI2T1NLVDV3QVVzcEZpcy03MjJfME1QNWdrTTVzeWxzc3NXVEo3S2pJa2VnM3YzMWFSLURqWFBwaDNzdzB6SjBrak1vbG9yLTdYdDZHODN3dDdPdVdGTXNMZmtmOXg2aHY1UWptaUVMUDhRX0ZlekFzSW05TzlnTU9zcEI0UkRiajBkRdIBlAFBVV95cUxOUjdVWGctUjhDbDBIR1VfeEd1NVBpTU85cVVjc0x5LV9Wb2otNHFuM2YyTFRhSkIwZGNXQVd0NUYyQlNqYllILW1yYkVQa3ZYeVA4SldIMEZ1NHZIMFI3RHdmLU5lbXp4RUVZQnVMWkZEODRYTTNsaEtTcDhGSVZtNXdTVzFEanVfSmVXVnV5ZFB1VjZE?oc=5",
-       "publishedAt": "2026-11-20T23:21+05:30"
       }
      ]
     }
