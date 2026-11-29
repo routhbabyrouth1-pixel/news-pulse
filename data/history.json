@@ -1,6 +1,167 @@
 {
- "updated": "2026-11-29T06:33+05:30",
+ "updated": "2026-11-29T07:43+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T07:00+05:30",
+   "generatedAt": "2026-11-29T07:43+05:30",
+   "feeds": 16,
+   "headlines": 101,
+   "stories": [
+    {
+     "title": "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles",
+     "link": "https://www.ndtv.com/world-news/earthquake-los-angeles-manhattan-beach-homes-damaged-flight-diverted-as-magnitude-5-earthquake-hits-los-angeles-12390908#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BBC",
+      "CNN",
+      "Los Angeles Times",
+      "NDTV",
+      "The Guardian",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-29T07:01+05:30",
+     "score": 8.63,
+     "summary": "The earthquake was centered off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported, and was followed by a series of aftershocks.",
+     "image": "https://c.ndtvimg.com/2026-11/k73puvduv_los-angeles-earthquake_625x300_29_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Airport, Homes Damaged As Magnitude 5 Earthquake Hits Los Angeles",
+       "link": "https://www.ndtv.com/world-news/earthquake-los-angeles-manhattan-beach-homes-damaged-flight-diverted-as-magnitude-5-earthquake-hits-los-angeles-12390908#publisher=newsstand",
+       "publishedAt": "2026-11-29T07:01+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "California rocked by 5.0-magnitude earthquake as tremors rattle Los Angeles",
+       "link": "https://timesofindia.indiatimes.com/world/us/california-rocked-by-5-0-magnitude-earthquake-as-tremors-rattle-los-angeles/articleshow/136258078.cms",
+       "publishedAt": "2026-11-29T06:38+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+       "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+       "publishedAt": "2026-11-29T05:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iran used Musk’s Starlink to coordinate attacks on US forces",
+     "link": "https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "Pluang",
+      "Reuters",
+      "The Times of Israel",
+      "The Washington Post",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T06:49+05:30",
+     "score": 7.35,
+     "summary": "It appears that Iran may have harnessed SpaceX's Starlink satellite internet service to plan military strategies targeting US forces, notably following US and Israeli attacks against Iran in late February. Elon Musk expressed his displeasure at the thought of Starlink being used for military intentions. The Pentagon has not confirmed these allegations, and SpaceX is facing difficulties in restricting hostile access…",
+     "image": "https://static.toiimg.com/photo/msid-136258132,imgsize-115806.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Iran used Musk’s Starlink to coordinate attacks on US forces",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms",
+       "publishedAt": "2026-11-29T06:49+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming' | Hindustan Times",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZmxFdk1Ld1dtNlJSRjd1b2dvVk9PWkxFWm1HdklZZjRHWG5fWE1qRjRwaWhKNVNXbG5oRUxVb3UwbUxqVW1xbXFKR09qZk9kLWxKWUdaYW1LNW9pYXNSRGxBRUN4R3dla2hBNkw5SGlaZFJSbnhqOVdjRjh5cG5pNVNNTWpVMGJ1S0VaMFhiRFZZWTBBdXZUMnItSll4dm1wWXhUTVE4Nmt0VERmQWdHdllPTUpZUHh0cGJOY282cGVuczhWRl9XMDZkcGV6Qk9iNDhTN2ROYXZZSGRtckNaaThJNGVnbmfSAewBQVVfeXFMT2RFWFlRODNydElzV1MzLXF6LUdLcG9rZkFhdE9tdHJUVno4WHNpX24zV1M0d0ZtSlFaM0habFVyb0pHOE5mTEIzZDA0eEpQNWFDV0dpMmFPSzFhcGU1Y3c2OFNZYU8zdm1jTVdTelFWNGJ4TTFGQzhWaGhlc1E2ZXUya3Ewc2toNS1seVZmUTNXSXppb2ozcWNfbkhYOHNOaWxBX2praDNhYjhhVnJKRkp1VGpEdk9UU3N0V1VKSmZDV1paMWVHeVUtUGd0SkY4WnJvWnZIRmMtVEdoM3VCNjlQUVdiZm5mS0JoRGE?oc=5",
+       "publishedAt": "2026-11-29T02:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "[@TV] November 28: How to watch WWE WarGames 2026 live stream, men's and women's WarGames matches Ｓｔｒｅａｍｓ ＯＮ Ｔｖ Ｃｏｖｅｒａｇｅ",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVExuYWM4b3QwZE55QmZabEVHdHd0cklMcnpvVE1yTS10SWs4Z1JlTW9Cc0ZfVHg5WjNhZlZSTk1SUnV3QTNuY3ZucjZvdldfNnk1VF9R?oc=5",
+     "source": "tallahatchienews.ms",
+     "sources": [
+      "Bleacher Report",
+      "Netflix",
+      "The Times of India",
+      "WWE",
+      "tallahatchienews.ms"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T06:03+05:30",
+     "score": 6.47,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "tallahatchienews.ms",
+       "title": "[@TV] November 28: How to watch WWE WarGames 2026 live stream, men's and women's WarGames matches Ｓｔｒｅａｍｓ ＯＮ Ｔｖ Ｃｏｖｅｒａｇｅ",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVExuYWM4b3QwZE55QmZabEVHdHd0cklMcnpvVE1yTS10SWs4Z1JlTW9Cc0ZfVHg5WjNhZlZSTk1SUnV3QTNuY3ZucjZvdldfNnk1VF9R?oc=5",
+       "publishedAt": "2026-11-29T06:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Turkey flags security concerns at UNSC over possible sale of BrahMos to Cyprus",
+     "link": "https://timesofindia.indiatimes.com/defence/news/turkey-flags-security-concerns-at-unsc-over-possible-sale-of-indias-brahmos-to-cyprus/articleshow/136255144.cms",
+     "source": "Times of India",
+     "sources": [
+      "BusinessLine",
+      "Inshorts",
+      "NewsBytes",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T02:40+05:30",
+     "score": 6.2,
+     "summary": "Concerns have arisen in Turkey following India's potential sale of BrahMos supersonic cruise missiles to Cyprus. These worries were raised at the United Nations Security Council, where Turkish representatives highlighted the implications of Cyprus's military ties with outside nations, suggesting a change in the military balance of the Eastern Mediterranean. They perceive the BrahMos missiles as a serious challenge…",
+     "image": "https://static.toiimg.com/photo/msid-136255163,imgsize-126860.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Turkey flags security concerns at UNSC over possible sale of BrahMos to Cyprus",
+       "link": "https://timesofindia.indiatimes.com/defence/news/turkey-flags-security-concerns-at-unsc-over-possible-sale-of-indias-brahmos-to-cyprus/articleshow/136255144.cms",
+       "publishedAt": "2026-11-29T02:40+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Turkey flags security concerns at UNSC over possible sale of India’s BrahMos to Cyprus",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRmMzSVVHQWhYRTctMHg4a29zQm1VUVVRdDcwTmpFdGVSalBYUW84eUFUTGdnRDlpZFBLdER2X3ZpOVlRcS1sVXdLNm41RFFNazlBYkFybFdidkNKNlVEY1pBM0FyS1RWUGU5Ymg0Tm9wejZ0UVlWTFRXM2otRjloZExQeGRxbU5jSkNtYy04X3Z2WlEzbTJuVURYaGlRMVFsMkwtNkl6V05HX2R4bE03VGNpa3ZJQmxIT2JFSUNNdXBDaWRvYXBlbzhsZzE1T1BZZXJpcl9WaFhrUTFhSEoxSlgxUmd6QVlGVS04?oc=5",
+       "publishedAt": "2026-11-29T02:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iowa blast: EPA finds no lead contamination in drinking water, further test results awaited",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "AP News",
+      "CNN",
+      "Marietta Daily Journal",
+      "The Times of India",
+      "WQOW"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T05:07+05:30",
+     "score": 5.94,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "Iowa blast: EPA finds no lead contamination in drinking water, further test results awaited",
+       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw?oc=5",
+       "publishedAt": "2026-11-29T05:07+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T06:00+05:30",
    "generatedAt": "2026-11-29T06:33+05:30",
@@ -28750,168 +28911,6 @@
        "title": "'Deserved justice': Why India boycotted presentation ceremony after Pakistan won Asia Cup - Explained",
        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaTN1U0R2d2plb3ZLUk5HQk5iYjN6bUFwbzMyNy1ESG8xZks4M2YxNVFQRTFLN0lOeXVGenNFWVVWS21kMEtLeXFoaWN6YTNRR2NnQ1FibkFfbk83OVpHUDFURmJfTEc5b3NTcVkwVl9EeHVwNmpNVnFxTlRTOWZXY0Q5QUNFUjM3d2EzeEJSRnFFRjFOWWR1eWIwV1Ytb3QyM0ZjWlBWcVhTVGFfYkdDTElnSllpX1oxQkpWcXhFLURPR2IzamppUHMtSXM5RE1HMzZKM1ltRkdnbTNsampZX293bHNSOXA1TFoyU3BiQTVPM3Ezb1h5RE1LZGlRX0ltRVNrOEl1V1Fudw?oc=5",
        "publishedAt": "2026-11-21T04:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T05:00+05:30",
-   "generatedAt": "2026-11-21T05:16+05:30",
-   "feeds": 9,
-   "headlines": 149,
-   "stories": [
-    {
-     "title": "Trump threatens ‘tremendous penalties’ on US tech firms that build datacenters abroad",
-     "link": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "Mint",
-      "The Guardian"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-11-21T03:17+05:30",
-     "score": 3.67,
-     "summary": "President gives wide-ranging White House press conference and says he has ‘fantastic relationships’ with Putin and Xi Donald Trump threatened on Friday to impose “tremendous penalties” on American tech companies that build datacenters outside the US, though he gave no details and told reporters he had not yet informed his own officials about the plan. In a discursive press conference from the White House briefing…",
-     "image": "https://i.guim.co.uk/img/media/9532d886df85f2ca4c23d7e6a6341c606f995971/357_0_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=07ff49e86c3162c2f8cbd055b6230888",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Trump threatens ‘tremendous penalties’ on US tech firms that build datacenters abroad",
-       "link": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house",
-       "publishedAt": "2026-11-21T03:17+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Trump threatens tax on US tech firms building AI data centres abroad",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/aje-onl-nf_trump-tax-us-tech-firms-ai-data-centres-abroad-201126?traffic_source=rss",
-       "publishedAt": "2026-11-21T02:40+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Trump warns US tech firms of ‘tremendous tax’ if they build AI data centres overseas",
-       "link": "https://www.livemint.com/news/us-news/trump-warns-us-tech-firms-of-tremendous-tax-if-they-build-ai-data-centres-overseas-11795197681638.html",
-       "publishedAt": "2026-11-20T23:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-     "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "The Guardian"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-11-21T01:10+05:30",
-     "score": 3.32,
-     "summary": "Nikhil Gupta jailed for conspiring to hire a hitman to kill New York-based Sikh leader, Gurpatwant Singh Pannun.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a37e/live/01b2ac80-e505-11f1-b40b-5f46e8cf687c.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
-       "link": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot?traffic_source=rss",
-       "publishedAt": "2026-11-21T01:10+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-       "link": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T00:57+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
-       "link": "https://www.theguardian.com/us-news/2026/nov/20/indian-man-sentenced-prison-murder-plot-sikh-separatist",
-       "publishedAt": "2026-11-20T23:54+05:30"
-      }
-     ]
-    },
-    {
-     "title": "EC pauses Bengal SSR due to‘unavoidable circumstances’",
-     "link": "https://timesofindia.indiatimes.com/city/kolkata/ec-stalls-bengal-ssr-draft-poll-roll-publication-postponed/articleshow/136037658.cms",
-     "source": "Times of India",
-     "sources": [
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-11-21T04:20+05:30",
-     "score": 2.84,
-     "summary": "The development comes ahead of pending civic elections in West Bengal. The State government is keen to hold elections to the civic bodies of Howrah and Kolkata.",
-     "image": "https://static.toiimg.com/photo/msid-136041706,imgsize-98614.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "EC pauses Bengal SSR due to‘unavoidable circumstances’",
-       "link": "https://timesofindia.indiatimes.com/city/kolkata/ec-stalls-bengal-ssr-draft-poll-roll-publication-postponed/articleshow/136037658.cms",
-       "publishedAt": "2026-11-21T04:20+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "West Bengal CEO office postpones SSR due to unavoidable circumstances",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-special-summary-revision-of-electoral-rolls-postponed/article71724439.ece",
-       "publishedAt": "2026-11-21T01:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "French police officers sentenced for beating of music producer Michel Zecler",
-     "link": "https://www.bbc.co.uk/news/articles/ck9d7e9wvvweo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC News",
-      "The Guardian"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-11-21T04:07+05:30",
-     "score": 2.81,
-     "summary": "The court has upheld the 2020 beating of the black music producer as an aggravated circumstance of racism.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eced/live/2313a9a0-e533-11f1-a094-5fdc692f3e33.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "French police officers sentenced for beating of music producer Michel Zecler",
-       "link": "https://www.bbc.co.uk/news/articles/ck9d7e9wvvweo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T04:07+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "French police officers found guilty of racist assault on black music producer",
-       "link": "https://www.theguardian.com/world/2026/nov/20/french-police-officers-found-guilty-of-racist-assault-on-black-music-producer",
-       "publishedAt": "2026-11-21T03:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India Says It Backed Speedy Rohingya Return After UN Court Verdict",
-     "link": "https://www.ndtv.com/india-news/india-says-it-backed-speedy-rohingya-return-after-un-court-verdict-12356754#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-11-21T03:30+05:30",
-     "score": 2.71,
-     "summary": "The International Court of Justice on Thursday ruled that Myanmar \"committed genocide\" against the Rohingya in the northern Rakhine state during the 2017 \"clearance operations\", in violation of its obligations under the Genocide Convention.",
-     "image": "https://c.ndtvimg.com/2026-10/8rn5hus8_randhir-jaiswal_625x300_23_October_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "India Says It Backed Speedy Rohingya Return After UN Court Verdict",
-       "link": "https://www.ndtv.com/india-news/india-says-it-backed-speedy-rohingya-return-after-un-court-verdict-12356754#publisher=newsstand",
-       "publishedAt": "2026-11-21T03:30+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "ICJ verdict noted; India consistently supported speedy return of Rohingya people: MEA",
-       "link": "https://www.hindustantimes.com/india-news/icj-verdict-noted-india-consistently-supported-speedy-return-of-rohingya-people-mea-101795199490236.html",
-       "publishedAt": "2026-11-21T00:01+05:30"
       }
      ]
     }
