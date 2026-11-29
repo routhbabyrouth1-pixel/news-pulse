@@ -1,6 +1,189 @@
 {
- "updated": "2026-11-29T10:34+05:30",
+ "updated": "2026-11-29T11:29+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T11:00+05:30",
+   "generatedAt": "2026-11-29T11:29+05:30",
+   "feeds": 17,
+   "headlines": 255,
+   "stories": [
+    {
+     "title": "India News Live Updates, 29 November 2026: 13 killed as SUV rams heavy vehicle in Jharkhand",
+     "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/",
+     "source": "The Indian Express",
+     "sources": [
+      "ETV Bharat",
+      "Hindustan Times",
+      "India Today",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "Vogue India",
+      "iDiva"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-11-29T09:40+05:30",
+     "score": 9.81,
+     "summary": "The accident occurred around 2.30 a.m. on the Ranchi-Patna Highway near Painki village in the Kujju area, a senior police officer said",
+     "image": "https://images.indianexpress.com/2026/11/jharkhand-4.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "India News Live Updates, 29 November 2026: 13 killed as SUV rams heavy vehicle in Jharkhand",
+       "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/",
+       "publishedAt": "2026-11-29T09:40+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "13 killed as SUV rams into heavy vehicle in Jharkhand’s Ramgarh; PM Modi announces ex-gratia",
+       "link": "https://www.thehindu.com/news/national/jharkhand/several-killed-as-suv-rams-into-heavy-vehicle-in-jharkhands-ramgarh/article71756895.ece",
+       "publishedAt": "2026-11-29T09:36+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh",
+       "link": "https://www.hindustantimes.com/india-news/13-killed-as-scorpio-en-route-to-rajrappa-temple-crashes-in-jharkhand-s-ramgarh-101795917740547.html",
+       "publishedAt": "2026-11-29T07:40+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Sagittarius Horoscope Today: November 29, 2026",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yNS1rYlFNVy1JYUh1cFNTam5QTHIyUFkxU3g3QlRtcjNfaFdsb3VyWkM0Y05zWll3azRxNkQ4UG1Lc2FLSURVRkM3VHV0dlpRNnMwOFlNVC1YQ0V4ajZNV1N1YlVpSHlVQUJSbWJNN2duNC1TRl9ZeXMwZzV4QQ?oc=5",
+       "publishedAt": "2026-11-29T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Akash Deep ruled out of 2nd NZ Test due to concussion, Prasidh Krishna replaces him",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/india-suffer-major-blow-as-akash-deep-ruled-out-of-2nd-nz-test-due-to-concussion-prasidh-krishna-named-substitute/articleshow/136258347.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "India Today",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-29T08:49+05:30",
+     "score": 7.86,
+     "summary": "During the intense Test match with New Zealand, Akash Deep faced a concussion from a helmet hit but was tenacious enough to bat on until Prasidh Krishna stepped in as substitute. Akash's 29-run contribution became key during a vital partnership with Dhruv Jurel, who achieved 88 runs. Their combined efforts allowed India to bounce back from a tough spot, highlighting their resilience amid adversity in the Test series.",
+     "image": "https://static.toiimg.com/photo/msid-136258402,imgsize-1917722.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Akash Deep ruled out of 2nd NZ Test due to concussion, Prasidh Krishna replaces him",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/india-suffer-major-blow-as-akash-deep-ruled-out-of-2nd-nz-test-due-to-concussion-prasidh-krishna-named-substitute/articleshow/136258347.cms",
+       "publishedAt": "2026-11-29T07:41+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Akash Deep out of IND vs NZ 2nd Test with concussion, Prasidh named substitute",
+       "link": "https://indianexpress.com/article/sports/cricket/akash-deep-concussion-ruled-out-ind-vs-nz-2nd-test-prasidh-krishna-sub-10982930/",
+       "publishedAt": "2026-11-29T07:38+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
+       "publishedAt": "2026-11-29T08:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eisenkot sets 24-hour deadline for ‘genuine’ talks, key coalition meeting with Netanyahu today",
+     "link": "https://www.hindustantimes.com/india-news/eisenkot-sets-24-hour-deadline-for-genuine-talks-key-coalition-meeting-with-netanyahu-today-at-herzliya-hotel-101795922735435.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Al Jazeera",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T10:05+05:30",
+     "score": 7.52,
+     "summary": "Eisenkot said he was willing to assess whether the Likud was serious about forming a unity government but sought commitments on policy and governance.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/netanyahu_eisenkot_n_1795923744554_8OeS_1795923765555_YjbW_0d444677-25a7-49a3-ab27-6f09ef7b5ae4_y8KB.png",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Eisenkot sets 24-hour deadline for ‘genuine’ talks, key coalition meeting with Netanyahu today",
+       "link": "https://www.hindustantimes.com/india-news/eisenkot-sets-24-hour-deadline-for-genuine-talks-key-coalition-meeting-with-netanyahu-today-at-herzliya-hotel-101795922735435.html",
+       "publishedAt": "2026-11-29T10:05+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'If Likud is ready for genuine unity': Eisenkot gives Netanyahu 24 hrs for coalition talks after Israeli",
+       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNalRycEJaR3hpZ3FRVm5kamxMTEI4bTN0cG12QVhUN0IxWi0xWTJuRDM2Rm95dFpVT2hkbWZNb251RDlPaUJ3SEpyY2tkOWRaV1M2TXZLcUI1aG9UQXFqZkRiUmt6S0hJZ2NBUEk1TnBxazMtT01iQ2xDZk11d2tidXBMNnlVTDNGT1hScGhCRFU1UjZPTlFhRXhmMV8zU1lPV2gxMHlhRDVBOURKemFkVGJVQVVvejJNSk1McnJqc3Z3VU96aDVseGlVN29Kbm92S1hoVE1pMEt4U2xhMm5TZ3k3WUI2eU1KdjBrUW9mWXRuN3EtQ0ZzeWFPd2ZtbGpVc0RJRkViNml0UkotRnBsTlFVUW1VaG5aaEczdWtabU5vZw?oc=5",
+       "publishedAt": "2026-11-29T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDlTVVNHeS1sa0tjLUJvWFMzaFJhcVJra1NhZnJ5RXBYSldYV2ZTd3hYV1FCY2ZBdWJ4U0g5dXdnT1F2bTBwR0N0c3E0ZDdpWjg1WTN0YTV4aFl1dk1VYVNKd1VFT29vYnhGbkNaVjlOWTlTNC1lN2lDZ0w5NzNGTFJoODdkTXJJLWo3V05JSFRvRVF3bmJ3?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Rediff.com",
+      "Telegraph India",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T09:30+05:30",
+     "score": 7.17,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDlTVVNHeS1sa0tjLUJvWFMzaFJhcVJra1NhZnJ5RXBYSldYV2ZTd3hYV1FCY2ZBdWJ4U0g5dXdnT1F2bTBwR0N0c3E0ZDdpWjg1WTN0YTV4aFl1dk1VYVNKd1VFT29vYnhGbkNaVjlOWTlTNC1lN2lDZ0w5NzNGTFJoODdkTXJJLWo3V05JSFRvRVF3bmJ3?oc=5",
+       "publishedAt": "2026-11-29T09:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
+     "link": "https://indianexpress.com/article/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-2-ayushmann-khurranas-film-sees-31-jump-earns-rs-18-75-crore-worldwide-10983114/",
+     "source": "The Indian Express",
+     "sources": [
+      "Deccan Chronicle",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T10:26+05:30",
+     "score": 6.89,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/11/yeh_prem_mol_liya-box-office.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
+       "link": "https://indianexpress.com/article/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-2-ayushmann-khurranas-film-sees-31-jump-earns-rs-18-75-crore-worldwide-10983114/",
+       "publishedAt": "2026-11-29T10:26+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+       "publishedAt": "2026-11-29T09:15+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T10:00+05:30",
    "generatedAt": "2026-11-29T10:34+05:30",
@@ -28802,184 +28985,6 @@
        "title": "Nepal PM Balendra Shah to meet India PM Modi on first trip abroad",
        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acTNfOWpLRVJwczVXZ3EwdkFrZk9wS29FMHd3bTVPUzk3eHZiQTh0UnlQZENOUV9iems3dlpvclk1cWhsV3FGdFhhNm83YlV1cDlNVG1rZGZtUWs?oc=5",
        "publishedAt": "2026-11-21T04:58+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T09:00+05:30",
-   "generatedAt": "2026-11-21T09:21+05:30",
-   "feeds": 14,
-   "headlines": 170,
-   "stories": [
-    {
-     "title": "Video: 6.9 Magnitude Earthquake Hits Peru, Residents Rush Into Streets",
-     "link": "https://www.ndtv.com/world-news/6-9-magnitude-earthquake-hits-peru-no-casualties-reported-12356926#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "CGTN",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The New York Times",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T07:51+05:30",
-     "score": 10.25,
-     "summary": "Peru's Geophysical Institute said no damage or casualties had been reported.",
-     "image": "https://c.ndtvimg.com/2026-11/6qid2g1s_peru-earthquake_625x300_21_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Video: 6.9 Magnitude Earthquake Hits Peru, Residents Rush Into Streets",
-       "link": "https://www.ndtv.com/world-news/6-9-magnitude-earthquake-hits-peru-no-casualties-reported-12356926#publisher=newsstand",
-       "publishedAt": "2026-11-21T06:59+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Magnitude 6.9 earthquake shakes Peru's Andes",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/magnitude-6-9-earthquake-shakes-perus-andes-with-no-damage-or-casualties-immediately-reported/articleshow/136042429.cms",
-       "publishedAt": "2026-11-21T06:19+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Magnitude 6.8 earthquake strikes central Peru, tremors felt in Lima",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/magnitude-6-8-earthquake-strikes-central-peru-tremors-felt-in-lima/articleshow/136042287.cms",
-       "publishedAt": "2026-11-21T06:04+05:30"
-      },
-      {
-       "source": "The New York Times",
-       "title": "Map: Earthquake Shakes Peru",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFI2ZkdVM21PODM4OUotYlUzSUNudkxJSkREMkp5aEJ4bHFfNVNfNHZXenA3ZXdFeDQ2empmdWJqTDZ2aFp5cy1oNWlHSWRfd1AwOVhRNUdzTlNKcEliazZ0Q2xNMUdRX0pRSjJyeFZ6WVV6TFZmYnpsSzc1QnZWdnhKMl9ZZGhOV3p1MGhZUE1sUHQwMzBIVmNR?oc=5",
-       "publishedAt": "2026-11-21T07:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aries Horoscope Today: November 21, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MEdUSHF5UUEwWUtUV3dqenAxNnd4ZFFrSGZCMVFVQy1LQTBzUUNIcUFfdGcxV1VMWG1qbFRQMU81YVdfRTRSdl9fVi0xUThiR0RqcDdsdWd1RjBiQzFuS3B1NXFqUGROTXdGcVMzRmYySnNMVVE?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "Bangkok Post",
-      "ETV Bharat",
-      "India Today",
-      "News18",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "Yahoo"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T05:50+05:30",
-     "score": 8.71,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 21, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MEdUSHF5UUEwWUtUV3dqenAxNnd4ZFFrSGZCMVFVQy1LQTBzUUNIcUFfdGcxV1VMWG1qbFRQMU81YVdfRTRSdl9fVi0xUThiR0RqcDdsdWd1RjBiQzFuS3B1NXFqUGROTXdGcVMzRmYySnNMVVE?oc=5",
-       "publishedAt": "2026-11-21T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "UGC Fake University List 2026: Check names of all 32",
-     "link": "https://economictimes.indiatimes.com/news/new-updates/ugc-fake-university-list-2026-check-names-and-locations-of-all-32-unrecognised-institutions-is-yours-on-the-list/articleshow/136043354.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "NDTV",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T08:29+05:30",
-     "score": 8.36,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136039673,imgsize-182570.cms",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "UGC Fake University List 2026: Check names of all 32",
-       "link": "https://economictimes.indiatimes.com/news/new-updates/ugc-fake-university-list-2026-check-names-and-locations-of-all-32-unrecognised-institutions-is-yours-on-the-list/articleshow/136043354.cms",
-       "publishedAt": "2026-11-21T08:29+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Fake university list grows from 20 to 32 in 3 years, 18 old names still on it",
-       "link": "https://timesofindia.indiatimes.com/india/fake-university-list-grows-from-20-to-32-in-3-years-18-old-names-still-on-it/articleshow/136039662.cms",
-       "publishedAt": "2026-11-21T03:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Fake university list grows from 20 to 32 in 3 years, 18 old names still on it",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOanUwN1oyRXh0Ulo5N2tLcXJFSXRVZVJ0NHJKRi1nSHFzX0gxVjlfOGlobk9wdzVjNFJzY3hrN0ZSam5yNWtZVWN6UTI3QVZCWkhqRHZ0OW5FSW1WLVh0VFdlZHdLN3BaZUlIbWlISm53MWVEUkh6T0htVWdFMmR6UHBWSU1CLTdYeTFCaGZ6WGs3dUV1T3dyLWVKR0lJRDFWemVLTHZocGxlQUJvR19HdE02RkV0SUl1SlAyR3k0Y1o1Y3R5SmoySklxN1ZpQkkzdVp0TjFrRHVreHYy?oc=5",
-       "publishedAt": "2026-11-21T03:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "A new Nepal, an old neighbour - Balendra Shah's India test",
-     "link": "https://www.bbc.co.uk/news/articles/c6jre8xd83qgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "Ministry of External Affairs",
-      "News On AIR",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T04:58+05:30",
-     "score": 7.02,
-     "summary": "Trade, connectivity and regional cooperation will be on top of the agenda when Nepal's PM meets his India counterpart.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ce4/live/0cd0ed60-e3e9-11f1-a16c-7de3762c094b.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "A new Nepal, an old neighbour - Balendra Shah's India test",
-       "link": "https://www.bbc.co.uk/news/articles/c6jre8xd83qgo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T04:58+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Nepal PM Balendra Shah to meet India PM Modi on first trip abroad",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acTNfOWpLRVJwczVXZ3EwdkFrZk9wS29FMHd3bTVPUzk3eHZiQTh0UnlQZENOUV9iems3dlpvclk1cWhsV3FGdFhhNm83YlV1cDlNVG1rZGZtUWs?oc=5",
-       "publishedAt": "2026-11-21T04:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gold falls toward $3,500, silver slides as stock markets enter correction territory - Kitco PM Report",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWVLN2w5UTZadnN4a2JLYzRka3dZUlB2U3pzdm1SQTJQOHZmZU9KaVhyMjNKQTdnTm1yOUFIT2RHU0dpN19mYkJGYmVqZVhWNXctLTZ5MEhyempMTWFwZm1Yang3TlZMR1dPa2pPNGwwa0dqQlY0S2VpM0RqSEV4Y243VVZxTXJrZFByN1pva0M1T2FjSzlNOFpNdkdLQi1kOWVzSmwzM2xrV0p3VlV1NXBodw?oc=5",
-     "source": "Kitco",
-     "sources": [
-      "FXEmpire",
-      "Kitco",
-      "NDTV",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-21T04:23+05:30",
-     "score": 6.67,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Kitco",
-       "title": "Gold falls toward $3,500, silver slides as stock markets enter correction territory - Kitco PM Report",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWVLN2w5UTZadnN4a2JLYzRka3dZUlB2U3pzdm1SQTJQOHZmZU9KaVhyMjNKQTdnTm1yOUFIT2RHU0dpN19mYkJGYmVqZVhWNXctLTZ5MEhyempMTWFwZm1Yang3TlZMR1dPa2pPNGwwa0dqQlY0S2VpM0RqSEV4Y243VVZxTXJrZFByN1pva0M1T2FjSzlNOFpNdkdLQi1kOWVzSmwzM2xrV0p3VlV1NXBodw?oc=5",
-       "publishedAt": "2026-11-21T04:23+05:30"
       }
      ]
     }
