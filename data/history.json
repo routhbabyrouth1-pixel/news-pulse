@@ -1,6 +1,184 @@
 {
- "updated": "2026-11-30T01:23+05:30",
+ "updated": "2026-11-30T02:19+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T02:00+05:30",
+   "generatedAt": "2026-11-30T02:19+05:30",
+   "feeds": 16,
+   "headlines": 241,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-11-30T00:26+05:30",
+     "score": 9.94,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+       "publishedAt": "2026-11-30T00:26+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film ends first weekend on decent note, collects ₹14 crore | Bollywood",
+       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWlo3SFFyNnhLaFRsQ1g1NER2ZElxLVpEd2M3VkdsSjdQZWZKeVFhZXktZEs1SWJFajhkd1VMZVpRWU1HSUJoSWF2Wm03MXRpNEJ1MExlX05rOTVuYnhwSG0yMjgyYS1ELW9rcE9MQTZnNXEwUjhvSzNoRjhRdzJLMDhKRWhJSEFKODhvMlRCd0dFZUJENjBJeVQyUU5HZExXMUpwZkpoWEZQZWxIZEpIVko3YjhubGwxT3pwbHZabG1xWDY2QU8yY1RUNFVmZVlSSTFmZXFoN29DYlFIOVJWYTY4WlBxc3AxUU54NUVyVE5mZmlXY3kwRlZSR0ZSSzdybE1lbTlKeXJkdHBRYWZweUg2SmRfcFdacDZVUnUtaTlqVG5ycndIdnZ6LVFvNXYx0gG2AkFVX3lxTE9ITnA0LWNISjJDZEZhZktsdGZZZkFOa2E5Q2gwVGgyZ25DUHF3VXdPcXQ1NS1iUFZCb1p6dFRzd3hKY201NnVjbVpUQVBqX3VCR0N4NkRIS2o1TUpFTDhGZEdyUzlPTklId3N3d0FEZWJRYkpkYk9VRElBdWZ4SnFDN01NN2Y4NVlrVVhWNzg5Z2g1NzRSVU1SaTFtZVhFb0dHcGtLNmN6ZGpmdWg0TzUtekYwSmluYkNkNWh1X05ZSU5sckxNT2dQSWpidmx1VWhJS0FmQ2FsYWpLdktsQnBUMUxLRDBMZmd6NXhRcTdGc2xDNVN2M0tYR2xGNXZsb1FzWFN5NHRYVVBJUTh3TEN0b3ZncUtONjllaXNyaGVVR1ZicTVwNThOX3F2MEtDSF9uMkNSRXc?oc=5",
+       "publishedAt": "2026-11-29T22:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+     "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Reuters",
+      "The Economist",
+      "The Guardian",
+      "The Times of Israel",
+      "The Washington Post"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T01:46+05:30",
+     "score": 9.41,
+     "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+       "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+       "publishedAt": "2026-11-30T01:46+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+       "publishedAt": "2026-11-29T20:28+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+       "publishedAt": "2026-11-29T22:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Javokhir Sindarov beats D Gukesh in Game 5 to take lead in World Chess Championship",
+     "link": "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms",
+     "source": "Times of India",
+     "sources": [
+      "ChessBase India",
+      "ESPN India",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T01:17+05:30",
+     "score": 8.33,
+     "summary": "Javokhir Sindarov has triumphed over D Gukesh in an intense Game 5 of their championship, securing a 3-2 advantage in the overall 14-game series. This match showcased an intriguing rook endgame, emphasizing Sindarov's tactical brilliance. After a series of four draws, this pivotal victory could redefine the competition. Gukesh's next move will be crucial as he seeks to regain momentum in the ensuing games.",
+     "image": "https://static.toiimg.com/photo/msid-136274239,imgsize-62598.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Javokhir Sindarov beats D Gukesh in Game 5 to take lead in World Chess Championship",
+       "link": "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms",
+       "publishedAt": "2026-11-30T00:03+05:30"
+      },
+      {
+       "source": "ESPN India",
+       "title": "Gukesh loses game 5 as Sindarov takes lead in World Chess Championship",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
+       "publishedAt": "2026-11-30T01:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SP Group Writes To Tata Sons, Seeks Rs 25,000-Crore Share Buyback",
+     "link": "https://www.ndtv.com/india-news/sp-group-writes-to-tata-sons-seeks-rs-25-000-crore-share-buyback-12393791#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BusinessLine",
+      "Moneycontrol.com",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Whispers in the Corridors"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T00:12+05:30",
+     "score": 8.15,
+     "summary": "SP Group Chairman Shapoorji P Mistry wrote to Tata Sons Chairman N Chandrasekaran last week, asking that the letter be placed before the board when it meets on November 30.",
+     "image": "https://c.ndtvimg.com/2026-08/5dbrvteg_tata-sons_625x300_18_August_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "SP Group Writes To Tata Sons, Seeks Rs 25,000-Crore Share Buyback",
+       "link": "https://www.ndtv.com/india-news/sp-group-writes-to-tata-sons-seeks-rs-25-000-crore-share-buyback-12393791#publisher=newsstand",
+       "publishedAt": "2026-11-30T00:12+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "SP Group seeks Rs 25,000-crore Tata Sons share buyback, rejects capital reduction route",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMENJZ2JINjl3eUVyaGxsajVBR2htN1pYTGxEeUF5SE9TaEpnM0xKV2otZWYtaHpCajhhWmdtS1JRNHBzdlEwcHFQNzl4cHl3a0t4ZUVZV0k1OHFDUlhRWVl0ajFTTW9IdkY5NmNpcXMtcVA1S2ExSE85dVU2YzdDUVlUZUhobUhLSWl1d2xoUHg0WThnaFNRRnBYaC1pa01jVW9pSlFBMFFMbTJsREZObXdZRkh0empSTzdQZzc2aFgwUm9pT2RmdEtEZlF1SXZHcUF6SlVQenlVbEY4Q1dxcnJMcEJCQnh2?oc=5",
+       "publishedAt": "2026-11-29T20:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Spanish general election 2026: live results",
+     "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+     "source": "The Guardian",
+     "sources": [
+      "Deccan Chronicle",
+      "The Financial Express",
+      "The Guardian",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T01:33+05:30",
+     "score": 6.91,
+     "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in…",
+     "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=062b518bf8984d93d71b9e3d9d8ab65a",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Spanish general election 2026: live results",
+       "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+       "publishedAt": "2026-11-30T01:33+05:30"
+      },
+      {
+       "source": "The Financial Express",
+       "title": "AP Panchayat Election Results 2026 LIVE: NDA claims victory in over 5,000 panchayats across two phases",
+       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYUpwaGlLTm13UF9pVDZ6Rkc5YWZyc2dabFA4a1dkWGRTRFlkZWxNdEtseHYtNzJlejV5QzJPZDhRaXg5Wi1hUjh2RGRneHNQamNWU0V1VlJJcTJZRUNGbGxWLWpPWnFJVzVNbjNMaHVmUlhRS0FzRnh2M1U0Tk9DR3NLUVRKdm9leS1nQkZmMXcxY0xxYTluakVrWlNLWHg5OEdGWjhIVFJtUnNwb2ZtS29KNWFRTV8zaGRMMDg1ekZnOXdhVDlwVDNNZldmbE5mUVBGdjZOMndnTG5xcU5SOHVKN290cVJWMkV5UHQ5SG5NTUxvSno0TjduWnpZSGPSAYYCQVVfeXFMTWtxWklNUDVmVWdFTmtkZHY3OEQ2NmpNNEhtemNoelEtaFZPSHNmTGJ6V0hvQVJEc3FZanNlelZmaXZ2bUY0eHBDTkZJMUEwc1gzRnNDX3JYaUN6VkRLc0MwdzJyWUNWSjhXMU9fOUVSeW5jYTczQTRSYW5pQ2lXNXNxb1Y0SzZ1VUc1RVp2d0NiNzk0RTVZMklBV0VLMWJKcHJ3RTdIWWVDS040aDV2WHBNTHNqbUoxcEhMVDNwb2QzaUtEOE9XYjFSeTVlR19FWl9kVkVFQ2NOd1ltWE8yVlpoQzRjU0c4YUFPNjg5Y3FyVFhOcUhBanNyNkpSeFpSRVdXbXRjUQ?oc=5",
+       "publishedAt": "2026-11-29T22:54+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T01:00+05:30",
    "generatedAt": "2026-11-30T01:23+05:30",
@@ -28740,195 +28918,6 @@
        "title": "ENE Repeat Box Office Collection Day 3",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSnlmVlNrcU9RM0pXY21Gb3BuU2pWcmZOOVY4cTBHSldmdTJXTmFwaDVCR0Z0VXhyeUp1VUlOVERTUjJzcnBWV3FxbGZ6a3BSUzZJVXRJZGNwZ0FrYzJWVERaRFBNWFZmbENrTzctSFlGMDBob3ZDUmE4TWZMdDN2TDVMMA?oc=5",
        "publishedAt": "2026-11-22T00:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T00:00+05:30",
-   "generatedAt": "2026-11-22T00:13+05:30",
-   "feeds": 17,
-   "headlines": 288,
-   "stories": [
-    {
-     "title": "Teens want to play ‘Grand Theft Auto.’ Parents have a decision to make.",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1dTZjEwM0FIWmVNaG9wZmgta0FTM3BTRFIyMVNVek9qZDA3SmRSQzJ3MWFDbWFNVFVUblBaUUEtMjNTLUFWMGZZcThzelBNaF9BWjcwRHlOWTFIM2pHaTVWWmRuMzFhT01ZVElxdmVDcFUzWFB2b2o2dklzbXJDb2RLdnRTczNEYm5MWFAtQUdLbzA1U3FKN2FkZ2prYzVMeUU5ZEcxc3laeWx3?oc=5",
-     "source": "The Washington Post",
-     "sources": [
-      "BBC",
-      "Forbes",
-      "MLQ.ai",
-      "Mashable",
-      "NDTV Sports",
-      "Push Square",
-      "The News Minute",
-      "The Washington Post",
-      "Yahoo Tech",
-      "upi"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-22T00:03+05:30",
-     "score": 11.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Washington Post",
-       "title": "Teens want to play ‘Grand Theft Auto.’ Parents have a decision to make.",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1dTZjEwM0FIWmVNaG9wZmgta0FTM3BTRFIyMVNVek9qZDA3SmRSQzJ3MWFDbWFNVFVUblBaUUEtMjNTLUFWMGZZcThzelBNaF9BWjcwRHlOWTFIM2pHaTVWWmRuMzFhT01ZVElxdmVDcFUzWFB2b2o2dklzbXJDb2RLdnRTczNEYm5MWFAtQUdLbzA1U3FKN2FkZ2prYzVMeUU5ZEcxc3laeWx3?oc=5",
-       "publishedAt": "2026-11-22T00:03+05:30"
-      },
-      {
-       "source": "Forbes",
-       "title": "‘Grand Theft Auto 6’ Is Being Review Bombed On Metacritic",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkgtSGlxa0dldW9UZjhlVnQwVzNReUVmaC13NkFtbG9WMTFjdGtaVERYazlvYnlkZEFtRF83SkxpdURaVXJYVjBfOEZrUXhfOXdCR29zS1JGTDR5QVBONmFXUWlxR0ZHa1ZnMGJhQ2NFUjcyaklodW0tQkJDcjFtdXJuakZfU0czRFUteF8xaG1ETnpQZHJ6Ry12a1FGbFVoZWF3RDl4b2x1UQ?oc=5",
-       "publishedAt": "2026-11-21T19:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Anirudh Ravichander-Kavya Maran's Wedding Reception: Rajinikanth, Kamal Haasan, Vijay Among Guests",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjh1VnBTMWtBRlpYbkxlLTgwajdEN1ZBaWNRZ1M3a1RLZDJnM3NWamtnY0NvWkNBR1hZZ2Jpd2FUTEVIclV2VW5JS21ray1YTWx6bTU3WVdQOGlRc1BBb0JtN1dPZEJ0QjZ5SFFpSVBPb0pBNE1qTjF0SFp4Nmk1NmlsaUF3UzdCRWNhQzU3bUhneHdYVjh3ekN4RUtVdndoUEJCcjJLZXBFWTBQcVJ1RjY5M0JLWnJJR0UxeHZrWWdNeVJjNUhGOGtsOHM3Mkpw0gHYAUFVX3lxTE1FNV9qYVphWFFWcl9UMk1DeTJmRWJmTC1LLTBtVUdVblZyQkc1QVdqSWpfekJMMmFXUmVwUnpBNGVaTS03Yzl2QnVJOU1Pcl9HOVZBQUxOYW92YTByUUlZUHFXbUl6SEhoUzZ5dGpnM1NISjBTLUEzMXZzSmxvLWdMa1U3eUxjVnBVZ29YMkpuQ2Z1bG13Q0VTRWFBaUMwNm1XQks3TURKMVZzckVmSUdJbE03Y0pzajdlVnZuR2FmbC1KY1l2QzYtZXRkNWdqaFpPcVc2UXNLbQ?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "Daily Thanthi",
-      "Dinamani",
-      "Filmibeat Tamil",
-      "Inshorts",
-      "NDTV",
-      "NDTV Profit",
-      "Nakkheeran",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-21T19:57+05:30",
-     "score": 10.04,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Anirudh Ravichander-Kavya Maran's Wedding Reception: Rajinikanth, Kamal Haasan, Vijay Among Guests",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjh1VnBTMWtBRlpYbkxlLTgwajdEN1ZBaWNRZ1M3a1RLZDJnM3NWamtnY0NvWkNBR1hZZ2Jpd2FUTEVIclV2VW5JS21ray1YTWx6bTU3WVdQOGlRc1BBb0JtN1dPZEJ0QjZ5SFFpSVBPb0pBNE1qTjF0SFp4Nmk1NmlsaUF3UzdCRWNhQzU3bUhneHdYVjh3ekN4RUtVdndoUEJCcjJLZXBFWTBQcVJ1RjY5M0JLWnJJR0UxeHZrWWdNeVJjNUhGOGtsOHM3Mkpw0gHYAUFVX3lxTE1FNV9qYVphWFFWcl9UMk1DeTJmRWJmTC1LLTBtVUdVblZyQkc1QVdqSWpfekJMMmFXUmVwUnpBNGVaTS03Yzl2QnVJOU1Pcl9HOVZBQUxOYW92YTByUUlZUHFXbUl6SEhoUzZ5dGpnM1NISjBTLUEzMXZzSmxvLWdMa1U3eUxjVnBVZ29YMkpuQ2Z1bG13Q0VTRWFBaUMwNm1XQks3TURKMVZzckVmSUdJbE03Y0pzajdlVnZuR2FmbC1KY1l2QzYtZXRkNWdqaFpPcVc2UXNLbQ?oc=5",
-       "publishedAt": "2026-11-21T19:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘China working to suppress India’s rise, backed Pakistan after Operation Sindoor’: US panel’s report",
-     "link": "https://www.hindustantimes.com/india-news/china-working-to-suppress-india-s-rise-backed-pakistan-after-operation-sindoor-us-panel-s-report-101795272505336.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "THE WEEK",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T21:25+05:30",
-     "score": 8.28,
-     "summary": "The report said that the episode showed how China could bolster Pakistan during a crisis without entering hostilities directly.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/21/1600x900/logo/sharif_xi_1795273954316_DTKB_1795273954483_UIk6_52c2c74e-4fa1-4ade-bdf1-7d8a797a6b3d_DI0w.png",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘China working to suppress India’s rise, backed Pakistan after Operation Sindoor’: US panel’s report",
-       "link": "https://www.hindustantimes.com/india-news/china-working-to-suppress-india-s-rise-backed-pakistan-after-operation-sindoor-us-panel-s-report-101795272505336.html",
-       "publishedAt": "2026-11-21T21:25+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Working to curb India’s rise': US report flags China's support to Pak during Op Sindoor",
-       "link": "https://timesofindia.indiatimes.com/india/working-to-suppress-indias-rise-us-panel-report-flags-chinas-support-to-pakistan-during-operation-sindoor/articleshow/136056716.cms",
-       "publishedAt": "2026-11-21T20:10+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "'China Backed Pakistan During Operation Sindoor To Curb India's Rise': US Panel",
-       "link": "https://www.ndtv.com/world-news/china-backed-pakistan-during-operation-sindoor-to-curb-indias-rise-us-panel-12359123#publisher=newsstand",
-       "publishedAt": "2026-11-21T19:01+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Working to suppress India’s rise': US panel report flags China's support to Pakistan during Operation Si",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVjVQVkpveVducTlDTHUzWlBjYlpGSThLbFpnR2FKclZmaEZPMmc2ZWlSUTlGR01scXR4aTNua0xMSm01bTdwcFUtMHM1Q3dXRzJ1TThUUC1MN0xqazFBVkpZdXFDbWQ0a0tPcUxRWURnbFJQNlZyX1NGT0ZhMDg5SlpralJLT0tuNzN4a25LZHZrd3ZHYkNWSTdreF9LRDB2dHRMVlRFQVRaSEVDYWdpR1VuNl9hTzJnSFJCWWtlS2NqVUpMeU5qa3kxWkp2Tnd3NUtDNTl1bktlV3Fwcm1JdENacXk1QmpIcF9reDFTUGgtSW83ZUYtdTd1ZVExQWtXbDR3?oc=5",
-       "publishedAt": "2026-11-21T20:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘India not a rogue state’: Wangchuk slams administration over ‘house arrest’, says police deployment outside home withdrawn after court plea",
-     "link": "https://www.hindustantimes.com/india-news/india-not-a-rogue-state-wangchuk-slams-administration-over-house-arrest-says-police-deployment-outside-home-withdrawn-after-court-plea-101795273631177.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Deccan Herald",
-      "ETV Bharat",
-      "Hindustan Times",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T22:56+05:30",
-     "score": 8.04,
-     "summary": "Wangchuk questioned the legality of the restrictions imposed on his movement and accused the administration of using police to carry out unjustified actions.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/21/1600x900/logo/Climate-activist-Sonam-Wangchuk-PTI-_179527403971_1795274054597_FrUg_1795274054880_zTQ5_04c7f0f6-dc39-4dc5-85d4-0764c653c094_iFoQ.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘India not a rogue state’: Wangchuk slams administration over ‘house arrest’, says police deployment outside home withdrawn after court plea",
-       "link": "https://www.hindustantimes.com/india-news/india-not-a-rogue-state-wangchuk-slams-administration-over-house-arrest-says-police-deployment-outside-home-withdrawn-after-court-plea-101795273631177.html",
-       "publishedAt": "2026-11-21T22:56+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'India not a rogue state': Wangchuk says 'house arrest' lifted after court hearing",
-       "link": "https://timesofindia.indiatimes.com/india/india-not-a-rogue-state-wangchuk-cries-foul-over-house-arrest-says-police-pulled-out-after-court-order/articleshow/136055057.cms",
-       "publishedAt": "2026-11-21T19:13+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'India not a rogue state': Wangchuk claims police deployment withdrawn after court hearing",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdUFtYUE5Y1V1cDFUT01rX2FoZmtJbmE4eG4xNmRJVVlLbHBQYWF1WUV1b1hqdk54enlucXZKYnVMdUgwUWdWY3dHVGdoeGE3SjdKcC1oVDl6RjllV2d4Y0gyLV9UT3FtSDd6MTVIalBybmNUUEYtOG1YNzh5dXpSNzZUT09CMHJ2M2YxMUx2Z1lFSTJYd0JwZlM0c0VNUnZLT1RQOTREY1BsQmljZFN6ejY5RWdKVHVxS1YwR1V5V2dlMDlzQ01mcnhDWTJ3WWpqWmRZYXFraXYtRFBzRTVZQUNSSzNSMUhyc3JNRTV3UjFBLTJiN044R0NEbm16ZTg?oc=5",
-       "publishedAt": "2026-11-21T19:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "2 Tankers Struck In Strait Of Hormuz, Iran Says Oil Vessel On Fire",
-     "link": "https://www.ndtv.com/world-news/2-tankers-struck-in-strait-of-hormuz-iran-says-oil-vessel-on-fire-12359557#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "Crude Oil Prices Today | OilPrice.com",
-      "NDTV",
-      "The Hindu",
-      "The Times of Israel",
-      "WSJ"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T21:08+05:30",
-     "score": 7.99,
-     "summary": "In recent weeks, Tehran has made multiple announcements saying ships have caught fire in the strait, often claiming they struck mines.",
-     "image": "https://c.ndtvimg.com/2026-04/m9nepf1o_strait-of-hormuz-_625x300_06_April_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "2 Tankers Struck In Strait Of Hormuz, Iran Says Oil Vessel On Fire",
-       "link": "https://www.ndtv.com/world-news/2-tankers-struck-in-strait-of-hormuz-iran-says-oil-vessel-on-fire-12359557#publisher=newsstand",
-       "publishedAt": "2026-11-21T21:08+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Tankers hit in Strait of Hormuz as Iran tightens grip on shipping",
-       "link": "https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping?traffic_source=rss",
-       "publishedAt": "2026-11-21T20:31+05:30"
       }
      ]
     }
