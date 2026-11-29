@@ -1,6 +1,173 @@
 {
- "updated": "2026-11-29T11:29+05:30",
+ "updated": "2026-11-29T12:36+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T12:00+05:30",
+   "generatedAt": "2026-11-29T12:36+05:30",
+   "feeds": 16,
+   "headlines": 222,
+   "stories": [
+    {
+     "title": "5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video",
+     "link": "https://www.livemint.com/news/us-news/50magnitude-earthquake-shakes-los-angeles-delta-flight-aborts-landing-at-lax-watch-video-11795923390670.html",
+     "source": "Mint",
+     "sources": [
+      "India Today",
+      "Los Angeles Times",
+      "Mint",
+      "NBC Los Angeles",
+      "NDTV",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-29T09:36+05:30",
+     "score": 9.25,
+     "summary": "California sits on the active Ring of Fire and is laced with 15,700 geological faults, including the San Andreas fault about 30 miles north-northeast of Los Angeles City Hall.",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/equake_1795924822256_P0Ky_1795924829824_E5fo_ed15f84b-7bb9-4758-957f-10298566ea0e_OCJf.jpg",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video",
+       "link": "https://www.livemint.com/news/us-news/50magnitude-earthquake-shakes-los-angeles-delta-flight-aborts-landing-at-lax-watch-video-11795923390670.html",
+       "publishedAt": "2026-11-29T09:36+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
+       "link": "https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms",
+       "publishedAt": "2026-11-29T07:10+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Delta plane aborts landing amid LA tremors",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/los-angeles-area-rattled-by-5-0-magnitude-earthquake-delta-plane-aborts-landing-at-airport-as-tremors-shake-homes-trigger-car-alarms/articleshow/136258106.cms",
+       "publishedAt": "2026-11-29T06:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Terrifying moment as flight abords landing during 5.0 earthquake in Los Angeles",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcnBzLVNwNFZSSmZoVVZ4UlF3dlVRMUlKVWdUaktFQzcyZFVoOERQR29lM1JxMUVMYmRremRDOGRFcnhnUVV6bzVQeFBkQVZGQkVsMjlmdXh1dEstMlBaVzlrZ0ZZLWlVMThWcUt6Qkt6Y3VBUm0tMDNndHRaV0lvb1NiNnJjNHRlWlhYSHBYbXpPdl9seW5tSFJPNW1HYjduNkIwMWs2UExna1I3VklyNDBOTVMxTEIyYzBhekhzSWFoa3g2SU4zYmZMbTV2SjNsVXlIMUgwNnZ4c1RKSC13VDdqckh5SHlV0gHuAUFVX3lxTE5KYW9iN0tKaEJvZkVuR0JuQm4wdjFldDRhZURXWDJVa0NsTG1XSVFyTU5wY2tWOVFNNUVZbkZWOWRUNlpJM2pyUEFLTmdGMHZfMUN4ajVPeVVWT21sUlNoeGJWZDBENjlGQ1pEckU4cTh5Tm5vYjdkRy0tZ29ndEhzOHJRRzgyRDZKSHIwODNXS2s2QXpHNjFrRU1OTkFZQmJVODlqaGpNTWV6UkRfRHFuM2MyVFVGUUFyQ2tadFJxZFpvTktYQi1WT1lYNjhsNms3bEp3Z2N5VnQySFU0REs0cU1iN1dzM2FGTFlfT2c?oc=5",
+       "publishedAt": "2026-11-29T07:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delimitation Bill Live: Congress leaders to meet Stalin, Sharad Pawar; Shiv Sena UBT MPs to discuss Bill in Delhi",
+     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+     "source": "The Hindu",
+     "sources": [
+      "India Today",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T12:32+05:30",
+     "score": 7.49,
+     "summary": "The Shiv Sena (UBT) has issued a whip, directing its MPs to remain present in Delhi today to discuss the delimitation bill",
+     "image": "https://c.ndtvimg.com/2026-11/cx3soonbv_stalin_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Delimitation Bill Live: Congress leaders to meet Stalin, Sharad Pawar; Shiv Sena UBT MPs to discuss Bill in Delhi",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+       "publishedAt": "2026-11-29T12:18+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
+       "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
+       "publishedAt": "2026-11-29T11:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Wordle today: The answer and hints for November 28, 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
+     "source": "Mashable",
+     "sources": [
+      "CNET",
+      "Forbes",
+      "Gadget Bridge",
+      "Mashable",
+      "The Economic Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T11:57+05:30",
+     "score": 7.39,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Mashable",
+       "title": "Wordle today: The answer and hints for November 28, 2026",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
+       "publishedAt": "2026-11-29T11:57+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Every team at Europe's top software firm SAP has one task as it plans 10,000+ layoff",
+     "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-europes-most-valuable-software-company-sap-plans-10000-layoffs-the-company-has-asked-every-team-to-find-/articleshow/136260664.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bloomberg.com",
+      "CIO",
+      "CNBC",
+      "Reuters",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T11:29+05:30",
+     "score": 6.88,
+     "summary": "Europe's most valuable software company SAP is preparing to cut at least 10,000 jobs, or at least 9% of its global workforce, as it restructures around AI. Every department has been asked to identify potential cuts, with product, engineering and sales in focus. CEO Christian Klein is pushing an AI-first strategy, while CFO Dominik Asam recently hinted that SAP's headcount would shrink after rising this year.",
+     "image": "https://static.toiimg.com/photo/msid-136260698,imgsize-57572.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Every team at Europe's top software firm SAP has one task as it plans 10,000+ layoff",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-europes-most-valuable-software-company-sap-plans-10000-layoffs-the-company-has-asked-every-team-to-find-/articleshow/136260664.cms",
+       "publishedAt": "2026-11-29T11:29+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+       "publishedAt": "2026-11-29T11:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Netanyahu's Rotation Deal: Last Throw Of The Dice Or Genuine Olive Branch?",
+     "link": "https://www.ndtv.com/world-news/benjamin-netanyahus-rotation-gambit-with-gadi-eisenkot-in-israel-last-throw-of-the-dice-or-genuine-olive-branch-12391085#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Telegraph India",
+      "The Economist",
+      "The Times of Israel"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T08:29+05:30",
+     "score": 6.81,
+     "summary": "Benjamin Netanyahu and his rival Gadi Eisenkot will meet for coalition talks on Sunday.",
+     "image": "https://c.ndtvimg.com/2026-11/iorj6whh0_netanyahu_625x300_29_November_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Netanyahu's Rotation Deal: Last Throw Of The Dice Or Genuine Olive Branch?",
+       "link": "https://www.ndtv.com/world-news/benjamin-netanyahus-rotation-gambit-with-gadi-eisenkot-in-israel-last-throw-of-the-dice-or-genuine-olive-branch-12391085#publisher=newsstand",
+       "publishedAt": "2026-11-29T08:29+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T11:00+05:30",
    "generatedAt": "2026-11-29T11:29+05:30",
@@ -28812,179 +28979,6 @@
        "title": "‘Look at India, they have low interest rates’: Trump says U.S. could achieve 14–15% economic growth",
        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdzB4OUVERUVFY081YkVlOGdkenBWeTYxdFYzY2ExVlhXTW1QbmhLNGt6MkNOTEN3Skh2UUFYVmU5YVdLV2pabzJDSURSXzh5c0JJM05ZUkVvWjBsQW5zVEhYUVpnSTNVaDlxOW14YWFuWkE2RzBEN0M3bnJQMHVhVXhtc1dZVG1RNmY0ekRHZXdELTNkQUZHQUxkb1d2NEpvSzRraWg5bXFHbENwM3VmdnZHb3VqbVpETEVsMm93cmZjVXRqYWt5MlpDbXhpdzgwcVBkTk5kTHJxcEh6R0ctLS02UFlMU3ZnZXNr0gHyAUFVX3lxTE82NzVUb0dpd2xrbmRXRTVlLS1ETUs1bVFNV0xMWU5sLXkzMmNQVUxLcmxHUTh1c3ZaUVJkcmlvV29LcVh4b2w1cG9fcDFybmNPcWpjRjhzNmJoTWptMWtDS0h6VHRCalBsc0V2WmpBQXIwUk14c1BfVFVjNWlLVTN0bVJ1elhDR0pXRHl5azV1bHplbjRhMEF1Mno4QjBGb192UldMdWFBU3VzaXl5Y2pXUTh4Qk54SFlFc2dPdkNSZHhRbGNMYmhDSkRmVEZlakdHU3pELVdFNm13N0lSSGZSZDJVRGFpZXJYMVBmNmhJMzBR?oc=5",
        "publishedAt": "2026-11-21T11:05+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T10:00+05:30",
-   "generatedAt": "2026-11-21T10:24+05:30",
-   "feeds": 16,
-   "headlines": 188,
-   "stories": [
-    {
-     "title": "Video: 6.9 Magnitude Earthquake Hits Peru, Residents Rush Into Streets",
-     "link": "https://www.ndtv.com/world-news/6-9-magnitude-earthquake-hits-peru-no-casualties-reported-12356926#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The New Indian Express",
-      "The New York Times",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T07:51+05:30",
-     "score": 10.08,
-     "summary": "Peru's Geophysical Institute said no damage or casualties had been reported.",
-     "image": "https://c.ndtvimg.com/2026-11/6qid2g1s_peru-earthquake_625x300_21_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Video: 6.9 Magnitude Earthquake Hits Peru, Residents Rush Into Streets",
-       "link": "https://www.ndtv.com/world-news/6-9-magnitude-earthquake-hits-peru-no-casualties-reported-12356926#publisher=newsstand",
-       "publishedAt": "2026-11-21T06:59+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Magnitude 6.9 earthquake shakes Peru's Andes",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/magnitude-6-9-earthquake-shakes-perus-andes-with-no-damage-or-casualties-immediately-reported/articleshow/136042429.cms",
-       "publishedAt": "2026-11-21T06:19+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Magnitude 6.8 earthquake strikes central Peru, tremors felt in Lima",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/magnitude-6-8-earthquake-strikes-central-peru-tremors-felt-in-lima/articleshow/136042287.cms",
-       "publishedAt": "2026-11-21T06:04+05:30"
-      },
-      {
-       "source": "The New York Times",
-       "title": "Map: Earthquake Shakes Peru",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFI2ZkdVM21PODM4OUotYlUzSUNudkxJSkREMkp5aEJ4bHFfNVNfNHZXenA3ZXdFeDQ2empmdWJqTDZ2aFp5cy1oNWlHSWRfd1AwOVhRNUdzTlNKcEliazZ0Q2xNMUdRX0pRSjJyeFZ6WVV6TFZmYnpsSzc1QnZWdnhKMl9ZZGhOV3p1MGhZUE1sUHQwMzBIVmNR?oc=5",
-       "publishedAt": "2026-11-21T07:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aries Horoscope Today: November 21, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MEdUSHF5UUEwWUtUV3dqenAxNnd4ZFFrSGZCMVFVQy1LQTBzUUNIcUFfdGcxV1VMWG1qbFRQMU81YVdfRTRSdl9fVi0xUThiR0RqcDdsdWd1RjBiQzFuS3B1NXFqUGROTXdGcVMzRmYySnNMVVE?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "ETV Bharat",
-      "India Today",
-      "News18",
-      "Odisha TV",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "YourTango"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T05:50+05:30",
-     "score": 8.45,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 21, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MEdUSHF5UUEwWUtUV3dqenAxNnd4ZFFrSGZCMVFVQy1LQTBzUUNIcUFfdGcxV1VMWG1qbFRQMU81YVdfRTRSdl9fVi0xUThiR0RqcDdsdWd1RjBiQzFuS3B1NXFqUGROTXdGcVMzRmYySnNMVVE?oc=5",
-       "publishedAt": "2026-11-21T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "12 vs 9: KL Rahul way ahead of Gautam Gambhir and Rohit Sharma",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/12-vs-9-kl-rahul-way-ahead-of-gautam-gambhir-rohit-sharma-in-test-hundreds-as-opener/articleshow/136043524.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricinfo",
-      "India Today",
-      "Rediff",
-      "Sportstar",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T08:37+05:30",
-     "score": 8.2,
-     "summary": "KL Rahul achieved a significant milestone by scoring his 13th Test century against New Zealand in Wellington. This century places him among India's most successful Test openers in history. He has now scored a total of twelve centuries as an opener, surpassing Gautam Gambhir and Rohit Sharma. Additionally, he has completed the rare feat of scoring centuries in all four SENA countries.",
-     "image": "https://static.toiimg.com/photo/msid-136043597,imgsize-33704.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "12 vs 9: KL Rahul way ahead of Gautam Gambhir and Rohit Sharma",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/12-vs-9-kl-rahul-way-ahead-of-gautam-gambhir-rohit-sharma-in-test-hundreds-as-opener/articleshow/136043524.cms",
-       "publishedAt": "2026-11-21T08:37+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "12 vs 9: KL Rahul way ahead of Gautam Gambhir, Rohit Sharma in Test hundreds as opener",
-       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcWQ5MVpTTHdJWmNOZTBTUXg5RWYzWUhaVHpWS21nckhWcHZ3OVdQdmdWRFJIX1FtQkxEUlFvQlJlWU1FUjZOOE8zRnZScnJ1M05SSVBYSnVSUkZBdmZXLVA4V21MV3M5VC1GSWFSMTFUSTdMc2lWUVhISnJEWnEzdnZxend2WmxXWEh4dnB3TEw2azBBRGpPYnl3SjlTUjZCT0gzNmpjbnV0QzdDNE11aGlRb2toSlAzQkxyaHY4NlhvTTZRV1B2enpZdGlQdU1EdmJTMW9rcGUxTndCZWFibG5pMUVVeWFYVDNSTXBiWTkzNU9iZDFpOVJhWFd3QmtGUUE2SmhzR0NyamxFVUM4?oc=5",
-       "publishedAt": "2026-11-21T08:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Four Observations from Bayern Munich’s infuriating 1-1 draw against FC Köln",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY3lMR2hjelQ5QkdjS3M4UFVDOFRJcExHMlVCekhfVnozMFdPTDJwZ25FXzFFUVFaMFdkSlFGWFoyREFEVE1CMndxN1FnTDNBMlJCQXV0dGc1S3d4ZWNadlMtX1ByZVBQRGZ4a1JpYVE1WXk5THRvU2JZN1N0T0dmcVRZM1ZDQ1ZLRmIyTXlYTVhJTTV2UEtJa29YcUdLQ0NYMjBKTXRpNjdhdll5NGxLTFJzdkYtc2RqemhKS2J4S3BEYzNfSF8xRFBhOE1sWml0dzlIblFSWUZpWUpWNER2bkdWemc3Q2J2enZkZnk3Vkg5d2t4ck5mYmMzMVIxYjNB?oc=5",
-     "source": "Bavarian Football Works",
-     "sources": [
-      "BBC",
-      "Bavarian Football Works",
-      "ESPN India",
-      "Goal.com",
-      "Sky Sports",
-      "Sportstar",
-      "Xinhua"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T08:30+05:30",
-     "score": 8.18,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Bavarian Football Works",
-       "title": "Four Observations from Bayern Munich’s infuriating 1-1 draw against FC Köln",
-       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY3lMR2hjelQ5QkdjS3M4UFVDOFRJcExHMlVCekhfVnozMFdPTDJwZ25FXzFFUVFaMFdkSlFGWFoyREFEVE1CMndxN1FnTDNBMlJCQXV0dGc1S3d4ZWNadlMtX1ByZVBQRGZ4a1JpYVE1WXk5THRvU2JZN1N0T0dmcVRZM1ZDQ1ZLRmIyTXlYTVhJTTV2UEtJa29YcUdLQ0NYMjBKTXRpNjdhdll5NGxLTFJzdkYtc2RqemhKS2J4S3BEYzNfSF8xRFBhOE1sWml0dzlIblFSWUZpWUpWNER2bkdWemc3Q2J2enZkZnk3Vkg5d2t4ck5mYmMzMVIxYjNB?oc=5",
-       "publishedAt": "2026-11-21T08:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "A new Nepal, an old neighbour - Balendra Shah's India test on first visit",
-     "link": "https://www.bbc.co.uk/news/articles/c6jre8xd83qgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "Ministry of External Affairs",
-      "News On AIR",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T04:58+05:30",
-     "score": 6.84,
-     "summary": "Trade, connectivity and regional cooperation will be on top of the agenda when Nepal's PM meets his India counterpart.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ce4/live/0cd0ed60-e3e9-11f1-a16c-7de3762c094b.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "A new Nepal, an old neighbour - Balendra Shah's India test on first visit",
-       "link": "https://www.bbc.co.uk/news/articles/c6jre8xd83qgo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-21T04:58+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Nepal PM Balendra Shah to meet India PM Modi on first trip abroad",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acTNfOWpLRVJwczVXZ3EwdkFrZk9wS29FMHd3bTVPUzk3eHZiQTh0UnlQZENOUV9iems3dlpvclk1cWhsV3FGdFhhNm83YlV1cDlNVG1rZGZtUWs?oc=5",
-       "publishedAt": "2026-11-21T04:58+05:30"
       }
      ]
     }
