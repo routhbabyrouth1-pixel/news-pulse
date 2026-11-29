@@ -1,6 +1,182 @@
 {
- "updated": "2026-11-29T19:33+05:30",
+ "updated": "2026-11-29T20:20+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T20:00+05:30",
+   "generatedAt": "2026-11-29T20:20+05:30",
+   "feeds": 16,
+   "headlines": 272,
+   "stories": [
+    {
+     "title": "O.M Operation Mole Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "IMDb",
+      "Koimoi",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-29T17:43+05:30",
+     "score": 8.64,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "O.M Operation Mole Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
+       "publishedAt": "2026-11-29T17:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mohammed Shami meets BJP chief Nitin Nabin, fuels speculation of possible political debut",
+     "link": "https://www.hindustantimes.com/india-news/mohammed-shami-meets-bjp-chief-nitin-nabin-fuels-speculation-of-possible-political-debut-101795951772249.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "ETV Bharat",
+      "Hindustan Times",
+      "Inshorts",
+      "THE WEEK",
+      "The News Mill",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-29T17:39+05:30",
+     "score": 7.62,
+     "summary": "BJP Minority Morcha President Kunwar Basit Ali was also present at the meeting.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/kiuiujhik_1795952928677_iHTI_1795952937006_sNkM_3fb8a2cb-186f-48ce-bc7d-27b1a5ac693b_g1da.png",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Mohammed Shami meets BJP chief Nitin Nabin, fuels speculation of possible political debut",
+       "link": "https://www.hindustantimes.com/india-news/mohammed-shami-meets-bjp-chief-nitin-nabin-fuels-speculation-of-possible-political-debut-101795951772249.html",
+       "publishedAt": "2026-11-29T17:39+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Mohammed Shami meets BJP's Nitin Nabin, sparks political debut buzz",
+       "link": "https://timesofindia.indiatimes.com/india/mohammed-shami-meets-bjps-nitin-nabin-minority-morcha-chief-basit-ali-sparks-political-debut-buzz/articleshow/136265043.cms",
+       "publishedAt": "2026-11-29T16:39+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Cricketer Mohammed Shami meets BJP's Nitin Nabin, minority morcha chief Basit Ali, sparks political debut",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdHJpZ0phS2dKSjV1S01SdnRNd1Z6MHJqT1dIeXBRZTNmaVFKTEdjaWl6NGpKV05ad01sQ04yTjRvblVyUXV0TE9nZXkzdHk2SW12cS1aZHE5TEdoQ3l3Z29oeWtxeWJPUWJXYnc0Z1N4aXpOWW9Ec1ZJRnNWZEZvSHp2VDJkUWd1VktGSHRuWVVSM3pUNlZRVFo2YThSQVRlanB3eWFIRFZBVGlHbjFIellsa2Ewa29NQUk2RG50RDMtT2FPVVZEQnJLWm9UMUtDdTYxMWh6X3BaZ1lXS2F0bW12MzFlMWlYYm9jWWlGZDdzYjBWUF9YQQ?oc=5",
+       "publishedAt": "2026-11-29T16:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "AP News",
+      "Al Arabiya English",
+      "Al Jazeera",
+      "Reuters",
+      "The Hindu",
+      "The New York Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T19:40+05:30",
+     "score": 7.39,
+     "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+       "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+       "publishedAt": "2026-11-29T15:49+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Pakistan deploys troops in Saudi Arabia, army says",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+       "publishedAt": "2026-11-29T14:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
+     "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T19:07+05:30",
+     "score": 7.3,
+     "summary": "The development comes amid the party's opposition to the proposed increase in Lok Sabha seats linked to the delimitation exercise.",
+     "image": "https://th-i.thgim.com/public/incoming/7qgl4o/article71757628.ece/alternates/LANDSCAPE_1200/PTI10_11_2026_000436B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
+       "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
+       "publishedAt": "2026-11-29T19:07+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "SP issues three-line whip, says all Lok Sabha MPs will vote against Delimitation Bills",
+       "link": "https://www.hindustantimes.com/india-news/sp-issues-three-line-whip-says-all-lok-sabha-mps-will-vote-against-delimitation-bills-101795952367155.html",
+       "publishedAt": "2026-11-29T17:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi meets BJP parliamentary panel ahead of special session",
+     "link": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "ANI News",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T20:09+05:30",
+     "score": 7.27,
+     "summary": "Following the PM’s meeting several Union ministers hosted lawmakers from different states for dinner to discuss and prepare for the upcoming session",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Union-ministers-Rajnath-Singh--Amit-Shah-and-JP-Na_1795961721563_czqh.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi meets BJP parliamentary panel ahead of special session",
+       "link": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
+       "publishedAt": "2026-11-29T19:45+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill",
+       "link": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
+       "publishedAt": "2026-11-29T19:39+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill Live Updates: PM Modi Meets BJP MPs Ahead Of Mega Delimitation Push In Parliament",
+       "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
+       "publishedAt": "2026-11-29T18:15+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T19:00+05:30",
    "generatedAt": "2026-11-29T19:33+05:30",
@@ -28675,177 +28851,6 @@
        "title": "NEET-UG 2026 paper leak case: Delhi court frames charges against 14; all accused to face trial",
        "link": "https://www.hindustantimes.com/india-news/neetug-2026-paper-leak-case-delhi-court-frames-charges-against-14-all-accused-to-face-trial-101795255981583.html",
        "publishedAt": "2026-11-21T15:51+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T18:00+05:30",
-   "generatedAt": "2026-11-21T18:21+05:30",
-   "feeds": 16,
-   "headlines": 274,
-   "stories": [
-    {
-     "title": "PM Modi inaugurates bridge named after Nitish Kumar in Bihar’s Vaishali",
-     "link": "https://www.thehindu.com/news/national/bihar/pm-modi-inaugurates-bridge-named-after-nitish-kumar-in-bihars-vaishali/article71727802.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T17:55+05:30",
-     "score": 10.43,
-     "summary": "The bridge connects Kachhi Dargah on National Highway 22 in Patna district with Bidupur on NH-322 in Vaishali. It comprises a 9.76-km main bridge and 10 km of approach roads, officials said",
-     "image": "https://th-i.thgim.com/public/incoming/y9u283/article71727885.ece/alternates/LANDSCAPE_1200/HXowDySaQAAhAy6.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "PM Modi inaugurates bridge named after Nitish Kumar in Bihar’s Vaishali",
-       "link": "https://www.thehindu.com/news/national/bihar/pm-modi-inaugurates-bridge-named-after-nitish-kumar-in-bihars-vaishali/article71727802.ece",
-       "publishedAt": "2026-11-21T17:55+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "PM Modi inaugurates Nitish Setu in Bihar, recreates poll-victory moment with 'gamcha' wave",
-       "link": "https://timesofindia.indiatimes.com/india/pm-modi-inaugurates-nitish-setu-in-bihar-recreates-poll-victory-moment-with-gamcha-wave/articleshow/136049173.cms",
-       "publishedAt": "2026-11-21T14:22+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi inaugurates six-lane ‘Nitish Setu’ bridge in Bihar’s Vaishali",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-inaugurates-six-lane-nitish-setu-bridge-in-bihar-s-vaishali-101795248070309.html",
-       "publishedAt": "2026-11-21T14:05+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "PM Modi inaugurates Nitish Setu in Bihar, recreates 'poll victory' moment with 'gamcha' wave",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYmFQc3VRandtSnh0dFZkczJGTnRTNlgxbXZBUG9uX2ZHNkFsaUpzUDJUQlZxdzBxbE5PbUhHWGlrTlYzRGxqeWZMbVBUSzk2Q2pXUkoyWGxHOWxDOHhoR3M0SG9mR1JBYUVYanhqUVVRaTJrbDFjZFUyMk5NTmNNeTd2TXo4S1hHbzNIcG10ZDVOMXhISWFkMkdrNWJ5ei1qLUtXNXh1aFpFdTBkX2YzYUVyYmpqWXhVR0pwR3J5UF95d1dqNG9Cdy1lOUtWNzVoMHNTZkZDOENraFN3aVY2clRFTzdHT0xlS2lz?oc=5",
-       "publishedAt": "2026-11-21T14:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 2",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmRoUllqQXVJUGl2TC1abDlwckNWNFpSb25CQ19TMm8wRjB4TWI2RlJKRnV4Xy1qb0MyaXRQUE9fUnV4aEl5Q0lnRFR5UWkteGtxbmEwdmhaTFIwZWpGNVNydDlGYnFsdllRanlzMWlJLVEwcWYxbUREU1BzMWpzQlNHUzNDV3pQYTlIZXN3?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-21T17:35+05:30",
-     "score": 8.95,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 2",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmRoUllqQXVJUGl2TC1abDlwckNWNFpSb25CQ19TMm8wRjB4TWI2RlJKRnV4Xy1qb0MyaXRQUE9fUnV4aEl5Q0lnRFR5UWkteGtxbmEwdmhaTFIwZWpGNVNydDlGYnFsdllRanlzMWlJLVEwcWYxbUREU1BzMWpzQlNHUzNDV3pQYTlIZXN3?oc=5",
-       "publishedAt": "2026-11-21T17:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan minister Musadik Malik gets approval for Taj Mahal visit, but Nizamuddin Dargah request rejected: Report",
-     "link": "https://www.hindustantimes.com/india-news/pakistan-minister-musadik-malik-to-visit-taj-mahal-after-mea-approval-but-nizamuddin-dargah-request-denied-report-101795255241051.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Times of India",
-      "Vajiram & Ravi"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T16:13+05:30",
-     "score": 7.14,
-     "summary": "Musadik Malik, who previously made harsh remarks against India over the Indus Waters Treaty, is in Delhi for the SCO Civilisational Dialogue Forum.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/21/1600x900/PTI11-20-2026-000303B-0_1795256413156_yt5S_1795256422622_EHBB_4f6b998d-b397-411b-912a-aaccc6d4d978_0cQe.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Pakistan minister Musadik Malik gets approval for Taj Mahal visit, but Nizamuddin Dargah request rejected: Report",
-       "link": "https://www.hindustantimes.com/india-news/pakistan-minister-musadik-malik-to-visit-taj-mahal-after-mea-approval-but-nizamuddin-dargah-request-denied-report-101795255241051.html",
-       "publishedAt": "2026-11-21T16:13+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Centre Clears Pak Minister's Taj Mahal Trip, No To Nizamuddin Dargah",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ3FlWnlxMXlvWmN2MzdiaFdpT01FUGNYTk1JLWY3d21nYkwxWWpHRDRjZW9fbC1saHl1eHZNdmpEdUxYWS15eFM1Y1Q5LWRfb0tOR0hTa0tjaUNGQTNYNVY2MExlbmNZZnBOa0szNWR4OGZGemZJQ3dEVHppdG1Sb3J0dklCYm81Y2l1M1NCTmVGZzNNdGhqUFJZQ0c3ZFUxZ1NwUHgxNktUamZ5LWc2ZUczVDlKdnp1VUc2cXl1X3JZZEVlaEloejloQ1pmVmlJRVZvUG5uYy12dXVZMXJ3Q3VYcXV0cGpUb0ItRTRB0gH2AUFVX3lxTFB0bmtkVm1ZWVN6NHpwbF9uV29Vakx2N3JMTmctZzVKTEhNcEhUVzdjYjkyMUsxdjBpTHdRNF94RWNaNGlxZlhUbWw5UWIzMm4yU0tNUHhDNXNLN0YxR2F2eXVQMUdJbk00U1ZpdjRQWE91S3owazBjZlhRX3JmUXVGZWhLMUtaT1NxQW9meEE2Qy1pc21EQXRKeHJyRVVGN3N2WUhLeHNvS1hlU0VXNllkeWhOQThpQi1XWlFwenlxRjRKcUV2MGsxT1BzRFRESnY4cS11MGVNMDNyZTdBS19kR3Y5ZGlIbFh4WUhkbTZFdnVfQTU2dw?oc=5",
-       "publishedAt": "2026-11-21T13:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "GTA 6 Rakes In $3.79 Billion on Day One as Console Cafes Pack Out and Hong Kong PS5 Pro Scalps Hit CNY 16,000",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMzVub05pMjdHczhXaGpKWU1mTXhXVjVQaWNqZUxPM1g3MTZhbkVlUFgxYjg3M0FTNWpkbHpQTk1MNUw2ajRMUkoxaENjc25wdGowem9LY1hrQVctNFFhMjdtcWhRbkU2OG1kQW9XVWs4NTdSTUE?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BBC",
-      "BigGo Finance",
-      "Take-Two Interactive Software, Inc.",
-      "The Guardian",
-      "Variety"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-21T15:55+05:30",
-     "score": 7.09,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "GTA 6 Rakes In $3.79 Billion on Day One as Console Cafes Pack Out and Hong Kong PS5 Pro Scalps Hit CNY 16,000",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMzVub05pMjdHczhXaGpKWU1mTXhXVjVQaWNqZUxPM1g3MTZhbkVlUFgxYjg3M0FTNWpkbHpQTk1MNUw2ajRMUkoxaENjc25wdGowem9LY1hrQVctNFFhMjdtcWhRbkU2OG1kQW9XVWs4NTdSTUE?oc=5",
-       "publishedAt": "2026-11-21T15:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "2 Indian-origin persons shot dead outside Canada Walmart, probe on",
-     "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/2-indian-origin-persons-shot-dead-outside-canada-walmart-cops-suspect-organised-crime-link/articleshow/136054455.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "Rediff",
-      "Telangana Today",
-      "Telegraph India",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T18:09+05:30",
-     "score": 7.04,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136054506,imgsize-873676.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "2 Indian-origin persons shot dead outside Canada Walmart, probe on",
-       "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/2-indian-origin-persons-shot-dead-outside-canada-walmart-cops-suspect-organised-crime-link/articleshow/136054455.cms",
-       "publishedAt": "2026-11-21T18:09+05:30"
-      },
-      {
-       "source": "Rediff",
-       "title": "2 Indian origin persons killed in 'targeted' shooting in Canada",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTmh0OXJtUmd1NmNWNjc0Z1J6dURMYk9NSWIxMEtJYjBfNDdBbHlBZTFIU3hQamFyc1ZjQjRwOEpseGI1Y3hPMnpCc0RZZVpzS3owMEVlRlRER21hTm1UX3p6VjFib29rSjBHa1BtQng5Q2lHaFJCSGFoMFZvQm1kUW1kQnU4c1dPYXpRdmZfSjhfVlYySkJTRkllSnZ4T1RSeFlsTkw5YTRFaGFpNFlodW1YLUlDQ3pHMUxZMEZYc2V5V1djUFBPWmthN3AxbGZUdllQRXNja1hNaUE?oc=5",
-       "publishedAt": "2026-11-21T16:57+05:30"
       }
      ]
     }
