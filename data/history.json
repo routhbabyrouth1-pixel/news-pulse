@@ -1,6 +1,175 @@
 {
- "updated": "2026-11-29T16:22+05:30",
+ "updated": "2026-11-29T17:18+05:30",
  "hours": [
+  {
+   "hour": "2026-11-29T17:00+05:30",
+   "generatedAt": "2026-11-29T17:18+05:30",
+   "feeds": 16,
+   "headlines": 264,
+   "stories": [
+    {
+     "title": "Delimitation Bill Live: INDIA bloc leaders at DMK chief Stalin's residence, as party firm on delimitation stand",
+     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The News Minute",
+      "The Quint",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-29T17:08+05:30",
+     "score": 10.47,
+     "summary": "Stalin rejects Rahul’s overture; DMK’s Kanimozhi meets Kharge to convey that the party is committed to support the delimitation Bill",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Abhay-Singh-Jagtap-followed-suit-on-Saturday--resi_1795951399685_NAFz.png",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Delimitation Bill Live: INDIA bloc leaders at DMK chief Stalin's residence, as party firm on delimitation stand",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+       "publishedAt": "2026-11-29T16:59+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "2 NCP-SP leaders resign over party’s stand to back Delimitation Bill",
+       "link": "https://www.hindustantimes.com/india-news/2-ncp-sp-leaders-resign-over-party-s-stand-to-back-delimitation-bill-101795951408265.html",
+       "publishedAt": "2026-11-29T16:53+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Delimitation bill: Cong defends decision to support TVK as INDIA bloc leaders meet Stalin",
+       "link": "https://timesofindia.indiatimes.com/india/congress-defends-decision-to-support-tvk-amid-india-bloc-outreach-to-stalin-over-delimitation-bill/articleshow/136264840.cms",
+       "publishedAt": "2026-11-29T16:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources",
+     "link": "https://www.ndtv.com/india-news/hemant-sorens-jmm-may-support-centres-delimitation-push-in-big-blow-to-congress-say-sources-12392328#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "NarendraModi.in",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-29T16:38+05:30",
+     "score": 7.39,
+     "summary": "This development comes as a high-profile delegation of INDIA bloc leaders heads to Chennai to persuade the DMK to reconsider its backing of the proposed legislation.",
+     "image": "https://c.ndtvimg.com/2024-06/ekrsenog_rahul-gandhi-hemant-soren_625x300_28_June_24.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources",
+       "link": "https://www.ndtv.com/india-news/hemant-sorens-jmm-may-support-centres-delimitation-push-in-big-blow-to-congress-say-sources-12392328#publisher=newsstand",
+       "publishedAt": "2026-11-29T16:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Will bow at his feet': Congress leader offers apology if Pawar withdraws bill support",
+     "link": "https://timesofindia.indiatimes.com/india/will-place-my-head-at-sharad-pawars-feet-congress-leader-offers-apology-after-backstabber-jibe-over-delimitation-bill/articleshow/136263598.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T15:01+05:30",
+     "score": 7.37,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136263651,imgsize-43128.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Will bow at his feet': Congress leader offers apology if Pawar withdraws bill support",
+       "link": "https://timesofindia.indiatimes.com/india/will-place-my-head-at-sharad-pawars-feet-congress-leader-offers-apology-after-backstabber-jibe-over-delimitation-bill/articleshow/136263598.cms",
+       "publishedAt": "2026-11-29T15:01+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Will place my head at Sharad Pawar's feet': Congress leader offers apology after 'backstabber' jibe over",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX1hEMFJob2hmaDhIUHJOeklOd1QyOTVYX2hPWE15b1N4MVZYd2VCZGZNUWhKejZkZXdUWmtnUWlqMmFWdWNfdWROdTBiak1HUEFOdHNqTklHU0pnNlhYRlF0cmZsTEhJZjU4em9tejItTWRZanNQaDJJS0p6U3VSa2EzUXNlbElyV05Kazd1cm1ZTlBuNnhVc0ItOThLWDRwdlZqSXNtZTRnbmNZclVFRGRYRHhWVUM1N2tScEZYdnh6a0F3Wkh0OUxYVHota1hoNnZZbEYyOE1BY0hjYWlYOEViN3huX0ZDWUYwcjd5SEVqTDFsTFBKWGt0dVBPazFBWHF3SzF0eXJmUWNWc2t4UldHTdIBmAJBVV95cUxNSkI5eXBDQ0NWdVBfb3A0NF9pdTdEWGRhZzZKTEhVeVozUkY5aTQxck05WVpRVThlWF9lM1pYSmlIb3hNblV3V1RKMHBUT2V4OEpyY0ZUcFF0V0twMnVrQlA1V0dSSTlmY0UyWGRFM1JxTHJFQkpCaWhMTVQ2b1M5MGc3LUh4bnlJZkZjSnJtWTdKS2lpbnpXQ29lMlFfemx1ZUptRF93V2RBTHZzOXp4OTBHM1NPY0V0TWVGQnBVZklLTmF6cG9HU3RBTTVkTXBUV3hkLXBwZWFWX2dzU0VRbFN2LVgtT1gzbXNEYndRZFkydkpxZzJ3MzREZlhsMFI1WnUxMGZCTmtFcTZSa2puSmxFX3V2cUdi?oc=5",
+       "publishedAt": "2026-11-29T15:01+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "Dawn",
+      "NDTV",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T15:49+05:30",
+     "score": 7.25,
+     "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+     "image": "https://c.ndtvimg.com/2026-11/vblnqz6rc_houthis_625x300_29_November_26.jpeg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+       "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+       "publishedAt": "2026-11-29T15:49+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
+       "link": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
+       "publishedAt": "2026-11-29T14:06+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Pakistan deploys troops in Saudi Arabia, army says",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+       "publishedAt": "2026-11-29T14:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Rediff.com",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-29T14:52+05:30",
+     "score": 7.09,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
+       "publishedAt": "2026-11-29T14:52+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-29T16:00+05:30",
    "generatedAt": "2026-11-29T16:22+05:30",
@@ -28711,192 +28880,6 @@
        "title": "Concerns of people of Siang Valley over dam project to be addressed through dialogue: Shah",
        "link": "https://www.thehindu.com/news/national/arunachal-pradesh/concerns-of-people-of-siang-valley-over-dam-project-to-be-addressed-through-dialogue-shah/article71727685.ece",
        "publishedAt": "2026-11-21T13:43+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-21T15:00+05:30",
-   "generatedAt": "2026-11-21T15:16+05:30",
-   "feeds": 16,
-   "headlines": 265,
-   "stories": [
-    {
-     "title": "Scene Box Office Collection Day 16",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIQVBCWWxORjYyeTd4SVc0WC13MEJIVVhIX0ZqQlUtU3RGOHJBc1pTeUhZd3luSXZqbHBRWEMxRV8ySE8tLXZGdFJjeFp2ck1Hb0RjMmt3UmxsYmRGRUxVQ1dTNTktTTZjakZuaWFSUlA2RU0zRVhwZ1lXT1M2dw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Filmfare",
-      "India Today",
-      "NDTV",
-      "Pinkvilla",
-      "Rediff",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-21T14:00+05:30",
-     "score": 12.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Scene Box Office Collection Day 16",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIQVBCWWxORjYyeTd4SVc0WC13MEJIVVhIX0ZqQlUtU3RGOHJBc1pTeUhZd3luSXZqbHBRWEMxRV8ySE8tLXZGdFJjeFp2ck1Hb0RjMmt3UmxsYmRGRUxVQ1dTNTktTTZjakZuaWFSUlA2RU0zRVhwZ1lXT1M2dw?oc=5",
-       "publishedAt": "2026-11-21T14:00+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "OM Box Office Collection Day 1: Film Becomes Biggest Opener Of Dhanush's Career",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXNkWG9EVUdSZTA0ZWRoNzNhdGpaUndXOEFGcU40QU9XcEZIbVpyRGxDR3hpYzlfeWdoeUdSLVlHSTNJLWtIb2d1dU5xRThTbUt2dUc4WmxNQzgyS2lGN1ppQmxfbXJlLVJFaUd5M0hVMW9QRHBrWGVydUJXSld6eEJ5dGtIU0xJcmlGMFhWMGxLRUFSdjg2OXE2TTFKVjBrTFlPZHM4Q1h4TnMxcnh5bW5ZVW1ZazJjTEZxd9IBxAFBVV95cUxNdVdKUHJCRWVNYkd4RjB5ejNrZEFmaFBQcTc2ZjVXNlppSUE2M0NRSlhSanViODhNMnlnckxsT2lOaHFmUy00c1BlcnpQZlo1MHhaT2E2eWxZOWdXNC1oTkRWR21mb2U0bW9CdXNpai13dkhGWG5URU93Y2tLMGhGZDV0NGNDRFkwTG4xV3cyMDRCM0c2cTM1NkhheFJ4QmVWMTBNNkZMbkpYb2UzYl9FbUlVQU5uZXVWeWl5Z3lhcjlQVGot?oc=5",
-       "publishedAt": "2026-11-21T10:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan drop Rizwan, Shan Masood and Imam as PCB announces central contracts",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-drop-mohammad-rizwan-shan-masood-and-imam-ul-haq-as-pcb-finally-announces-long-delayed-central-contracts/articleshow/136048989.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Cricket World",
-      "ICC",
-      "Sportstar",
-      "The Economic Times",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T14:00+05:30",
-     "score": 8.29,
-     "summary": "The Pakistan Cricket Board has finalised central contracts for 38 players after a considerable delay. Key exclusions include Mohammad Rizwan, Shan Masood, and Imam-ul-Haq, who have faced recent challenges. Shadab Khan, the former captain, now receives a contract limited to T20, while Babar Azam remains in the Test and ODI categories.",
-     "image": "https://static.toiimg.com/photo/msid-136049025,imgsize-114000.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Pakistan drop Rizwan, Shan Masood and Imam as PCB announces central contracts",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-drop-mohammad-rizwan-shan-masood-and-imam-ul-haq-as-pcb-finally-announces-long-delayed-central-contracts/articleshow/136048989.cms",
-       "publishedAt": "2026-11-21T13:55+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Pak's new central contracts are out: Who got in?",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/pakistans-new-central-contracts-are-out-babar-azam-gets-two-formats-19-players-enter-development-pool-check-full-list/articleshow/136047473.cms",
-       "publishedAt": "2026-11-21T12:28+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Rizwan, Shan Masood, Saim Ayub dropped from PCB central contracts list",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGxkS0tvNnh2d3o5a2NYOWlOamoxVV9ES0QtNnZhTVdwbmo5UFNwWm93OXFwSi0yOEtpd21udE1rSGY2UHFkYlRqUHhXQU1rYTBiX1NZWnE2bmRERU1jNHJmOHVnbXA3azB6ZjY1OFB6MWFRWTF1M0xzeVNsczRVLVR6NGQ4WldvUEtwcmNLX2JKRjJFcktKb3MtbGpIRnUtYU1XZ3c5R3AzSkVjY2Z0SGpLYnJtbkZhSVFGRlZYTjJnbHh4YkVab2xVa9IB3AFBVV95cUxQVkloVVNKbm9QVjNJak90RWljaXlXZEl6Ri1WcjVhRHJYM3lPdXQ4NzRzUUhDTFdmdWFlWW9nTXRsVWFtMWNGb04zbC0yMXFTaVBNRFFvOXdTQ2FiTmE4b1Z3Sy1UTnhEdWhPV3VydnRTcURNYnVFZ05sT09QVU1vM2VjS1ltTEhqbzZWamMxaHh0UXI1Y1M0Nmp1TEN6aDhfaUY0ckdYeGVLV2NJS2tWaG83Y016MHVaOVNsV0RodC1qTVFPLWJiYmRTSEp5TjNBNVZhcU1RaU9HVVpw?oc=5",
-       "publishedAt": "2026-11-21T14:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘A new record for entertainment’: Grand Theft Auto VI sales hit $3.8bn on first day of release, developer says",
-     "link": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says",
-     "source": "The Guardian",
-     "sources": [
-      "Autocar India",
-      "BBC",
-      "Rockstar Games",
-      "Take-Two Interactive Software, Inc.",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T11:50+05:30",
-     "score": 7.93,
-     "summary": "The announcement from Rockstar Games would mean GTA VI has already earned more than the entire box office run of the highest-grossing film of all time Grand Theft Auto VI generated $3.79bn in retail sales on its first day , publisher Rockstar Games has announced, calling it the biggest launch for any entertainment product in history. The worldwide figure was based on company estimates through the end of the day…",
-     "image": "https://i.guim.co.uk/img/media/5988d7ddcc73c1dddca7f0d330ee2d523648a57a/1183_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=014f7dee549fde98fecf18fd78fac63e",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "‘A new record for entertainment’: Grand Theft Auto VI sales hit $3.8bn on first day of release, developer says",
-       "link": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says",
-       "publishedAt": "2026-11-21T09:21+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "‘Grand Theft Auto VI’ sets record with $3.79B in first-day retail sales, Rockstar Games reports",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN1VFc2ZpX1lMakg0d04waUJmN1NEY2EzN01OVjFrdjlzdXhHYjk4OTRtZWp4RFZIUS0xRmtsOVZFYnI4VURETllhd1RyUUZFdmFmOTRCeHN6a244NmpxajRWdkJSNmo0bWc1ZFlxRkptNk1GNjhsZGdLNzJMTEQ5R0RvM0NJaDlHU0F6TTlTMHByUDN5bXFfVHBhMVotUTRoU1ozLTdOQi1rTnR4dWVrWW8xNFViSjUtYzFfV1V0S3dNdmhrYVpJVnRkWjZQYXNsa0NwSUo2cEE3TTIzVm5reUlEY9IB6gFBVV95cUxOMDk1ekg3cWxRdUs1LVBmb2x3Z21rc0xSSjNudXJaUkFrY0JmZktXdWlsOEJXb1BucDFuVDNfRmlYYXU2bHVIbjB4MzNzMkt6Y2VVbjNrVUlkSUlkLU9BZ3NQcEZ6RUFHUnJJTy1NMGFpU0VfX0wwcFJacm1Ec3YwdlgxNm1KOVdWT19mZDVRSlFjTzFFSzBKbVNkaGM1Z2pWdlRFRUdJdFFYNllCTEdmR09KRFhmanQ4eEpELWRnUUFiUnctUmNCLV9wbnlPWnpYODVrRm1wbHVCLVA1MHJST21PUkFTYUpWY0E?oc=5",
-       "publishedAt": "2026-11-21T11:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India gives 10 million HPV vaccine doses, covers 87% of target girls in nine months, health ministry",
-     "link": "https://www.hindustantimes.com/india-news/india-gives-10-million-hpv-vaccine-doses-covers-87-of-target-girls-in-nine-months-health-ministry-101795245823839.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Bioengineer.org",
-      "ET Government",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "www.pib.gov.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-21T12:53+05:30",
-     "score": 7.64,
-     "summary": "India has administered over 10 million HPV vaccine doses in nine months, covering nearly 87% of the target girls under its nationwide cervical cancer prevention drive.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/21/1600x900/logo/The-National-HPV-Vaccination-Campaign--launched-in_1795246897208_FRy2.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "India gives 10 million HPV vaccine doses, covers 87% of target girls in nine months, health ministry",
-       "link": "https://www.hindustantimes.com/india-news/india-gives-10-million-hpv-vaccine-doses-covers-87-of-target-girls-in-nine-months-health-ministry-101795245823839.html",
-       "publishedAt": "2026-11-21T12:53+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Over 1 crore HPV vaccines given to 14-year-old girls in nine months: Health Ministry",
-       "link": "https://www.thehindu.com/sci-tech/health/over-1-crore-hpv-vaccines-given-to-14-year-old-girls-in-nine-months-health-ministry/article71727507.ece",
-       "publishedAt": "2026-11-21T12:21+05:30"
-      },
-      {
-       "source": "ET Government",
-       "title": "Over 1 crore HPV vaccines given to 14-year-old girls in nine months: Health Ministry",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT3FnZUNJYzZXaHAyVnptekRqWHo1NF9Sa2gzLUt3dHFFVG05YzBDczNja3EzeHQ5NzBBTE9aYnVsMXdydzZXUVlGaXBjTHdPZzNYX0s3eFhINm9EODVDT3hvREprMEVWUXJGU1I4XzdiVFRIMTM0WnFNV1RMVnlmdDNsMENVWXFTSU1fN01KMDl0VmRPeWJNUjlNMmtteUlKVHZQSHZZLUpMY0xDLVRZUUFOSnF3bFB5aVRlRVhYenRtYlJWYW5GbElxR0E5Yl8wY3FieTZNNldOOHV1ZnBxZTd3ZTdFMXpwREVaSVZn0gHyAUFVX3lxTE54ZURxRWtnZGZ3QzZpTFFpM2pFZmlrLUJTalZNeENpS3lweGpPYkJGWENldjVkQ1huUWNCMlRTRVpTejJWdXlQcTduQk9vWURSSWt0dTNXX3JmOGlVVU0zUFZiMXU2N1o0b2xCYWVpYklENWxTbmFRejNodGxMWjJrY0JhaE1MMzlKTXhqM0p6NEpKOVdDUE1Tb1lwN0pxeURnSWlORGxwcGZRTmJXRk0yV0o3QmxOMzY0M3V2MHRIQVBQV1BORFhtX0Z0NzZ6blZRNzYxTmFwX3hmSzJHT2c1VXlFZzF3QU5OVWRpaC1vTUln?oc=5",
-       "publishedAt": "2026-11-21T12:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "On Camera, Boys Assault Couple, Hit Them With Sticks In Mumbai Park",
-     "link": "https://www.ndtv.com/mumbai-news/on-camera-group-of-boys-assaults-couple-hit-them-with-sticks-in-mumbai-park-12357904#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "NewsBytes",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-21T13:08+05:30",
-     "score": 7.39,
-     "summary": "Taking cognisance of the viral footage, police identified the minors involved in the assault and registered a case against them.",
-     "image": "https://c.ndtvimg.com/2026-11/3flhddgs_mumbai-park_625x300_21_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "On Camera, Boys Assault Couple, Hit Them With Sticks In Mumbai Park",
-       "link": "https://www.ndtv.com/mumbai-news/on-camera-group-of-boys-assaults-couple-hit-them-with-sticks-in-mumbai-park-12357904#publisher=newsstand",
-       "publishedAt": "2026-11-21T13:08+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Punch, sticks and more: Young couple assaulted in Mumbai park; 8 minors booked",
-       "link": "https://timesofindia.indiatimes.com/city/mumbai/punch-sticks-and-more-young-couple-assaulted-in-mumbai-park-8-minors-booked/articleshow/136045412.cms",
-       "publishedAt": "2026-11-21T10:46+05:30"
       }
      ]
     }
