@@ -1,6 +1,210 @@
 {
- "updated": "2026-11-30T14:14+05:30",
+ "updated": "2026-11-30T15:51+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T15:00+05:30",
+   "generatedAt": "2026-11-30T15:51+05:30",
+   "feeds": 16,
+   "headlines": 345,
+   "stories": [
+    {
+     "title": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
+     "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ETLegalWorld",
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Rising Kashmir",
+      "The Hindu",
+      "The Leaflet",
+      "The News Minute",
+      "The Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-11-30T15:44+05:30",
+     "score": 11.48,
+     "summary": "Samajwadi Party chief says his party is not opposed to delimitation but questions the government’s intent",
+     "image": "https://th-i.thgim.com/public/incoming/6m931n/article71760625.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000213B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
+       "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
+       "publishedAt": "2026-11-30T15:36+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Delimitation Bill LIVE updates: Akhilesh Yadav says govt's ‘goal is delimitation, not women’s reservation’ | Hindustan Times",
+       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQzVFZTB4SFcyZldxXzFCakQ1N1h2V0NVeU0wQmQ4aUJLV3dRbmJqTHZzZG5URGQ3RXZJQVdQamplUlcxYWw5ZVBKU3QyZkZGWkZhNlRlY2FoSE1HTXNfWjFDS0Zhclp1NmpGVkVpUUIwTlNocDdMRXZDc1hWNUVQRHo3dV96NnJTYVdkdGktVnpJZ1pwS21oZHlUSVNGeFFOazRnWUt1a0tCWVUxZ2RLbFRGVFdJTnBOdUtlVXhtVWhqcjFQUHNkOG81Wk1mQVZqbEJCZ2dDRjZqZlRaWTI0OFk3NnhJVDBnTnRZX0V6VzBYMGJWZVI3YU9fSTlNTGhTOFdnd3B5THNWd9IBjwJBVV95cUxQeDNENm5YV1ZjZHM5SWpEb2ZMTGtKMEtzTURDS3pta1lweHFDOVdRLTFEd09YajUtZjA3cVRtd1I3SnJyZGVDODlXRVpJQUQ1RDN1UVFCLURkMW9uWEVxVmhLVk9TSnlpa0ZXM0VSanFYQzV5ODg3UGFWQjJjZTBZVzdpT0k4ejJiaTVhYTkyRTJkcmRpT0EwWEg0RTA0cEQwWERna3gyM3cxdTZfcGhuelZjMGJzWG5HRXF2b1NJX0pfUndITkpUbkdfaTExakhNeVJYamZ1dkFPZ0F0azlKaGdfTFJkY293ME94ajI3elVHVkI0Q21OVjNkUHFUZVU3YmJEaFdOdmhJS0JoV1M0?oc=5",
+       "publishedAt": "2026-11-30T15:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+     "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Arab News",
+      "Hindustan Times",
+      "NDTV",
+      "PM India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T15:21+05:30",
+     "score": 8.42,
+     "summary": "Prime Minister Narendra Modi announced an ex gratia of ₹2 lakh each for the kin of the deceased and ₹50,000 each for the injured",
+     "image": "https://th-i.thgim.com/public/incoming/u4dre/article71760584.ece/alternates/LANDSCAPE_1200/20261130252L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+       "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+       "publishedAt": "2026-11-30T15:21+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "26 killed as bus, dumper collide head-on in Madhya Pradesh’s Satna: Police",
+       "link": "https://www.hindustantimes.com/india-news/at-least-8-killed-7-injured-as-dumper-overturns-on-bus-after-head-on-collision-in-mp-rescue-ops-on-101796023554148.html",
+       "publishedAt": "2026-11-30T13:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "26 killed after dumper truck overturns onto bus after collision in MP's Satna",
+       "link": "https://timesofindia.indiatimes.com/city/bhopal/several-feared-dead-as-dumper-overturns-onto-bus-after-collision-in-madhya-pradesh/articleshow/136286414.cms",
+       "publishedAt": "2026-11-30T13:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "At least 26 dead as dumper overturns onto bus after collision in MP's Satna",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjBXT09heE1wQVRJVlN0Qk9lZ1ktWFVZamUyd0xxNUp4NEJHbk1McmxWYzlBb25QT2R2T0FSQVhDRWkzZGJaRWNEdjNURkNwU2dlQVlvWFpFNF92Rng1MUpSbzNYRmRrZ1E0Y1VGc05lbFpaekVfOGIwVGYzSS1FQzhjTC1LWGR6WDlYWGlBYXdnVUtVT1NoUkh3VThsbjlDN1RuS01VcFJFZ3R1bUFkd1ZSWXhzb3lCSWwwUi1QcWtreUJZQ2R1aERXZ2hxT0lYWWhQemx0X09qWjM1bl9LWXo1dnVHX29lcVdMZA?oc=5",
+       "publishedAt": "2026-11-30T13:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "South Africa's Marco Jansen retires from IPL",
+     "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Sportstar",
+      "Telegraph India",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T13:45+05:30",
+     "score": 8.15,
+     "summary": "South African all-rounder Marco Jansen has announced his retirement from the Indian Premier League (IPL) with immediate effect, citing the growing difficulty of balancing international cricket commitments with the demands of the cash-rich league.",
+     "image": "https://static.toiimg.com/photo/msid-136287017,imgsize-29006.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "South Africa's Marco Jansen retires from IPL",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
+       "publishedAt": "2026-11-30T13:45+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Marco Jansen announces retirement from IPL with immediate effect",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/marco-jansen-announces-retirement-from-ipl-with-immediate-effect/articleshow/136286607.cms",
+       "publishedAt": "2026-11-30T13:25+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Marco Jansen retires from IPL with 'immediate effect'",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHhIbkFibHJZN01jSlZfY1ljampkTHZScW56dk0zSXg1OXM5UnRKbWxreHJCbUFJelBMQ1lNbnBJenRYUlpWdnBEaUdxdV9lUkFsX29RazZyXzVVYzRyV29mcmFreFRpUUp4U2VOMFk5Vk9FYktCVWY2RENVT1FjYmhQLWRhZy1uUm1USm90dUhqMW1veEhMZ29uQ2dMSG9VbFNHa1k4M1luZ1p3WjRSbnZWSzLSAcYBQVVfeXFMT3pjcFE5YmhTbndQdDJibW9iVlpWTUplX1JQSU5mSnpCSExKU1M5enRjQnJBaHdnaUVaQ0tFcWVOYVEyN09jdEFmT1lrYzh0NE16UEFPczdXWndEX1dmLWdhRzM4dmdQQ2hnMEwxU0ZWYlRiUFM2eXU2U1NwNFBRWlFCOVZOYlBHSnlwLUVUUThfTmczQU10RDBLcmhfc1BWa2NtVlkxeWViMDJ5enY2bWZ3c185WGxPcUxmcHhIbVFUa2JLY3VB?oc=5",
+       "publishedAt": "2026-11-30T13:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "TVS Family Feud: Lakshmi Venu Gets Court Approval To Sue Brother Sudarshan",
+     "link": "https://www.ndtv.com/business-news/tvs-family-feud-lakshmi-venu-gets-madras-high-court-approval-to-sue-brother-sudarshan-12395715#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Business Standard",
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "Moneycontrol.com",
+      "NDTV",
+      "The News Minute",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T13:44+05:30",
+     "score": 8.15,
+     "summary": "Lakshmi has maintained that the allocation of businesses between her and her brother does not amount to a final division of the family's assets.",
+     "image": "https://c.ndtvimg.com/2026-11/tldt9dp_tvs_625x300_27_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "TVS Family Feud: Lakshmi Venu Gets Court Approval To Sue Brother Sudarshan",
+       "link": "https://www.ndtv.com/business-news/tvs-family-feud-lakshmi-venu-gets-madras-high-court-approval-to-sue-brother-sudarshan-12395715#publisher=newsstand",
+       "publishedAt": "2026-11-30T13:44+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Madras High Court allows Lakshmi Venu to sue Singapore-based brother in TVS family partition dispute",
+       "link": "https://www.hindustantimes.com/india-news/madras-high-court-allows-lakshmi-venu-to-sue-singapore-based-brother-in-tvs-family-partition-dispute-101796025041788.html",
+       "publishedAt": "2026-11-30T13:20+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "TVS family feud: Madras High Court grants Lakshmi Venu leave to sue brother Sudarshan Venu",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzhhYWlaT01iMy1qVE9uQm1lcEJGamwtMDg0ZnpoWjNqOHFsSG9xSGJTZDR3LXFmNG8xa2dKU01nVGVKeWpqN1N2aXVYenlRU1FlOU4yLXhza01NMWNZSk9LZlZwQXpQTGxaUjJzUnQ2VTVPdXJOZHY3RHJRWnVrZkpmRlJUa0tFVEFxTVlNOTM2b3FiOWE0cnhOZWVRWndzVVFwWDhkd0kxLTFlM0NYV2FEVXhHWmhEcDR0WE1CYk1RMkVQUTR5UTRsNWNRTTRsam5TR2VnQ3JoWW5zN1A4?oc=5",
+       "publishedAt": "2026-11-30T11:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
+     "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Hindustan Times",
+      "Live Law",
+      "NDTV",
+      "Scroll.in",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T12:49+05:30",
+     "score": 7.25,
+     "summary": "The Bench said the court would wait for a response from the government on the challenge, followed by a detailed hearing on the issue",
+     "image": "https://th-i.thgim.com/public/incoming/txugze/article71348581.ece/alternates/LANDSCAPE_1200/Vande%20mataram.png",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
+       "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
+       "publishedAt": "2026-11-30T12:49+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Can't stay notification on singing of six stanzas of Vande Mataram at interim stage: SC",
+       "link": "https://www.hindustantimes.com/india-news/cant-stay-notification-on-singing-of-six-stanzas-of-vande-mataram-at-interim-stage-sc-101796018960447.html",
+       "publishedAt": "2026-11-30T11:39+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "Not Inclined To Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be...",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU5wTlNjM3p5eUpWTEZhVHFsUUFSQUhrX3lBSExUekhyUWwwWFJpbTJUdnQtYVRLenBvanlfQ2xqQkVUUXEwTkhXNzVqaVIxR2Zac2ZKYkFjazM1SlVXbHR2NFZRLVo4NHpLenJiQm5BNjlIOGxiTGxWY0RWWG5SUnVwRE4xM1BpbW9IZVhnVjFWZUo4azVfNzg0ZTZMU0VCc3VSbUNQbXVsaDVOclpqUGZYRmVkSjlGNlg5c2RLVmpRNnpUNWFF0gHMAUFVX3lxTE9SMFJVMWwtb3B6emZOcHUyQ1pXMEMyNmV4bXA1NnJ5Nm1VZDg3R2hkWmZXVnlfeE01NlIzSnZEWW81YjFVU3FBNGZQZmY3QmVOZGpwNC0zbGQ5QmlyVkFsV0trRmZYWXpOWjYwUkEtZnI4bUc1WUhWaUhzRXo5dGlXcmlFZkpKZ2dQeElQWTYtUDhQQWVOWlRDcy16d2R0a3JHeDhkZzFhdE13eWhzbEJacGdGRnhEZHhEd2dTMEpXQUU5QkRtOGttSWFfaQ?oc=5",
+       "publishedAt": "2026-11-30T11:22+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T14:00+05:30",
    "generatedAt": "2026-11-30T14:14+05:30",
@@ -28882,183 +29086,6 @@
        "title": "Indian-Origin Couple Killed Outside Canada Walmart, Targeted Shooting Likely",
        "link": "https://www.ndtv.com/world-news/surrey-indian-origin-couple-killed-outside-canada-walmart-targeted-shooting-likely-12360788#publisher=newsstand",
        "publishedAt": "2026-11-22T09:11+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T09:00+05:30",
-   "generatedAt": "2026-11-22T09:22+05:30",
-   "feeds": 16,
-   "headlines": 112,
-   "stories": [
-    {
-     "title": "India vs New Zealand, Live Score 1st Test: Conway, Nicholls rally NZ after early wicket",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMDN6SGVBLUtZRzJYZkNBbDZrR2xuWjlOWXhibzY0LUdEdno2MTViRlVHc2x6VXNIbm9YOFRZeTg4VWNNZXlFTFdzemd2N3pOckhrMnlYYmJ2NzJoWnhLcngySlF0VWpWNDJ0X1RyUnlQMjBTcGc?oc=5",
-     "source": "Rediff",
-     "sources": [
-      "BCCI",
-      "Cricbuzz",
-      "Inshorts",
-      "Rediff",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "www.theweek.in"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-22T09:15+05:30",
-     "score": 9.28,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Rediff",
-       "title": "India vs New Zealand, Live Score 1st Test: Conway, Nicholls rally NZ after early wicket",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMDN6SGVBLUtZRzJYZkNBbDZrR2xuWjlOWXhibzY0LUdEdno2MTViRlVHc2x6VXNIbm9YOFRZeTg4VWNNZXlFTFdzemd2N3pOckhrMnlYYmJ2NzJoWnhLcngySlF0VWpWNDJ0X1RyUnlQMjBTcGc?oc=5",
-       "publishedAt": "2026-11-22T09:15+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "NZ vs IND, 1st Test, India tour of New Zealand 2026 - Commentary",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT04zUXNaRU5QdFA4QkMyYVFWOUFXOVRSNmFzemhIN0htbFNZNDlwNzVYZ2dNQnAxN2RqOF9mOWNkc2haSjdDWkdDS0pFSTBBdHV4RjJuMUVBMUoybXRTR3pQajJtSG9zVnV4QXdfR3N5MTNkOVh3eUM2Q2hwNjM5V1NqTV9zSHpLZlBudVRsbTR6QkczT3VlajJDV19aeVJTQnh3ZHRpTVY4dnM?oc=5",
-       "publishedAt": "2026-11-22T06:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Video: Chaos As ICE Agents Drag Away Fliers At Seattle Airport Before Boarding",
-     "link": "https://www.ndtv.com/world-news/video-chaos-as-ice-agents-drag-away-fliers-at-seattle-airport-before-boarding-us-immigration-crackdown-12360660#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "CBS News",
-      "KING5.com",
-      "NDTV",
-      "Port of Seattle",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T08:16+05:30",
-     "score": 8.32,
-     "summary": "Video of the incident showed officers dragging away at least one person at Seattle-Tacoma International Airport as a woman screams that her daughter is being taken and she has a work permit.",
-     "image": "https://c.ndtvimg.com/2026-11/skkhk484_seattle_625x300_22_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Video: Chaos As ICE Agents Drag Away Fliers At Seattle Airport Before Boarding",
-       "link": "https://www.ndtv.com/world-news/video-chaos-as-ice-agents-drag-away-fliers-at-seattle-airport-before-boarding-us-immigration-crackdown-12360660#publisher=newsstand",
-       "publishedAt": "2026-11-22T08:16+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: Masked ICE agents drag away two flyers at US airport during boarding",
-       "link": "https://timesofindia.indiatimes.com/world/us/watch-masked-ice-agents-drag-away-two-at-us-seattle-airport-spark-chaos-during-boarding/articleshow/136065874.cms",
-       "publishedAt": "2026-11-22T07:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aries Horoscope Today: November 22, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaHY0NWw4VFQyS1BlYWlKMkxlcHZKbFRwQTBKOUVORHkwaS1laktVX3NJRHNudENkd2lIME4xbTNySGp4TUcxMUpocjhDMWJqdFZMSE1xWFoxRUVneEpvc2YwUlRNbmRxMm5YbGxvMTcyRHh2bGc?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "Deccan Herald",
-      "Grazia",
-      "Hindustan Times",
-      "India Today",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T05:50+05:30",
-     "score": 7.66,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 22, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaHY0NWw4VFQyS1BlYWlKMkxlcHZKbFRwQTBKOUVORHkwaS1laktVX3NJRHNudENkd2lIME4xbTNySGp4TUcxMUpocjhDMWJqdFZMSE1xWFoxRUVneEpvc2YwUlRNbmRxMm5YbGxvMTcyRHh2bGc?oc=5",
-       "publishedAt": "2026-11-22T05:50+05:30"
-      },
-      {
-       "source": "Deccan Herald",
-       "title": "Weekly Horoscope – November 22 to November 28, 2026: Check horoscope for all sun signs",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkJuNzRab2g3YWxYQkhJTzN3UVM4RTBpVHJlaUZNT0NuTEQ1TTZfbTd2UUhkbzAxR2htUldVVkZQTEh5YXdwWDEtR2pTYkZyQ3JBTDBVc3RuZl9nUmRNSWp4VjAzVmxJU2htX0E5S3VZVU5KUTRXUDB2czFfaTdwa3BVbXRYXzBFTzlDSHEwM0FsX19YV2JNLXhzZzdYQ0dpN1ktM1JfaGhmZ09rb2JtSFRkNnZCNVJVWWIxT3JOTEhfdnZmMEYzONIB1gFBVV95cUxPdUtqazNNR0k5ZzZ3bEUwbzJaalRMT3JQay13THhFeHN4VjB1TURYUFZveEc1SjJGOUEzbEV2Vm56LUNxQVJPVV9PcThUcERXOHF2SE0yeTZDLU9sNWZRdDdaNkFGUExhZ1JuUE5QY3VOTXh2UTAyX0c1eEthVGhCVlU5UDZMN2I2dmgwSEJOZHAwWXliRlBVeXgwWUZMMlVDNUFPRUtXWDhUYmktc1gtSDN4V2E2VkZKTUxfb3dTcjJFajZVNzFxdFVGZW0wTnRTODkycWhB?oc=5",
-       "publishedAt": "2026-11-22T05:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-     "link": "https://www.thehindu.com/news/national/rajasthan/many-killed-several-injured-as-vehicle-carrying-pilgrims-rams-into-truck-in-rajasthans-kota/article71730542.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T08:21+05:30",
-     "score": 7.58,
-     "summary": "According to Additional District Collector Rajesh Joshi, the vehicle was carrying 16 people who were returning to Maharashtra after visiting Khatu Shyam when the accident occurred in the middle of the night",
-     "image": "https://th-i.thgim.com/public/incoming/rshza4/article71730544.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-22%20081436.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-       "link": "https://www.thehindu.com/news/national/rajasthan/many-killed-several-injured-as-vehicle-carrying-pilgrims-rams-into-truck-in-rajasthans-kota/article71730542.ece",
-       "publishedAt": "2026-11-22T08:21+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "9 family members killed as pilgrims' vehicle crashes into truck in Rajasthan",
-       "link": "https://timesofindia.indiatimes.com/city/jaipur/9-devotees-returning-from-khatu-shyam-temple-killed-as-their-vehicle-rams-parked-truck-in-rajasthans-kota/articleshow/136065930.cms",
-       "publishedAt": "2026-11-22T07:39+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "9 Of Family Killed As Their Car Rams Parked Truck In Rajasthan's Kota",
-       "link": "https://www.ndtv.com/india-news/9-devotees-returning-from-khatu-shyam-temple-killed-as-their-vehicle-rams-parked-truck-in-rajasthans-kota-12360576#publisher=newsstand",
-       "publishedAt": "2026-11-22T07:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-     "source": "Times of India",
-     "sources": [
-      "Bangladesh Sangbad Sangstha (BSS)",
-      "Deccan Herald",
-      "The Daily Star",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T04:55+05:30",
-     "score": 6.63,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136065049,imgsize-164590.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-       "publishedAt": "2026-11-22T04:55+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcW5NU3VBQ3ZFeXppUjdxaXZ2Znl4V0NKdlNrNmpKZFRhSHNZYXFUeUYwMEQ0S3NWQmhIUXJRV1NLdmtkY001MzY1NHFDbnhwZUJLU0Y2UE1EVEFvRXQySDBXUi01UmIxbGVobEdrc3VYWXlBbU1zSHhPbXAxU3Q3d244eklwWXBxWmFldURZVzhacHJ0dFVFMWVKZHl0Qk9EV294ZjM2OGpNX2ZjUDdqQk1KRjVLQ29UbGpVUHJheU1BaldDSTRvSmxHWklRVzNGRlI1X3JWZ9IB3AFBVV95cUxPSHl5eEM5c2FDNzAzX0MtNm9ZSHN5VWNtNHJSWjh2dXJJNVFsbXhaTERWcHdHOS1NYU9WRnhWM2xqUlNmQjBmYWZNbnB2R0NRS25IQ3RySE1lQ005bk9QZE01RGV2RE9RWWotNWhOQ1VSYjdLbmhxa2c5TlQybmF3VHBhdUYwUklWQ2syaTg5RUNiTnpnaWo2WHk4R08xUHNDckRUX2h6a3BNeC1LSDN3Sml6ZU5ZRmQ4V01ETy0tTm4xWHpPcExuQTVZam1ickFhUjhhVEw2VGtrZHJo?oc=5",
-       "publishedAt": "2026-11-22T04:55+05:30"
       }
      ]
     }
