@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-01T00:35+05:30",
+ "updated": "2026-12-01T01:36+05:30",
  "hours": [
+  {
+   "hour": "2026-12-01T01:00+05:30",
+   "generatedAt": "2026-12-01T01:36+05:30",
+   "feeds": 16,
+   "headlines": 250,
+   "stories": [
+    {
+     "title": "O.M Operation Mole Box Office Collection Day 11",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "NDTV",
+      "Open Magazine",
+      "Pinkvilla",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-01T00:43+05:30",
+     "score": 10.95,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "O.M Operation Mole Box Office Collection Day 11",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
+       "publishedAt": "2026-12-01T00:43+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Ramayana box office Day 25 Live updates: Ranbir Kapoor-starrer maintains momentum, hits Rs 1,841 crore globally",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVI0TUM4Y2R4a09YaFhhbU1tM1NJNWZuM3Z3aFZnenRFRzVVcUM2bHliZHdoUmE5RWZXRGNXUU1KRmxqY0RhQ0xjSWFBYzdYMDZKQVlXZXBncHY3VkxfcHdyMGwwRFZZcEd4bGhvSkRfUVNycFR4dzNpck5HcGFMNWdZLUVsYXd6Z1M3cHRJejM4RVFKNm5jcWRNN3pmN1FlQndxTERCYTdKYmoxY09qbm5ZVGxyT1VPbHBGQkVIelBTRVVKYVB2bV83WEJFNlJSYmtZWTQ3OTRRbjAxeWtEdE5TTdIB6gFBVV95cUxOcGtJczE5X0V1aDVMNXVIR2lfdGQ0REgzSE1KeXByaS1nQmtfcW1wcFNwd1Vmbnk5NFAxcjBCcUxLaTFVNnNhWlNNTDJaSU41LTN6MHJmMWNkSVRjTDNCNTBvRFVaUm5sV0VYdEwyYW56X043OW0zaVZERmxRa1VKd1pWRUtSNzdxZkpSMWJVaDFJWG5obzV5RC1raDN2YXdFcnZGV3dTWF9jOVBBUkJLbTZva1hwQzNHQTM4akJKMGpsUlI1Rmh2VXp6UUdYS2FCTFZ1RTR5QkIyUU96X0tSWUphT3pTU19hSnc?oc=5",
+       "publishedAt": "2026-11-30T21:19+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh vs Sindarov Game 6 highlights: Gukesh resigns, Sindarov leads series 4-2",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2xqS3NDRDFqQmRlVVlWZmt6bTg5c0g5bHE3MWk2LW1tc2d6TjJLNW9obGpyNDM5bk5kdl9PUjE3R0MyT2ZjWFdGN0xmczBpZWVGMnMxcS1fRlRIakhvN2tHaTZxeG45eDMxQUstT3JmOE1zTGc3aWdmeEdoZGtWa29WZzAwNnlXbUducTdLcEw5OFlVUWtwUXljVWZSdlctRm5BcTNsNnlPSEg3eVBNOEczQjF6R0EzaUJqS2Z4ZlBwcUZWbngyQjBpNWlyYzBxTFJrUEFJRDlFcGxWQXlUTEJVVm8ySHk3?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-30T23:20+05:30",
+     "score": 7.12,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Gukesh vs Sindarov Game 6 highlights: Gukesh resigns, Sindarov leads series 4-2",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2xqS3NDRDFqQmRlVVlWZmt6bTg5c0g5bHE3MWk2LW1tc2d6TjJLNW9obGpyNDM5bk5kdl9PUjE3R0MyT2ZjWFdGN0xmczBpZWVGMnMxcS1fRlRIakhvN2tHaTZxeG45eDMxQUstT3JmOE1zTGc3aWdmeEdoZGtWa29WZzAwNnlXbUducTdLcEw5OFlVUWtwUXljVWZSdlctRm5BcTNsNnlPSEg3eVBNOEczQjF6R0EzaUJqS2Z4ZlBwcUZWbngyQjBpNWlyYzBxTFJrUEFJRDlFcGxWQXlUTEJVVm8ySHk3?oc=5",
+       "publishedAt": "2026-11-30T23:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Govt cuts windfall tax on diesel, jet fuel exports from 1 December",
+     "link": "https://www.livemint.com/news/india/centre-cuts-windfall-tax-diesel-jet-fuel-exports-1-december-export-duty-petrol-11796053262708.html",
+     "source": "Mint",
+     "sources": [
+      "BusinessLine",
+      "Mint",
+      "Moneycontrol.com",
+      "Reuters",
+      "Telegraph India",
+      "marketscreener.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T21:46+05:30",
+     "score": 6.86,
+     "summary": "Diesel export duty drops from ₹14 to ₹8 a litre and jet fuel from ₹12.5 to ₹7.5 a litre, while the petrol levy stays at zero.",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/Fuel_1796055273708_sOzy_1796055273922_XRck_6725fc9f-d45c-4d29-bd2b-dea697ace24c_ohgF.JPG",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Govt cuts windfall tax on diesel, jet fuel exports from 1 December",
+       "link": "https://www.livemint.com/news/india/centre-cuts-windfall-tax-diesel-jet-fuel-exports-1-december-export-duty-petrol-11796053262708.html",
+       "publishedAt": "2026-11-30T21:46+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Govt cuts windfall tax on exports of diesel, ATF",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0J6VmZqbHZJQkNNbnV2a2Nqam5sdGtfX2JmaWpEZWEyQUkzM0x5VXVLenlGdW5EcGxYNEVoYXRPUHBEVHQxSjdELUpDLUgxNHpNbjNxU0RXYXZnbDIwV2VLYWJOMVR0NzZWLTdDM2ZOMmtXSGd2QUN3akFSYjFjbXZ1TTdIRXpkMTdsSm9LRU1ETTJSZl82d19Cb1JyQkdPTXV2bTFCU19KR1Fha1o0SVhB0gG3AUFVX3lxTFBqdzVONzl6QUlwcDJGTVF4NXQtcGtZNGZmMzc1UWtUdzBuYUpGWEhuaDJZLWM0a3g3WVJDbzlSUGRpNS1fVWNUUGxucnVjaGVmZEs5U09RNjgxM3lMRWYxM1kxdkJPbUdlTG51bmk4VEVwN2o5WlNQd0F4eHBGTXpCckxrWk8zaFhqdFZyRHJLV2l1RkhGNnd1Qkg2YzZuakRWeGZhcXVORmFuTDZLXy1GaGdKZmx5WQ?oc=5",
+       "publishedAt": "2026-11-30T21:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
+     "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
+     "source": "Times of India",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T23:29+05:30",
+     "score": 6.7,
+     "summary": "In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep…",
+     "image": "https://static.toiimg.com/photo/msid-136304639,imgsize-67546.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
+       "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
+       "publishedAt": "2026-11-30T23:17+05:30"
+      },
+      {
+       "source": "Chess.com",
+       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+       "publishedAt": "2026-11-30T23:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+     "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "CNN",
+      "Reuters",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T23:30+05:30",
+     "score": 6.7,
+     "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+       "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-11-30T21:12+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPekQ3NWtkbkJSQUdDSnVtbk11U2wzOWVTZW8wOGZlNEVjUWJmT0pUbXdRejNsZWdaVGhRb1V5WUtBMFVFMzVZeTVBeW1naHBsOVc3dzMwcXB5dXNhenowZVYzeWk4dnFzTUlLdFpLR0xhak9FamM0ZGZIX1NOb1VZZzVTT3JELXVydnV1OEduVmI4TGlVZE1aUjRCbjRQMmRiMERrRdIBqgFBVV95cUxObVY3Nk13VEJ6bGFPdWtCU0piMlM0S0FHR3VyZy1rRWdkYTNSdk15dTBwZk9LaFdSeVpQdzg5N1FTbDZTMUh6ZWh0NG1ZejdBUkp0N2RIR3BRUGhrZHlWSmhjaW54VTR0QmMwSUJwTmhiamhZUUJfaVlJendibmdUc3BlZC0wNVVFSDh3MWFXYURrN2FNQnUzakpaVGVQNGNwR21KS3RHb0NPQQ?oc=5",
+       "publishedAt": "2026-11-30T23:30+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-01T00:00+05:30",
    "generatedAt": "2026-12-01T00:35+05:30",
@@ -28967,186 +29132,6 @@
        "title": "EXCLUSIVE: Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHVfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ?oc=5",
        "publishedAt": "2026-11-22T16:40+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T17:00+05:30",
-   "generatedAt": "2026-11-22T17:13+05:30",
-   "feeds": 16,
-   "headlines": 253,
-   "stories": [
-    {
-     "title": "RJD supporters tear down posters near Nitish Setu inaugurated by PM Modi in Vaishali; 3 held",
-     "link": "https://www.hindustantimes.com/india-news/rjd-supporters-tear-down-posters-near-nitish-setu-inaugurated-by-pm-modi-in-vaishali-3-held-101795340939301.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "News On AIR",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T15:35+05:30",
-     "score": 9.23,
-     "summary": "The disruption, which lasted nearly 40 minutes according to accounts, unfolded hours after PM Modi inaugurated the six-lane Nitish Setu in Vaishali.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/22/1600x900/ANI-20261121558-0_1795341371457_JzD6_1795341386833_yCli_e560b3bf-9c0a-4928-87e9-e447c8e7bdb1_Dqtf.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "RJD supporters tear down posters near Nitish Setu inaugurated by PM Modi in Vaishali; 3 held",
-       "link": "https://www.hindustantimes.com/india-news/rjd-supporters-tear-down-posters-near-nitish-setu-inaugurated-by-pm-modi-in-vaishali-3-held-101795340939301.html",
-       "publishedAt": "2026-11-22T15:35+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "No Invite For Tejashwi Yadav, RJD Workers Tear Down Posters On Nitish Setu",
-       "link": "https://www.ndtv.com/india-news/no-invite-for-tejashwi-yadav-rjd-workers-tear-down-posters-on-nitish-setu-12361713#publisher=newsstand",
-       "publishedAt": "2026-11-22T15:10+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: Hours after PM Modi inaugurates Nitish Setu, RJD workers tear down NDA banners",
-       "link": "https://timesofindia.indiatimes.com/india/watch-hours-after-pm-modi-inaugurates-nitish-setu-rjd-workers-tear-down-nda-banners/articleshow/136070258.cms",
-       "publishedAt": "2026-11-22T14:00+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Hours after PM Modi inaugurates Nitish Setu, RJD workers tear down NDA banners",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYzZEaV9RNVFGdmZBSFg5WXpxWGN6TEVzLVlKcVBmVk96MEdEVzA4b1BvcmtUTGhNMF9KSHc5N2k0UGlqS2FVM2lSeEhQTE16WTc5TTFYUGpIbjNmSDU2aVgwNU0xb1ZlVS1uSldMTmc1Wk1KeGlaOEU4aGZVQmZsUEJ1cm5CaWduMVpNTm1KZ3E5N281aUJLcTA1Z1AyQ0lJN0w3YUR2NDNxWWxINnhwUUdpX2h3RVdIMUtZMk9zdnczQUlLMEVCNUlDaGJEWmpTNlNYZlc5aFg4dDNON1A2dkdxQ2Y0UQ?oc=5",
-       "publishedAt": "2026-11-22T14:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RaGa: BJP, RSS are greedy, casteist male chauvinists",
-     "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-calls-bjp-rss-uncouth-greedy-casteist-male-chauvinists/articleshow/136072873.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Deccan Chronicle",
-      "India Today",
-      "The Economic Times",
-      "The Hindu",
-      "TheWire.in",
-      "Times of India",
-      "inc.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T16:49+05:30",
-     "score": 8.18,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136071759,imgsize-1669763.cms",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "RaGa: BJP, RSS are greedy, casteist male chauvinists",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-calls-bjp-rss-uncouth-greedy-casteist-male-chauvinists/articleshow/136072873.cms",
-       "publishedAt": "2026-11-22T16:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Casteist male chauvinists’: Rahul shares Ardhanareshwar image to target BJP-RSS",
-       "link": "https://timesofindia.indiatimes.com/india/uncouth-greedy-casteist-male-chauvinists-rahul-shares-ardhanareshwar-image-to-target-bjp-rss/articleshow/136071728.cms",
-       "publishedAt": "2026-11-22T15:38+05:30"
-      },
-      {
-       "source": "India Today",
-       "title": "Casteist male chauvinists: Rahul Gandhi attacks BJP, RSS over spiritual traditions",
-       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORW44Y25CbUIwcGFpZlhyWU1leWpmcXMxX0xlZjdVVWFTamh1WFk4YlA5QjFyZ0loVlRNRHVhd1NKSTZ2S0dzS2V6VjZydlBsSTFaeWg3aUMzSFBaWmNENXFQM2swcXdSMnV6T0M2YVJFUVF6clc0NHp6cGU4cTV5N1ctemhvc0sxMmdmOXJYNi1aWFZxb1piS3pQNDF3ZTNtY1BNLVBLZFVvNWUtU2pQS19WcXpVNUdxTWpkNkdWVG00Tm4xa1dvZTdDSVBQX0pxaEx4LW9ZU2ZXa0QtTTNRRnpuUzdMenpIOHZIaXZGTdIB9AFBVV95cUxQd3VRNmpSTno5MUJoaDB3UG1BNkJ0cTI5WWt3LXMtX0hpcGFRU2k2c1M0blV5eS1DRmRpSm5odFh1WVg5TjFHTjQwWHVUTGltTnB0SEdxNzdLSmh2OXphYnd0U2oySEJzbjI3Q0U0NC1oZXFFRjBJWENSbEVoSjJoaGNKM2piNXh0V1FvZFJhUUd1dXh1UnlKQXdKT1hRdXFHUEp6SW93eTBDaW0zSWVOY3pKNXpFUGdPZ2E0MVpmMEktTzRZTDlSaXlmallqQlp4T3llVHdmdlZ3X3lwYk9NYmhCcFRxc0FnVks0N3U1eWxNSXpW?oc=5",
-       "publishedAt": "2026-11-22T15:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "COP31 climate talks close to final deal, summit president says",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1BsQUNITi04TldycV8xbmpzWjNlQ2I5MHdaRWFJVU0zdm1RaDdhbDdkZXh6OUViT1RSNlcyaVNCanptTVFlMEsyd3dBTzJiUVRWYWlObF91dVhKS2d4d2tlSTRsdkxtbGdveWE5aTBCc2hLbGlsc2ZHQU1fMy02ZkxhQ1htSWRjY1dsdFI0eURHeEJ2MlpPMGR2MVB1V3dLUjRid052WHM4aXdjNlBBUmh4Z3pPSTTSAbwBQVVfeXFMT1lxS2U3cXZZNmlHLTNFUGpLZGpYREp6eGRrbUR3aDBkS0h3eXFWOXhZeElsV01VYjlXNFRMMjFYYmNWbVhWa3RXeVNJb3Yxa0xGcFhWbHZBd01DM0FmV3lpYVBZQmVxMjVvWTk4X1Y2YXJCSXc0ekxFWVpyVFhqYWp6MldQYjdyZFd4RThRLW9qM2JMMXNvREo0RS1wUkRSbm9kYUs0NGVhcHJqaWh4bGNJZW5MeG96aHlkN1E?oc=5",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "DW.com",
-      "Down To Earth",
-      "The Guardian"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T16:43+05:30",
-     "score": 7.42,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "COP31 climate talks close to final deal, summit president says",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1BsQUNITi04TldycV8xbmpzWjNlQ2I5MHdaRWFJVU0zdm1RaDdhbDdkZXh6OUViT1RSNlcyaVNCanptTVFlMEsyd3dBTzJiUVRWYWlObF91dVhKS2d4d2tlSTRsdkxtbGdveWE5aTBCc2hLbGlsc2ZHQU1fMy02ZkxhQ1htSWRjY1dsdFI0eURHeEJ2MlpPMGR2MVB1V3dLUjRid052WHM4aXdjNlBBUmh4Z3pPSTTSAbwBQVVfeXFMT1lxS2U3cXZZNmlHLTNFUGpLZGpYREp6eGRrbUR3aDBkS0h3eXFWOXhZeElsV01VYjlXNFRMMjFYYmNWbVhWa3RXeVNJb3Yxa0xGcFhWbHZBd01DM0FmV3lpYVBZQmVxMjVvWTk4X1Y2YXJCSXc0ekxFWVpyVFhqYWp6MldQYjdyZFd4RThRLW9qM2JMMXNvREo0RS1wUkRSbm9kYUs0NGVhcHJqaWh4bGNJZW5MeG96aHlkN1E?oc=5",
-       "publishedAt": "2026-11-22T16:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India A vs Pakistan Shaheens at Doha, DP World Men's Asia Cup Rising Stars, 22 Nov 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjZveG1iOFFNMzNUT2kzUDMzVkpnbkl2MGdNOGdpcVBYcnpsY1VkenRlMlVRMEtCQUt0dGYxZVVUODdadVlHTWFjRkVoRVBJelYzMDdub2R2SC0zTFV1cHRhOHFJNUxiRS1iWnl6dDRMalppSFZob2FIdk9laHBZWkltUzJwaGw5anFObGRPUjVIb2I3VDZnSUpTM0JTZXN0RmdXV0dMdTFZUmc?oc=5",
-     "source": "BCCI",
-     "sources": [
-      "BCCI",
-      "Jagran Josh",
-      "NDTV Sports",
-      "Sportstar",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T15:10+05:30",
-     "score": 7.16,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BCCI",
-       "title": "India A vs Pakistan Shaheens at Doha, DP World Men's Asia Cup Rising Stars, 22 Nov 2026",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjZveG1iOFFNMzNUT2kzUDMzVkpnbkl2MGdNOGdpcVBYcnpsY1VkenRlMlVRMEtCQUt0dGYxZVVUODdadVlHTWFjRkVoRVBJelYzMDdub2R2SC0zTFV1cHRhOHFJNUxiRS1iWnl6dDRMalppSFZob2FIdk9laHBZWkltUzJwaGw5anFObGRPUjVIb2I3VDZnSUpTM0JTZXN0RmdXV0dMdTFZUmc?oc=5",
-       "publishedAt": "2026-11-22T15:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia-bound ship still on fire after attack in Gulf of Finland",
-     "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Institute for the Study of War",
-      "Reuters"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T16:55+05:30",
-     "score": 7.12,
-     "summary": "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf94/live/3bc66860-e665-11f1-8ebd-1d2173202734.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Russia-bound ship still on fire after attack in Gulf of Finland",
-       "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-22T16:55+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Russian cargo ship still on fire off Finland after drone attack",
-       "link": "https://www.aljazeera.com/news/2026/11/22/russian-cargo-ship-still-on-fire-off-finland-after-drone-attack?traffic_source=rss",
-       "publishedAt": "2026-11-22T16:09+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Russian cargo ship still on fire off Finland after attack",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXUxa0FLT1o3Tzh4MUR0MV9ZenU1LU9PZl9QSzhsQXlOQThFNUxWbWFXRXZTOHFpb1lJdG1GTV9hOUZsc2x4YzBOSzV3ZHZkV2pyNjNIaTVWZEViQ2lLb3JkcjJsbGhVNXFmWXQ5c0pDTkVXeG9IbmlKV3AxYUtfNE5DVnhWX3lvNmg0SF9SZ1lHQzEtSnY1REsycUlvWFVEOFlBSXR3?oc=5",
-       "publishedAt": "2026-11-22T14:44+05:30"
       }
      ]
     }
