@@ -1,6 +1,172 @@
 {
- "updated": "2026-11-30T08:28+05:30",
+ "updated": "2026-11-30T09:39+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T09:00+05:30",
+   "generatedAt": "2026-11-30T09:39+05:30",
+   "feeds": 16,
+   "headlines": 171,
+   "stories": [
+    {
+     "title": "Two-Day Parliament Session Begins Today For Women's Quota, Delimitation Bills",
+     "link": "https://www.ndtv.com/india-news/two-day-parliament-session-begins-today-for-womens-quota-delimitation-bills-12393909#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Bangalore Mirror",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-30T09:23+05:30",
+     "score": 10.45,
+     "summary": "This time, the government is amply prepared, chiefly with the backing of the DMK and Sharad Pawar's faction of the NCP.",
+     "image": "https://c.ndtvimg.com/2025-12/sdskoktg_pm-modi-amit-shah-rahul-gandhi-meeting_625x300_10_December_25.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Two-Day Parliament Session Begins Today For Women's Quota, Delimitation Bills",
+       "link": "https://www.ndtv.com/india-news/two-day-parliament-session-begins-today-for-womens-quota-delimitation-bills-12393909#publisher=newsstand",
+       "publishedAt": "2026-11-30T06:28+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVFxVXgyRTh0bDhIbW1DaV9jcURLaFNMQ1o2Sk9oS0Zsa1hJdUdvQmFqVENNODZhYnJ6UkJVREoyVE9nMzg1R0t4NVdhSUNIU0ttRllhcUtLVzJlUXVSREg0dEtYaUI2bGt6Q0I2OUZYSFAzSHJFWEkzZUtoUENUMzFKOEJNTm5uR1FScG9QVi1fVjkxRkFDX2RsbWVJUWxiZXJkVHVJeE9Ra2tlNGduOUR2LTM4eDhlOFVkZmd6WmJRUV83aWNxd2g0YWNSUdIB1AFBVV95cUxNQ3ZZNWNfelZDMTBxQWEtUU1CdlE4RGVyQ1NSUXU0VkVsQUJ1aTVsNnZnVjdlMGhnT0RkVlltRUY4ek5iU18zS2lZMjRpNUd0NFlPcVNoNGxtSk9MTVYzM3BVbUlFWkZkTnRmd2JoX0RBbGZad19FeWNoaVlYeWxpZW1KM1l5S3Rtai10Umx2TlBLYllwUDByVXQ2S0xiam1rajRZMko3NlJnT3gxX05fVnZtSXR2T3FmV2pTQ0l1eFB1VjZ1THI1N0ZDSktEc0dwbjZJZg?oc=5",
+       "publishedAt": "2026-11-30T09:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pedro Sanchez concedes defeat in Spanish election",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "CNBC",
+      "DW.com",
+      "Reuters",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T05:27+05:30",
+     "score": 8.8,
+     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pedro Sanchez concedes defeat in Spanish election",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+       "publishedAt": "2026-11-30T05:27+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGhfVHJfRWVQamF4RWQ2MHJLd0FpMmdvUEpKRk9zNUtlSEVQNlYxeUJsWnBnYW41WlF1NEkyUUN2YTVweVNFOG5CZDJxYmluNTY4U2VXLUw4dERHNXJLVVBkYk10NWVha01rZlYtU1MyMlhnT04td1l0V2FhTUNPRzl0UlFNNjZtbEFScGVHbTh2UDM3WUJscnJzUTVNWGFMQTVwbjBRZzk4Zl9SZHZyekEyVmZXbENSbWdrX0NZaHQ1cERCNDctSWFlaFhlbFhmYzdGMVVEbzJGaVNORDVsNUpDS0hvYk9jZ1E?oc=5",
+       "publishedAt": "2026-11-30T04:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZVk1T1M3aG96YnpCa2JTSEFlcmlEaEVJcnRzVnc2aW90eHFPbDgybEVRNmFWdFpoTDBBdDloc1dKZFBrdHcyWjM2QzlPdTUtRnBrclNzdEtiYVRkaTUzNVp6N2x5ZF9yZUFtSFZORDBYSFo3cFQ5U3ZNb0xUVkJUWkZEdHdHaWZQTGtBTTRNdEpEalRpa3FZWjZFaVl1NlV4QlRmTGliNnhMRmNtRlQ4dHhOZUFNYlRfMXpjcmxiYi1xa3FrV3Z6eXRXUFFmM05kLW1YSFNiYmdZUnJ6SVZqcDdKdFZXX0VLZWZRS1BLNHJScVQ2Uk9nemZn?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "Dalal Street Investment Journal",
+      "Livemint",
+      "Moneycontrol.com",
+      "NDTV Profit",
+      "The Economic Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T08:21+05:30",
+     "score": 8.28,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZVk1T1M3aG96YnpCa2JTSEFlcmlEaEVJcnRzVnc2aW90eHFPbDgybEVRNmFWdFpoTDBBdDloc1dKZFBrdHcyWjM2QzlPdTUtRnBrclNzdEtiYVRkaTUzNVp6N2x5ZF9yZUFtSFZORDBYSFo3cFQ5U3ZNb0xUVkJUWkZEdHdHaWZQTGtBTTRNdEpEalRpa3FZWjZFaVl1NlV4QlRmTGliNnhMRmNtRlQ4dHhOZUFNYlRfMXpjcmxiYi1xa3FrV3Z6eXRXUFFmM05kLW1YSFNiYmdZUnJ6SVZqcDdKdFZXX0VLZWZRS1BLNHJScVQ2Uk9nemZn?oc=5",
+       "publishedAt": "2026-11-30T08:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "The Best Apple Cyber Monday Deals, All in One Place",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVzlYWWFYSEcyMnpabnpkaEQ3M3pZTmVRYVYtZnFGRTNPREN0dmNXbEVJREhvcFg3b2xpSHpNNEtnZEotZTNxUjZ6Wk9rUWEwbjJ6MWtqdFd3ODgzUVlkUzhJVGdOaURveGo1T2VOdmtUZw?oc=5",
+     "source": "WIRED",
+     "sources": [
+      "AppleInsider",
+      "GSMArena.com",
+      "MacRumors",
+      "Mashable",
+      "Men's Health",
+      "RS Web Solutions",
+      "WIRED"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T06:28+05:30",
+     "score": 7.84,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "WIRED",
+       "title": "The Best Apple Cyber Monday Deals, All in One Place",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVzlYWWFYSEcyMnpabnpkaEQ3M3pZTmVRYVYtZnFGRTNPREN0dmNXbEVJREhvcFg3b2xpSHpNNEtnZEotZTNxUjZ6Wk9rUWEwbjJ6MWtqdFd3ODgzUVlkUzhJVGdOaURveGo1T2VOdmtUZw?oc=5",
+       "publishedAt": "2026-11-30T06:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Great Leader, Did Fantastic Job': Trump Says He's A 'Big Fan' Of PM Modi",
+     "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "News On AIR",
+      "RTV English",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T07:13+05:30",
+     "score": 7.34,
+     "summary": "The US leader's remarks come weeks ahead of Prime Minister Modi's likely visit to the US for the G20 Summit, on the sidelines of which he and Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact.",
+     "image": "https://c.ndtvimg.com/2026-06/v4mcqjas_trump-modi_625x300_17_June_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "'Great Leader, Did Fantastic Job': Trump Says He's A 'Big Fan' Of PM Modi",
+       "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
+       "publishedAt": "2026-11-30T07:13+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "India’s economy is good; I'm a big Modi fan: Trump",
+       "link": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
+       "publishedAt": "2026-11-30T05:00+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
+       "link": "https://timesofindia.indiatimes.com/india/im-a-big-modi-fan-trump-calls-pm-a-great-man-praises-indias-economy/articleshow/136277892.cms",
+       "publishedAt": "2026-11-30T04:56+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T08:00+05:30",
    "generatedAt": "2026-11-30T08:28+05:30",
@@ -28829,152 +28995,6 @@
        "title": "India vs New Zealand, Live Score 1st Test: India pile on the runs on Day 4",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMDN6SGVBLUtZRzJYZkNBbDZrR2xuWjlOWXhibzY0LUdEdno2MTViRlVHc2x6VXNIbm9YOFRZeTg4VWNNZXlFTFdzemd2N3pOckhrMnlYYmJ2NzJoWnhLcngySlF0VWpWNDJ0X1RyUnlQMjBTcGc?oc=5",
        "publishedAt": "2026-11-22T07:22+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T06:00+05:30",
-   "generatedAt": "2026-11-22T06:29+05:30",
-   "feeds": 16,
-   "headlines": 90,
-   "stories": [
-    {
-     "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-     "source": "Times of India",
-     "sources": [
-      "Bangladesh Sangbad Sangstha (BSS)",
-      "Deccan Herald",
-      "India Today",
-      "The Daily Star",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T04:55+05:30",
-     "score": 6.81,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136065049,imgsize-164590.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-       "publishedAt": "2026-11-22T04:55+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcW5NU3VBQ3ZFeXppUjdxaXZ2Znl4V0NKdlNrNmpKZFRhSHNZYXFUeUYwMEQ0S3NWQmhIUXJRV1NLdmtkY001MzY1NHFDbnhwZUJLU0Y2UE1EVEFvRXQySDBXUi01UmIxbGVobEdrc3VYWXlBbU1zSHhPbXAxU3Q3d244eklwWXBxWmFldURZVzhacHJ0dFVFMWVKZHl0Qk9EV294ZjM2OGpNX2ZjUDdqQk1KRjVLQ29UbGpVUHJheU1BaldDSTRvSmxHWklRVzNGRlI1X3JWZ9IB3AFBVV95cUxPSHl5eEM5c2FDNzAzX0MtNm9ZSHN5VWNtNHJSWjh2dXJJNVFsbXhaTERWcHdHOS1NYU9WRnhWM2xqUlNmQjBmYWZNbnB2R0NRS25IQ3RySE1lQ005bk9QZE01RGV2RE9RWWotNWhOQ1VSYjdLbmhxa2c5TlQybmF3VHBhdUYwUklWQ2syaTg5RUNiTnpnaWo2WHk4R08xUHNDckRUX2h6a3BNeC1LSDN3Sml6ZU5ZRmQ4V01ETy0tTm4xWHpPcExuQTVZam1ickFhUjhhVEw2VGtrZHJo?oc=5",
-       "publishedAt": "2026-11-22T04:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Reflecting on Purana Qila's history, Pakistan minister invokes Humanyun & Sher Shah Suri at SCO civilisat",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQb0ZHYXBHNWJkWGV4dWItdWJZM2h0dkw0eHdaVzJ3TXkxdVZ3ZHNQd0QxNV9ldDFmazRneHphWUdYdS0waFFqNGFQTUFNbll3MFNwbGNRODJxampYRnVwZ09HbWFGZG50aXAwZHlsYmJISTdUOXNVM1ZnMWgySElzUEJkSmNFajNybEFnNlNqTm40ZndtREd1WTNJNEU4d0VzYnVPVS11ejlzemFPY0NnZ1dGaXpUYmc4REFUaEdoOEhlUV9OSTQzeUV2Y3U2dzcwbXJRNV93TWp4OE5uUC1pUDJDT0ptSXdST3pWRUNMR2QwbXRBZnppdktwOUZuVE5Jb2VHRkxHdmEycnllT0tSSEs2bG1JN0c4UE9LQm9XLVNFNGZrQzAwT3VjUXZkVEY1ZGRUa1dOQQ?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "NarendraModi.in",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Vajiram & Ravi"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T00:50+05:30",
-     "score": 6.56,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "Reflecting on Purana Qila's history, Pakistan minister invokes Humanyun & Sher Shah Suri at SCO civilisat",
-       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQb0ZHYXBHNWJkWGV4dWItdWJZM2h0dkw0eHdaVzJ3TXkxdVZ3ZHNQd0QxNV9ldDFmazRneHphWUdYdS0waFFqNGFQTUFNbll3MFNwbGNRODJxampYRnVwZ09HbWFGZG50aXAwZHlsYmJISTdUOXNVM1ZnMWgySElzUEJkSmNFajNybEFnNlNqTm40ZndtREd1WTNJNEU4d0VzYnVPVS11ejlzemFPY0NnZ1dGaXpUYmc4REFUaEdoOEhlUV9OSTQzeUV2Y3U2dzcwbXJRNV93TWp4OE5uUC1pUDJDT0ptSXdST3pWRUNMR2QwbXRBZnppdktwOUZuVE5Jb2VHRkxHdmEycnllT0tSSEs2bG1JN0c4UE9LQm9XLVNFNGZrQzAwT3VjUXZkVEY1ZGRUa1dOQQ?oc=5",
-       "publishedAt": "2026-11-22T00:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Umpire celebrates with Pakistan after Asia Cup win; India questions neutrality",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/fighter-jet-gestures-umpire-celebrates-with-pakistan-team-after-controversial-asia-cup-win-india-questions-neutrality/articleshow/136065014.cms",
-     "source": "Times of India",
-     "sources": [
-      "India Today",
-      "Sportstar",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T05:02+05:30",
-     "score": 6.51,
-     "summary": "India's blind cricket team had boycotted the trophy presentation ceremony after Pakistan were declared champions despite the final being washed out without a ball being bowled.",
-     "image": "https://static.toiimg.com/photo/msid-136065029,imgsize-94626.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Umpire celebrates with Pakistan after Asia Cup win; India questions neutrality",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/fighter-jet-gestures-umpire-celebrates-with-pakistan-team-after-controversial-asia-cup-win-india-questions-neutrality/articleshow/136065014.cms",
-       "publishedAt": "2026-11-22T05:02+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Fighter jet gestures: Umpire celebrates with Pakistan team after controversial Asia Cup win; India questi",
-       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQSTEzb3JHU2lISDZlTDZuQnJlc2lZOTg3UFE4WVJ1VDlJVFZhM29rU2tfci1YMV9oZkV2QTcySGFJNllIMWQ3SzdRNVA3bUpJQ3VEd0hIcVJPNGJEdEx1RUxWQlQxRW1xWHBtaklHbm5OVHl1NXBYMjU4VVpLUzJEMENpOGl1blp0V2lQT0VhREd2NmlsaURiemE5bHhPU3NuNjNvRWRPRXJ4STBOQ0tEOV9pWmhaZ2lhNjIzclBvTzU5M3dqTUZnZllmMHk0R01pTF9CUkZoMWlPTmlrOVdCTlNtWHRnNTdFUFh1YUY4dWpNWGtVdGNGUGNuY19lbkI1elpOamRkYnJmWVQxbVBQWXhqQjd5UzVER0FUaVp4d293dUpodkE?oc=5",
-       "publishedAt": "2026-11-22T05:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Best GTA 6 Weapons, Ranked by Class",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rUlVKYXJ5N19JT2tfUTBtQ0l2Sk5zRndObVlGbUNHcmQ4dk9HT01JajJmb0FFRnF6bWw0TGxsLXppaHRmZW5MNlp1TkJkM2_SAVRBVV95cUxNdWRGdm0temRwcXplZkRWTXRmZkM1SjgxT3d6eTliY3VXSnRvdXExQV9nTnFSMFpKLXZPdHNCLWdoa05iOVhFWGNNdjFZRnVTbUR1VkI?oc=5",
-     "source": "Beebom",
-     "sources": [
-      "Beebom",
-      "Gun Digest",
-      "KeenGamer",
-      "Mobalytics",
-      "Rock Paper Shotgun"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T04:00+05:30",
-     "score": 5.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Beebom",
-       "title": "Best GTA 6 Weapons, Ranked by Class",
-       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rUlVKYXJ5N19JT2tfUTBtQ0l2Sk5zRndObVlGbUNHcmQ4dk9HT01JajJmb0FFRnF6bWw0TGxsLXppaHRmZW5MNlp1TkJkM2_SAVRBVV95cUxNdWRGdm0temRwcXplZkRWTXRmZkM1SjgxT3d6eTliY3VXSnRvdXExQV9nTnFSMFpKLXZPdHNCLWdoa05iOVhFWGNNdjFZRnVTbUR1VkI?oc=5",
-       "publishedAt": "2026-11-22T04:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5 - GSMArena.com news",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnlnR0dwWE85dHktTTlneGlOTnU4R2tYaG9CcWoycHV1TVFEdEp1Y0IyY1hBN3p2UW1wcUctREtBQzk5SmNmQUJtX2V4aV9pM0F4QVJsVDdNajY4S0NnbzNiZFc5YjdLLWs0SnFpZGY3MTZTLTVIdkpiNmNvOU04am5NMUhFWDlweHczQ1NZcFlkQdIBjgFBVV95cUxOQ002WE1qd2k2ZFhQRTBZNnFuZmhKLUFUcU0yVDFlQm9CdEtud0o4YjlqZExhaUlldVo1QnhFdERSY21xcG4yUV9vdXNvbHprOHdxeDlrV21JcWg4bFJEc2ZSUTRHcFJJb3REWDlyellDQzgyYnhySm9zVGw1NzR0dnJSOEU0VkI4ckFEcnV3?oc=5",
-     "source": "GSMArena.com",
-     "sources": [
-      "Forbes",
-      "GSMArena.com",
-      "Gizmochina",
-      "PhoneArena",
-      "SamMobile"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T03:03+05:30",
-     "score": 5.5,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "GSMArena.com",
-       "title": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5 - GSMArena.com news",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnlnR0dwWE85dHktTTlneGlOTnU4R2tYaG9CcWoycHV1TVFEdEp1Y0IyY1hBN3p2UW1wcUctREtBQzk5SmNmQUJtX2V4aV9pM0F4QVJsVDdNajY4S0NnbzNiZFc5YjdLLWs0SnFpZGY3MTZTLTVIdkpiNmNvOU04am5NMUhFWDlweHczQ1NZcFlkQdIBjgFBVV95cUxOQ002WE1qd2k2ZFhQRTBZNnFuZmhKLUFUcU0yVDFlQm9CdEtud0o4YjlqZExhaUlldVo1QnhFdERSY21xcG4yUV9vdXNvbHprOHdxeDlrV21JcWg4bFJEc2ZSUTRHcFJJb3REWDlyellDQzgyYnhySm9zVGw1NzR0dnJSOEU0VkI4ckFEcnV3?oc=5",
-       "publishedAt": "2026-11-22T03:03+05:30"
       }
      ]
     }
