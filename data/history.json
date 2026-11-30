@@ -1,6 +1,191 @@
 {
- "updated": "2026-11-30T20:33+05:30",
+ "updated": "2026-11-30T21:35+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T21:00+05:30",
+   "generatedAt": "2026-11-30T21:35+05:30",
+   "feeds": 16,
+   "headlines": 320,
+   "stories": [
+    {
+     "title": "Using AI for Cyber Monday? Don't fall for fake deals",
+     "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Business Insider",
+      "Gizmodo",
+      "Mashable",
+      "NBC News",
+      "PC Guide",
+      "PhoneArena",
+      "The Economic Times",
+      "Tom's Guide",
+      "WIRED"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-11-30T19:42+05:30",
+     "score": 9.78,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Using AI for Cyber Monday? Don't fall for fake deals",
+       "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
+       "publishedAt": "2026-11-30T18:25+05:30"
+      },
+      {
+       "source": "WIRED",
+       "title": "The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMWdjWU5uMnpraVZUeGExUTE2RFRFN2hOLWJ2MkpLS3dHYVNLQ2Y1UU9EczNDN3FqcEdvNHRMVGpiREF2WlhVTl83QlFHeDJMdmJQc1VxeFhxMUxfeThraW5QU216RFVvSGZzWTczdTN0Tzkt?oc=5",
+       "publishedAt": "2026-11-30T19:42+05:30"
+      },
+      {
+       "source": "Business Insider",
+       "title": "The best Cyber Monday headphones and earbuds deals include up to 50% off Sony, Bose, and Beats",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNiTWgzVU94SXpST1phZGs2T3Bvb0ZnbFF2czhCaGQ0VDR5b2I4bmNwZThIRFJHZzZIak1KaDBtSW5IMk9wZUlvV0JXVzNuQVVwaTFqQTFkODY5UFBKS3M1Q1JHNTdjOUFIYnJMMEJyMXZxVEVKUDJpdjdrU3lOVVZLMTM2Q2MyZkJqUGNqR3NNdmNs?oc=5",
+       "publishedAt": "2026-11-30T18:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzBMQ2FySXgwekx2Z2w3THY5bHJYb3RJd0pnR2RIcUtjR2RfcVNzMUM2b3FrbVBiRzFPYXpmcWRVdmNQbllxMFVzbU1VOEU3ZlEwSUp1eUJVLWtTblFlMG80ejdFcV8tVHFRUmJyZk4xbG9pb2pVZWgwa0pkUW42UnA4LTFsUm96V0JxdncwMHdJcklTdlJuc0ZLOXIzT3h1TExCZW0tTHlYazM5SHfSAbMBQVVfeXFMTjJfSmlQS04yYi1JN085bWZjYnBZUmpyVWEyajNYdWlQNENIZjB2NzM3VVltUkI5cmpNMEhHcGlUWkViaHo3MDNOTzQ3NUVjcXNkdGhnVkxPSF9qT3pqQldadmFKZ0NFZVl6dlIyUzlIeUlpUnFidmV4T2k1V2lRUkRJNmh4Mmx1RG1LbjNhNWlXNHg4UEZIU3lQdzZLcmxUZWRjVzBzTW5IdzVWWU93MHJLakk?oc=5",
+     "source": "CNBC",
+     "sources": [
+      "CNBC",
+      "Crude Oil Prices Today | OilPrice.com",
+      "Forex Factory",
+      "Reuters",
+      "The Hindu",
+      "The National",
+      "The Times of India",
+      "WSJ"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-30T17:47+05:30",
+     "score": 8.47,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CNBC",
+       "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzBMQ2FySXgwekx2Z2w3THY5bHJYb3RJd0pnR2RIcUtjR2RfcVNzMUM2b3FrbVBiRzFPYXpmcWRVdmNQbllxMFVzbU1VOEU3ZlEwSUp1eUJVLWtTblFlMG80ejdFcV8tVHFRUmJyZk4xbG9pb2pVZWgwa0pkUW42UnA4LTFsUm96V0JxdncwMHdJcklTdlJuc0ZLOXIzT3h1TExCZW0tTHlYazM5SHfSAbMBQVVfeXFMTjJfSmlQS04yYi1JN085bWZjYnBZUmpyVWEyajNYdWlQNENIZjB2NzM3VVltUkI5cmpNMEhHcGlUWkViaHo3MDNOTzQ3NUVjcXNkdGhnVkxPSF9qT3pqQldadmFKZ0NFZVl6dlIyUzlIeUlpUnFidmV4T2k1V2lRUkRJNmh4Mmx1RG1LbjNhNWlXNHg4UEZIU3lQdzZLcmxUZWRjVzBzTW5IdzVWWU93MHJLakk?oc=5",
+       "publishedAt": "2026-11-30T17:47+05:30"
+      },
+      {
+       "source": "Forex Factory",
+       "title": "Reuters: Three sources said Iraq is considering suspending its OPEC membership due to disagreements with Saudi Arabia over production capacity",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWM3MDBJLXd6ZmFUOGQtRHY0d0RUaU9yNC1lQzZBRy1wUFpWeHFJZUZ6NWtkTVdCTnB6eE52ZVNQLWg4el9HSFJEQzczVkhCMFRKLW5SOTZpMl9tWTJJRmFCUUNrLW5LOFlBMzl0YTZwOGJWamFvM05jRlJIRzVwRkZZLW9qTFVJenc3Z2c1RDNuLW05aWl6M0Z2WHg1Z3FO0gGmAUFVX3lxTE8zS1JLR09ISXFvU0tCeWFiQnZ3bmFRRFRpbE9lREJaQXZxUXUtbWp3c05ZX1lkZUctVERPNXVzeXhQd3ZPcTNVNzVyU3BlUENsS3J6MFpYNTN0aEpmTWdTdW5HWUxPSGptRmw3eDRaS0Q3dU5lTUdJSlpzWXRoMUttZzhWY0ttM0RNbGNSUEJoQXpRd1EtLVV6cXk2Wkd4a1I2eUVmS0E?oc=5",
+       "publishedAt": "2026-11-30T17:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection",
+     "link": "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Business Standard",
+      "ET Retail",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T21:24+05:30",
+     "score": 8.47,
+     "summary": "The decision at Monday's board meeting is the clearest indication yet that Tata Sons is preparing to move ahead with a possible public listing, an issue that has become a point of disagreement within the group's leadership.",
+     "image": "https://c.ndtvimg.com/2026-09/0inir30c_tatas_625x300_17_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection",
+       "link": "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640#publisher=newsstand",
+       "publishedAt": "2026-11-30T19:55+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Despite Noel's dissent, Tata Sons board approves RBI listing plan",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/despite-noel-tatas-dissent-tata-sons-board-approves-plan-for-stock-market-listing-as-per-rbi-mandate/articleshow/136285169.cms",
+       "publishedAt": "2026-11-30T18:35+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Tata Son's IPO plan clears board hurdle, but Noel resists",
+       "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms",
+       "publishedAt": "2026-11-30T15:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Boycott': Malaysia threatens to pull out of 2028 Thomas & Uber Cup in India",
+     "link": "https://timesofindia.indiatimes.com/sports/badminton/prepared-to-boycott-malaysia-threatens-to-pull-out-of-2028-thomas-and-uber-cup-in-india-over-bwf-format-change/articleshow/136295574.cms",
+     "source": "Times of India",
+     "sources": [
+      "BWF",
+      "Rediff.com",
+      "Sportstar",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T17:56+05:30",
+     "score": 6.89,
+     "summary": "Malaysia has expressed strong concern over the Badminton World Federation's decision to change match formats in upcoming championships. If the BWF does not reconsider, Malaysia may boycott the 2028 Thomas and Uber Cups planned in New Delhi. Badminton Association of Malaysia president Tengku Zafrul Aziz criticised the lack of consultation regarding the new format. The revised format reduces the number of matches from…",
+     "image": "https://static.toiimg.com/photo/msid-136295799,imgsize-553049.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Boycott': Malaysia threatens to pull out of 2028 Thomas & Uber Cup in India",
+       "link": "https://timesofindia.indiatimes.com/sports/badminton/prepared-to-boycott-malaysia-threatens-to-pull-out-of-2028-thomas-and-uber-cup-in-india-over-bwf-format-change/articleshow/136295574.cms",
+       "publishedAt": "2026-11-30T17:56+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Prepared to boycott': Malaysia threatens to pull out of 2028 Thomas and Uber Cup in India over BWF forma",
+       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSUY0ZWgxV0x0NHF5cmVZS3A1SVdkS2NFdGliVy1kUW1Yc0pzUFB0QWp1aHBSb0Jna0cyRWhQTTRQdmtwY2xhWkhha1RsanZWMlBwaVJnSy05U2NaVTEwU2RwRHFWcHo5Z0xGa3V6ZFpTaVBWb1pFcmhVcVJBc3Z0Y3pNVXBhTldIRVExcTVxQmJPR0R4TFUzVFA2Ul8zekg1WFFwUV9Bemp6WW5MTXhBaWZTVFJ3U3o3bFV0bTFOZmdMVXAxSklndVJVcHJBNVczcko2R1hYcEdBaEFEdzdhNm0yMllTZllDV1dYWEE0a3kyQmZQenhuT1FfQ2Q4d2dyb1o3eHZIVXlSamhXandFVTdHM2x1Q29p?oc=5",
+       "publishedAt": "2026-11-30T17:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Premier League: Man City furious after VAR controversy in dramatic Arsenal draw",
+     "link": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/we-need-to-wait-for-the-apology-man-city-furious-after-var-controversy-in-dramatic-arsenal-draw/articleshow/136298029.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "ESPN India",
+      "Premier League",
+      "Sky Sports",
+      "The Guardian",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T19:18+05:30",
+     "score": 6.83,
+     "summary": "Manchester City faced controversy following their 2-2 draw against Arsenal, leading to demands for explanations from Pro Ref. City players protested against decisions, particularly a late handball appeal that was deemed not a violation. Additionally, the validity of Arsenal's equaliser and a missed red card for hair-pulling were questioned. Manager Enzo Maresca expressed frustration over recent officiating trends…",
+     "image": "https://static.toiimg.com/photo/msid-136298187,imgsize-508711.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Premier League: Man City furious after VAR controversy in dramatic Arsenal draw",
+       "link": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/we-need-to-wait-for-the-apology-man-city-furious-after-var-controversy-in-dramatic-arsenal-draw/articleshow/136298029.cms",
+       "publishedAt": "2026-11-30T19:18+05:30"
+      },
+      {
+       "source": "ESPN India",
+       "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0M4SE9pQW9VcEFHbDdjSG1WSnBLVU40a3dIaUZTSXgyZW5XZUxJZk1YMzJWYkNFZUpqU1RRRDZib09NMGZqRHBBeGlYUVZlbzJsVXhDSVpvcDRJQnk1UXFWaFVtaEtkekVXZVoxT0RPVGFaQkFBczktT0lWN3Jha1ZHVW54WFV6V2VwSVQxZFVEeXd1Rmh0ME9qaDdmZlBmSmc?oc=5",
+       "publishedAt": "2026-11-30T17:03+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T20:00+05:30",
    "generatedAt": "2026-11-30T20:33+05:30",
@@ -28952,173 +29137,6 @@
        "title": "\"Hate Politics\": Another Congress Leader Counters Imran Masood's Siraj Remark",
        "link": "https://www.ndtv.com/india-news/congress-leader-mumtaz-patel-counters-party-mp-on-mohammed-siraj-row-slams-hate-politics-12361146#publisher=newsstand",
        "publishedAt": "2026-11-22T13:39+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T13:00+05:30",
-   "generatedAt": "2026-11-22T13:44+05:30",
-   "feeds": 16,
-   "headlines": 203,
-   "stories": [
-    {
-     "title": "New draft deal aims to avert collapse of talks at COP31 climate summit",
-     "link": "https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "DW.com",
-      "Down To Earth",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T12:24+05:30",
-     "score": 9.28,
-     "summary": "The UN COP31 meeting in Turkey enters a second day of overtime as countries struggle to reach an agreement.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b71/live/e0c68530-e61e-11f1-94c8-1db910b5b42e.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "New draft deal aims to avert collapse of talks at COP31 climate summit",
-       "link": "https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-22T12:24+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "COP31 climate talks close to final deal, summit president says",
-       "link": "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime?traffic_source=rss",
-       "publishedAt": "2026-11-22T10:21+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "COP31: New draft deal aims to avert collapse of talks at climate summit",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03c3R4cVlyV1I0cnJJdVFYbFk4VjlEOHZIRTE4NDNRM2tvNUxwY0EwbUQxZ1NlQl9KNVJZTkhJSHV0d1gxQ0hNTE9yRXRLd0l0NWtYM2k5NnZ0V0E?oc=5",
-       "publishedAt": "2026-11-22T09:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Two Army personnel, wives and 3 children among 7 killed in Gujarat truck-car collision",
-     "link": "https://www.hindustantimes.com/india-news/two-army-personnel-wives-and-3-children-among-7-killed-in-gujarat-truck-car-collision-101795332000265.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "NarendraModi.in",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T12:49+05:30",
-     "score": 7.35,
-     "summary": "Seven people from two Uttarakhand families, including two serving Army personnel, their wives and three children, died after a car collided with a truck in Gujarat’s Kutch.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/22/1600x900/logo/Two-serving-Army-personnel-posted-in-Bhuj--their-w_1795331993524_BVa9.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Two Army personnel, wives and 3 children among 7 killed in Gujarat truck-car collision",
-       "link": "https://www.hindustantimes.com/india-news/two-army-personnel-wives-and-3-children-among-7-killed-in-gujarat-truck-car-collision-101795332000265.html",
-       "publishedAt": "2026-11-22T12:49+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "7 Of Army Families Killed As Speeding Truck Splits Car In Half In Gujarat",
-       "link": "https://www.ndtv.com/india-news/7-of-army-families-killed-as-speeding-truck-splits-car-in-half-in-gujarat-kutch-12360981#publisher=newsstand",
-       "publishedAt": "2026-11-22T10:23+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "7 members of Army families killed in truck-car collision in Gujarat",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZHVJclFvQkdHZ1VaTVdvZEYzYURPVFUtTWp3azF0WFZtcEhhTnVIRGp2MUc5SlBMS1FZNzVKNDhwY2Y0a1h4ZEJJTWExYzVtemNmbjh1RURZSkN3bUp1SnZqdVZOM0ZoNndrX2Y4ay02OE1uMXd0eHRnT09MZlFTblh5WW9weHR4VHdrLUNPUkNLdjZUc2paMzZGNU1FUnRfekpZWWM3cHd5Ql9DX3Bvd3ZLU3prX1E2X2ZOTHNzU3ZaYVNNUUUxci1WVHNGeTJ3RXQ5QUhCUmFDdFFy?oc=5",
-       "publishedAt": "2026-11-22T08:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdjNZSHdfczFlejBaTkQ2ZXU2T19wYW5tWTlhLXVyVUFaZU45NER1eXphaVZfZ09fek9GWlJWSG1KOW9mWnlOQUc3ek1FWEJlclkzV1kxV0VPMFFpU0RpdFNlc1pYZl83cGNOWDlWd0d0S0xNbGFpZU42ZGcxdWU4M0FIWWVrVWt5NkhGNThUd0FlcHlGaWVWNUVLR1JLb2NQZW5ESmtFRmhVcUt6RWVEdjdzOERXODg1bmM3UVMyTjMtcExJVzhSQUFzaFBIQ05JZWFZenlvVW9mYzhnNWhINUtfTF9SUVVja3pjS2gyMEVUZw?oc=5",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "NarendraModi.in",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T12:32+05:30",
-     "score": 7.3,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdjNZSHdfczFlejBaTkQ2ZXU2T19wYW5tWTlhLXVyVUFaZU45NER1eXphaVZfZ09fek9GWlJWSG1KOW9mWnlOQUc3ek1FWEJlclkzV1kxV0VPMFFpU0RpdFNlc1pYZl83cGNOWDlWd0d0S0xNbGFpZU42ZGcxdWU4M0FIWWVrVWt5NkhGNThUd0FlcHlGaWVWNUVLR1JLb2NQZW5ESmtFRmhVcUt6RWVEdjdzOERXODg1bmM3UVMyTjMtcExJVzhSQUFzaFBIQ05JZWFZenlvVW9mYzhnNWhINUtfTF9SUVVja3pjS2gyMEVUZw?oc=5",
-       "publishedAt": "2026-11-22T12:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "New Zealand battle to save the Test after India batters' record-breaking day",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVJQT1MtMU1oLVJjUGpFaXZuaHJJcThSUGNMcFNPVFdfc182am1jU01DRWRHZ0U4R1kzWmJsRVpFTTd1VnZMY1M3U0trR09sMmpmV1h0MjF4LWFjdnFVS0RqWlpRWkVrQVdTbVRTVkpzUVFlMHRRMlJnXzAxeV9KQlViSGdBNHRVLVl3X2I3VjZWN1FDbVZOdjRTR1dxUENLRXE0NDZ4MVBheXczODQ3alB0SzJ3YzN2UU1UTEtqUzUwclRNQS1zLThMQUZrZw?oc=5",
-     "source": "Cricinfo",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "ICC",
-      "Rediff",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T11:34+05:30",
-     "score": 7.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricinfo",
-       "title": "New Zealand battle to save the Test after India batters' record-breaking day",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVJQT1MtMU1oLVJjUGpFaXZuaHJJcThSUGNMcFNPVFdfc182am1jU01DRWRHZ0U4R1kzWmJsRVpFTTd1VnZMY1M3U0trR09sMmpmV1h0MjF4LWFjdnFVS0RqWlpRWkVrQVdTbVRTVkpzUVFlMHRRMlJnXzAxeV9KQlViSGdBNHRVLVl3X2I3VjZWN1FDbVZOdjRTR1dxUENLRXE0NDZ4MVBheXczODQ3alB0SzJ3YzN2UU1UTEtqUzUwclRNQS1zLThMQUZrZw?oc=5",
-       "publishedAt": "2026-11-22T11:34+05:30"
-      }
-     ]
-    },
-    {
-     "title": "35 lead changes, 352 overtakes, Verstappen's win: Las Vegas GP delivers craziest race",
-     "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/35-lead-changes-352-overtakes-max-verstappens-masterclass-las-vegas-gp-delivers-one-of-the-craziest-f1-races-of-2026/articleshow/136069731.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Formula 1",
-      "The Guardian",
-      "The Race",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T13:09+05:30",
-     "score": 7.01,
-     "summary": "In a breathtaking display of speed and strategy, Max Verstappen triumphed at the 2026 Las Vegas Grand Prix, navigating a challenging 50-lap race filled with 35 lead changes. Oscar Piastri, who impressively surged from 17th to finish third, marked a notable achievement for McLaren. Meanwhile, Lewis Hamilton and Charles Leclerc struggled with penalties, finishing seventh and tenth, as teams battled fiercely with both…",
-     "image": "https://static.toiimg.com/photo/msid-136069755,imgsize-136256.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "35 lead changes, 352 overtakes, Verstappen's win: Las Vegas GP delivers craziest race",
-       "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/35-lead-changes-352-overtakes-max-verstappens-masterclass-las-vegas-gp-delivers-one-of-the-craziest-f1-races-of-2026/articleshow/136069731.cms",
-       "publishedAt": "2026-11-22T13:09+05:30"
-      },
-      {
-       "source": "The Race",
-       "title": "Our verdict on crazy Las Vegas GP with 20-plus lead changes",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHk3RnRqd2EySlRPUDhJVVpsZjJrblIzNEtKV2JJXzJwYy1YZHRrbzZWLWwxZXpSVzYtdURtSDRIb1U3emQ3amU4N1FXTWRYOUczaGhLTnpGbjI3OW9NdEZXSHBYTkt6VndoSy1JM3J0VVMyWXNlRG9heTU4RF9BZjc0U3F3UFRRZWNVTzZLQlVXbEJu?oc=5",
-       "publishedAt": "2026-11-22T11:49+05:30"
       }
      ]
     }
