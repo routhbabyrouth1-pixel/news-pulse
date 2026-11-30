@@ -1,6 +1,167 @@
 {
- "updated": "2026-11-30T09:39+05:30",
+ "updated": "2026-11-30T11:45+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T11:00+05:30",
+   "generatedAt": "2026-11-30T11:45+05:30",
+   "feeds": 16,
+   "headlines": 278,
+   "stories": [
+    {
+     "title": "Wordle today: The answer and hints for November 29, 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOTJ1X0EzSExMQjNzNGdlTnFiYW03Rk9RS0ZSOVQ2UzFlejNvdzM0QUh1c0RxbEF4QUVreVZqeDBMMUpLQWJkeUNWbEdETjlseENvdG1CWDhxeE9hQW5KdnlMVnJHaFV3ZC1Yb0xfYWNSNFExYkw1ZlpvQQ?oc=5",
+     "source": "Mashable",
+     "sources": [
+      "Asianet Newsable",
+      "Hindustan Times",
+      "India Today",
+      "Mashable",
+      "News18",
+      "The Times of India",
+      "Vogue India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T08:44+05:30",
+     "score": 7.61,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Mashable",
+       "title": "Wordle today: The answer and hints for November 29, 2026",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOTJ1X0EzSExMQjNzNGdlTnFiYW03Rk9RS0ZSOVQ2UzFlejNvdzM0QUh1c0RxbEF4QUVreVZqeDBMMUpLQWJkeUNWbEdETjlseENvdG1CWDhxeE9hQW5KdnlMVnJHaFV3ZC1Yb0xfYWNSNFExYkw1ZlpvQQ?oc=5",
+       "publishedAt": "2026-11-30T08:44+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Horoscope Today: November 30, 2026",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NRGItN3RkV0MtZ1J6b1N3NzZlS1ItaGIwRjlQbDdXd2FnLUg1MFh6cHNRRnhyRFBlMll0Xzl4Zm9oa0I3SDhFb1RxLS1zZmZhTU8wVy1mVjNnbmZuSXkxS2xtb3ZsNGNJLW5WdVJR?oc=5",
+       "publishedAt": "2026-11-30T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market LIVE Updates, Sensex Today: Sensex Jumps 750 Points Higher, Tata Shares In Focus",
+     "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-november-tata-shares-oil-price-12394553#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "National Herald",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-30T11:38+05:30",
+     "score": 7.48,
+     "summary": "Stock Market, Sensex, Share, Nifty LIVE Updates: Brent Crude Falls Near $95 A Barrel, Slumps 20% In November; OPEC+ Delays 2027 Output Decision.",
+     "image": "https://c.ndtvimg.com/2026-11/s0k2hduo_old-shares-stock-market-_625x300_24_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Stock Market LIVE Updates, Sensex Today: Sensex Jumps 750 Points Higher, Tata Shares In Focus",
+       "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-november-tata-shares-oil-price-12394553#publisher=newsstand",
+       "publishedAt": "2026-11-30T10:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Two-Day Parliament Session Begins Today For Women's Quota, Delimitation Bills",
+     "link": "https://www.ndtv.com/india-news/two-day-parliament-session-begins-today-for-womens-quota-delimitation-bills-12393909#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-30T11:27+05:30",
+     "score": 7.45,
+     "summary": "This time, the government is amply prepared, chiefly with the backing of the DMK and Sharad Pawar's faction of the NCP.",
+     "image": "https://c.ndtvimg.com/2025-12/sdskoktg_pm-modi-amit-shah-rahul-gandhi-meeting_625x300_10_December_25.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Two-Day Parliament Session Begins Today For Women's Quota, Delimitation Bills",
+       "link": "https://www.ndtv.com/india-news/two-day-parliament-session-begins-today-for-womens-quota-delimitation-bills-12393909#publisher=newsstand",
+       "publishedAt": "2026-11-30T06:28+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVFxVXgyRTh0bDhIbW1DaV9jcURLaFNMQ1o2Sk9oS0Zsa1hJdUdvQmFqVENNODZhYnJ6UkJVREoyVE9nMzg1R0t4NVdhSUNIU0ttRllhcUtLVzJlUXVSREg0dEtYaUI2bGt6Q0I2OUZYSFAzSHJFWEkzZUtoUENUMzFKOEJNTm5uR1FScG9QVi1fVjkxRkFDX2RsbWVJUWxiZXJkVHVJeE9Ra2tlNGduOUR2LTM4eDhlOFVkZmd6WmJRUV83aWNxd2g0YWNSUQ?oc=5",
+       "publishedAt": "2026-11-30T11:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+     "link": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T09:52+05:30",
+     "score": 7.44,
+     "summary": "The tsunami warning put the earthquake's coordinates in open waters just west of Kiska Island in Alaska's western Aleutian Islands, in the North Pacific Ocean near the Bering Sea.",
+     "image": "https://c.ndtvimg.com/2026-11/q9trbe31y_alaska-aleutian-island_625x300_30_November_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued",
+       "link": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661#publisher=newsstand",
+       "publishedAt": "2026-11-30T09:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "5.5-magnitude earthquake strikes Ladakh's Leh",
+       "link": "https://timesofindia.indiatimes.com/india/5-5-magnitude-earthquake-strikes-ladakhs-leh/articleshow/136280267.cms",
+       "publishedAt": "2026-11-30T08:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "KL Rahul scripts history, becomes only second Indian after Gavaskar with this feat",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/kl-rahul-scripts-history-becomes-only-the-second-indian-after-sunil-gavaskar-to-achieve-this-feat/articleshow/136282417.cms",
+     "source": "Times of India",
+     "sources": [
+      "India.com",
+      "News18",
+      "Outlook India",
+      "The Times of India",
+      "Times of India",
+      "Wisevoter"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T10:34+05:30",
+     "score": 7.18,
+     "summary": "KL Rahul made history by exceeding 2,000 Test runs in SENA countries during the second Test against New Zealand at Hagley Oval. With this feat, he becomes just the second Indian opener, following Sunil Gavaskar, to achieve this milestone. Rahul's average stands at an impressive 39.25 in these challenging conditions, solidifying his reputation as a formidable player in Test cricket.",
+     "image": "https://static.toiimg.com/photo/msid-136282472,imgsize-172182.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "KL Rahul scripts history, becomes only second Indian after Gavaskar with this feat",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/kl-rahul-scripts-history-becomes-only-the-second-indian-after-sunil-gavaskar-to-achieve-this-feat/articleshow/136282417.cms",
+       "publishedAt": "2026-11-30T10:34+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "KL Rahul scripts history, becomes only the second Indian after Sunil Gavaskar to achieve this feat",
+       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYjlyRkVoY1BiNjNMMEJhekd2ZTBRd2xVN3FoSEZvQ2lfNVFiTmNkNWxUWEwyQjNMVTBRWWdPZTgzV3JKZjh0a3pzMHQ1bm81Z0hZSE5sWmpUZF85NFJodW54WDRUTHhGdk9Mdmw2XzJZeExSalM0dDQ4blMwQXpUM0Nzd2JxUmxQdlNqQ2VsTXc1VFFOSzBtWEJrOGszWTM0ZEZ5S2paaWs0OWFjT2E1VXgta3Z6cW1tXzUtU29oS0tXYzJBNDRkVXdUQ2s0UzZjaXhNNHFOdjlacDdGTXc4bzdnX1FDYVZPSUwzcV9pWFhlRDZFSEJwaEUzeUxLY3JLV2x1d2NMUHFRTEJJcVdLS2hmeDZUN004bXkzb2FOZXk?oc=5",
+       "publishedAt": "2026-11-30T10:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T09:00+05:30",
    "generatedAt": "2026-11-30T09:39+05:30",
@@ -28849,152 +29010,6 @@
        "title": "Official: Bayern Munich issues formal update on Harry Kane and Michael Olise injuries",
        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVkNlbDZqV21WcGhTZHU5R3JvU0pXLXRoOTJNNmlFZzdmb0NRa2dIbU0xY1JrQUJHaV83RVlIaXJaQ3dBYVdZRU5CTDVGY0VEbEZvaGtqbWNWS2swaHh3RDkxQUtTaWVLY0cwRnc2MkxtRVFSdmd3ZS1RWVFFNTRXb09fMjllX0ZhMng4SnBEdUppd2RZTkJOaEtpY1hVVFJCNFdfZ1AwdnZsVFZUVUNtTXc4cXMyTUhOaFRIa1lLRFgtQ2lzM2duaG53cE9EOUlsVWUtMG9wQWhnazhX?oc=5",
        "publishedAt": "2026-11-22T07:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T07:00+05:30",
-   "generatedAt": "2026-11-22T07:35+05:30",
-   "feeds": 16,
-   "headlines": 77,
-   "stories": [
-    {
-     "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-     "source": "Times of India",
-     "sources": [
-      "Bangladesh Sangbad Sangstha (BSS)",
-      "Deccan Herald",
-      "The Daily Star",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T04:55+05:30",
-     "score": 6.63,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136065049,imgsize-164590.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-30-houses-of-awami-members-set-on-fire-in-bangladesh/articleshow/136065044.cms",
-       "publishedAt": "2026-11-22T04:55+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "At least 30 houses of Awami members set on fire in Bangladesh",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcW5NU3VBQ3ZFeXppUjdxaXZ2Znl4V0NKdlNrNmpKZFRhSHNZYXFUeUYwMEQ0S3NWQmhIUXJRV1NLdmtkY001MzY1NHFDbnhwZUJLU0Y2UE1EVEFvRXQySDBXUi01UmIxbGVobEdrc3VYWXlBbU1zSHhPbXAxU3Q3d244eklwWXBxWmFldURZVzhacHJ0dFVFMWVKZHl0Qk9EV294ZjM2OGpNX2ZjUDdqQk1KRjVLQ29UbGpVUHJheU1BaldDSTRvSmxHWklRVzNGRlI1X3JWZ9IB3AFBVV95cUxPSHl5eEM5c2FDNzAzX0MtNm9ZSHN5VWNtNHJSWjh2dXJJNVFsbXhaTERWcHdHOS1NYU9WRnhWM2xqUlNmQjBmYWZNbnB2R0NRS25IQ3RySE1lQ005bk9QZE01RGV2RE9RWWotNWhOQ1VSYjdLbmhxa2c5TlQybmF3VHBhdUYwUklWQ2syaTg5RUNiTnpnaWo2WHk4R08xUHNDckRUX2h6a3BNeC1LSDN3Sml6ZU5ZRmQ4V01ETy0tTm4xWHpPcExuQTVZam1ickFhUjhhVEw2VGtrZHJo?oc=5",
-       "publishedAt": "2026-11-22T04:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel govt formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-government-formation-eisenkot-invites-netanyahus-likud-party-for-coalition-talks/articleshow/136062828.cms",
-     "source": "Times of India",
-     "sources": [
-      "Arab News",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "The Times of Israel",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T02:07+05:30",
-     "score": 6.59,
-     "summary": "In a strategic move, Gadi Eisenkot has called upon members of Prime Minister Benjamin Netanyahu's Likud party to engage in coalition negotiations. The objective is to create a national unity government that reflects the fractured state of the current parliament. Eisenkot's party, Yashar, sees this invitation as a demonstration of their dedication to establishing a wide-ranging government.",
-     "image": "https://static.toiimg.com/photo/msid-136062842,imgsize-116702.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Israel govt formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-government-formation-eisenkot-invites-netanyahus-likud-party-for-coalition-talks/articleshow/136062828.cms",
-       "publishedAt": "2026-11-22T02:07+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Israel government formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV0pNeXRQTGlpUEVmU0lCQkVqV25mclpIVHRQR0l1WnNtU1NYd0NDMHQzSWtGUXBpQ05xOVlIdVBybjJCSVl6VVNkdGR6dXA0bkRKd2VDaXZIdHFSeFhzYVQwRHJxV2hMMnFXUG9mVUxMUHNIU2ZJcDF3SzNmWmNYaTMzRFJMVVJiS3hRa1BmY1p5QXdtR1l0cWFiMmotWVVteUhXZVpnWGVwVGUxLW1sVkNsQzl1ekUxektYdUhwSlNJcHAtUFBIajFQR2RuenFMN3JuakYzTEFCY1YwSGJyRVRBRW1ZT19nQnR2WTExcUV5b0piWjg5RlJyQQ?oc=5",
-       "publishedAt": "2026-11-22T02:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5 - GSMArena.com news",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnlnR0dwWE85dHktTTlneGlOTnU4R2tYaG9CcWoycHV1TVFEdEp1Y0IyY1hBN3p2UW1wcUctREtBQzk5SmNmQUJtX2V4aV9pM0F4QVJsVDdNajY4S0NnbzNiZFc5YjdLLWs0SnFpZGY3MTZTLTVIdkpiNmNvOU04am5NMUhFWDlweHczQ1NZcFlkQdIBjgFBVV95cUxOQ002WE1qd2k2ZFhQRTBZNnFuZmhKLUFUcU0yVDFlQm9CdEtud0o4YjlqZExhaUlldVo1QnhFdERSY21xcG4yUV9vdXNvbHprOHdxeDlrV21JcWg4bFJEc2ZSUTRHcFJJb3REWDlyellDQzgyYnhySm9zVGw1NzR0dnJSOEU0VkI4ckFEcnV3?oc=5",
-     "source": "GSMArena.com",
-     "sources": [
-      "9to5Google",
-      "Forbes",
-      "GSMArena.com",
-      "PhoneArena",
-      "SamMobile"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T03:03+05:30",
-     "score": 5.33,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "GSMArena.com",
-       "title": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5 - GSMArena.com news",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnlnR0dwWE85dHktTTlneGlOTnU4R2tYaG9CcWoycHV1TVFEdEp1Y0IyY1hBN3p2UW1wcUctREtBQzk5SmNmQUJtX2V4aV9pM0F4QVJsVDdNajY4S0NnbzNiZFc5YjdLLWs0SnFpZGY3MTZTLTVIdkpiNmNvOU04am5NMUhFWDlweHczQ1NZcFlkQdIBjgFBVV95cUxOQ002WE1qd2k2ZFhQRTBZNnFuZmhKLUFUcU0yVDFlQm9CdEtud0o4YjlqZExhaUlldVo1QnhFdERSY21xcG4yUV9vdXNvbHprOHdxeDlrV21JcWg4bFJEc2ZSUTRHcFJJb3REWDlyellDQzgyYnhySm9zVGw1NzR0dnJSOEU0VkI4ckFEcnV3?oc=5",
-       "publishedAt": "2026-11-22T03:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Lower turnout at largely peaceful marches across France",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTzg5OVFjVWE0RGV5T1VhWTRQR2JFd0VqdFNBSEVtZ2NxdHotRXFIYVIxd1FmUzY2UmJtR2lSamtTU21TUXZfcTJ0Zm9kMnNCQVdoclZoaHBsTGVNbjZZcVlaYWNtNHVrM2FST21pRU84UzlZd3oyLTlERlR3M0lRQVpxQTZhZXhqTU12SFQzVGpYNllBeTFOS2hn?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "ASHARQ AL-AWSAT English",
-      "Al Jazeera",
-      "Jacobin",
-      "Reuters",
-      "The Guardian"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T03:02+05:30",
-     "score": 5.3,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Lower turnout at largely peaceful marches across France",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTzg5OVFjVWE0RGV5T1VhWTRQR2JFd0VqdFNBSEVtZ2NxdHotRXFIYVIxd1FmUzY2UmJtR2lSamtTU21TUXZfcTJ0Zm9kMnNCQVdoclZoaHBsTGVNbjZZcVlaYWNtNHVrM2FST21pRU84UzlZd3oyLTlERlR3M0lRQVpxQTZhZXhqTU12SFQzVGpYNllBeTFOS2hn?oc=5",
-       "publishedAt": "2026-11-22T03:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India vs New Zealand, Live Score 1st Test: India pile on the runs on Day 4",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMDN6SGVBLUtZRzJYZkNBbDZrR2xuWjlOWXhibzY0LUdEdno2MTViRlVHc2x6VXNIbm9YOFRZeTg4VWNNZXlFTFdzemd2N3pOckhrMnlYYmJ2NzJoWnhLcngySlF0VWpWNDJ0X1RyUnlQMjBTcGc?oc=5",
-     "source": "Rediff",
-     "sources": [
-      "Press Trust of India",
-      "Rediff",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-11-22T07:22+05:30",
-     "score": 5.26,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Rediff",
-       "title": "India vs New Zealand, Live Score 1st Test: India pile on the runs on Day 4",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMDN6SGVBLUtZRzJYZkNBbDZrR2xuWjlOWXhibzY0LUdEdno2MTViRlVHc2x6VXNIbm9YOFRZeTg4VWNNZXlFTFdzemd2N3pOckhrMnlYYmJ2NzJoWnhLcngySlF0VWpWNDJ0X1RyUnlQMjBTcGc?oc=5",
-       "publishedAt": "2026-11-22T07:22+05:30"
       }
      ]
     }
