@@ -1,6 +1,209 @@
 {
- "updated": "2026-11-30T06:41+05:30",
+ "updated": "2026-11-30T08:28+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T08:00+05:30",
+   "generatedAt": "2026-11-30T08:28+05:30",
+   "feeds": 16,
+   "headlines": 141,
+   "stories": [
+    {
+     "title": "Pedro Sanchez concedes defeat in Spanish election",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "CNN",
+      "DW.com",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "The Hindu",
+      "The New York Times"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-11-30T05:27+05:30",
+     "score": 11.0,
+     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pedro Sanchez concedes defeat in Spanish election",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+       "publishedAt": "2026-11-30T05:27+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Spain election results: Europe loses its loudest left-wing leader as Pedro Sanchez defeated",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGhfVHJfRWVQamF4RWQ2MHJLd0FpMmdvUEpKRk9zNUtlSEVQNlYxeUJsWnBnYW41WlF1NEkyUUN2YTVweVNFOG5CZDJxYmluNTY4U2VXLUw4dERHNXJLVVBkYk10NWVha01rZlYtU1MyMlhnT04td1l0V2FhTUNPRzl0UlFNNjZtbEFScGVHbTh2UDM3WUJscnJzUTVNWGFMQTVwbjBRZzk4Zl9SZHZyekEyVmZXbENSbWdrX0NZaHQ1cERCNDctSWFlaFhlbFhmYzdGMVVEbzJGaVNORDVsNUpDS0hvYk9jZ1E?oc=5",
+       "publishedAt": "2026-11-30T04:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Kim Jong Un to visit China, says state media",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "CGTN",
+      "CNN",
+      "Reuters",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-30T08:11+05:30",
+     "score": 9.05,
+     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Kim Jong Un to visit China, says state media",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-11-30T08:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Kim Jong Un to visit China at Xi Jinping’s invitation amid push to strengthen ties",
+       "link": "https://timesofindia.indiatimes.com/world/china/kim-jong-un-to-visit-china-at-xi-jinpings-invitation-amid-push-to-strengthen-bilateral-ties/articleshow/136279231.cms",
+       "publishedAt": "2026-11-30T07:38+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Korea's Kim Jong Un to visit China at Xi's invite",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/north-korea-leader-kim-jong-un-to-visit-china-at-xi-jinpings-invitation/articleshow/136278786.cms",
+       "publishedAt": "2026-11-30T07:04+05:30"
+      },
+      {
+       "source": "CNN",
+       "title": "Kim Jong Un to visit China at invitation of Xi Jinping, state media says",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT3Vta29MaHA0NWwwbThXMTJsTlNSOUdhN3dSc3FoZ3dFaEJlVEo0MFdSNV9zbjVEcXVYMlpJMjlnbzg1ZmNCVzhfTmpNbGFoV3ZZZHVGbXJhUm1nQ0FmeXFHa0w2bzZuek5WZmRhYkFrNGVqcDlFTEhYNkt6SFBVdTJJZmhTSkZuandEWXp4bE1EempOZm0wWV9lY3hyZw?oc=5",
+       "publishedAt": "2026-11-30T07:31+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
+     "link": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
+     "source": "Mint",
+     "sources": [
+      "Forbes",
+      "Mint",
+      "NVIDIA Newsroom",
+      "Rediff.com",
+      "The Guardian",
+      "The New York Times",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T07:55+05:30",
+     "score": 8.21,
+     "summary": "US lawmakers will question Nvidia CEO Jensen Huang this week over allegations that advanced AI chips were smuggled into China, with concerns mounting over his knowledge of the alleged operation and its national security implications.",
+     "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/Huang_Khanna_1796005260402_kVOQ_1796005268754_kxZV_3361929e-4fdc-48b0-b70d-f4829a60340c_JzEK.png",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
+       "link": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
+       "publishedAt": "2026-11-30T07:55+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Jensen Huang’s foundation gains $2.3 billion after Nvidia CEO’s return as CEO",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/jensen-huang-and-his-wifes-foundation-donated-millions-to-vanderbilt-university-and-compute-rentals-it-gained-2-3-billion-in-less-than-24-hours-after-nvidia-founders-return-as-ceo/articleshow/136275775.cms",
+       "publishedAt": "2026-11-30T02:50+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "LIVE! Without Jensen...: Trump on Nvidia CEO",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kc0JCbG1DR0x6T0ZOMlVYSDVHME5mSHBpQnlQeDhRbkF6WnEzSHI0NWNwM2tfR2t4SmNSSEJPVUh4SDFJSnp3Y0t3cFVQVDJZZTl5NDIyM043X0l2cGs5bFJHVlIzU05QeWNHd1BrRXY2Zw?oc=5",
+       "publishedAt": "2026-11-30T06:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Parliament special session LIVE: Lok Sabha to take up delimitation bill today",
+     "link": "https://www.hindustantimes.com/india-news/parliament-special-session-live-updates-delimitation-bill-women-reservation-bill-lok-sabha-rajya-sabha-rahul-gandhi-101796000693739.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Al Jazeera",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-11-30T08:06+05:30",
+     "score": 7.44,
+     "summary": "Parliament special session LIVE: The government is set to make a fresh attempt to push its delimitation and women's reservation proposals in Parliament on Monday, seven months after the Constitution (131st Amendment) Bill was defeated in the Lok Sabha. The special sitting begins at 11am.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/ANI-20260202483-0_1770097944505_1770097993205_1796003048865_W9QA_e639497c-e5fe-48a5-919a-68a956d78842_jiK7.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Parliament special session LIVE: Lok Sabha to take up delimitation bill today",
+       "link": "https://www.hindustantimes.com/india-news/parliament-special-session-live-updates-delimitation-bill-women-reservation-bill-lok-sabha-rajya-sabha-rahul-gandhi-101796000693739.html",
+       "publishedAt": "2026-11-30T07:20+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+       "publishedAt": "2026-11-30T07:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Big Fan': Trump Praises PM Modi, Says He Did 'Fantastic' Job With Economy",
+     "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "RTV English",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "Udayavani"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T06:57+05:30",
+     "score": 7.12,
+     "summary": "The US leader's remarks come weeks ahead of Prime Minister Modi's likely visit to the US for the G20 Summit, on the sidelines of which he and Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact.",
+     "image": "https://c.ndtvimg.com/2026-06/v4mcqjas_trump-modi_625x300_17_June_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "'Big Fan': Trump Praises PM Modi, Says He Did 'Fantastic' Job With Economy",
+       "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
+       "publishedAt": "2026-11-30T06:57+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "India’s economy is good; I'm a big Modi fan: Trump",
+       "link": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
+       "publishedAt": "2026-11-30T05:00+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
+       "link": "https://timesofindia.indiatimes.com/india/im-a-big-modi-fan-trump-calls-pm-a-great-man-praises-indias-economy/articleshow/136277892.cms",
+       "publishedAt": "2026-11-30T04:56+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzdYd0J6SWJHNjRRZW90bVdJZUVmVlhIcUttV3hIaWZ2MnM0dk14SExYc1V6UnppaXFjNlNvX2dpaVBrMUpyVDlVMlpkLVdSVXdVMG5DdEVCNGtXTUdudzNqdEp4Z1dzNnlRZXZ6MDZfX0U3cUVqSm8zbUszWmE2UGdteVNqcGEzN3EycHJIQnlTQnJTVWJNWE92VEdPdHJ2OTFXR1ZyMThKcl9qS29WTDJ4RmROS01CMWNrOFEwSFdaeTJhRDIwRTd2a3VtLWFi?oc=5",
+       "publishedAt": "2026-11-30T04:56+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T06:00+05:30",
    "generatedAt": "2026-11-30T06:41+05:30",
@@ -28772,146 +28975,6 @@
        "title": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5 - GSMArena.com news",
        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnlnR0dwWE85dHktTTlneGlOTnU4R2tYaG9CcWoycHV1TVFEdEp1Y0IyY1hBN3p2UW1wcUctREtBQzk5SmNmQUJtX2V4aV9pM0F4QVJsVDdNajY4S0NnbzNiZFc5YjdLLWs0SnFpZGY3MTZTLTVIdkpiNmNvOU04am5NMUhFWDlweHczQ1NZcFlkQdIBjgFBVV95cUxOQ002WE1qd2k2ZFhQRTBZNnFuZmhKLUFUcU0yVDFlQm9CdEtud0o4YjlqZExhaUlldVo1QnhFdERSY21xcG4yUV9vdXNvbHprOHdxeDlrV21JcWg4bFJEc2ZSUTRHcFJJb3REWDlyellDQzgyYnhySm9zVGw1NzR0dnJSOEU0VkI4ckFEcnV3?oc=5",
        "publishedAt": "2026-11-22T03:03+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T05:00+05:30",
-   "generatedAt": "2026-11-22T05:07+05:30",
-   "feeds": 16,
-   "headlines": 117,
-   "stories": [
-    {
-     "title": "Reflecting on Purana Qila's history, Pakistan minister invokes Humanyun & Sher Shah Suri at SCO civilisat",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQb0ZHYXBHNWJkWGV4dWItdWJZM2h0dkw0eHdaVzJ3TXkxdVZ3ZHNQd0QxNV9ldDFmazRneHphWUdYdS0waFFqNGFQTUFNbll3MFNwbGNRODJxampYRnVwZ09HbWFGZG50aXAwZHlsYmJISTdUOXNVM1ZnMWgySElzUEJkSmNFajNybEFnNlNqTm40ZndtREd1WTNJNEU4d0VzYnVPVS11ejlzemFPY0NnZ1dGaXpUYmc4REFUaEdoOEhlUV9OSTQzeUV2Y3U2dzcwbXJRNV93TWp4OE5uUC1pUDJDT0ptSXdST3pWRUNMR2QwbXRBZnppdktwOUZuVE5Jb2VHRkxHdmEycnllT0tSSEs2bG1JN0c4UE9LQm9XLVNFNGZrQzAwT3VjUXZkVEY1ZGRUa1dOQQ?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "NarendraModi.in",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Vajiram & Ravi"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T00:50+05:30",
-     "score": 6.78,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "Reflecting on Purana Qila's history, Pakistan minister invokes Humanyun & Sher Shah Suri at SCO civilisat",
-       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQb0ZHYXBHNWJkWGV4dWItdWJZM2h0dkw0eHdaVzJ3TXkxdVZ3ZHNQd0QxNV9ldDFmazRneHphWUdYdS0waFFqNGFQTUFNbll3MFNwbGNRODJxampYRnVwZ09HbWFGZG50aXAwZHlsYmJISTdUOXNVM1ZnMWgySElzUEJkSmNFajNybEFnNlNqTm40ZndtREd1WTNJNEU4d0VzYnVPVS11ejlzemFPY0NnZ1dGaXpUYmc4REFUaEdoOEhlUV9OSTQzeUV2Y3U2dzcwbXJRNV93TWp4OE5uUC1pUDJDT0ptSXdST3pWRUNMR2QwbXRBZnppdktwOUZuVE5Jb2VHRkxHdmEycnllT0tSSEs2bG1JN0c4UE9LQm9XLVNFNGZrQzAwT3VjUXZkVEY1ZGRUa1dOQQ?oc=5",
-       "publishedAt": "2026-11-22T00:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India tour of New Zealand 2026 1st Test match feature From learner to learning tree KL Rahul's Test evolution",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk0wWldXbnY3OU1hVUV2NlM5clpEUzRmeVVDQzM2X21HTHdwZUJrMTFYWnBhTS10LUdlUGtIUHoxbFUxYkJxbUtjLWgxMVZZT3F5cTNxOVRmQUxZSEdWNC1pcGhvbE5IYUVWX1dORy00ZDlkUFJ3UV9iYlVCdUd1cFRHSEtkbnV6Vm1RWGMwcHdhOEpLbVo4czVQeERkcXFP?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "ICC",
-      "Rediff",
-      "Telegraph India",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T00:09+05:30",
-     "score": 6.67,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "India tour of New Zealand 2026 1st Test match feature From learner to learning tree KL Rahul's Test evolution",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk0wWldXbnY3OU1hVUV2NlM5clpEUzRmeVVDQzM2X21HTHdwZUJrMTFYWnBhTS10LUdlUGtIUHoxbFUxYkJxbUtjLWgxMVZZT3F5cTNxOVRmQUxZSEdWNC1pcGhvbE5IYUVWX1dORy00ZDlkUFJ3UV9iYlVCdUd1cFRHSEtkbnV6Vm1RWGMwcHdhOEpLbVo4czVQeERkcXFP?oc=5",
-       "publishedAt": "2026-11-22T00:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel govt formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-government-formation-eisenkot-invites-netanyahus-likud-party-for-coalition-talks/articleshow/136062828.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "Organiser",
-      "The Times of India",
-      "The Times of Israel",
-      "Times of India",
-      "Ynetnews"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T02:07+05:30",
-     "score": 6.55,
-     "summary": "In a strategic move, Gadi Eisenkot has called upon members of Prime Minister Benjamin Netanyahu's Likud party to engage in coalition negotiations. The objective is to create a national unity government that reflects the fractured state of the current parliament. Eisenkot's party, Yashar, sees this invitation as a demonstration of their dedication to establishing a wide-ranging government.",
-     "image": "https://static.toiimg.com/photo/msid-136062842,imgsize-116702.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Israel govt formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-government-formation-eisenkot-invites-netanyahus-likud-party-for-coalition-talks/articleshow/136062828.cms",
-       "publishedAt": "2026-11-22T02:07+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Israel government formation: Eisenkot invites Netanyahu's Likud party for coalition talks",
-       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV0pNeXRQTGlpUEVmU0lCQkVqV25mclpIVHRQR0l1WnNtU1NYd0NDMHQzSWtGUXBpQ05xOVlIdVBybjJCSVl6VVNkdGR6dXA0bkRKd2VDaXZIdHFSeFhzYVQwRHJxV2hMMnFXUG9mVUxMUHNIU2ZJcDF3SzNmWmNYaTMzRFJMVVJiS3hRa1BmY1p5QXdtR1l0cWFiMmotWVVteUhXZVpnWGVwVGUxLW1sVkNsQzl1ekUxektYdUhwSlNJcHAtUFBIajFQR2RuenFMN3JuakYzTEFCY1YwSGJyRVRBRW1ZT19nQnR2WTExcUV5b0piWjg5RlJyQQ?oc=5",
-       "publishedAt": "2026-11-22T02:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thousands march in Lisbon as living costs fuel anger",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWG4wY3ZESmpaVExscklIdFdvaUp0ZXJ4a2N2Szc5V2VJV2NwMWZFLU5YWFd0Y2ZFNU4zRGo1RG5VazBFRVlnUGhPcmxiRjc4U25qeFAwREpZcjFVeUdVRldoaEUyUXQtSG1TV1ZDVDJzd1RUNzFzVk1QS3BtdGZ2UXkwYy11N2RBOFlYSzNNZzYxRkVjYXlTcHhMTQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Euronews.com",
-      "Reuters",
-      "The Portugal News",
-      "The Times of India",
-      "chronicleonline.com"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T01:25+05:30",
-     "score": 6.13,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Thousands march in Lisbon as living costs fuel anger",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWG4wY3ZESmpaVExscklIdFdvaUp0ZXJ4a2N2Szc5V2VJV2NwMWZFLU5YWFd0Y2ZFNU4zRGo1RG5VazBFRVlnUGhPcmxiRjc4U25qeFAwREpZcjFVeUdVRldoaEUyUXQtSG1TV1ZDVDJzd1RUNzFzVk1QS3BtdGZ2UXkwYy11N2RBOFlYSzNNZzYxRkVjYXlTcHhMTQ?oc=5",
-       "publishedAt": "2026-11-22T01:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Virginia reports young child has died of measles, first since 1978",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXJqdU1xX3B6V0RuY1JkaVB0dXQyUEpubzc4Zm1uSHZRaFU2MzJHdFVMYUxvd21iR3JWTzRDVDlWdWZaSzc3bDF1SElLTzVIcEltRDc1Z1cxZzVGY1JDV0NLZGlWczk3WWNxRGVvMGhLYTBfYnRBRWVKelVsU2gzVjRHV19nOVNVTDBVQUNCUlZqQmFXaXczZ3J1V0RvbHJMXzNMUU16V2tYSFhrclo1N3p3?oc=5",
-     "source": "The Washington Post",
-     "sources": [
-      "Arab News",
-      "Bloomberg.com",
-      "The Hindu",
-      "The Washington Post",
-      "WSET"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T02:53+05:30",
-     "score": 5.67,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Washington Post",
-       "title": "Virginia reports young child has died of measles, first since 1978",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXJqdU1xX3B6V0RuY1JkaVB0dXQyUEpubzc4Zm1uSHZRaFU2MzJHdFVMYUxvd21iR3JWTzRDVDlWdWZaSzc3bDF1SElLTzVIcEltRDc1Z1cxZzVGY1JDV0NLZGlWczk3WWNxRGVvMGhLYTBfYnRBRWVKelVsU2gzVjRHV19nOVNVTDBVQUNCUlZqQmFXaXczZ3J1V0RvbHJMXzNMUU16V2tYSFhrclo1N3p3?oc=5",
-       "publishedAt": "2026-11-22T02:53+05:30"
       }
      ]
     }
