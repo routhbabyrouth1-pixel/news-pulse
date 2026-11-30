@@ -1,6 +1,184 @@
 {
- "updated": "2026-11-30T18:44+05:30",
+ "updated": "2026-11-30T20:33+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T20:00+05:30",
+   "generatedAt": "2026-11-30T20:33+05:30",
+   "feeds": 15,
+   "headlines": 343,
+   "stories": [
+    {
+     "title": "Using AI for Cyber Monday? Don't fall for fake deals",
+     "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "AppleMagazine",
+      "GSMArena.com",
+      "Gizmodo",
+      "Lifehacker",
+      "Mashable",
+      "Men's Health",
+      "NBC News",
+      "PC Guide",
+      "PCMag",
+      "PhoneArena",
+      "TechRadar",
+      "The Economic Times"
+     ],
+     "sourceCount": 13,
+     "publishedAt": "2026-11-30T19:46+05:30",
+     "score": 14.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Using AI for Cyber Monday? Don't fall for fake deals",
+       "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
+       "publishedAt": "2026-11-30T18:25+05:30"
+      },
+      {
+       "source": "WIRED",
+       "title": "Save Up to 57% on the Best Cyber Monday Headphone Deals",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
+       "publishedAt": "2026-11-30T19:46+05:30"
+      },
+      {
+       "source": "Men's Health",
+       "title": "Apple Cyber Monday Deals Are Nearly Over. We Found the Real Savings on AirPods, Apple Watches and More",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUVMVmtFcU15eXFXamg5V1NFTGVISG9FbEZwX3N3UVFrVGU3aUQ5dVY2dTBSV3NHUFRQWkh2U2Q2VE95QW1BRnI4MTh3eHFUNFFEdzJzczd2Sl9QMzg1cUdkN2ItSGNDWDZvVXU2ekRQajRoWHc5WlljVDltLUVQMmV4VU56UQ?oc=5",
+       "publishedAt": "2026-11-30T18:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "O.M Operation Mole Box Office Collection Day 11",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Koimoi",
+      "NDTV",
+      "Pinkvilla",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-30T18:58+05:30",
+     "score": 8.81,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "O.M Operation Mole Box Office Collection Day 11",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
+       "publishedAt": "2026-11-30T18:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+     "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Reuters",
+      "The Economist",
+      "The Guardian",
+      "The Hindu",
+      "The New York Times",
+      "| International Criminal Court"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T19:03+05:30",
+     "score": 8.5,
+     "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
+     "image": "https://i.guim.co.uk/img/media/79e0a52bb9047e0845a924f1e8acc48f1199cf73/1638_230_4457_3567/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=dc277d3eae84c811fac73e96c2dd41e7",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+       "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+       "publishedAt": "2026-11-30T19:03+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+       "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+       "publishedAt": "2026-11-30T17:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
+     "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Deccan Herald",
+      "Drishti IAS",
+      "NDTV",
+      "NarendraModi.in",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T17:23+05:30",
+     "score": 8.22,
+     "summary": "Prime Minister Narendra Modi said women's reservation was a necessary reform that had to happen and that there was no question of him allowing it to be stalled",
+     "image": "https://c.ndtvimg.com/2026-11/5htrjjmr2_narendra-modi-women-mp_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
+       "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
+       "publishedAt": "2026-11-30T17:23+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Watch: PM hosts lunch for women MPs; Kanimozhi, Sule present amid delimitation showdown",
+       "link": "https://timesofindia.indiatimes.com/india/good-food-good-conversations-on-menu-amid-delimitation-showdown-in-lok-sabha-pm-modi-hosts-lunch-for-women-mps/articleshow/136289364.cms",
+       "publishedAt": "2026-11-30T14:58+05:30"
+      },
+      {
+       "source": "Deccan Herald",
+       "title": "PM Modi meets around 25 women MPs, including Supriya Sule, Kanimozhi, over lunch",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelZTRVdzUjVmcTJ2cXpQQmRYd3Z4MFlrTk9seEFVNUdoUW9vbTg2dnhxOXZ1dXpmS0ExaEUzYnVfQVJUSGV6Z2lURnlfNkNBaU5SZWlmU0lUNi1mUUctb0t1ZVRWR28zcjByVDNwZUJtUW8xSDJPeDVNQ0drRWkxcVVlem1Ea2dmNVpEWG9FNTM?oc=5",
+       "publishedAt": "2026-11-30T15:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
+     "source": "Mashable",
+     "sources": [
+      "Apple",
+      "India Today",
+      "Mashable",
+      "Quartz",
+      "The Times of India",
+      "Traders Union"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T20:15+05:30",
+     "score": 7.45,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Mashable",
+       "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
+       "publishedAt": "2026-11-30T20:15+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T18:00+05:30",
    "generatedAt": "2026-11-30T18:44+05:30",
@@ -28941,204 +29119,6 @@
        "title": "Our verdict on crazy Las Vegas GP with 20-plus lead changes",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHk3RnRqd2EySlRPUDhJVVpsZjJrblIzNEtKV2JJXzJwYy1YZHRrbzZWLWwxZXpSVzYtdURtSDRIb1U3emQ3amU4N1FXTWRYOUczaGhLTnpGbjI3OW9NdEZXSHBYTkt6VndoSy1JM3J0VVMyWXNlRG9heTU4RF9BZjc0U3F3UFRRZWNVTzZLQlVXbEJu?oc=5",
        "publishedAt": "2026-11-22T11:49+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T12:00+05:30",
-   "generatedAt": "2026-11-22T12:34+05:30",
-   "feeds": 17,
-   "headlines": 252,
-   "stories": [
-    {
-     "title": "Ramayana Part 1 Box Office Collection Day 17 Live Updates: Ranbir Kapoor’s film earns Rs 1,616 cr, Godzilla Minus Zero struggles",
-     "link": "https://indianexpress.com/article/entertainment/bollywood/ramayana-collection-day-17-live-updates-ranbir-kapoor-film-earns-rs-1616-cr-10973371/",
-     "source": "The Indian Express",
-     "sources": [
-      "Cinema Express",
-      "Deccan Chronicle",
-      "FlipItMoney",
-      "Gulte",
-      "Sacnilk",
-      "THE WEEK",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-22T09:47+05:30",
-     "score": 10.03,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/11/Ramayana-blog-day-17.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana Part 1 Box Office Collection Day 17 Live Updates: Ranbir Kapoor’s film earns Rs 1,616 cr, Godzilla Minus Zero struggles",
-       "link": "https://indianexpress.com/article/entertainment/bollywood/ramayana-collection-day-17-live-updates-ranbir-kapoor-film-earns-rs-1616-cr-10973371/",
-       "publishedAt": "2026-11-22T09:47+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 3",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW5XYWRBUjBnbU5HYjFzMHpTcUZXb0R5MnNtWTg4cHhIRVI4QjgtLWVkeXVUeFk3b0FrTE85eGlGNWdDc21DMWRwaWdjX21yb3NxYXBqUGNHYXROaklvaG0xa3k1TGs1UldxZmZyZGdCVEl5Z0NQcXZpSG9ZWjFibUFXSEFuemZmdFd5N3h3?oc=5",
-       "publishedAt": "2026-11-22T07:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘They are taking my dad’: Masked ICE agents drag two fliers at Seattle Airport",
-     "link": "https://indianexpress.com/article/world/seattle-airport-masked-immigration-officers-detain-two-jet-bridge-work-permit-10973473/",
-     "source": "The Indian Express",
-     "sources": [
-      "Al Jazeera",
-      "KING5.com",
-      "NDTV",
-      "Port of Seattle",
-      "Reuters",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-22T11:02+05:30",
-     "score": 9.49,
-     "summary": "Masked ICE agents detained two people on a crowded airport jet bridge in Seattle as passengers were boarding a flight.",
-     "image": "https://images.indianexpress.com/2026/11/Photo-2026-11-22T110728.325.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "‘They are taking my dad’: Masked ICE agents drag two fliers at Seattle Airport",
-       "link": "https://indianexpress.com/article/world/seattle-airport-masked-immigration-officers-detain-two-jet-bridge-work-permit-10973473/",
-       "publishedAt": "2026-11-22T11:02+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "ICE agents detain two people at Seattle airport",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/22/ice-agents-detain-two-people-at-seattle-airport?traffic_source=rss",
-       "publishedAt": "2026-11-22T10:36+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Video: Chaos As ICE Agents Drag Away Fliers At Seattle Airport Before Boarding",
-       "link": "https://www.ndtv.com/world-news/video-chaos-as-ice-agents-drag-away-fliers-at-seattle-airport-before-boarding-us-immigration-crackdown-12360660#publisher=newsstand",
-       "publishedAt": "2026-11-22T08:16+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: Masked ICE agents drag away two flyers at US airport during boarding",
-       "link": "https://timesofindia.indiatimes.com/world/us/watch-masked-ice-agents-drag-away-two-at-us-seattle-airport-spark-chaos-during-boarding/articleshow/136065874.cms",
-       "publishedAt": "2026-11-22T07:27+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Masked ICE agents drag away two at US’ Seattle airport, spark chaos during boarding",
-       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnBOWnV5NlplRS05c05XZmlxQjJzenBmVG9faTlwcUVSc3hXOU1qNlFjcDVpZVZjLTl0SUxQOVBMUWd1OUxXbmg4OHRLdldNZ1d5SHRIQTdQWUlJbjhfTlJ4Vmx0OEtUc01qYmkxalpheHE0bHRUUTRVSWZaR3BaejJkX3RNeFlsVHkzNHRtWkN5MGRtdEI0MVRFSnBET1lkbmZNUzE0YWtWN1h6bGVNZF8yNDBiNWlJN2FneWJ0UUhvTHBjZW9LV3hDQk1BVXFOSFIta3ZWVExXSy1zUXhOenFwLVdweldEaHlHQjBabw?oc=5",
-       "publishedAt": "2026-11-22T07:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Conway keeps New Zealand afloat after Pant's ton powers India to record 720",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUZjTFZjUGM0YkhCYnhFSXdxXzZMY3NjdGdISHZtTGRMVm5DWDJsNDBjUXhaaXQ4UWdYVExvZ3BSUDBLMURvMTVKVUtmTDN2c2d6eEczSEtVNmV0eXU1T2tpeTEtaGlQem5EWEpYRXo4LVpNZTVweDJJeGxOM0djQ212RGpfcmd2dUZMSWZiUlEzNHNaSGxyTHJFTFBsOWh6RFl3U3c4bVp6VjlmNmJKY3FwV1JSRjdMRV93?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "ESPN",
-      "ICC",
-      "Rediff",
-      "Telegraph India",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T11:23+05:30",
-     "score": 8.3,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "Conway keeps New Zealand afloat after Pant's ton powers India to record 720",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUZjTFZjUGM0YkhCYnhFSXdxXzZMY3NjdGdISHZtTGRMVm5DWDJsNDBjUXhaaXQ4UWdYVExvZ3BSUDBLMURvMTVKVUtmTDN2c2d6eEczSEtVNmV0eXU1T2tpeTEtaGlQem5EWEpYRXo4LVpNZTVweDJJeGxOM0djQ212RGpfcmd2dUZMSWZiUlEzNHNaSGxyTHJFTFBsOWh6RFl3U3c4bVp6VjlmNmJKY3FwV1JSRjdMRV93?oc=5",
-       "publishedAt": "2026-11-22T11:23+05:30"
-      }
-     ]
-    },
-    {
-     "title": "7 Of Army Families Killed As Speeding Truck Splits Car In Half In Gujarat",
-     "link": "https://www.ndtv.com/india-news/7-of-army-families-killed-as-speeding-truck-splits-car-in-half-in-gujarat-kutch-12360981#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "PM India",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T10:23+05:30",
-     "score": 8.13,
-     "summary": "The bodies got mutilated and it took officials hours to pull out the bodies from the mangled metal of the vehicle.",
-     "image": "https://c.ndtvimg.com/2026-11/6ihv9bf_gujarat-accident-ndtv_625x300_22_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "7 Of Army Families Killed As Speeding Truck Splits Car In Half In Gujarat",
-       "link": "https://www.ndtv.com/india-news/7-of-army-families-killed-as-speeding-truck-splits-car-in-half-in-gujarat-kutch-12360981#publisher=newsstand",
-       "publishedAt": "2026-11-22T10:23+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "7 members of Army families killed in truck-car collision in Gujarat",
-       "link": "https://timesofindia.indiatimes.com/city/ahmedabad/7-killed-as-speeding-truck-rams-into-car-in-gujarats-kutch-district/articleshow/136066247.cms",
-       "publishedAt": "2026-11-22T08:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "9 pilgrims killed in Rajasthan’s Kota as vehicle crashes into parked truck",
-     "link": "https://indianexpress.com/article/cities/jaipur/rajasthan-kota-highway-accident-9-maharashtra-pilgrims-killed-khatu-shyam-10973301/",
-     "source": "The Indian Express",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T08:13+05:30",
-     "score": 7.52,
-     "summary": "A preliminary probe suggested the accident may have occurred after the driver dozed off at the wheel, the police said.",
-     "image": "https://images.indianexpress.com/2026/11/Photo-2026-11-22T081112.881.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "9 pilgrims killed in Rajasthan’s Kota as vehicle crashes into parked truck",
-       "link": "https://indianexpress.com/article/cities/jaipur/rajasthan-kota-highway-accident-9-maharashtra-pilgrims-killed-khatu-shyam-10973301/",
-       "publishedAt": "2026-11-22T08:13+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "9 of Maharashtra family killed as vehicle returning from Khatu Shyam rams truck on Rajasthan highway",
-       "link": "https://www.hindustantimes.com/india-news/9-killed-several-injured-as-vehicle-returning-from-khatu-shyam-rams-parked-truck-on-rajasthan-highway-101795312804570.html",
-       "publishedAt": "2026-11-22T07:32+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "9 Of Family Killed As Their Car Rams Parked Truck In Rajasthan's Kota",
-       "link": "https://www.ndtv.com/india-news/9-devotees-returning-from-khatu-shyam-temple-killed-as-their-vehicle-rams-parked-truck-in-rajasthans-kota-12360576#publisher=newsstand",
-       "publishedAt": "2026-11-22T07:31+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "9 devotees returning from Khatu Shyam temple killed as their vehicle rams parked truck in Rajasthan's Kot",
-       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxON3ZkSXBsMS1qaWZuaEVhRFFJdkNHd1ZicVVta2pCbGZNMGFRTlVjM3ZuMEtsNTlLQTdWclEtb0FNQmtkOF8yRXpfbDBjREtkZUVoLUJKZzl6UzN6U1dkX2JpMHNEZnFKU0w2SjE0M0lxcDFyaVg1dXZ0eDg5LWZPWTF3dGMzeW1za3BpamNtUC1UZkVpcnZWSkR6ZHFtdmw5R3REZWM1bzdSaFF1bW9HNmFyWWE2bkRYeWNkUkhzaDVpS0EyVDhJSkdzaFZ6T1p4TEhycTBhQWxTb1NEbWtGZ25vYVhqNE54TllfLWFqTktSY29ydlBsS1diOEZ5T1NFSXpnbl81bE5WTDQ?oc=5",
-       "publishedAt": "2026-11-22T07:39+05:30"
       }
      ]
     }
