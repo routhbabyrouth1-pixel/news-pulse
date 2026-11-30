@@ -1,6 +1,221 @@
 {
- "updated": "2026-11-30T15:51+05:30",
+ "updated": "2026-11-30T17:29+05:30",
  "hours": [
+  {
+   "hour": "2026-11-30T17:00+05:30",
+   "generatedAt": "2026-11-30T17:29+05:30",
+   "feeds": 17,
+   "headlines": 451,
+   "stories": [
+    {
+     "title": "Amit Shah’s ‘Abdul’ remark, Asaduddin Owaisi’s ‘Razia’ reply: Banter in Lok Sabha",
+     "link": "https://indianexpress.com/article/political-pulse/amit-shah-asaduddin-owaisi-delimitation-bill-special-session-parliament-10984930/",
+     "source": "The Indian Express",
+     "sources": [
+      "Hindustan Times",
+      "Inshorts",
+      "News18",
+      "The Avenue Mail",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-11-30T16:21+05:30",
+     "score": 8.89,
+     "summary": "Amit Shah said Congress was responsible for “wasting 92 per cent” of Parliament's time, alleging that Owaisi does not get time to speak because of this.",
+     "image": "https://images.indianexpress.com/2026/11/Untitled-Design-64-1.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Amit Shah’s ‘Abdul’ remark, Asaduddin Owaisi’s ‘Razia’ reply: Banter in Lok Sabha",
+       "link": "https://indianexpress.com/article/political-pulse/amit-shah-asaduddin-owaisi-delimitation-bill-special-session-parliament-10984930/",
+       "publishedAt": "2026-11-30T16:21+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘Razia stuck between goons’: Owaisi's reply after Amit Shah's ‘Abdul’ jibe at Congress",
+       "link": "https://www.hindustantimes.com/india-news/razia-stuck-between-goons-owaisis-reply-after-amit-shahs-abdul-jibe-at-congress-101796031368914.html",
+       "publishedAt": "2026-11-30T16:06+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Amit Shah's 'Abdul' remark gets Owaisi's cheeky 'phans gayi Razia gundon mein' response",
+       "link": "https://timesofindia.indiatimes.com/india/amit-shahs-abdul-remark-gets-owaisis-cheeky-phans-gayi-razia-gundon-mein-response-amid-stormy-delimitation-debate-in-ls/articleshow/136288097.cms",
+       "publishedAt": "2026-11-30T14:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Amit Shah's 'Abdul' remark gets Owaisi's cheeky 'Phans gayi Razia gundon mein' response amid stormy delim",
+       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOY2hRNXVtSE9wRTYxQnNTc21ZeTNsbThDWUdpZVVxajJHVzYwUDAxZk9mSnhoUEpBVGNCS3paVU10M21waTFIWXhjT1FiaVAxWG5HdWZBQ3J4SVVLOVRQRWx0dFI2MnMtaVRPLXVmN0p5Z3dQelh1QWN1Y3Q2b2NZZzAxNlc3NDJJcFNnX2Z1ZHNjQURGMEtHTmZ4UWFpRV9WZ2hrT3RCZVM0aXJ6TjU0eGoyZ0VPNmZHaFRaY1BfZG51a2Q5VFVGUW4tb0l4ZVJveWR4eDF2Q1RUeUlibmZPLXZOXzN3OU10ZGhaMWNlS2dSUHVralNnSEZzSXNKR2VIOHBKeHVLcnNoTXV1TzVnRnA1QldzUQ?oc=5",
+       "publishedAt": "2026-11-30T14:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+     "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Arab News",
+      "Hindustan Times",
+      "NDTV",
+      "PM India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T17:17+05:30",
+     "score": 8.47,
+     "summary": "Prime Minister Narendra Modi announced an ex gratia of ₹2 lakh each for the kin of the deceased and ₹50,000 each for the injured",
+     "image": "https://th-i.thgim.com/public/incoming/u4dre/article71760584.ece/alternates/LANDSCAPE_1200/20261130252L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+       "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+       "publishedAt": "2026-11-30T17:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "26 killed as bus, dumper collide head-on in Madhya Pradesh’s Satna: Police",
+       "link": "https://www.hindustantimes.com/india-news/at-least-8-killed-7-injured-as-dumper-overturns-on-bus-after-head-on-collision-in-mp-rescue-ops-on-101796023554148.html",
+       "publishedAt": "2026-11-30T13:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "26 killed after dumper truck overturns onto bus after collision in MP's Satna",
+       "link": "https://timesofindia.indiatimes.com/city/bhopal/several-feared-dead-as-dumper-overturns-onto-bus-after-collision-in-madhya-pradesh/articleshow/136286414.cms",
+       "publishedAt": "2026-11-30T13:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "At least 26 dead as dumper overturns onto bus after collision in MP's Satna",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjBXT09heE1wQVRJVlN0Qk9lZ1ktWFVZamUyd0xxNUp4NEJHbk1McmxWYzlBb25QT2R2T0FSQVhDRWkzZGJaRWNEdjNURkNwU2dlQVlvWFpFNF92Rng1MUpSbzNYRmRrZ1E0Y1VGc05lbFpaekVfOGIwVGYzSS1FQzhjTC1LWGR6WDlYWGlBYXdnVUtVT1NoUkh3VThsbjlDN1RuS01VcFJFZ3R1bUFkd1ZSWXhzb3lCSWwwUi1QcWtreUJZQ2R1aERXZ2hxT0lYWWhQemx0X09qWjM1bl9LWXo1dnVHX29lcVdMZA?oc=5",
+       "publishedAt": "2026-11-30T13:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Big loss for IPL': Dale Steyn reacts to Marco Jansen's shock retirement at 26",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/big-loss-for-ipl-huge-gain-for-sa-dale-steyn-reacts-to-marco-jansens-shock-retirement-at-26/articleshow/136290740.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Sportstar",
+      "Telegraph India",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T15:44+05:30",
+     "score": 8.21,
+     "summary": "Marco Jansen has decided to retire from the Indian Premier League to prioritise his international career and personal well-being. Esteemed cricket figure Dale Steyn sees this decision as a potentially beneficial move for South African cricket. Jansen candidly shared with his fans the hurdles of balancing IPL commitments with national obligations. Additionally, former Indian cricketer Ravichandran Ashwin raised…",
+     "image": "https://static.toiimg.com/photo/msid-136290955,imgsize-687151.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Big loss for IPL': Dale Steyn reacts to Marco Jansen's shock retirement at 26",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/big-loss-for-ipl-huge-gain-for-sa-dale-steyn-reacts-to-marco-jansens-shock-retirement-at-26/articleshow/136290740.cms",
+       "publishedAt": "2026-11-30T15:44+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "South Africa's Marco Jansen retires from IPL",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
+       "publishedAt": "2026-11-30T13:45+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Marco Jansen retires from IPL with 'immediate effect'",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHhIbkFibHJZN01jSlZfY1ljampkTHZScW56dk0zSXg1OXM5UnRKbWxreHJCbUFJelBMQ1lNbnBJenRYUlpWdnBEaUdxdV9lUkFsX29RazZyXzVVYzRyV29mcmFreFRpUUp4U2VOMFk5Vk9FYktCVWY2RENVT1FjYmhQLWRhZy1uUm1USm90dUhqMW1veEhMZ29uQ2dMSG9VbFNHa1k4M1luZ1p3WjRSbnZWSzLSAcYBQVVfeXFMT3pjcFE5YmhTbndQdDJibW9iVlpWTUplX1JQSU5mSnpCSExKU1M5enRjQnJBaHdnaUVaQ0tFcWVOYVEyN09jdEFmT1lrYzh0NE16UEFPczdXWndEX1dmLWdhRzM4dmdQQ2hnMEwxU0ZWYlRiUFM2eXU2U1NwNFBRWlFCOVZOYlBHSnlwLUVUUThfTmczQU10RDBLcmhfc1BWa2NtVlkxeWViMDJ5enY2bWZ3c185WGxPcUxmcHhIbVFUa2JLY3VB?oc=5",
+       "publishedAt": "2026-11-30T13:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Modi revives bill to dramatically redraw India's political map",
+     "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "The Hindu",
+      "The Indian Express",
+      "The Leaflet",
+      "The News Minute"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-11-30T15:37+05:30",
+     "score": 8.19,
+     "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Modi revives bill to dramatically redraw India's political map",
+       "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-11-30T15:37+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Who will redraw India’s electoral map? Amit Shah’s assurance to Opposition",
+       "link": "https://indianexpress.com/article/india/amit-shah-leads-government-fightback-on-delimitation-as-parliament-debates-new-law-10984477/",
+       "publishedAt": "2026-11-30T12:14+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Delimitation bill: Narendra Modi revives bill to redraw India's electoral map and increase number of seats in parliament",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XQzdvcmF3TlowUVNFNXdhbkk0NkVicXlvZXNOVFdrWXczVFEyN1d3bTJ5WHEyMDFmUWJyYTlKSFI5Yk9DU1lmakRKWWRQVW5PaHpCSEwtX1NVNE0?oc=5",
+       "publishedAt": "2026-11-30T15:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu",
+     "link": "https://indianexpress.com/article/business/madras-high-court-lakshmi-venu-sudarshan-venu-tvs-partition-suit-10984883/",
+     "source": "The Indian Express",
+     "sources": [
+      "Business Standard",
+      "Hindustan Times",
+      "Moneycontrol.com",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The News Minute"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-11-30T16:17+05:30",
+     "score": 8.17,
+     "summary": "Lakshmi Venu filed the partition suit on November 25 following a notice she served on her father Venu Srinivasan",
+     "image": "https://images.indianexpress.com/2026/11/Venu-Srinivasan-Lakshmi-Venu-1.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu",
+       "link": "https://indianexpress.com/article/business/madras-high-court-lakshmi-venu-sudarshan-venu-tvs-partition-suit-10984883/",
+       "publishedAt": "2026-11-30T16:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Madras High Court allows Lakshmi Venu to sue Singapore-based brother in TVS family partition dispute",
+       "link": "https://www.hindustantimes.com/india-news/madras-high-court-allows-lakshmi-venu-to-sue-singapore-based-brother-in-tvs-family-partition-dispute-101796025041788.html",
+       "publishedAt": "2026-11-30T13:20+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "TVS family feud: Madras High Court grants Lakshmi Venu leave to sue brother Sudarshan Venu",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzhhYWlaT01iMy1qVE9uQm1lcEJGamwtMDg0ZnpoWjNqOHFsSG9xSGJTZDR3LXFmNG8xa2dKU01nVGVKeWpqN1N2aXVYenlRU1FlOU4yLXhza01NMWNZSk9LZlZwQXpQTGxaUjJzUnQ2VTVPdXJOZHY3RHJRWnVrZkpmRlJUa0tFVEFxTVlNOTM2b3FiOWE0cnhOZWVRWndzVVFwWDhkd0kxLTFlM0NYV2FEVXhHWmhEcDR0WE1CYk1RMkVQUTR5UTRsNWNRTTRsam5TR2VnQ3JoWW5zN1A4?oc=5",
+       "publishedAt": "2026-11-30T11:37+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-11-30T15:00+05:30",
    "generatedAt": "2026-11-30T15:51+05:30",
@@ -28902,190 +29117,6 @@
        "title": "Explained: Why Even A Pre-Feasibility Survey Triggered Arunachal Anti-Dam Protest",
        "link": "https://www.ndtv.com/india-news/explained-why-even-a-pre-feasibility-survey-triggered-arunachal-pradesh-anti-dam-protest-12360940#publisher=newsstand",
        "publishedAt": "2026-11-22T10:01+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T10:00+05:30",
-   "generatedAt": "2026-11-22T10:27+05:30",
-   "feeds": 16,
-   "headlines": 133,
-   "stories": [
-    {
-     "title": "Aries Horoscope Today: November 22, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaHY0NWw4VFQyS1BlYWlKMkxlcHZKbFRwQTBKOUVORHkwaS1laktVX3NJRHNudENkd2lIME4xbTNySGp4TUcxMUpocjhDMWJqdFZMSE1xWFoxRUVneEpvc2YwUlRNbmRxMm5YbGxvMTcyRHh2bGc?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "Chatelaine",
-      "Deccan Herald",
-      "GMA Network",
-      "Hindustan Times",
-      "India Today",
-      "Odisha TV",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "eia.media"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-22T05:50+05:30",
-     "score": 10.44,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 22, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaHY0NWw4VFQyS1BlYWlKMkxlcHZKbFRwQTBKOUVORHkwaS1laktVX3NJRHNudENkd2lIME4xbTNySGp4TUcxMUpocjhDMWJqdFZMSE1xWFoxRUVneEpvc2YwUlRNbmRxMm5YbGxvMTcyRHh2bGc?oc=5",
-       "publishedAt": "2026-11-22T05:50+05:30"
-      },
-      {
-       "source": "Deccan Herald",
-       "title": "Weekly Horoscope – November 22 to November 28, 2026: Check horoscope for all sun signs",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkJuNzRab2g3YWxYQkhJTzN3UVM4RTBpVHJlaUZNT0NuTEQ1TTZfbTd2UUhkbzAxR2htUldVVkZQTEh5YXdwWDEtR2pTYkZyQ3JBTDBVc3RuZl9nUmRNSWp4VjAzVmxJU2htX0E5S3VZVU5KUTRXUDB2czFfaTdwa3BVbXRYXzBFTzlDSHEwM0FsX19YV2JNLXhzZzdYQ0dpN1ktM1JfaGhmZ09rb2JtSFRkNnZCNVJVWWIxT3JOTEhfdnZmMEYzONIB1gFBVV95cUxPdUtqazNNR0k5ZzZ3bEUwbzJaalRMT3JQay13THhFeHN4VjB1TURYUFZveEc1SjJGOUEzbEV2Vm56LUNxQVJPVV9PcThUcERXOHF2SE0yeTZDLU9sNWZRdDdaNkFGUExhZ1JuUE5QY3VOTXh2UTAyX0c1eEthVGhCVlU5UDZMN2I2dmgwSEJOZHAwWXliRlBVeXgwWUZMMlVDNUFPRUtXWDhUYmktc1gtSDN4V2E2VkZKTUxfb3dTcjJFajZVNzFxdFVGZW0wTnRTODkycWhB?oc=5",
-       "publishedAt": "2026-11-22T05:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Video: Chaos As ICE Agents Drag Away Fliers At Seattle Airport Before Boarding",
-     "link": "https://www.ndtv.com/world-news/video-chaos-as-ice-agents-drag-away-fliers-at-seattle-airport-before-boarding-us-immigration-crackdown-12360660#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "CBS News",
-      "KING5.com",
-      "NDTV",
-      "Port of Seattle",
-      "The Seattle Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T08:16+05:30",
-     "score": 9.14,
-     "summary": "Video of the incident showed officers dragging away at least one person at Seattle-Tacoma International Airport as a woman screams that her daughter is being taken and she has a work permit.",
-     "image": "https://c.ndtvimg.com/2026-11/skkhk484_seattle_625x300_22_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Video: Chaos As ICE Agents Drag Away Fliers At Seattle Airport Before Boarding",
-       "link": "https://www.ndtv.com/world-news/video-chaos-as-ice-agents-drag-away-fliers-at-seattle-airport-before-boarding-us-immigration-crackdown-12360660#publisher=newsstand",
-       "publishedAt": "2026-11-22T08:16+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: Masked ICE agents drag away two flyers at US airport during boarding",
-       "link": "https://timesofindia.indiatimes.com/world/us/watch-masked-ice-agents-drag-away-two-at-us-seattle-airport-spark-chaos-during-boarding/articleshow/136065874.cms",
-       "publishedAt": "2026-11-22T07:27+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Masked ICE agents drag away two at US’ Seattle airport, spark chaos during boarding",
-       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnBOWnV5NlplRS05c05XZmlxQjJzenBmVG9faTlwcUVSc3hXOU1qNlFjcDVpZVZjLTl0SUxQOVBMUWd1OUxXbmg4OHRLdldNZ1d5SHRIQTdQWUlJbjhfTlJ4Vmx0OEtUc01qYmkxalpheHE0bHRUUTRVSWZaR3BaejJkX3RNeFlsVHkzNHRtWkN5MGRtdEI0MVRFSnBET1lkbmZNUzE0YWtWN1h6bGVNZF8yNDBiNWlJN2FneWJ0UUhvTHBjZW9LV3hDQk1BVXFOSFIta3ZWVExXSy1zUXhOenFwLVdweldEaHlHQjBabw?oc=5",
-       "publishedAt": "2026-11-22T07:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-     "link": "https://www.thehindu.com/news/national/rajasthan/many-killed-several-injured-as-vehicle-carrying-pilgrims-rams-into-truck-in-rajasthans-kota/article71730542.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T09:41+05:30",
-     "score": 7.62,
-     "summary": "According to Additional District Collector Rajesh Joshi, the vehicle was carrying 16 people who were returning to Maharashtra after visiting Khatu Shyam when the accident occurred in the middle of the night",
-     "image": "https://th-i.thgim.com/public/incoming/rshza4/article71730544.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-22%20081436.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "At least nine killed, several injured as vehicle carrying pilgrims rams into truck in Rajasthan’s Kota",
-       "link": "https://www.thehindu.com/news/national/rajasthan/many-killed-several-injured-as-vehicle-carrying-pilgrims-rams-into-truck-in-rajasthans-kota/article71730542.ece",
-       "publishedAt": "2026-11-22T09:41+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "9 family members killed as pilgrims' vehicle crashes into truck in Rajasthan",
-       "link": "https://timesofindia.indiatimes.com/city/jaipur/9-devotees-returning-from-khatu-shyam-temple-killed-as-their-vehicle-rams-parked-truck-in-rajasthans-kota/articleshow/136065930.cms",
-       "publishedAt": "2026-11-22T07:39+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "9 Of Family Killed As Their Car Rams Parked Truck In Rajasthan's Kota",
-       "link": "https://www.ndtv.com/india-news/9-devotees-returning-from-khatu-shyam-temple-killed-as-their-vehicle-rams-parked-truck-in-rajasthans-kota-12360576#publisher=newsstand",
-       "publishedAt": "2026-11-22T07:31+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "9 killed, several injured as vehicle returning from Khatu Shyam rams parked truck on Rajasthan highway | India News",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcEhsYklyejFXdlJfX213N2l2WkpaTFJXTkFpei02cEJISWZGTFYzZ3RwNVVDR3AyXzBYUnF4Ty1BbF94ZC1LaFlsU2loVzdQcGozbmJEbHFLYjQ5R2RTTG92THN2bG9fY2Jmb0VYcHdaRHBiOUY3MU9rZGthOTFWRjMzWHRnUFlGMjRuY2Fjd2ZOUmF2b1REcy1idklENHBRb3ZGdkZORU0xMW1maTVsWnpITjB5TlZ3OVN4dGJmQm0wdzBYUkM0Qkdndk5Ha0gyODktWEFkTlRON3VnYmhyYlVsMTNGU0FLa2xrS2Frb3B2TV83VU1N0gH8AUFVX3lxTE5XeUVFdDM3WHdsNjRQU0NCNS15SndRRDhqWkZ6aW9tN0dMSk5oZTBpNHd6MkcxVFpPNEZCc3h3cUJJNl91Y0Z3cTk3UGlqZVBtRXJkWjI0ZzZoOG95eWszYUdxd0I5VVcxaVN1a1dqNTY4UUZXRXZuQ1JKY0pENGhsbmJjX1dyVVZFNndlSVhCVW9wMjNTa0JFcWFpdkRoQlM1MG5JbjRISGhGdVpLRGk2WkRMQlUyZmc1T095UVcza0ZmeFVkUmtseWVmRF9ERzhoMFQzcFhPMlBhQWNUMnBzbHZ0QUxZNWNYbFZGTzRBeHBRR2ZFdXVtVERMaw?oc=5",
-       "publishedAt": "2026-11-22T07:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Fossil fuel dispute threatens to derail COP31 climate deal",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03c3R4cVlyV1I0cnJJdVFYbFk4VjlEOHZIRTE4NDNRM2tvNUxwY0EwbUQxZ1NlQl9KNVJZTkhJSHV0d1gxQ0hNTE9yRXRLd0l0NWtYM2k5NnZ0V0E?oc=5",
-     "source": "BBC",
-     "sources": [
-      "BBC",
-      "DW.com",
-      "Reuters",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T09:28+05:30",
-     "score": 7.34,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BBC",
-       "title": "Fossil fuel dispute threatens to derail COP31 climate deal",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03c3R4cVlyV1I0cnJJdVFYbFk4VjlEOHZIRTE4NDNRM2tvNUxwY0EwbUQxZ1NlQl9KNVJZTkhJSHV0d1gxQ0hNTE9yRXRLd0l0NWtYM2k5NnZ0V0E?oc=5",
-       "publishedAt": "2026-11-22T09:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Two Indian-origin persons killed in targeted shooting outside Canada Walmart",
-     "link": "https://timesofindia.indiatimes.com/world/us/organised-crime-suspected-two-indian-origin-persons-shot-dead-outside-canada-walmart-report/articleshow/136067289.cms",
-     "source": "Times of India",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "Telegraph India",
-      "The Avenue Mail",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T09:52+05:30",
-     "score": 7.15,
-     "summary": "The couple, identified as 23-year-old Gaganpreet (Garry) Rehal and 24-year-old Sukhjeet Kaur, were found with gunshot wounds in a parking lot.",
-     "image": "https://static.toiimg.com/photo/msid-136067304,imgsize-126314.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Two Indian-origin persons killed in targeted shooting outside Canada Walmart",
-       "link": "https://timesofindia.indiatimes.com/world/us/organised-crime-suspected-two-indian-origin-persons-shot-dead-outside-canada-walmart-report/articleshow/136067289.cms",
-       "publishedAt": "2026-11-22T09:52+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Indian-Origin Couple Killed Outside Canada Walmart, Targeted Shooting Likely",
-       "link": "https://www.ndtv.com/world-news/surrey-indian-origin-couple-killed-outside-canada-walmart-targeted-shooting-likely-12360788#publisher=newsstand",
-       "publishedAt": "2026-11-22T09:11+05:30"
       }
      ]
     }
