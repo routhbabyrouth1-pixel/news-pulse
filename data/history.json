@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-01T04:39+05:30",
+ "updated": "2026-12-01T07:06+05:30",
  "hours": [
+  {
+   "hour": "2026-12-01T07:00+05:30",
+   "generatedAt": "2026-12-01T07:06+05:30",
+   "feeds": 16,
+   "headlines": 146,
+   "stories": [
+    {
+     "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
+     "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Chronicle",
+      "Drishti IAS",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-01T02:40+05:30",
+     "score": 7.01,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136307594,imgsize-1026894.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
+       "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
+       "publishedAt": "2026-12-01T02:40+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmJZZnFnV2Nhd3JDZnhJNkVVekR0UGE4MFdsUWgyMzZOd2JuWng1MGhnMHpoOWFQSTJTMnltdTBMWnlxNkNaQ3VxSG8zN1RFWTlxQkhFSGZ4SUdnbjdhYnpqRmwwRFpDaHdSa1pPdXFabVhmU3F1bHpCVzZ2WHZyaHZoYnJaelpVS3A3V0xaQXVIT1VrYlBQdlBPRTlrcm94dE5lNFlzNzFDZGtrUVEzSWhsMXBCcDlUWjh0SzV4R3hmWFFNRXZBaFNjcTJ5ZFlPamtJ?oc=5",
+       "publishedAt": "2026-12-01T02:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nintendo Switch 2 Zelda bundle at its lowest price in today's Cyber Monday sales",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWDdRUlRvRjFQQ2ZZbi1sbHR5ZDNWWXVvNlN6UnJ1RUttc25xaFA0WlprVTdNSnFlalNBeXZGbWFpQnpzTjZXQWhJSVNyNDlTR0ZWbW1NOUJTTWNGX3FKYTVHTzBDb3BCaDkyOTJVYldFSFZyajNOUlptamgtM1BFSw?oc=5",
+     "source": "Radio Times",
+     "sources": [
+      "Android Authority",
+      "Mashable",
+      "NBC News",
+      "Radio Times",
+      "anmosugoi.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-01T02:02+05:30",
+     "score": 6.65,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Radio Times",
+       "title": "Nintendo Switch 2 Zelda bundle at its lowest price in today's Cyber Monday sales",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWDdRUlRvRjFQQ2ZZbi1sbHR5ZDNWWXVvNlN6UnJ1RUttc25xaFA0WlprVTdNSnFlalNBeXZGbWFpQnpzTjZXQWhJSVNyNDlTR0ZWbW1NOUJTTWNGX3FKYTVHTzBDb3BCaDkyOTJVYldFSFZyajNOUlptamgtM1BFSw?oc=5",
+       "publishedAt": "2026-12-01T02:02+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Every vote counts: From haldi ceremony and hospital, MPs rush to Delhi to vote",
+     "link": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Chronicle",
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India",
+      "theopenpress.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-01T02:56+05:30",
+     "score": 6.4,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136307672,imgsize-1420112.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Every vote counts: From haldi ceremony and hospital, MPs rush to Delhi to vote",
+       "link": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms",
+       "publishedAt": "2026-12-01T02:56+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Every vote counts: From haldi ceremonies and hospitals, MPs rush to Delhi to vote on delimitation Bills",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGFQMkNMVTdBSjZjVXdMa3lMd0gwYnZmNmxxYm05NnVYU3JmT3NUd3UxUXNkNWNjRjZOTktMQV9oeUt2X3hjTnUxZmFYLUtWVHctMDNrcy1UTHlUUXRYc1lWX244ekpybkdFU1RKdlEwd1pLcWVFVzZHR29aNWlxQUhQOXRuZkpOOEN6SWRXb1NITGlwcGpMelZLUVVEVDRhblg0dnpqV3pZYmZ0UlpuXzVUb1BfNTdhd3J1bnZHTjc0NDk1ellvbklvdC1sYkQ1dmlyTDJyQU9STTg3?oc=5",
+       "publishedAt": "2026-12-01T02:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "World At AI \"Tipping Point\", Warns UK PM",
+     "link": "https://www.ndtv.com/world-news/world-at-ai-tipping-point-warns-uk-pm-andy-burnham-12399115#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BBC",
+      "Daily Sabah",
+      "GOV.UK",
+      "NDTV",
+      "The Guardian"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-01T04:48+05:30",
+     "score": 6.36,
+     "summary": "Prime Minister Andy Burnham said Monday the world was at a \"tipping point\" with artificial intelligence, after confirming a cyberattack last week targeting a UK government ministry was \"enabled using AI tools\".",
+     "image": "https://c.ndtvimg.com/2026-07/t8lrkpqc_andy-burnham_625x300_20_July_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "World At AI \"Tipping Point\", Warns UK PM",
+       "link": "https://www.ndtv.com/world-news/world-at-ai-tipping-point-warns-uk-pm-andy-burnham-12399115#publisher=newsstand",
+       "publishedAt": "2026-12-01T04:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "5 Zodiac Signs Have The Most Motivating Horoscopes On Tuesday, December 1",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkNzZlJSRXJWTkUzcXZxYnpYMUt1ejRUaE9wZ3JjN3hlT0lQR2VmN2JKcm1rMlV4X2NBZ1VzZGFfUXV2Y2d4Y3NKZmZEUWkxeE5BbzduZHBCbW85QTRuQjZocTcyc2FRQnNLaXcyQS1DWExuWjFBS2ZPMEUzMWNGekVWaDY4LTZvMktsTmxCaVVKS1ZEUjZNUw?oc=5",
+     "source": "YourTango",
+     "sources": [
+      "The Economic Times",
+      "The Times of India",
+      "Vogue India",
+      "YourTango",
+      "iDiva"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-01T05:33+05:30",
+     "score": 5.93,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "YourTango",
+       "title": "5 Zodiac Signs Have The Most Motivating Horoscopes On Tuesday, December 1",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkNzZlJSRXJWTkUzcXZxYnpYMUt1ejRUaE9wZ3JjN3hlT0lQR2VmN2JKcm1rMlV4X2NBZ1VzZGFfUXV2Y2d4Y3NKZmZEUWkxeE5BbzduZHBCbW85QTRuQjZocTcyc2FRQnNLaXcyQS1DWExuWjFBS2ZPMEUzMWNGekVWaDY4LTZvMktsTmxCaVVKS1ZEUjZNUw?oc=5",
+       "publishedAt": "2026-12-01T05:33+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-01T04:00+05:30",
    "generatedAt": "2026-12-01T04:39+05:30",
@@ -28927,170 +29074,6 @@
        "title": "No Refurb Catch: the New Apple Watch SE 3 Is Selling at No-Name Smartwatch Prices",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmdFR1FVQ1lxcWdESWJPa3JJZER5TVY1WGNkM1JJT2lOZEo3ZFpHYkdhemRwSjRVQXBuUzZzUldYeFVxQTlDdE9HS2VLcVJxN3liZ1lJOFV4YnZ0Qzd2dTFSLUk3eDZTVHhYY1RUeXRHS0JuQTczeFJZZzdDZGw3blNLaTF1Vi1lXzdlWnlpMzhfMmNIdy1BUkp4b3lDVmVMczlHbzNyd1UzLWFCTFRKNA?oc=5",
        "publishedAt": "2026-11-22T20:25+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-22T21:00+05:30",
-   "generatedAt": "2026-11-22T21:14+05:30",
-   "feeds": 16,
-   "headlines": 269,
-   "stories": [
-    {
-     "title": "Scene Box Office Collection Day 17",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SRFdZcGItSjFJTWhOTzczUzV2QU5lT2NyODlpZ0U0TjYwVjdxdnNaZV9mX2N5R2RxMkE1ZEFJS0R5NEhtZFFKSjR3eHg4SkFUaDUyVHB1T3IyNTFVSFBjczcwQ2t6WW9nX2tVWWVGZ1RNQjlZcnJRZDF3cDdUZw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "Telugu Cinema",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-22T20:30+05:30",
-     "score": 9.94,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Scene Box Office Collection Day 17",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SRFdZcGItSjFJTWhOTzczUzV2QU5lT2NyODlpZ0U0TjYwVjdxdnNaZV9mX2N5R2RxMkE1ZEFJS0R5NEhtZFFKSjR3eHg4SkFUaDUyVHB1T3IyNTFVSFBjczcwQ2t6WW9nX2tVWWVGZ1RNQjlZcnJRZDF3cDdUZw?oc=5",
-       "publishedAt": "2026-11-22T20:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘Casteist male chauvinists’: Rahul Gandhi targets BJP, RSS; draws ‘don’t need lectures’ retort",
-     "link": "https://www.hindustantimes.com/india-news/uncouth-greedy-casteist-male-chauvinists-rahul-gandhis-fresh-salvo-against-bjp-rss-101795347780893.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "Inshorts",
-      "National Herald",
-      "News18",
-      "The Economic Times",
-      "The Statesman",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-22T19:24+05:30",
-     "score": 8.84,
-     "summary": "Rahul Gandhi accused the BJP and RSS of having no understanding of India's spiritual and religious traditions.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/22/1600x900/logo/ANI-20261119109-0_1795349329076_zenW_1795349353933_uzE5_f71d9ce9-464c-415e-9d2c-6a9c6a9ffe60_EfoL.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘Casteist male chauvinists’: Rahul Gandhi targets BJP, RSS; draws ‘don’t need lectures’ retort",
-       "link": "https://www.hindustantimes.com/india-news/uncouth-greedy-casteist-male-chauvinists-rahul-gandhis-fresh-salvo-against-bjp-rss-101795347780893.html",
-       "publishedAt": "2026-11-22T18:32+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "RaGa: BJP, RSS are greedy, casteist male chauvinists",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-calls-bjp-rss-uncouth-greedy-casteist-male-chauvinists/articleshow/136072873.cms",
-       "publishedAt": "2026-11-22T16:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Casteist male chauvinists’: Rahul shares Ardhanareshwar image to target BJP-RSS",
-       "link": "https://timesofindia.indiatimes.com/india/uncouth-greedy-casteist-male-chauvinists-rahul-shares-ardhanareshwar-image-to-target-bjp-rss/articleshow/136071728.cms",
-       "publishedAt": "2026-11-22T15:38+05:30"
-      },
-      {
-       "source": "National Herald",
-       "title": "'Uncouth, greedy, casteist': Rahul's fresh salvo at BJP-RSS",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDhyenN3STBCblZBek9FX3FCbDBCcS1sVW0xc2U4RkhZb3NuZ1BDZVlUNXVKNU1BVDlxU3lwUDliQTF5RkNHemFLbFhhWVp6aHU5THBINURRTUc5SThIT0I5R0lONk93RE1Kbk1ldFZPNU1QaVBLSjdIZTJ2VU1rZzBwV3g3bjEwWDFwSXdhZURYeG5zTkVTODF2bGQ1QUFNeHJQVkw0ZTVkemgxdmJ1YlFR0gG_AUFVX3lxTE1EUkhkcm05Q3RnYlY0NXB6RC01Qy1Fa0tLWVZtUVgzdG9nSEtKT21ZUHJIbUJ0WnVvS1hxczd1UlA3S1VibE1CUmliNTBTRWZOTGhVZzBWZU9adXF5dzZ1UFVTRlM5Z1FaSmhUWmxpYVBDUGZ1U3VoZXUxakd4UG9vV2JtempoSjVwci1xR1pTdjhhMHhBZXRDSnpLWTFYMmdONi1iU1RQNWk1Yl9mclZkZ2o4WlluRDZHUUlSVXRz?oc=5",
-       "publishedAt": "2026-11-22T19:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "EXCLUSIVE: Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHVfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "CNBC",
-      "Reuters",
-      "The New York Times",
-      "The Times",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T18:59+05:30",
-     "score": 7.13,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "EXCLUSIVE: Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHVfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ?oc=5",
-       "publishedAt": "2026-11-22T18:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Cop31 climate talks break down as key deal rejected",
-     "link": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "Axios",
-      "BBC",
-      "CNN",
-      "The Guardian"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T18:44+05:30",
-     "score": 7.09,
-     "summary": "EU, UK and some of developing world object to main text that ‘failed to meet the moment’ and did not mention fossil fuels • Cop31 live blog: longest climate summit ever faces collapse The EU, the UK and allies in the developing world rejected what they called an unacceptable deal on the future of the climate, which failed even to mention fossil fuels, in a dramatic finish to the Cop31 UN talks in Turkey. The…",
-     "image": "https://i.guim.co.uk/img/media/2e9444383cb19d7aedfac136aec519fef28f1ce2/526_182_3885_3108/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=584875f934c93fc16ffe9e3777ec35e4",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Cop31 climate talks break down as key deal rejected",
-       "link": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
-       "publishedAt": "2026-11-22T18:24+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "COP31 climate talks on the brink as new draft deal faces scrutiny",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1BsQUNITi04TldycV8xbmpzWjNlQ2I5MHdaRWFJVU0zdm1RaDdhbDdkZXh6OUViT1RSNlcyaVNCanptTVFlMEsyd3dBTzJiUVRWYWlObF91dVhKS2d4d2tlSTRsdkxtbGdveWE5aTBCc2hLbGlsc2ZHQU1fMy02ZkxhQ1htSWRjY1dsdFI0eURHeEJ2MlpPMGR2MVB1V3dLUjRid052WHM4aXdjNlBBUmh4Z3pPSTTSAbwBQVVfeXFMT1lxS2U3cXZZNmlHLTNFUGpLZGpYREp6eGRrbUR3aDBkS0h3eXFWOXhZeElsV01VYjlXNFRMMjFYYmNWbVhWa3RXeVNJb3Yxa0xGcFhWbHZBd01DM0FmV3lpYVBZQmVxMjVvWTk4X1Y2YXJCSXc0ekxFWVpyVFhqYWp6MldQYjdyZFd4RThRLW9qM2JMMXNvREo0RS1wUkRSbm9kYUs0NGVhcHJqaWh4bGNJZW5MeG96aHlkN1E?oc=5",
-       "publishedAt": "2026-11-22T18:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Latest cricket news, live scores and video",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEtwci1WdGp0dmtMWGc4WVhwRHBIX0t3ejZKemJTNXU0UHREYTRscjVxMm1iNTJPS3BzajFnYzBhaUxFYlNDOFNDVXlOcEJidC1rSy1oV21oR3huOHgtVkNWV0RCZGhfY0tyZFBBV1VtYzYtSVpBLVg5TnI1bmdlNGl5QmMzNjFq?oc=5",
-     "source": "Cricket World",
-     "sources": [
-      "BCCI",
-      "Cricbuzz",
-      "Cricket World",
-      "Sportstar",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T17:52+05:30",
-     "score": 6.94,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricket World",
-       "title": "Latest cricket news, live scores and video",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEtwci1WdGp0dmtMWGc4WVhwRHBIX0t3ejZKemJTNXU0UHREYTRscjVxMm1iNTJPS3BzajFnYzBhaUxFYlNDOFNDVXlOcEJidC1rSy1oV21oR3huOHgtVkNWV0RCZGhfY0tyZFBBV1VtYzYtSVpBLVg5TnI1bmdlNGl5QmMzNjFq?oc=5",
-       "publishedAt": "2026-11-22T17:52+05:30"
       }
      ]
     }
