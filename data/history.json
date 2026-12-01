@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-01T15:07+05:30",
+ "updated": "2026-12-01T17:40+05:30",
  "hours": [
+  {
+   "hour": "2026-12-01T17:00+05:30",
+   "generatedAt": "2026-12-01T17:40+05:30",
+   "feeds": 17,
+   "headlines": 485,
+   "stories": [
+    {
+     "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
+     "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
+     "source": "The Hindu",
+     "sources": [
+      "DD News",
+      "Hindusthan Samachar English",
+      "India Weekly",
+      "IndulgExpress",
+      "Mashable India",
+      "News On AIR",
+      "Northeast Live",
+      "Northeast Today",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-01T16:40+05:30",
+     "score": 10.97,
+     "summary": "Mr. Gangopadhyay attended the Parliament session on November 30, 2026",
+     "image": "https://th-i.thgim.com/public/news/national/7hb05b/article71763647.ece/alternates/LANDSCAPE_1200/Abhijit.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
+       "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
+       "publishedAt": "2026-12-01T14:24+05:30"
+      },
+      {
+       "source": "Northeast Live",
+       "title": "David Khamthin of Arunachal Passes Away in Delhi",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTVDMlBJeDRVRDRtSDRFSGk4TDVJRzYtQjZGZEg3STV2T1FLM21RT0xIVXRrUllka240NndwR0FPVGFQdmJEdDJIRHNWMm9yOTItYS1UYnRPRjdWbzZ6c3MwdEc1cDVYZC1iMElsdGI4b05KMFhicTZJeUJLQWRLZEJ2d093amtBRkpJU25NTTBEOFZ3aHEyNmdrUmd0c0kwYU5Qb2FHc2ExVmdfT0E?oc=5",
+       "publishedAt": "2026-12-01T16:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "November Auto Sales Live: Hero MotoCorp Sales Slip 7.8%, Ashok Leyland Sales Up 2%",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU1k2cTZmYmduY3gyRWU0NXo0WUdhckh0WXJMM0s0VHlidXlROWtTS1QwbGZ3akdCbzBIQUR4VjNXdGF3cGwtYVFZbFZFV2lkODhwQjM0aWFGYlNTNkQwTGp0SDdFU0hlQlE0dWZVdWlhOGMyNjQ0czc0dnZGSVNMYVZKSGZOOWgzQldLbUVGMGJzSDZkR2FQYmEwZ0pPa2dHeWtROTJiNGdDTlVTVVN2LXk1TnJILW5MbE9hMURELUxKQnhCSVB4cHZDN1gtSS1EWWRDUXNUUlNGS0ZXT3pfcjZ2RFlacjBvYWlaVGhnaGpaQWxybUQ4Tk5TZ0VGS3VUclRzMHd4SHJWUXdnMlVNejZ4Mjgwa082TkVjMVVJdXbSAagCQVVfeXFMTlhtdXRqNnN2emc5dE9rZ1R3bW9tSDg3OWpYUkg2eUpmZU1HUWRFQ2JWNmFYcVdSQVhJb1dFeE1HMzFEd05WWXgwWlVWUE1qWUdiTkJJSHE3QkI1azRMdHByQmxxbHpDVWpFQ0QycnQtLV95djBidVVTcjNJVEJsQV8yNEpiQjFDNHhDVnotZmMwMnRnbGF1M3JoM21SQnB4a0pralZNYXBQZkM0WDNnZ09uUGRydGMzZGFtUjhYVHhvVGFaOWlqekJMZkZYMTBPRHJmbEF2ZFVUd2ZIZjY4eWpLTmEyUXJKd0l3Z2dBUUgzRzgtdFZDaTlpQnZiZlNCT05GakxJbl9RQWItb2RVRXdCcERpMXNFLTVfU3V2d1dIdFUwNzZuRms?oc=5",
+     "source": "NDTV Profit",
+     "sources": [
+      "Autopunditz",
+      "Business Standard",
+      "ET BrandEquity",
+      "Equitypandit",
+      "Gaadiwaadi.com",
+      "HT Auto",
+      "Moneycontrol.com",
+      "NDTV Profit",
+      "Upstox"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-01T17:29+05:30",
+     "score": 10.34,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "NDTV Profit",
+       "title": "November Auto Sales Live: Hero MotoCorp Sales Slip 7.8%, Ashok Leyland Sales Up 2%",
+       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU1k2cTZmYmduY3gyRWU0NXo0WUdhckh0WXJMM0s0VHlidXlROWtTS1QwbGZ3akdCbzBIQUR4VjNXdGF3cGwtYVFZbFZFV2lkODhwQjM0aWFGYlNTNkQwTGp0SDdFU0hlQlE0dWZVdWlhOGMyNjQ0czc0dnZGSVNMYVZKSGZOOWgzQldLbUVGMGJzSDZkR2FQYmEwZ0pPa2dHeWtROTJiNGdDTlVTVVN2LXk1TnJILW5MbE9hMURELUxKQnhCSVB4cHZDN1gtSS1EWWRDUXNUUlNGS0ZXT3pfcjZ2RFlacjBvYWlaVGhnaGpaQWxybUQ4Tk5TZ0VGS3VUclRzMHd4SHJWUXdnMlVNejZ4Mjgwa082TkVjMVVJdXbSAagCQVVfeXFMTlhtdXRqNnN2emc5dE9rZ1R3bW9tSDg3OWpYUkg2eUpmZU1HUWRFQ2JWNmFYcVdSQVhJb1dFeE1HMzFEd05WWXgwWlVWUE1qWUdiTkJJSHE3QkI1azRMdHByQmxxbHpDVWpFQ0QycnQtLV95djBidVVTcjNJVEJsQV8yNEpiQjFDNHhDVnotZmMwMnRnbGF1M3JoM21SQnB4a0pralZNYXBQZkM0WDNnZ09uUGRydGMzZGFtUjhYVHhvVGFaOWlqekJMZkZYMTBPRHJmbEF2ZFVUd2ZIZjY4eWpLTmEyUXJKd0l3Z2dBUUgzRzgtdFZDaTlpQnZiZlNCT05GakxJbl9RQWItb2RVRXdCcERpMXNFLTVfU3V2d1dIdFUwNzZuRms?oc=5",
+       "publishedAt": "2026-12-01T17:29+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to 5%",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdGtyWUduSHBuX21fV1liTEFBMFNLZVhld2xSWDdHVlhqYXJZN24xUDFVQTBidWZ6YTBIYVFaVjVha2tINlhDVS1qWGQyMTJfWWVVRHJnNl9iVXhNUzlZWm0zUjRlanFBV2JpODFQZUlxcGFxX0V4M3AxUXEtOXpaNE9sZ2ZFTDVERnRMQkE5LUZ2S2FVWGtBTmRSaFY1SmNtb0FmN3Mxamt3cWJnbXhaczZaZFNDbE5sQ2NkOWtMOE1aeUVRVzJ1ZF9rVjh3a3Mzb19tT2tlUmhsck02UHhVSFdNSDJVOGstZHFqa9IB8gFBVV95cUxPbnNBTkkzdW5NNFRRUERET3dPRjgzc3lwMnF3Qy1GMzBGNUozbk9fRHZWX2FvQ2ljM29zaWVIRjJjWXk1enN3ZlVIdXNUa21HUXRkTE4yQXlTdjhlX2J3UXhIVVl5MWJ4U3JwanNGdmlnVXJELTdFZWViMTVHdlBmVXZDbUxhaTk0NmxOaWw4c3VOWklDZWh1M0NTSU5IUzNXMWN3ZzRBVTNCa3dpRlBFbTJfNF90RGJkVl9wMVBJWUIzZjdpRjM3OElmeW1waEMtR2hHVnZyOXhYMldienBqTnNuTEE1cXNmUEppMTI4cGJhUQ?oc=5",
+       "publishedAt": "2026-12-01T13:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjBtN3RXa1JCU0NrYm5FWUdfRXZobVZqSzJxVzdRa09hdFpEdWdHNk9fMmZQOGV1ZXdhNjlWa0FBQl9mVEgyX2JadjVGS3BaakxtRDF2bXJ5OTFwUldUZ2Zjc2FibHlEOE1XOVNhZXZBMWxiMEI1RTA3NE1CMWg5OFNNeURtOXh1QnZwTUdTNVU4NWVMQkE1WE5NaVlWMkE4aE00WHh2Q0hCSVRUN2NwX3hZOWVOVWQtaGdnS2VzVUVMVHZDWHhHZkVLV0g4QndPWW5pMFFvc3h0RE1WQjNuUXdDblFFS2JKNjBNeHJYVGcxZw?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "Business Today",
+      "Dainik Jagran MP CG",
+      "India Today",
+      "NDTV",
+      "Rediff.com",
+      "Scroll.in",
+      "The Hindu",
+      "The Indian Express",
+      "The Tribune"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-01T17:32+05:30",
+     "score": 10.04,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal",
+       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjBtN3RXa1JCU0NrYm5FWUdfRXZobVZqSzJxVzdRa09hdFpEdWdHNk9fMmZQOGV1ZXdhNjlWa0FBQl9mVEgyX2JadjVGS3BaakxtRDF2bXJ5OTFwUldUZ2Zjc2FibHlEOE1XOVNhZXZBMWxiMEI1RTA3NE1CMWg5OFNNeURtOXh1QnZwTUdTNVU4NWVMQkE1WE5NaVlWMkE4aE00WHh2Q0hCSVRUN2NwX3hZOWVOVWQtaGdnS2VzVUVMVHZDWHhHZkVLV0g4QndPWW5pMFFvc3h0RE1WQjNuUXdDblFFS2JKNjBNeHJYVGcxZw?oc=5",
+       "publishedAt": "2026-12-01T17:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Maatrubhumi Overall Advance Booking Report",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnUwaHlFTTRrQldKZklqelF3YmRfUG9BV0lZYzhaVFd4d0s1Uk1GbDc1dDVBZUhoM09LdGJVWWZabUk1RlNSTFFiV1pLdjY5NWljbjdMV2d0Rmx2R1pBU0RYOUd1akRST0pLLXFkS0Nld3kzUU1aY3NTUmU3TzNselJManRYa3RuTUhrWG9WTQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Bollywood Bubble",
+      "Dadasaheb Phalke International Film Festival | DPIFF",
+      "Deccan Herald",
+      "IMDb",
+      "Inshorts",
+      "NDTV",
+      "Sacnilk",
+      "peepingmoon.com"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-01T17:02+05:30",
+     "score": 9.08,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Maatrubhumi Overall Advance Booking Report",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnUwaHlFTTRrQldKZklqelF3YmRfUG9BV0lZYzhaVFd4d0s1Uk1GbDc1dDVBZUhoM09LdGJVWWZabUk1RlNSTFFiV1pLdjY5NWljbjdMV2d0Rmx2R1pBU0RYOUd1akRST0pLLXFkS0Nld3kzUU1aY3NTUmU3TzNselJManRYa3RuTUhrWG9WTQ?oc=5",
+       "publishedAt": "2026-12-01T17:02+05:30"
+      },
+      {
+       "source": "IMDb",
+       "title": "Eetha Box Office Day 1 Advance Booking (3 Days To Go): Shraddha Kapoor Starrer Sells 7.8K Tickets In Limited Shows",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXzdhY2JEYkozWTFidmtNbnJHczczVDIzOFgwNzEzSjE5U1ktbFgyak1obDhPVzdfY3V3UlRCY3hwTUNfY2ZiWWowTXVvU0FBdFVnOThEVVRJd2VCRkR1eDhn?oc=5",
+       "publishedAt": "2026-12-01T14:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
+     "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "BBC",
+      "Bloomberg.com",
+      "NDTV",
+      "The Guardian"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-01T17:37+05:30",
+     "score": 8.49,
+     "summary": "Although the train, known as the Taeyangho or \"The Sun\", is slow, with a top speed of about 60 km/h because of its heavy armour and 10-15 carriages, it has continued a family travel tradition also used by Kim's grandfather and father.",
+     "image": "https://c.ndtvimg.com/2026-12/whhwy3yig_kim-jong-un-afp_625x300_01_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
+       "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
+       "publishedAt": "2026-12-01T17:37+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+       "publishedAt": "2026-12-01T16:28+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "North Korea’s Kim Jong Un in China for first state visit",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
+       "publishedAt": "2026-12-01T12:51+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-01T15:00+05:30",
    "generatedAt": "2026-12-01T15:07+05:30",
@@ -28896,230 +29076,6 @@
        "title": "Will Mauricio Pochettino start strongly at Man United? What his career stats say",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUlhMXkyQTRmSUhPMFFMUDNMY2RMVlFRM0hRSVJZXzFoTktSOTFIbWFOT2lBOUUtbmFKcGlrMmRKTnAwUUhBWXUteUZKTUVmNmdCTTZuY3B2aG5JU1dNZWdLSE1SbVhDNmNCMXp2NXdyM29yQmNPR1hYWFBmVGhSZXRwdEpnR2NmRFpPTkVxOHFZSUNyYjFQSmtoLUt0VEMxRlBHVjBaRQ?oc=5",
        "publishedAt": "2026-11-22T23:45+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T01:00+05:30",
-   "generatedAt": "2026-11-23T01:19+05:30",
-   "feeds": 17,
-   "headlines": 299,
-   "stories": [
-    {
-     "title": "What's next after no deal at COP31 climate talks?",
-     "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Euronews.com",
-      "Hindustan Times",
-      "The Economic Times",
-      "The Guardian",
-      "The New York Times"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-23T00:27+05:30",
-     "score": 11.36,
-     "summary": "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d3e/live/8a730770-e6a6-11f1-af06-85d9f9869f1b.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "What's next after no deal at COP31 climate talks?",
-       "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-23T00:27+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "UN climate talks collapse without a deal",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/22/un-climate-talks-collapse-without-a-deal?traffic_source=rss",
-       "publishedAt": "2026-11-22T23:34+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Cop31 climate talks break down as key deal rejected",
-       "link": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
-       "publishedAt": "2026-11-22T21:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "COP31's climate deal hits a wall; India flags equity gap",
-       "link": "https://economictimes.indiatimes.com/news/india/india-flags-equity-concerns-at-cop31-says-climate-pact-dilutes-developed-nations-responsibility/articleshow/136078678.cms",
-       "publishedAt": "2026-11-22T21:40+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "COP31 ends without a deal: Why talks collapsed and what was left undone | HT Explainers",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW1FcUpRX0Y5TFJGb3Y1NWh1ak1udUFaLWEtd0RhWUNTT0NyMTJGQ2VBa3BWM3NCc2NhZXR4eDhVVy1Lc1lrLUMwTWN1cjRuZG5rQ2JzalJ1LWdZQ2RvbV9wb05VU3NndzFfaW5SUlJnRm1za2gxUksyQ1BKbGdMZmY4WlU5ekxQWlRzcllNbTNSbWpOU2JpN1NUcGV5UjVvOXU0bWRIN0kzTktQbkxnMWVRSXdJNEMta3gxQWRZYXpaWUlUZTRJNW01akRjUFhsd3fSAdcBQVVfeXFMTk1scEtJLXNUdjNBcDY0TGFLcU40ZV9pZURKemR6eUYxVEF1eHJRNjlXNlpOR01LRDBEaHJGWkhHWS1ROUc5dmRDdVRseE1USmtldmkzYWhNaDFtV256cHJEMGVhampRdVh5TjlrM3RzQ0didGR6TktKQTlvaUVwTmNubTJ0NXpzemtQYkpLZndrMjNvZGxpUFhFV3lncjN5VC1jekNsbV9Sb3ctdUlNMkRqLXl0dlVKUlZnaF9iSVozNVBvcV9IX1B1dVBROUF3SU1FaUxpTkk?oc=5",
-       "publishedAt": "2026-11-22T22:46+05:30"
-      },
-      {
-       "source": "Euronews.com",
-       "title": "COP31 climate talks fail after EU and others reject final deal proposal",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGl5VEVfNzFXQllnc2c0SEozc2FuWjJVRkcteml6S3ROa0pFZXZTUlRuSVJhRFdINFMyMnM4SzVzRlZjRFMtUkdoWjdmTGFwdnd1a1BoRW9ydTNCMlFmOThET054V3lPTl9HYWJ3WTRrMFI1aVJCanVsMk12YlRuMUFPVTMyV1Z2TE1WSUwzcmN5Q3pqOExXM09HdjRyQ2h0ZkJRc3Ewbkk5UjA?oc=5",
-       "publishedAt": "2026-11-22T19:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "APL Apollo Tubes to acquire two Tata Steel businesses for Rs 28,000 crore",
-     "link": "https://indianexpress.com/article/business/companies/apl-apollo-two-tata-steel-businesses-acquisition-10974047/",
-     "source": "The Indian Express",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "CNBC TV18",
-      "ET Manufacturing",
-      "Moneycontrol.com",
-      "The Economic Times",
-      "The Indian Express"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T23:27+05:30",
-     "score": 9.19,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/11/steel_20261122174216.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "APL Apollo Tubes to acquire two Tata Steel businesses for Rs 28,000 crore",
-       "link": "https://indianexpress.com/article/business/companies/apl-apollo-two-tata-steel-businesses-acquisition-10974047/",
-       "publishedAt": "2026-11-22T23:27+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Rs 28,000-crore deal: Tata Steel sells two businesses",
-       "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-to-sell-tubes-pipes-business-and-tata-steel-colors-to-apl-apollo-for-rs-28000-crore/articleshow/136078094.cms",
-       "publishedAt": "2026-11-22T21:17+05:30"
-      },
-      {
-       "source": "Business Standard",
-       "title": "Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcFktbjdrUllSZDRjUElMZDEydVFhN09nZTEwVnY3MnlZSkhRVG1ldEcxbkUwc3NnOWhmYVNDWXpXY3dxejA1RlVJQmFvbVRXWC0xczdhN2pBaFNIRFctUEFYTTQtODA4UXhsLUhNOE11RnNkYWFSYVVkb2N6bTBBT0ppbVVYWGpHd0hNTUUwQ0ZpSUI3LUw1d3lrdTZKWUxZS0RycmU4bXhQWlpCeUFRMDhuYXlBaWhhNEtnM2tHSnF3Rjk3MEV0VUJkNFR0VmZwcEI5ZWdVVlBQUdIB3wFBVV95cUxPSWRoamVCaGpqT1Z1RlBpNi00UXVvdWRBWkVHdEN2LVRRS3I5MzViTTBLRHRPVDZ1SGNyVWVLUHdmeEEzcThoQUtVRVRxV3V1YmlMTHJhVmhqbVlwd0lEY2s5eXoxSk84cmpmZkR6WUZjVkU5S3NCOFVlMFBSeHNlb19TSTZFQ1hmTXVYTHBUdzJxYmo5cmxmVzBQbUp0MzRDTjViM0NkaWU4MjVmZ19fVGNmMVFYUHdkY2szVEIyVmM2U3JfRzgzOXFjS2E4eGtvZ3haR2JtQ3J3N3g0MUFv?oc=5",
-       "publishedAt": "2026-11-22T21:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "FSSAI orders prosecution against Bisleri International for unsafe packaged drinking water",
-     "link": "https://www.thehindu.com/news/national/fssai-orders-prosecution-against-bisleri-international-for-unsafe-packaged-drinking-water/article71732196.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "Reuters",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-22T22:05+05:30",
-     "score": 8.96,
-     "summary": "\"The sample was found non-compliant with the prescribed bromate limits and declared unsafe under the FSS Act, 2006,\" the regulator said",
-     "image": "https://th-i.thgim.com/public/incoming/azcq3b/article71732204.ece/alternates/LANDSCAPE_1200/2026-11-22T160916Z_1391015199_RC2V2KA1VC1C_RTRMADP_3_INDIA-FOOD-SAFETY-BISLERI.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "FSSAI orders prosecution against Bisleri International for unsafe packaged drinking water",
-       "link": "https://www.thehindu.com/news/national/fssai-orders-prosecution-against-bisleri-international-for-unsafe-packaged-drinking-water/article71732196.ece",
-       "publishedAt": "2026-11-22T22:05+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Bisleri water fails safety test, FSSAI sanctions prosecution",
-       "link": "https://indianexpress.com/article/india/bisleri-water-unsafe-fssai-prosecution-packaged-sample-10974022/",
-       "publishedAt": "2026-11-22T21:11+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "FSSAI sanctions prosecution against Bisleri International, flags ‘unsafe packaged drinking water’",
-       "link": "https://www.hindustantimes.com/india-news/fssai-sanctions-prosecution-against-bisleri-international-flags-unsafe-packaged-drinking-water-101795360763420.html",
-       "publishedAt": "2026-11-22T20:53+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "FSSAI sanctions prosecution against Bisleri over unsafe packaged drinking water",
-       "link": "https://timesofindia.indiatimes.com/india/fssai-sanctions-prosecution-against-bisleri-over-unsafe-packaged-drinking-water/articleshow/136077197.cms",
-       "publishedAt": "2026-11-22T20:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Liverpool thrash 10-man Man United in nightmare start for Pochettino",
-     "link": "https://www.aljazeera.com/sports/2026/11/22/liverpool-thrash-10-man-man-united-in-nightmare-start-for-pochettino?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "ESPN India",
-      "Goal.com",
-      "Paddy Power News",
-      "Sportstar",
-      "The Guardian"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T00:15+05:30",
-     "score": 8.32,
-     "summary": "Leny Yoro's red card for Manchester United after just eight minutes paved the way for a 4-0 football defeat at Anfield.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Liverpool thrash 10-man Man United in nightmare start for Pochettino",
-       "link": "https://www.aljazeera.com/sports/2026/11/22/liverpool-thrash-10-man-man-united-in-nightmare-start-for-pochettino?traffic_source=rss",
-       "publishedAt": "2026-11-23T00:14+05:30"
-      },
-      {
-       "source": "ESPN India",
-       "title": "Will Mauricio Pochettino start strongly at Man United? What his career stats say",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUlhMXkyQTRmSUhPMFFMUDNMY2RMVlFRM0hRSVJZXzFoTktSOTFIbWFOT2lBOUUtbmFKcGlrMmRKTnAwUUhBWXUteUZKTUVmNmdCTTZuY3B2aG5JU1dNZWdLSE1SbVhDNmNCMXp2NXdyM29yQmNPR1hYWFBmVGhSZXRwdEpnR2NmRFpPTkVxOHFZSUNyYjFQSmtoLUt0VEMxRlBHVjBaRQ?oc=5",
-       "publishedAt": "2026-11-22T23:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eight killed as speeding minivan rams into roadside tree in Tamil Nadu's Tiruchirappalli",
-     "link": "https://www.hindustantimes.com/india-news/eight-killed-as-speeding-minivan-rams-into-roadside-tree-in-tamil-nadus-tiruchirappalli-101795369432656.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "Rediff",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-22T23:29+05:30",
-     "score": 8.07,
-     "summary": "Preliminary investigation revealed that the driver of the van, identified as Rajesh, lost control of the vehicle due to overspeeding",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/22/1600x900/logo/Pawan-Khera-12_1776671339460_1776671353544_1795370216515_Osa9_d9a4c552-38ad-4c7d-b331-07f17a8424b9_dCC1.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Eight killed as speeding minivan rams into roadside tree in Tamil Nadu's Tiruchirappalli",
-       "link": "https://www.hindustantimes.com/india-news/eight-killed-as-speeding-minivan-rams-into-roadside-tree-in-tamil-nadus-tiruchirappalli-101795369432656.html",
-       "publishedAt": "2026-11-22T23:29+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "8 killed, 2 injured as car rams into tree in Tamil Nadu",
-       "link": "https://timesofindia.indiatimes.com/city/madurai/8-killed-2-injured-as-car-rams-into-tree-in-tamil-nadus-tiruchirappalli/articleshow/136076818.cms",
-       "publishedAt": "2026-11-22T20:13+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "8 killed, 2 injured as car rams into tree in Tamil Nadu's Tiruchirappalli",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeC1tdkduZF9lSEpUdUwwSzZGUGxNclVKeUk4a1JYU1JaajM3Mk5uOU82ZUVWT3QyczVldDllSFAxTEs2dUl2alROZzBOREJkeGlQeTFnaDdyYVVwTHg3cXNmTndJa1E2VEtWbVlsdS1vSXhhSC1fek0yREtrUThsZ1RWS09CLUozZlZWRUxsR2ZrYkNXN09OV0xDbmVxdUQ2eXRnR2Mxa3JQQllBOTBvZjZqNllDa0RVYWxxWVlkUEhYcmdzbWl3OS1TcFgtRDluVUNqQ0FNdWZDX1hyWFFZ0gHkAUFVX3lxTFA4TDZCMWNuZGFBdVZZcTFENDFRNDZKZERDT1NBU21tYkZEUFBjckV3ekh1amVuYzFiOXFmcnVHRGpPR09RanVPcktBUEEwcVJTVVp2d0wxMW8xOGtmdTYtZk8td1BORTkyT05uVGM0cUQ0WE1QZFBBazdHN09HS21IcU5GNVREckhhakpYSXZNQ0pxNEZWcWozajJTamNXdE9JS2xiMWVMZjY2YkVpVU04WmVkM1RxMmtGUkVDR3RxSGlLU0MyRjE5UWwtbk80X2hDMHFicXZIWW5JZWtVOGYxSVBVQg?oc=5",
-       "publishedAt": "2026-11-22T20:13+05:30"
       }
      ]
     }
