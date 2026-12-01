@@ -1,6 +1,207 @@
 {
- "updated": "2026-12-01T20:38+05:30",
+ "updated": "2026-12-01T23:25+05:30",
  "hours": [
+  {
+   "hour": "2026-12-01T23:00+05:30",
+   "generatedAt": "2026-12-01T23:25+05:30",
+   "feeds": 17,
+   "headlines": 375,
+   "stories": [
+    {
+     "title": "Delimitation Bill LIVE Updates: Historic Delimitation Bill Clears Lok Sabha With 2/3rd Majority",
+     "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-lok-sabha-debate-womens-reservation-bill-voting-lok-sabha-braces-for-crucial-test-today-parliament-special-session-news-12399307#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BBC",
+      "DD News",
+      "Hindustan Times",
+      "Mint",
+      "NDTV",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The Leaflet",
+      "The New Indian Express",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-01T22:14+05:30",
+     "score": 14.3,
+     "summary": "Delimitation Bill LIVE Updates: Of the 532 out of 543 members who were present and voted, 363 were in favour, 166 against, giving the BJP-led government a comfortable Special Majority, with more than 10 votes above the threshold.",
+     "image": "https://c.ndtvimg.com/2026-12/2eyd9fxw0_pm-modi-delimitation-bill_625x300_01_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: Historic Delimitation Bill Clears Lok Sabha With 2/3rd Majority",
+       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-lok-sabha-debate-womens-reservation-bill-voting-lok-sabha-braces-for-crucial-test-today-parliament-special-session-news-12399307#publisher=newsstand",
+       "publishedAt": "2026-12-01T22:14+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Opposition cites Assam as working specimen of gerrymandering as delimitation Bill passed in Lok Sabha",
+       "link": "https://www.thehindu.com/news/national/opposition-cites-assam-as-working-specimen-of-gerrymandering-as-delimitation-bill-passed/article71765475.ece",
+       "publishedAt": "2026-12-01T22:10+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Delimitation Bill passed in Lok Sabha with 363-166 vote",
+       "link": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
+       "publishedAt": "2026-12-01T19:00+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Lok Sabha passes Constitution amendment bill to implement delimitation-linked women's quota",
+       "link": "https://www.hindustantimes.com/india-news/lok-sabha-passes-delimitation-constitution-amendment-bills-bjp-congress-dmk-vote-results-101796121206202.html",
+       "publishedAt": "2026-12-01T18:51+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N0NWRldoMEhNaXhNWW56aWtQUm5OdWRveUViVjJqdXZQMHEzQ3U3UWRGV0NldUtzRFV5S3JLd0FYR3A5VnBndzM2a2RLTlZoS0tEVE5UQlZfd0k?oc=5",
+       "publishedAt": "2026-12-01T19:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israel coalition talks live: Eisenkot, Bennett unite to unseat Netanyahu",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CNN",
+      "The Hindu",
+      "The Indian Express",
+      "The New York Times",
+      "The Times of Israel"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-01T22:24+05:30",
+     "score": 8.33,
+     "summary": "Yashar party leader says he intends 'to move quickly' to present a government to the Knesset for its approval.",
+     "image": "https://images.indianexpress.com/2026/12/eisenkot.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Israel coalition talks live: Eisenkot, Bennett unite to unseat Netanyahu",
+       "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
+       "publishedAt": "2026-12-01T22:24+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Setback for Netanyahu as rival Eisenkot seals Israeli coalition deal with ‌Bennett",
+       "link": "https://indianexpress.com/article/world/world-israel-gadi-eisenkot-coalition-deal-naftali-bennett-byachad-donald-trump-phone-call-iran-10986941/",
+       "publishedAt": "2026-12-01T18:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"DMK Fought, Tamil Nadu Won\": MK Stalin On Delimitation Bill",
+     "link": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-test-dmk-fought-tamil-nadu-won-mk-stalin-on-delimitation-bill-12402786#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-01T20:24+05:30",
+     "score": 8.0,
+     "summary": "The DMK had opposed the earlier delimitation bill introduced in April but was supporting the revised legislation because the government had accommodated its concerns.",
+     "image": "https://c.ndtvimg.com/2026-11/8xj35017c_mk-stalin_625x300_30_November_26.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "\"DMK Fought, Tamil Nadu Won\": MK Stalin On Delimitation Bill",
+       "link": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-test-dmk-fought-tamil-nadu-won-mk-stalin-on-delimitation-bill-12402786#publisher=newsstand",
+       "publishedAt": "2026-12-01T20:24+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Stalin’s first response to Delimitation Bill: DMK ‘secured fair representation for Tamil Nadu’",
+       "link": "https://indianexpress.com/article/india/stalins-first-response-to-delimitation-bill-dmk-secured-fair-representation-for-tamil-nadu-10987076/",
+       "publishedAt": "2026-12-01T20:11+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘DMK has fought, Tamil Nadu has won’: MK Stalin amid Lok Sabha vote on delimitation",
+       "link": "https://www.hindustantimes.com/india-news/delimitation-dmk-mk-stalin-tamil-nadu-lok-sabha-vote-101796134972750.html",
+       "publishedAt": "2026-12-01T19:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+     "source": "The Guardian",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "BBC News",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "WSJ"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-01T20:20+05:30",
+     "score": 7.86,
+     "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on…",
+     "image": "https://i.guim.co.uk/img/media/bfcba895d8add97e57ded7214c33d8158295cfe5/1281_960_5357_4288/master/5357.jpg?width=140&quality=85&auto=format&fit=max&s=aa117c2bd79fc77410122b76bee0b4a1",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+       "publishedAt": "2026-12-01T20:20+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-01T18:27+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "China’s Xi hosts North Korea’s Kim for talks in first state visit",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
+       "publishedAt": "2026-12-01T18:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tata Steel scraps Rs 28,000-crore asset sale to APL Apollo, cuts promoter stake purchase",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnNIbVFIc2NNSHJHbk5pcG5hQXJrb2FaTzFGZUhVNTFUNTNhRnUxejlwaFZWbFUwUjVBdXNkX2NWZXMzRi1ZS2EwaU9ZYlBCWkVYYk5KMDFxODNOanN5YWdqWDNRM04xLXpPcTVtTDN2ZWFJUFdXREJKLXU1VnVuSUowMUNnQU03OWV4Z2lwaUItZjd3SUpveE9DM21CZjQ1U0hrRS1IS3laeG1GRU11MnI0NmN0Sno3aktCcjlwWUdWZ3hNeFhObGtGZFZQYjhoc2xZN2p4aWs3LXdRTmdWY1dkTDJQNnktZEHSAe8BQVVfeXFMTnZTb3FLRUQxblJpdXRoQkRSc2c0ajh1ZElYbGxKaWtPbUNxZ2tEdU82LXZfWkdaZHB0b2xLOFNLcllsdW5mcXR6SzV0aHZtQkIxMC1SNlVBb3NNZEFnYkpWbWtZV3p0MURXTVZRdEFMSkhWX3JramoyeXIxT1VLX09XZXgxbFEtVFhBU3pWRFJmdmhLTTFxUURnZW52NFRMeFFXNHlQU3g3RUpJeGRsSWp3dFhXWVZLeDZmTHZDRWZGdnZSanFtUUNHWUJFaGpaS2U1Mi1SWnBXeU9IQzJpZW1kYkdpZEtOcUNTWTBnaFU?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "ETLegalWorld",
+      "Moneycontrol.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-01T17:47+05:30",
+     "score": 7.81,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "Tata Steel scraps Rs 28,000-crore asset sale to APL Apollo, cuts promoter stake purchase",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnNIbVFIc2NNSHJHbk5pcG5hQXJrb2FaTzFGZUhVNTFUNTNhRnUxejlwaFZWbFUwUjVBdXNkX2NWZXMzRi1ZS2EwaU9ZYlBCWkVYYk5KMDFxODNOanN5YWdqWDNRM04xLXpPcTVtTDN2ZWFJUFdXREJKLXU1VnVuSUowMUNnQU03OWV4Z2lwaUItZjd3SUpveE9DM21CZjQ1U0hrRS1IS3laeG1GRU11MnI0NmN0Sno3aktCcjlwWUdWZ3hNeFhObGtGZFZQYjhoc2xZN2p4aWs3LXdRTmdWY1dkTDJQNnktZEHSAe8BQVVfeXFMTnZTb3FLRUQxblJpdXRoQkRSc2c0ajh1ZElYbGxKaWtPbUNxZ2tEdU82LXZfWkdaZHB0b2xLOFNLcllsdW5mcXR6SzV0aHZtQkIxMC1SNlVBb3NNZEFnYkpWbWtZV3p0MURXTVZRdEFMSkhWX3JramoyeXIxT1VLX09XZXgxbFEtVFhBU3pWRFJmdmhLTTFxUURnZW52NFRMeFFXNHlQU3g3RUpJeGRsSWp3dFhXWVZLeDZmTHZDRWZGdnZSanFtUUNHWUJFaGpaS2U1Mi1SWnBXeU9IQzJpZW1kYkdpZEtOcUNTWTBnaFU?oc=5",
+       "publishedAt": "2026-12-01T17:47+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-01T20:00+05:30",
    "generatedAt": "2026-12-01T20:38+05:30",
@@ -28936,178 +29137,6 @@
        "title": "What Is Apple (AAPL) Planning With Its New Autonomous AI Agent?",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZkZLdmwyWGlObEo1YVNleUhDTEtRYlFmSUd5TUkwUUNOcm4wUi1ubVJGS2UwTjFtVWZoNHI0OUhELUNlTURHNmlCdVhrbVVUQmppRXk3OVJqX051VkpSOGZYeWlnVlc3aHRSeUZjYU02Y21uR0s3LWd4d3AzNjBEQ0MxZ2E1WE5qOWdya1VoZFd3b0VwTlNSQ0NzdE9BUQ?oc=5",
        "publishedAt": "2026-11-23T01:36+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T03:00+05:30",
-   "generatedAt": "2026-11-23T03:10+05:30",
-   "feeds": 16,
-   "headlines": 230,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 3",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW5XYWRBUjBnbU5HYjFzMHpTcUZXb0R5MnNtWTg4cHhIRVI4QjgtLWVkeXVUeFk3b0FrTE85eGlGNWdDc21DMWRwaWdjX21yb3NxYXBqUGNHYXROaklvaG0xa3k1TGs1UldxZmZyZGdCVEl5Z0NQcXZpSG9ZWjFibUFXSEFuemZmdFd5N3h3?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Pragativadi",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "Telugu Cinema",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-23T01:35+05:30",
-     "score": 9.8,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 3",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW5XYWRBUjBnbU5HYjFzMHpTcUZXb0R5MnNtWTg4cHhIRVI4QjgtLWVkeXVUeFk3b0FrTE85eGlGNWdDc21DMWRwaWdjX21yb3NxYXBqUGNHYXROaklvaG0xa3k1TGs1UldxZmZyZGdCVEl5Z0NQcXZpSG9ZWjFibUFXSEFuemZmdFd5N3h3?oc=5",
-       "publishedAt": "2026-11-23T01:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "What's next after no deal at COP31 climate talks?",
-     "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Hindustan Times",
-      "The Economic Times",
-      "The Guardian",
-      "The New York Times"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-23T00:27+05:30",
-     "score": 9.3,
-     "summary": "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c66/live/ad00e440-e6b2-11f1-9607-338132fd22a0.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "What's next after no deal at COP31 climate talks?",
-       "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-23T00:27+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "‘Disappointing’: Delegates react after COP31 climate talks end without deal",
-       "link": "https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse?traffic_source=rss",
-       "publishedAt": "2026-11-22T22:03+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Cop31 climate talks break down as key deal rejected",
-       "link": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
-       "publishedAt": "2026-11-22T21:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "COP31's climate deal hits a wall; India flags equity gap",
-       "link": "https://economictimes.indiatimes.com/news/india/india-flags-equity-concerns-at-cop31-says-climate-pact-dilutes-developed-nations-responsibility/articleshow/136078678.cms",
-       "publishedAt": "2026-11-22T21:40+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "COP31 ends without a deal: Why talks collapsed and what was left undone | HT Explainers",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW1FcUpRX0Y5TFJGb3Y1NWh1ak1udUFaLWEtd0RhWUNTT0NyMTJGQ2VBa3BWM3NCc2NhZXR4eDhVVy1Lc1lrLUMwTWN1cjRuZG5rQ2JzalJ1LWdZQ2RvbV9wb05VU3NndzFfaW5SUlJnRm1za2gxUksyQ1BKbGdMZmY4WlU5ekxQWlRzcllNbTNSbWpOU2JpN1NUcGV5UjVvOXU0bWRIN0kzTktQbkxnMWVRSXdJNEMta3gxQWRZYXpaWUlUZTRJNW01akRjUFhsd3fSAdcBQVVfeXFMTk1scEtJLXNUdjNBcDY0TGFLcU40ZV9pZURKemR6eUYxVEF1eHJRNjlXNlpOR01LRDBEaHJGWkhHWS1ROUc5dmRDdVRseE1USmtldmkzYWhNaDFtV256cHJEMGVhampRdVh5TjlrM3RzQ0didGR6TktKQTlvaUVwTmNubTJ0NXpzemtQYkpLZndrMjNvZGxpUFhFV3lncjN5VC1jekNsbV9Sb3ctdUlNMkRqLXl0dlVKUlZnaF9iSVozNVBvcV9IX1B1dVBROUF3SU1FaUxpTkk?oc=5",
-       "publishedAt": "2026-11-22T22:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Rs 28,000-crore deal: Tata Steel sells two businesses",
-     "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-to-sell-tubes-pipes-business-and-tata-steel-colors-to-apl-apollo-for-rs-28000-crore/articleshow/136078094.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "CNBC TV18",
-      "ET Manufacturing",
-      "Reuters",
-      "The Economic Times"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T21:17+05:30",
-     "score": 7.52,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Rs 28,000-crore deal: Tata Steel sells two businesses",
-       "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-to-sell-tubes-pipes-business-and-tata-steel-colors-to-apl-apollo-for-rs-28000-crore/articleshow/136078094.cms",
-       "publishedAt": "2026-11-22T21:17+05:30"
-      },
-      {
-       "source": "Business Standard",
-       "title": "Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcFktbjdrUllSZDRjUElMZDEydVFhN09nZTEwVnY3MnlZSkhRVG1ldEcxbkUwc3NnOWhmYVNDWXpXY3dxejA1RlVJQmFvbVRXWC0xczdhN2pBaFNIRFctUEFYTTQtODA4UXhsLUhNOE11RnNkYWFSYVVkb2N6bTBBT0ppbVVYWGpHd0hNTUUwQ0ZpSUI3LUw1d3lrdTZKWUxZS0RycmU4bXhQWlpCeUFRMDhuYXlBaWhhNEtnM2tHSnF3Rjk3MEV0VUJkNFR0VmZwcEI5ZWdVVlBQUdIB3wFBVV95cUxPSWRoamVCaGpqT1Z1RlBpNi00UXVvdWRBWkVHdEN2LVRRS3I5MzViTTBLRHRPVDZ1SGNyVWVLUHdmeEEzcThoQUtVRVRxV3V1YmlMTHJhVmhqbVlwd0lEY2s5eXoxSk84cmpmZkR6WUZjVkU5S3NCOFVlMFBSeHNlb19TSTZFQ1hmTXVYTHBUdzJxYmo5cmxmVzBQbUp0MzRDTjViM0NkaWU4MjVmZ19fVGNmMVFYUHdkY2szVEIyVmM2U3JfRzgzOXFjS2E4eGtvZ3haR2JtQ3J3N3g0MUFv?oc=5",
-       "publishedAt": "2026-11-22T21:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hyderabad Police issue alert over terror threat email; security checks conducted at key locations",
-     "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-issue-alert-over-terror-threat-email-security-checks-conducted-at-key-locations/article71731583.ece",
-     "source": "The Hindu",
-     "sources": [
-      "India Today",
-      "Telegraph India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-22T23:47+05:30",
-     "score": 6.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Hyderabad Police issue alert over terror threat email; security checks conducted at key locations",
-       "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-issue-alert-over-terror-threat-email-security-checks-conducted-at-key-locations/article71731583.ece",
-       "publishedAt": "2026-11-22T23:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least 4 killed in Russian drone attacks on Kyiv region, officials say",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmFwN2pYTHZEVndFX2hfN3VOQnduN3pEYnZXa2tfT1d1UGZDejk3ZU11dkwwLTdsUTltdm0taU8wTnpNTkZVV045Z3pkc0czd2FSS1lEZDhyLVVCNFJvNk9xUHR2ZUxydnAyYTJDVzd3RWIwQ1E0YjAyc2R6bkpkbkt1aThfVldjUGRKbkhXanhraVo3SkJHcHBuMmxBcXJreDhQSEx1QV9ZUXhDOHdhbmZMRkZoeVBOXzJ5ag?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Bangkok Post",
-      "Daily Sabah",
-      "Mezha.net",
-      "Reuters",
-      "The Hindu",
-      "Цензор.НЕТ"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-22T21:26+05:30",
-     "score": 6.55,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "At least 4 killed in Russian drone attacks on Kyiv region, officials say",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmFwN2pYTHZEVndFX2hfN3VOQnduN3pEYnZXa2tfT1d1UGZDejk3ZU11dkwwLTdsUTltdm0taU8wTnpNTkZVV045Z3pkc0czd2FSS1lEZDhyLVVCNFJvNk9xUHR2ZUxydnAyYTJDVzd3RWIwQ1E0YjAyc2R6bkpkbkt1aThfVldjUGRKbkhXanhraVo3SkJHcHBuMmxBcXJreDhQSEx1QV9ZUXhDOHdhbmZMRkZoeVBOXzJ5ag?oc=5",
-       "publishedAt": "2026-11-22T21:26+05:30"
       }
      ]
     }
