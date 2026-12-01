@@ -1,6 +1,175 @@
 {
- "updated": "2026-12-02T03:25+05:30",
+ "updated": "2026-12-02T05:12+05:30",
  "hours": [
+  {
+   "hour": "2026-12-02T05:00+05:30",
+   "generatedAt": "2026-12-02T05:12+05:30",
+   "feeds": 10,
+   "headlines": 161,
+   "stories": [
+    {
+     "title": "Billionaire philanthropist Warren Buffett dies at 96",
+     "link": "https://indianexpress.com/article/world/billionaire-philanthropist-warren-buffett-dies-at-96-10987445/",
+     "source": "The Indian Express",
+     "sources": [
+      "Al Jazeera",
+      "The Guardian",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 4,
+     "publishedAt": "2026-12-02T05:08+05:30",
+     "score": 4.99,
+     "summary": "Son Howard Buffett says: ‘Berkshire and the world lost a man who meant so much to so many’ Warren Buffett, the famed investor and philanthropist, died Tuesday at 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+     "image": "https://images.indianexpress.com/2026/12/1-2024-05-05T164152.066_20261201233754.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Billionaire philanthropist Warren Buffett dies at 96",
+       "link": "https://indianexpress.com/article/world/billionaire-philanthropist-warren-buffett-dies-at-96-10987445/",
+       "publishedAt": "2026-12-02T05:08+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Billionaire investor Warren Buffett, the 'Oracle of Omaha', dies at 96",
+       "link": "https://timesofindia.indiatimes.com/business/international-business/billionaire-investor-warren-buffett-the-oracle-of-omaha-dies-at-96/articleshow/136351952.cms",
+       "publishedAt": "2026-12-02T04:58+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+       "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+       "publishedAt": "2026-12-02T04:50+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+       "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+       "publishedAt": "2026-12-02T04:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delimitation Bill in Rajya Sabha now",
+     "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "NDTV",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 3,
+     "publishedAt": "2026-12-02T01:20+05:30",
+     "score": 3.36,
+     "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
+     "image": "https://th-i.thgim.com/public/incoming/vml2kk/article71766702.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000473B.jpg",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Delimitation Bill in Rajya Sabha now",
+       "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
+       "publishedAt": "2026-12-02T01:20+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
+       "publishedAt": "2026-12-02T00:54+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Why Assam's 2023 Delimitation Is In Focus As Bill Clears Lok Sabha",
+       "link": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
+       "publishedAt": "2026-12-02T00:44+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-02T04:02+05:30",
+     "score": 2.81,
+     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+       "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-02T04:02+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
+       "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+       "publishedAt": "2026-12-02T03:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
+     "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "The Hindu"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-02T03:53+05:30",
+     "score": 2.78,
+     "summary": "Visuals showed women MPs accompanying PM Modi as he walked down the Lok Sabha corridor towards the exit after the passage of delimitation bills.",
+     "image": "https://c.ndtvimg.com/2026-12/n8427bvk3_modi-with-women-mps_625x300_01_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
+       "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
+       "publishedAt": "2026-12-02T03:53+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "‘Big day for India, a big day for women power’: PM Modi",
+       "link": "https://www.thehindu.com/news/national/big-day-for-india-a-big-day-for-women-power-pm-modi/article71766610.ece",
+       "publishedAt": "2026-12-02T00:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"Not Looking For Agreement\": Trump Rules Out Deal With Iran",
+     "link": "https://www.ndtv.com/world-news/donald-trump-rules-out-deal-with-iran-12404215#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "Times of India"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-02T01:33+05:30",
+     "score": 2.39,
+     "summary": "Clarifying Washington's posture towards Tehran's leadership against this backdrop, the US President noted that while he is not actively seeking a change of leadership in Iran, he would raise no objection if a political upheaval were to unfold.",
+     "image": "https://c.ndtvimg.com/2026-11/vuqp7c3o_donald-trump-_625x300_20_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "\"Not Looking For Agreement\": Trump Rules Out Deal With Iran",
+       "link": "https://www.ndtv.com/world-news/donald-trump-rules-out-deal-with-iran-12404215#publisher=newsstand",
+       "publishedAt": "2026-12-02T01:33+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Not looking for agreement': Donald Trump rules out deal with Iran",
+       "link": "https://timesofindia.indiatimes.com/world/us/not-looking-for-agreement-donald-trump-rules-out-deal-with-iran/articleshow/136344929.cms",
+       "publishedAt": "2026-12-01T23:52+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T03:00+05:30",
    "generatedAt": "2026-12-02T03:25+05:30",
@@ -29049,175 +29218,6 @@
        "title": "Oil Markets Are Betting on a Surplus That Hasn't Arrived Yet",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVp2dGdrck4zdEVLVGNQaUFSUHpuT0NxdUFKdzRob0JQQXZHRTcyYTVIdjd1b216cTBocDJDb0JhVVhSY3RGXzQtNVFqWlRpU3BGUVg4NGhaM1lnN0ZoNXowbXZpTzF5ME9PeWxrVkpORGpIOWViYWpIOXNBZUVLc1ZCSFg3U1hVd3Jya2Fmdm02Z3E1cFNfX0tkSElRbkVJcjI3bnJn0gGrAUFVX3lxTFAxZ2xzZmJBY19mbUFwMUpFenRfUmFGZEF3SHJNZFo2MFdyZEpsckVhMnBsSGY2eHMzTk1UVVZpVU9PdkVzbXpLSUhzV2F6bGxzdTJVX1RKdkh4Y2pzR3ZMYVA4Wi1sSUh3WlFvZmpxQk9vWnZuX0lvY010V0dQZ2dMVDg0UGNBOXhTa1FwamtFcFZRS3JvLWxla2VBVThTWUhiVkpVaUYwdDI5RQ?oc=5",
        "publishedAt": "2026-11-23T05:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T06:00+05:30",
-   "generatedAt": "2026-11-23T06:33+05:30",
-   "feeds": 16,
-   "headlines": 112,
-   "stories": [
-    {
-     "title": "Watch: Russian warship bursts into flames amid suspected Ukraine drone attack in Libya",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-russian-warship-hit-by-suspected-ukrainian-drones-at-benghazi-naval-base-bursts-into-flames/articleshow/136085577.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Naval News",
-      "The Guardian",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T04:51+05:30",
-     "score": 8.09,
-     "summary": "A suspected Ukrainian sea drone attack targeted a Russian warship at the Benghazi port, causing significant damage. Reports indicate that two drones successfully struck the corvette Merkury while it was docked to refuel. Libyan officials confirmed the incident and conducted an investigation into the attack's origin. Additionally, another drone attack occurred on a Malta-flagged commercial vessel off the coast.",
-     "image": "https://static.toiimg.com/photo/msid-136085591,imgsize-11792616.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Russian warship bursts into flames amid suspected Ukraine drone attack in Libya",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-russian-warship-hit-by-suspected-ukrainian-drones-at-benghazi-naval-base-bursts-into-flames/articleshow/136085577.cms",
-       "publishedAt": "2026-11-23T04:51+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
-       "link": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-       "publishedAt": "2026-11-23T03:03+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-       "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-23T01:58+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Russian warship hit by suspected Ukrainian drones at Benghazi naval base, bursts into flames",
-       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOT2hocENsSm9ubTFJdFFxVnNhcWpiejBSR2hzTU9xY1hIZHQyWFlnX3Q2dkM5REpJcnJKbGVjazYzYXZPS1JldHNNajY4OFl3ckZMSVdzR2dFQjdsYkE5ZGNGRWtuQkpESlFQdVp1UnBON19qQ3c0MVU4YTNPTDRKTmVPMm5DOGlLR09CcmpXRm1kdG13aUJzSF9XVWN3ZTBrMEhHazJXU1lQbG82QmpTYm13WnJUTXRnRm44OVZRLVJneEdENnpOSTdDaDEtWUgxbXJONEctd0ZfdHZmMzdiU1JYMVl2RjRFcDZ1d2tLSlRhNUQxRHp0SHpMek1zRHZMd0xNYnlfejA3dTQ?oc=5",
-       "publishedAt": "2026-11-23T04:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 3",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW5XYWRBUjBnbU5HYjFzMHpTcUZXb0R5MnNtWTg4cHhIRVI4QjgtLWVkeXVUeFk3b0FrTE85eGlGNWdDc21DMWRwaWdjX21yb3NxYXBqUGNHYXROaklvaG0xa3k1TGs1UldxZmZyZGdCVEl5Z0NQcXZpSG9ZWjFibUFXSEFuemZmdFd5N3h3?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Only Kollywood",
-      "Sacnilk",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T01:35+05:30",
-     "score": 7.24,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 3",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSW5XYWRBUjBnbU5HYjFzMHpTcUZXb0R5MnNtWTg4cHhIRVI4QjgtLWVkeXVUeFk3b0FrTE85eGlGNWdDc21DMWRwaWdjX21yb3NxYXBqUGNHYXROaklvaG0xa3k1TGs1UldxZmZyZGdCVEl5Z0NQcXZpSG9ZWjFibUFXSEFuemZmdFd5N3h3?oc=5",
-       "publishedAt": "2026-11-23T01:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Go public or stay private: Tata Sons gears up for decision this week",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/go-public-or-stay-private-tata-sons-gears-up-for-decision-this-week/articleshow/136083498.cms",
-     "source": "Times of India",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T02:52+05:30",
-     "score": 6.76,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136083505,imgsize-92750.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Go public or stay private: Tata Sons gears up for decision this week",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/go-public-or-stay-private-tata-sons-gears-up-for-decision-this-week/articleshow/136083498.cms",
-       "publishedAt": "2026-11-23T02:52+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Go public or stay private: Tata Sons gears up for decision this week",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdFR0TzVOaS05aDVsUDRxSHNrbXluRkZXbFctblpRTEtzd1FqQUdQUHpPMU80ZFBQMVJ5aDUwS1UyVzgzcU5rZktPR0R5YXFDalhFV2o5UUhwa1NFSXo2Vk8ya0MwR3hiS2w0SVZ4WXREV3JiYlZsc292UTUzTWJqb0dpM1FfT1ExdFVVVXBhSnZNSDhhbEExMjkwMExRRWszbXEtZ25TMlZ3VXMtWm96U05mLWFSb0VwN1dGTXFtQTFSSDZPNmZsRkNleFVheS1LWmJKUllpTExxZk0yZ1dSNmx6MzBSWDZS?oc=5",
-       "publishedAt": "2026-11-23T02:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump threatens fresh strikes on Iran after New Year if talks fail",
-     "link": "https://timesofindia.indiatimes.com/world/us/trump-threatens-fresh-strikes-on-iran-after-new-year-if-talks-fail-accuses-tehran-of-stalling-negotiations/articleshow/136083179.cms",
-     "source": "Times of India",
-     "sources": [
-      "CBS News",
-      "Iran International",
-      "News On AIR",
-      "The Times of India",
-      "The Times of Israel",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T01:35+05:30",
-     "score": 6.34,
-     "summary": "US President Donald Trump has issued a warning to Iran regarding potential military strikes after New Year. He accused Tehran of stalling negotiations and escalating military aggression. Iranian officials were described as being more aggressive in their diplomatic efforts post-elections. The IRGC claimed responsibility for attacks on US military positions in Bahrain in recent conflicts. Additionally, anti-government…",
-     "image": "https://static.toiimg.com/photo/msid-136083188,imgsize-52436.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Trump threatens fresh strikes on Iran after New Year if talks fail",
-       "link": "https://timesofindia.indiatimes.com/world/us/trump-threatens-fresh-strikes-on-iran-after-new-year-if-talks-fail-accuses-tehran-of-stalling-negotiations/articleshow/136083179.cms",
-       "publishedAt": "2026-11-23T01:35+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Trump threatens fresh strikes on Iran after New Year if talks fail, accuses Tehran of stalling negotiatio",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOY1k3NF9NOTJrMWxNNDNaZmNjZHoyc0JydnZJdFJqZUU5ZlJBUmV0QVhmY0VjUnYyY1BSNVFiMWlrd1BpVEFVcHZJbkhZbTdFeXB6OEpxQ3Fqb2J0T3ExTzlJaWV6Q0I5ajlIeG94OUlVTjgtNnVHRFM2aTFIanhleGpuZHpsSUNqSk5wYnlQVUx2RFVna0QwZ0xTWGx5Q2JWYkpOVWRMa0htd2I2d2kyaTBLNmRzMGVFY3hPVUJicjBYd3Q3UjBCRlozSlVEUl9scW9FOVRkSms4SWp5REJmOGV0SWJ0Q2Vqald6MzFuUG05SnpmZXpDMEFHSzl3cU8zdXN3QnNUNEQ?oc=5",
-       "publishedAt": "2026-11-23T01:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US-Iran War : Houthis claim strikes on Saudi oil refinery, radar; at least 6 injured",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMUJtUU43cGtFVW1aQ1FRX3d0ZUxxNFkySnQ5REFsY3RiV3hkb0RIRS1oRTlYcnZIRXpCWGowcTVQNlVsSnVwbjR4eURjMnRVYXpwTklYc0ZSeU1Lb1JwdzZnSjZrdktwb094NkhfZDZQanRKS3pUOU9nbU1iamt1TEtLYjhTUzNpTFNxUXFQS3ktY1gyUEszbWZERTJMN3FNb09TdVZYQkxVaHZVMlFZekhhNGFqZWI5UFFxazIwZ0tDU0VxVkF5T3ZoUU01NlphdUxYejBLbjVvMGk5VU8wc0FfVUIxSEF5NVQycFh0Q01SWTZjTkZiSHRFcm90U01SeHljZg?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Mehr News Agency",
-      "Telegraph India",
-      "The Indian Express",
-      "The Times of India",
-      "https://houseofsaud.com/"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T05:37+05:30",
-     "score": 5.97,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "US-Iran War : Houthis claim strikes on Saudi oil refinery, radar; at least 6 injured",
-       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMUJtUU43cGtFVW1aQ1FRX3d0ZUxxNFkySnQ5REFsY3RiV3hkb0RIRS1oRTlYcnZIRXpCWGowcTVQNlVsSnVwbjR4eURjMnRVYXpwTklYc0ZSeU1Lb1JwdzZnSjZrdktwb094NkhfZDZQanRKS3pUOU9nbU1iamt1TEtLYjhTUzNpTFNxUXFQS3ktY1gyUEszbWZERTJMN3FNb09TdVZYQkxVaHZVMlFZekhhNGFqZWI5UFFxazIwZ0tDU0VxVkF5T3ZoUU01NlphdUxYejBLbjVvMGk5VU8wc0FfVUIxSEF5NVQycFh0Q01SWTZjTkZiSHRFcm90U01SeHljZg?oc=5",
-       "publishedAt": "2026-11-23T05:37+05:30"
       }
      ]
     }
