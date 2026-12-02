@@ -1,6 +1,183 @@
 {
- "updated": "2026-12-03T01:25+05:30",
+ "updated": "2026-12-03T03:26+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T03:00+05:30",
+   "generatedAt": "2026-12-03T03:26+05:30",
+   "feeds": 16,
+   "headlines": 242,
+   "stories": [
+    {
+     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "The Hindu",
+      "The Kyiv Independent"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-03T03:11+05:30",
+     "score": 8.71,
+     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+       "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-03T03:11+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "17 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
+       "link": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431#publisher=newsstand",
+       "publishedAt": "2026-12-03T01:07+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+       "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+       "publishedAt": "2026-12-02T22:42+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Russian attacks across Ukraine kill at least 17, including eight in Kyiv",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
+       "publishedAt": "2026-12-02T22:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Lensmen Reviews",
+      "NDTV",
+      "Sacnilk",
+      "Telegraph India",
+      "The Economic Times",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-03T00:41+05:30",
+     "score": 8.59,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
+       "publishedAt": "2026-12-03T00:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+     "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "The Hindu",
+      "The New York Times",
+      "UN News"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T02:12+05:30",
+     "score": 7.1,
+     "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+       "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-03T02:12+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "More Than 100 Feared Dead On Migrant Boat Off Mauritania",
+       "link": "https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand",
+       "publishedAt": "2026-12-03T01:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "AAP asks Lok Sabha Speaker to disqualify MP",
+     "link": "https://timesofindia.indiatimes.com/india/aap-asks-lok-sabha-speaker-to-disqualify-mp/articleshow/136389922.cms",
+     "source": "Times of India",
+     "sources": [
+      "Babushahi.com",
+      "NDTV",
+      "Punjab Newsline",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T01:19+05:30",
+     "score": 7.02,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136389977,imgsize-826416.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "AAP asks Lok Sabha Speaker to disqualify MP",
+       "link": "https://timesofindia.indiatimes.com/india/aap-asks-lok-sabha-speaker-to-disqualify-mp/articleshow/136389922.cms",
+       "publishedAt": "2026-12-03T01:19+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "AAP asks Lok Sabha Speaker to disqualify MP",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VjNFhtZ1NTZ2YwTGV4QmxxUkJEQktJTlpwYy02dHJrcjFiYTcyS0NGNVFjcV9ZcGRnZlpBTDVtWHpMWXh1UFVqUmhyNXlESmZqTVJzYWNrb2ZLanl4TDFfYUVneEZZajRCeEZ1N1pZbERwMkd3UFU4Y0IzejJIbFRjeW44TmhwZEUyNnNabXdaQkh4Ym9uZ3FYeURHUjFZbXNRQmF2djdtS25DZWdIaw?oc=5",
+       "publishedAt": "2026-12-03T01:19+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US parents sue Google demanding removal of Gemini AI from schools",
+     "link": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "9to5Google",
+      "Al Jazeera",
+      "RuntimeWire",
+      "TradingView",
+      "VentureBeat",
+      "blog.google"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T02:40+05:30",
+     "score": 7.01,
+     "summary": "Parents allege Gemini AI harms students' critical thinking as company says it would consider claims.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "US parents sue Google demanding removal of Gemini AI from schools",
+       "link": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+       "publishedAt": "2026-12-03T02:40+05:30"
+      },
+      {
+       "source": "TradingView",
+       "title": "Google Introduces Gemini 4 Live, Gemini 4 Live Translate",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTN0b24wM3huYmZjYXV0R2QtYUtqSFFSX3lFbVpIUXRFckpLaURKZW9xYUFoT1RkZ3Frb3h6NTE5WEw2OFZJZGpyeExGSEg5X0xiT1FOY0xTbE9EcXNXWGczSTZSV0dCbWhxQlR0NnN4ZXR1TTJiR2YwR2ZxTGx3Q3hBQ2dYZlJxdVdKamVHc204amdWMkxpTzdaTTh3WWZQOFhuNTZRZmNBZ0NBNE5meUhNSkMtSzdkb0xrblpZcldhcWs?oc=5",
+       "publishedAt": "2026-12-02T23:06+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T01:00+05:30",
    "generatedAt": "2026-12-03T01:25+05:30",
@@ -29018,199 +29195,6 @@
        "title": "Iran says it will use all available tools against US naval blockade",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1lNE85X2RXWFl6LXlhcnFfYWV3R1pWZnZ5UFVPaWVrTy04MFIyRndvS1RKYUZxTlVNekRfcUlqeE83T2h5Y2I2RWJSUkkybnliUDNwQ0RkYU54VnE4cHNhZHB6TGE2M3hkN05panQtVEF2MERHNjg1Sjk1allic05razJYNGNzYW1vdkl4SzFSZ29pTzRkM0ZYRkhzZzDSAaQBQVVfeXFMTWo5MEtXSHpmV0VaWUVjUTdUd0tRNGl6eG9KUDJLVTJuMmZtQUxqcVVmaGUzLWRna3BETllzajUxbkhTVGdqNEJvUnZGUWpKbEFwWDY1NThNX2E1bUhGdVQzQXQxdFZvLTc2d0lPM0YyX2NOWlNKRzRCeW1nS1A1dTBZWEhDY0xzNWJ2dlpYQW9MMElxbEpWNzd2WmhrZ19MTXY3c18?oc=5",
        "publishedAt": "2026-11-23T17:04+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T20:00+05:30",
-   "generatedAt": "2026-11-23T20:30+05:30",
-   "feeds": 16,
-   "headlines": 329,
-   "stories": [
-    {
-     "title": "Hacker sentenced for leaking Grand Theft Auto VI clips during cybercrime spree",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkc3TWRPOTBCLTVUTEtwYkJJNzRPc2ptLXBCeHJkdHI0eUl2SXFIYmo2RUsyQUZRUlFQOHBVQzgtT1NnVl9ieVVvR3dkdHE3SXhzR3A0QXltMU5ZVlR1YjRJSU1HZ0FpU1E1MDV1SXpHZUdIWlpNd0xLZTBGUlprN0ZwTkx0THkxSVFhTVdENTJoYXpORkh1cjJCRHRWMjl5c3QxRWdCV2VtRmpXOTZvV0dQS0c?oc=5",
-     "source": "Sky News",
-     "sources": [
-      "BBC",
-      "Diplomacy and Law",
-      "Gulf News",
-      "Sky News",
-      "The Conversation",
-      "The Independent",
-      "The Verge",
-      "WIRED",
-      "Yahoo"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-23T19:29+05:30",
-     "score": 9.88,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sky News",
-       "title": "Hacker sentenced for leaking Grand Theft Auto VI clips during cybercrime spree",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkc3TWRPOTBCLTVUTEtwYkJJNzRPc2ptLXBCeHJkdHI0eUl2SXFIYmo2RUsyQUZRUlFQOHBVQzgtT1NnVl9ieVVvR3dkdHE3SXhzR3A0QXltMU5ZVlR1YjRJSU1HZ0FpU1E1MDV1SXpHZUdIWlpNd0xLZTBGUlprN0ZwTkx0THkxSVFhTVdENTJoYXpORkh1cjJCRHRWMjl5c3QxRWdCV2VtRmpXOTZvV0dQS0c?oc=5",
-       "publishedAt": "2026-11-23T19:29+05:30"
-      },
-      {
-       "source": "The Conversation",
-       "title": "What Grand Theft Auto VI can teach us about virtual romance",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTdrWTdvWFdQbTNXT2d5OFJlalRMckRkN2htV3EySFFLeElKYldKT3R2d1VuQzRaN0JrNktETWtfOC1NTXB3aUczc09qUFNGb2tndHJJSkpUcG9KaFZRbDN4WUdGOGFYb21jS3ZLMnM0eXVzMEVUS3FhbldUZmtTRjBjMlVJcHdDek9rRjkwRzRBbDJSaVFaTk1R?oc=5",
-       "publishedAt": "2026-11-23T17:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Can't Wait To Get Back To Work': Jensen Huang On Return As Nvidia Boss Amid Scandal",
-     "link": "https://www.ndtv.com/world-news/honoured-cant-wait-to-get-back-to-work-jensen-huang-on-reinstatement-as-nvidia-ceo-12366959#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "Business Insider",
-      "NDTV",
-      "NVIDIA Newsroom",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T20:14+05:30",
-     "score": 9.45,
-     "summary": "Huang, who founded Nvidia in 1993, was reinstated as its CEO 11 days after he resigned over an affair with a woman whom US intelligence agencies suspect of spying for China.",
-     "image": "https://c.ndtvimg.com/2026-11/hbdhl3rs_jensen-huang-nvidia-exit_625x300_12_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "'Can't Wait To Get Back To Work': Jensen Huang On Return As Nvidia Boss Amid Scandal",
-       "link": "https://www.ndtv.com/world-news/honoured-cant-wait-to-get-back-to-work-jensen-huang-on-reinstatement-as-nvidia-ceo-12366959#publisher=newsstand",
-       "publishedAt": "2026-11-23T20:14+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Nvidia board reinstates Jensen Huang as CEO",
-       "link": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo?traffic_source=rss",
-       "publishedAt": "2026-11-23T19:54+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Jensen Huang reinstated as Nvidia CEO",
-       "link": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
-       "publishedAt": "2026-11-23T19:45+05:30"
-      },
-      {
-       "source": "Business Insider",
-       "title": "Nvidia Reinstates Jensen Huang As CEO",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUhUVXhQMXRKaGtNdXN3MTV3UTdhVzJjZzVvcTdLU0JZZnoxWGlaU1FpYkdfU211MWpzbmN0SHZ3ZGFLT1BMV1hkV2k4ajIwYVJhaVd5ZE9vUmVpcjhJN1cxTmhvN1o4R0twOVFZMEk5RFZpTUwwT1BkWW1LY0xURzdXcVRHcDcyUFlqSjdCbGo1SXJp?oc=5",
-       "publishedAt": "2026-11-23T19:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "ENE Repeat Box Office Collection Day 5",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBQYzFFUGYwLTRBczV3SjZPRUdlSkhwTDAzY1pzRFAwR3NQSGdLQmlVclFPZVFSQjJWaUFTVy1aeDB6eXdVV0pUNUR0eV9jeFFrZ1NYaGtEVTNpcVl3Uk5ISktGMkFQQlNTMWdpZlMtaVdRcnVna0NURTRwUGxNUzZiNA?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-23T18:36+05:30",
-     "score": 8.72,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBQYzFFUGYwLTRBczV3SjZPRUdlSkhwTDAzY1pzRFAwR3NQSGdLQmlVclFPZVFSQjJWaUFTVy1aeDB6eXdVV0pUNUR0eV9jeFFrZ1NYaGtEVTNpcVl3Uk5ISktGMkFQQlNTMWdpZlMtaVdRcnVna0NURTRwUGxNUzZiNA?oc=5",
-       "publishedAt": "2026-11-23T18:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-     "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T18:28+05:30",
-     "score": 8.16,
-     "summary": "The Supreme Court directed Bengal’s 19 SIR appellate tribunals to prioritise appeals by voters whose names were deleted from electoral rolls.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/23/1600x900/logo/Of-38-31-lakh-appeals-filed-over-Bengal-s-SIR--22-_1795438693810_0MXG.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-       "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-       "publishedAt": "2026-11-23T18:28+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Hear pleas of deleted voters first, SC tells Bengal SIR tribunals",
-       "link": "https://timesofindia.indiatimes.com/india/sc-directs-west-bengal-sir-tribunals-to-prioritise-appeals-challenging-voter-exclusion/articleshow/136097298.cms",
-       "publishedAt": "2026-11-23T15:47+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "West Bengal SIR: Supreme Court orders ECI, Calcutta High Court to increase Tribunals hearing appeals",
-       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSGNCdFFuUk9YUzB4aWt0eWIzekxwYXJTR0o5ZUZmektqNzJnY1pxRTdZYVdQSG1HY0tzVWk0SlNzU3VNWXRnVjJFMVVseF9FOGY3SURfQnVUWVQ4NG0wT0JITHJvRFNtTkczU2xBcWpvMW5HUm83QXRqeUZhVlQ2dHh2Q2x0RnVfVmhCREhDSmlZZEJ5Y3NVQ3NSQ3RPVXVTVDhzSDU4Sk94UjhzNF9IeUFwbGlvV2Y1cDVIcDlZNW9oVXJOYy1DLUxxLWd2bDVSd2VSbzlZR3hCVTNiRkt6MEFxRlo2eElBclBCdnMwS1JBWC1ZSXdKWV9oY0pJZ9IBhAJBVV95cUxOa2VlYXV5dFRGbTJGekVueVVCWW1lNk1uNHl1NEl1RWtYdExIYTlXVk1qMkp0REdKN0ZKMEtIdURnSjlsODEwUktOMzQtX243SWNUeU9iT2NxLVNCN1RVd1FYVUpuN19FbWpaa0gtT2ZCa2djUzJoRlpNTnF2aGZPSUtvb1YtOEtnVzAycjktakdsX0owYXI5QVJEVWptVmdqWlVJTGtmRnpyLWtwcUV1VVRSUjZYb1EyVXRZVXZsa3dOOHRLRmxhLThMUXJ1RkoyZlJORlg3NFpEVFVfM0YyMm5SVWJRNTVXLXBIV2xobUtfZ2VsU0xXbFBlSG9hTFkzcjA1VQ?oc=5",
-       "publishedAt": "2026-11-23T15:36+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "West Bengal SIR | Defer Appeals Against Inclusions, Prioritise Appeals Filed By Deleted Voters : Supreme...",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZTJubGIySmhKYnNzTVNmVUhZdVhNMjJHVzRpTDVSa3JlZlN2S2RPZ3hmNXJXallHenN2WXhjWU5PQ3Y3U2NhOUtDN0VjdDdFbE05a1c1bFFFVW9SdVp4ekRTRlNVZXQtaEZLSnhwT0lFNmVadEgtdUR2MjZkUHZpVFh5bk5IUTluNWJBS1Q1UmpxNUxMSHhrVGJyc05adE1wWTZsTzRyTl9GMElzSXJMNG1FWDBEWGNuNzlzdlgzSHhjQVJheVJJSGMtbUdMVTNhR2NrTGlFanFQOXd5LVVLYUNVV2JERTBOSXNfVU5qNVFMeFk1SVNsZlRUNmVLS1HSAYQCQVVfeXFMTzJzNnhiUjRReWM4eFhwelVrX2ZDS3NxaHoxNkd2ckIwMXdBeldyUS05TE1rY1ctOE8wcy1RSkxFVUt1RWd2RGM3YXIta2FxMFFvRTQxUmpBc1hFakpjU3ZBbnhvbGVrSXZoa21IU21ka3lsUVhJVXl3UUxpV05VWm1uZzJJeF8xcm1oMm53TGtRZ1otaWZweW5fN2ZRWkEyb1Rnc01QTzJ5NGlTb1B4MXRfV3NfTHExU2h2ZzVlRTJxVnJEX09iOG1Ga3dhNWs4bWpqNFY5SDBveFdnVjlyRVhIWFdQRVYtNGdPbDNxSmZpNWZKQ3JrNXRJek1Ic0h3YmFuaVY?oc=5",
-       "publishedAt": "2026-11-23T15:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh vs Sindarov World C'ship: When and where to watch live in India",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-javokhir-sindarov-world-chess-championship-2026-when-and-where-to-watch-live-streaming-in-india/articleshow/136101538.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T18:14+05:30",
-     "score": 7.37,
-     "summary": "India's Gukesh Dommaraju will defend his world title against Uzbekistan's Javokhir Sindarov in the 2026 FIDE World Chess Championship, beginning November 24 in Geneva. The historic contest features two 20-year-olds and 14 classical games. The winner will receive the larger share of the USD 2.5 million prize fund. Matches begin at 7:30 PM IST, streaming live on FIDE's YouTube and Twitch channels.",
-     "image": "https://static.toiimg.com/photo/msid-136103346,imgsize-83171.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh vs Sindarov World C'ship: When and where to watch live in India",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-javokhir-sindarov-world-chess-championship-2026-when-and-where-to-watch-live-streaming-in-india/articleshow/136101538.cms",
-       "publishedAt": "2026-11-23T18:14+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Vishy Anand's Gukesh-Sindarov World Championship Predictions",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGdUVUN0dHEwTS1vejRCVThWOU5wMWZKZFZPYlVoMXV3WDBDV2lYMlpWNy1xck9BNGNMZGZrMFlZaEJGTDJtTmRuOUNxajFxSnBGZHRnLUdmUWE2UjNYS0c5WUZGUWw2Z2VKZmJJVkNkRWpaUHY2WG9vR2VuaDNwZ3ZHVkYzM2Z5Z1REelVsMjMyTGts?oc=5",
-       "publishedAt": "2026-11-23T16:27+05:30"
       }
      ]
     }
