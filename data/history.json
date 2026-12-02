@@ -1,6 +1,179 @@
 {
- "updated": "2026-12-02T18:35+05:30",
+ "updated": "2026-12-02T20:49+05:30",
  "hours": [
+  {
+   "hour": "2026-12-02T20:00+05:30",
+   "generatedAt": "2026-12-02T20:49+05:30",
+   "feeds": 16,
+   "headlines": 338,
+   "stories": [
+    {
+     "title": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
+     "link": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece",
+     "source": "The Hindu",
+     "sources": [
+      "NDTV",
+      "Scroll.in",
+      "The Economic Times",
+      "The Hindu",
+      "The Quint",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-02T20:11+05:30",
+     "score": 9.64,
+     "summary": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the last couple of days",
+     "image": "https://th-i.thgim.com/public/incoming/c1dp8v/article71769942.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000262B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
+       "link": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece",
+       "publishedAt": "2026-12-02T20:11+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Rohit Pawar Quits NCP(SP) Posts Over Its Delimitation Support, Meets Top Congress Leader",
+       "link": "https://www.ndtv.com/india-news/rohit-pawar-quits-party-posts-after-ncp-sp-votes-in-favour-of-delimitation-bill-12407297#publisher=newsstand",
+       "publishedAt": "2026-12-02T18:31+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Rohit Pawar quits NCP (SP) posts over delimitation Bill",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rohit-pawar-resigns-from-ncp-sp-posts-over-differences-with-party-on-delimitation-bill/articleshow/136373544.cms",
+       "publishedAt": "2026-12-02T17:32+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Big NCP(SP) split over delimitation vote: Rohit Pawar resigns from all party posts",
+       "link": "https://timesofindia.indiatimes.com/india/big-ncpsp-split-over-delimitation-vote-rohit-pawar-resigns-from-all-party-posts/articleshow/136373044.cms",
+       "publishedAt": "2026-12-02T17:18+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Big NCP(SP) split over delimitation vote: Rohit Pawar resigns from all party posts",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlV5VVpuejJjc3diUE1IMDJPSmNER0t4RTFIejhyQVBURkZkU1RpdV9XTDQ5YjhMYzV2WEd1ZlRkVkJPSzRlUXJPSFlMWlNoVklzZHZwZWl0Q3FOUkVRWVZXTGx1Y0R6QTZqTWZuNkpXWlJOZG1VRXRoSG5SblFscVJrNXFsU0IzdFkyNVhRZFdNWW5LWFVLb2hTZ3BYeFNSdnA0NHBDSFFGRkVMNUNGTEhZSWRzUC1FS3FoM19PcUFNTTFQVnFpSWk5djBid2xGd0RobGhmSUxpOVcyR0NDSA?oc=5",
+       "publishedAt": "2026-12-02T17:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
+     "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The News Minute"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T20:43+05:30",
+     "score": 7.48,
+     "summary": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/Narendra_Modi_1796216492371_0w2w_1796216492540_FaSX_3d70955a-d6d0-43c1-86ca-edc720ad0adc_0EwS.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
+       "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+       "publishedAt": "2026-12-02T20:43+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi appeals to all parties to back delimitation bills in Rajya Sabha",
+       "link": "https://www.hindustantimes.com/india-news/pm-modi-appeals-to-all-parties-to-back-delimitation-bills-in-rajya-sabha-101796216455006.html",
+       "publishedAt": "2026-12-02T18:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T19:27+05:30",
+     "score": 7.27,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+       "publishedAt": "2026-12-02T19:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delhi police to book Youth Congress workers over protest outside Kanimozhi’s house",
+     "link": "https://www.hindustantimes.com/india-news/delhi-police-to-book-youth-congress-workers-over-protest-outside-kanimozhi-s-house-101796223443906.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T20:27+05:30",
+     "score": 7.03,
+     "summary": "Kanimozhi accused the Congress of changing its language towards the DMK depending on its political requirements",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Asked-which-MPs-would-receive-additional-security-_1796223435854_YEyp.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Delhi police to book Youth Congress workers over protest outside Kanimozhi’s house",
+       "link": "https://www.hindustantimes.com/india-news/delhi-police-to-book-youth-congress-workers-over-protest-outside-kanimozhi-s-house-101796223443906.html",
+       "publishedAt": "2026-12-02T20:27+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Indian Youth Congress protest against DMK’s Kanimozhi outside her Delhi residence",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUFhGZHhCZGFiaHIxTVFYMTdrNWxTSkhTUDBtdXN4Q2I5X045UmduaVRSVkdGMl9GbVh1OVh6ckY3VEtwX0dzUFZCemRfRTN3VzFwOFc5V0NxX29FVFdTcTJNMWxrTzZkRFRGSXVQT2xTcGdPMmpCY1VEanJ0d0lpcTJnU2wyS3pwQl93S3JTbEV0LWMzakVQNDVic0JMOXQ1NU1aMHd2cTdmcHNyLWpTcExFYkNSRmQzTmdlbW1vcVdPQzNzTE82c3AyQjJqOE9aYm15dFJR0gHcAUFVX3lxTFBaTEZZVnNBSEJuM1h6MVZ6SURSVTFBOFo1em5CeXc4SXRIREJfaWxNSXAzUk9ncjM2ZHVvOTMxNFFzWERvcUdCZkpBNl9INkhLc0NSeEdGMjhSXzVwUjdtUU1ackJWTE05cHRQRW5tb3pfZTM5dzgxUnAxdG5CanNUczhOejVaNmg1UGVwNE1kNVNXUUFwRzc2MjhFektHUkZfdkFEMjlQcGFZcmg5eldiMmZaX05xc2ZEcVhfemxVMWxsOGhwdjdqcUhXemVqejZpQUR1RmtxSnNHRFY?oc=5",
+       "publishedAt": "2026-12-02T16:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The News Minute"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T18:00+05:30",
+     "score": 7.03,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
+       "publishedAt": "2026-12-02T18:00+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T18:00+05:30",
    "generatedAt": "2026-12-02T18:35+05:30",
@@ -29061,174 +29234,6 @@
        "title": "India announces $1.6-billion package for Nepal as Modi, Balen Shah unveil joint vision to reset ties",
        "link": "https://www.hindustantimes.com/india-news/india-unveils-1-6-billion-development-package-for-nepal-as-both-step-up-cooperation-101795429639378.html",
        "publishedAt": "2026-11-23T15:57+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T16:00+05:30",
-   "generatedAt": "2026-11-23T16:35+05:30",
-   "feeds": 16,
-   "headlines": 330,
-   "stories": [
-    {
-     "title": "Box Office collection: Ramayana crosses Rs 944.94 cr net; earns Rs 2.19 crore by 1 pm",
-     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-day-19-live-ranbir-kapoor-sai-pallavi-and-yash-starrer-earns-rs-2-19-crore-india-net-so-far/articleshow/136096233.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "Wisevoter"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-23T15:31+05:30",
-     "score": 10.9,
-     "summary": "'Ramayana' earned Rs 2.19 crore India net by 1 pm on Day 19, per Sacnilk, taking its total to Rs 944.94 crore net and Rs 1,129.08 crore gross. Directed by Nitesh Tiwari and starring Ranbir Kapoor, Sai Pallavi and Yash, it released on November 5, 2026. Part two is tentatively set for Diwali 2028.",
-     "image": "https://static.toiimg.com/photo/msid-136096270,imgsize-141408.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Box Office collection: Ramayana crosses Rs 944.94 cr net; earns Rs 2.19 crore by 1 pm",
-       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-day-19-live-ranbir-kapoor-sai-pallavi-and-yash-starrer-earns-rs-2-19-crore-india-net-so-far/articleshow/136096233.cms",
-       "publishedAt": "2026-11-23T14:44+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBQYzFFUGYwLTRBczV3SjZPRUdlSkhwTDAzY1pzRFAwR3NQSGdLQmlVclFPZVFSQjJWaUFTVy1aeDB6eXdVV0pUNUR0eV9jeFFrZ1NYaGtEVTNpcVl3Uk5ISktGMkFQQlNTMWdpZlMtaVdRcnVna0NURTRwUGxNUzZiNA?oc=5",
-       "publishedAt": "2026-11-23T15:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Fossil fuels fuel political fissures at UN climate talks",
-     "link": "https://economictimes.indiatimes.com/news/india/fossil-fuels-fuel-political-fissures-at-un-climate-talks-cop31/articleshow/136095851.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "BBC",
-      "Drishti IAS",
-      "The Economic Times",
-      "The Economist",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T14:32+05:30",
-     "score": 8.16,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Fossil fuels fuel political fissures at UN climate talks",
-       "link": "https://economictimes.indiatimes.com/news/india/fossil-fuels-fuel-political-fissures-at-un-climate-talks-cop31/articleshow/136095851.cms",
-       "publishedAt": "2026-11-23T14:32+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkRpNkxWeXdiVHlkMThkYUhfdnc2Zk1mNFZBQVZRakYzZkExcWRlMGZpb2x5My1TdTYyUUNfdHhMSkFXNUlHVWhMbUF5ZHplV3kzYlJ1bFc1MEUxS0ctZ0ZyVnhxRTN1Y2ZWTjdDZTNTTTUwdVg2MEsyc2ZKQWlBQUtoQzhwRTJIYnl3eTZDemVuN3F4Y1lNVmtEcG15bURqRzNHVmp1Y3daeHpfYU90VDBPQUhuUVhZemxzei1aRkRyajlwZnhoVHFZY9IB0gFBVV95cUxQTTFqTkRZaXdNNHN2SWJ6SVNzcElOT19qOXF2VXNyd3pwRjcxQlBGcWpyaXlsUmt1Q19YUWowZkdVU1A2QkFqd0pRNHFyLV9XS2k0SG13VXpfWkI5STRRMVVBcUcxS25zaTVKYjMzREZJV0pBMWpvVDI4X3F3RW1KdVVEUTlaNGVET0RhVkc2VzJaX0E5OGNiYWFOYkVwcnNoTk9zcUlrM3dCU3l3NWxfaUxwX2lIMnhHc2poa2pMbEwyakN4a2dFcS1IRWR2MkdKNFE?oc=5",
-       "publishedAt": "2026-11-23T13:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Rakesh Bedi recalls 'Ek Duuje Ke Liye' craze; says it was bigger than 'Dhurandhar';'I used to get death t",
-     "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOWm5oUnVUa3NIa0I3MkZxSnlfcVJHbGZZUW5fUlNDeHlUWURuYnpETTBCR0lhNUhXRzAtcDQ3VjZoaUtQQ2RPSHNaZXJHc0ZDanZfeDZfNUU4QlRocjNaSHozOEQ3VmtZNHpXY0U4T2NCQ2w0QnJicGEta01wWHJfM0lzM0RaZHNna3hHSHM1M1RWTHlLT2J5dXJUbDJOS0EyTkpZNFpKWXhHZFpXblFBVUZCb0JnM1pveFdHME9kVUdyMjUxYkszVGZnQ1otX2NXcVJ6bUdScTlWelJtcVA5RVBISFdTVk84ZnJKSEhxT1hRODZNYWJyOENiWHpUX3Z1N2dHZ0dDWkJKLVB6UmRQR1pJU3o2OHdYaHk1NXRFajhsckRKbDlCUjQ4bmZFbWFCNnFlajRQT1F0c25pazQxcExVNTdxUTTSAcwCQVVfeXFMTXVCcUo4M0U2QXAxTUk5MTYxRUJDYWtTM1NwM19Jd2NCdUhocjBycl9PNE5aTWU3Ty1sd3RiQmwwQjhvaFhYY25xclFUeVg5T2JFN1ZPZmwzVWtwVDJQc2w5b18yYUltMjl1OURjTGt5aEZfQnpuVnZZa1BnemxTWUxTTlhmLXFoRnFzakpvX1h1MWo2Rkgtem5pMGhRdGNLUXVFUVpuWXE2WFdEZm9tQmx6YVU4R2NjQjdPOGMyVlJ4bm9OODIxSjh0b1p3TFNpYVVYcFZ6X2YtTS16NlUydXE5OEU1MVZ2Um5tN0dOMmpyN3gwRl9GU0tuZ2lZZDhrVjNFTDZpVDJtNEp3TnI0ZUdtSVZoVUJWaXU1RHg1X2RUdlh2VG1YOUlQOVk3eVdlTHJ2Tmd6Tk0zdVZzVHFuUG12QnZ0eWh3c2xZNGg?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "Ahmedabad Mirror",
-      "Bollywood Hungama",
-      "India News Network",
-      "News On AIR",
-      "Pragativadi",
-      "The Times of India",
-      "www.pib.gov.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T11:15+05:30",
-     "score": 7.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "Rakesh Bedi recalls 'Ek Duuje Ke Liye' craze; says it was bigger than 'Dhurandhar';'I used to get death t",
-       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOWm5oUnVUa3NIa0I3MkZxSnlfcVJHbGZZUW5fUlNDeHlUWURuYnpETTBCR0lhNUhXRzAtcDQ3VjZoaUtQQ2RPSHNaZXJHc0ZDanZfeDZfNUU4QlRocjNaSHozOEQ3VmtZNHpXY0U4T2NCQ2w0QnJicGEta01wWHJfM0lzM0RaZHNna3hHSHM1M1RWTHlLT2J5dXJUbDJOS0EyTkpZNFpKWXhHZFpXblFBVUZCb0JnM1pveFdHME9kVUdyMjUxYkszVGZnQ1otX2NXcVJ6bUdScTlWelJtcVA5RVBISFdTVk84ZnJKSEhxT1hRODZNYWJyOENiWHpUX3Z1N2dHZ0dDWkJKLVB6UmRQR1pJU3o2OHdYaHk1NXRFajhsckRKbDlCUjQ4bmZFbWFCNnFlajRQT1F0c25pazQxcExVNTdxUTTSAcwCQVVfeXFMTXVCcUo4M0U2QXAxTUk5MTYxRUJDYWtTM1NwM19Jd2NCdUhocjBycl9PNE5aTWU3Ty1sd3RiQmwwQjhvaFhYY25xclFUeVg5T2JFN1ZPZmwzVWtwVDJQc2w5b18yYUltMjl1OURjTGt5aEZfQnpuVnZZa1BnemxTWUxTTlhmLXFoRnFzakpvX1h1MWo2Rkgtem5pMGhRdGNLUXVFUVpuWXE2WFdEZm9tQmx6YVU4R2NjQjdPOGMyVlJ4bm9OODIxSjh0b1p3TFNpYVVYcFZ6X2YtTS16NlUydXE5OEU1MVZ2Um5tN0dOMmpyN3gwRl9GU0tuZ2lZZDhrVjNFTDZpVDJtNEp3TnI0ZUdtSVZoVUJWaXU1RHg1X2RUdlh2VG1YOUlQOVk3eVdlTHJ2Tmd6Tk0zdVZzVHFuUG12QnZ0eWh3c2xZNGg?oc=5",
-       "publishedAt": "2026-11-23T11:15+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'I'm Proud Of It': AR Rahman Reveals He Turned Down 10-12 Films To Work On Ranbir Kapoor's Ramayana",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa19CZWgxOHIxU3VyWEE3dXlLWHBPLUEyeVRiTElKSWR1d0hnMC1wV1FQWnJKT3dPdEJhOW54aFBnQzFoOC01cXpqbnp6ZWY2S29yX3ZXaS1CSDc2TC1EMFlTaDd0T0VrSG1nZEN1WWYxOWp4M0lJd0tqd3h1dF9PX1VfLWhPWVdMaEEzbksxQ3RDZjN4UTU0VEl4LWxxUHdIVFpXS3FqOHhoSDhKejVxWF9MMkRFOXZ6VkpiSTU3b3JQT0U4MzZNV2VxdGxoektUZjRPR9IB3AFBVV95cUxQN3pNUXM2U01UYWxHYjNFYWV1ZzB0bnpzaXB5UHNNYncyVDIwczliUDk5VjB0YmVIZUhUZ2R4UnB4YlZta1JkR0duajNmaWFGQl9JOFhUdkVfd0EzNFdUenZSajJlOHJLdnRSMkpHelJMOEhTQ2lzdkFZOS02akt4QXV5cV9Lb3NnT2JYN3JtczdaeXBKa3hBWm1abTJObjU2aGFVdGhDYWJnZ0tRaTlRbzRUM2d4RHc4UUZrVWtkQXNxa3BLX3pIT1RjNWx5UTd4X2Viem9yUXFuWHRa?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "Bollywood Hungama",
-      "Filmfare",
-      "MissMalini",
-      "NDTV",
-      "Telegraph India",
-      "iDiva"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T11:28+05:30",
-     "score": 7.65,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "'I'm Proud Of It': AR Rahman Reveals He Turned Down 10-12 Films To Work On Ranbir Kapoor's Ramayana",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa19CZWgxOHIxU3VyWEE3dXlLWHBPLUEyeVRiTElKSWR1d0hnMC1wV1FQWnJKT3dPdEJhOW54aFBnQzFoOC01cXpqbnp6ZWY2S29yX3ZXaS1CSDc2TC1EMFlTaDd0T0VrSG1nZEN1WWYxOWp4M0lJd0tqd3h1dF9PX1VfLWhPWVdMaEEzbksxQ3RDZjN4UTU0VEl4LWxxUHdIVFpXS3FqOHhoSDhKejVxWF9MMkRFOXZ6VkpiSTU3b3JQT0U4MzZNV2VxdGxoektUZjRPR9IB3AFBVV95cUxQN3pNUXM2U01UYWxHYjNFYWV1ZzB0bnpzaXB5UHNNYncyVDIwczliUDk5VjB0YmVIZUhUZ2R4UnB4YlZta1JkR0duajNmaWFGQl9JOFhUdkVfd0EzNFdUenZSajJlOHJLdnRSMkpHelJMOEhTQ2lzdkFZOS02akt4QXV5cV9Lb3NnT2JYN3JtczdaeXBKa3hBWm1abTJObjU2aGFVdGhDYWJnZ0tRaTlRbzRUM2d4RHc4UUZrVWtkQXNxa3BLX3pIT1RjNWx5UTd4X2Viem9yUXFuWHRa?oc=5",
-       "publishedAt": "2026-11-23T11:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Godhra train burning case: SC grants bail to life convict on medical grounds",
-     "link": "https://www.hindustantimes.com/india-news/godhra-train-burning-case-sc-grants-bail-to-life-convict-on-medical-grounds-101795422138002.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "Times of India",
-      "Verdictum"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T13:52+05:30",
-     "score": 7.61,
-     "summary": "The application was moved by Pada, who is accused of pelting stones at and setting fire to the S6 coach of the Sabarmati Express",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/23/1600x900/logo/The-state-submitted-that-the-petitioner-was-part-o_1795422130776_qRVU.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Godhra train burning case: SC grants bail to life convict on medical grounds",
-       "link": "https://www.hindustantimes.com/india-news/godhra-train-burning-case-sc-grants-bail-to-life-convict-on-medical-grounds-101795422138002.html",
-       "publishedAt": "2026-11-23T13:52+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Godhra train burning: SC grants medical bail to convict after over 17 yrs in jail",
-       "link": "https://timesofindia.indiatimes.com/india/godhra-train-burning-case-sc-grants-medical-bail-to-convict-after-over-17-years-in-jail/articleshow/136094659.cms",
-       "publishedAt": "2026-11-23T13:42+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Suspends Sentence Of Godhra Train Burning Convict On Medical Grounds",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTHhTU0VQemE5alJ2TGlqMlF4eHdBLVM2cTRnaV9zZTk4UXNjUE5XMkZwSDNXZDBpRHJuV1NmRzdZYkRWNG13ZHNPOFQzMlJBMGpmREJ5ZEJUMnVvNEZsWE83eVRoNkNtem9tME83TFV0d0tlZTJZY1BYMTdKSlJjQXNQTEpEUGxuZFJHdHBSRmZvUmtSdUFyQXRzTUlrLVZ6WGI1YXdxTF9aOWFUdnVVZUMxbzE5QzJkTjZZT3JHUFhnUdIBxwFBVV95cUxOeFdPbTM4Z3Bnclo4Wm5WLTJ2YnlWSDFGWW9OcUlhcmlrckhOb2VsRTgtQzVwYVdZYkFNY0F0eVpMRWFjYkd1VDlSNXcxc2VqZTVJLUw5X2VuZHkxMWl4bUt2VWZVak9fQlVKQzUtbk8zay1LU0tyNEZWVGNXT3VwRDJ6dzBzb2UzMUs3QXgzU0haS1Z5X3VLNHFZWnk3dHgwck5nNWo3MmdhU1ZHdzZTYTN3eTBTM1MxTk1WT1h5WVFnM29yUnRj?oc=5",
-       "publishedAt": "2026-11-23T13:19+05:30"
       }
      ]
     }
