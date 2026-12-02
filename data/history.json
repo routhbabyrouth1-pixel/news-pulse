@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-02T23:22+05:30",
+ "updated": "2026-12-03T01:25+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T01:00+05:30",
+   "generatedAt": "2026-12-03T01:25+05:30",
+   "feeds": 16,
+   "headlines": 281,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Lensmen Reviews",
+      "NDTV",
+      "Sacnilk",
+      "Telegraph India",
+      "Telugu360",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-03T00:41+05:30",
+     "score": 9.18,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
+       "publishedAt": "2026-12-03T00:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T19:27+05:30",
+     "score": 7.5,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+       "publishedAt": "2026-12-02T19:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+     "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Reuters",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T00:31+05:30",
+     "score": 6.97,
+     "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+       "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-03T00:31+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+       "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+       "publishedAt": "2026-12-02T22:42+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Russian attacks across Ukraine kill at least 17, including eight in Kyiv",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
+       "publishedAt": "2026-12-02T22:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
+     "link": "https://timesofindia.indiatimes.com/india/even-when-bills-failed-in-april-we-never-called-mps-traitor-pm-modi-raps-rahul/articleshow/136378450.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "News On AIR",
+      "Telegraph India",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T19:39+05:30",
+     "score": 6.79,
+     "summary": "Prime Minister Narendra Modi condemned the Congress party for branding MPs as traitors over their backing of the delimitation Bills. He pointed out that his party gracefully accepted past defeats without questioning the loyalty of its opponents. Additionally, Modi underscored his government's ongoing initiatives to ensure women's reservation and to foster parliamentary cooperation, noting that contrary celebrations…",
+     "image": "https://static.toiimg.com/photo/msid-136378911,imgsize-112316.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
+       "link": "https://timesofindia.indiatimes.com/india/even-when-bills-failed-in-april-we-never-called-mps-traitor-pm-modi-raps-rahul/articleshow/136378450.cms",
+       "publishedAt": "2026-12-02T19:39+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQkNwRDJiN2psZHNZSVdLQ1FDWkU3Qm1tSmpkejdpVnJLOHk4XzM1V0hLUDN6bjVoRlZpTDB0eldYWEJoZTdpWXpqVTlSYlhSMWJTdHpYX0owT3o2bGpRNDFua2t3VEJMRGlfYjJFcENsNGtNem1xZzQ3VE5QTDR3dGVQbE5KdlFoeUFqcGhaNElUOW0td3RRcWw0X0ZhZXRzSXY1a25NWkg0QlhCX29hY2dwU1lUTFdxTE83TEtlajRzNEF0Q1pZcnRZNUtfbWJ3anlfVE1zOUd1QktPMWVv?oc=5",
+       "publishedAt": "2026-12-02T19:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Not returning on Dec 16': Hasina reveals fresh timeline for Bangladesh return",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/not-returning-on-december-16-hasina-reveals-fresh-timeline-for-bangladesh-return/articleshow/136384203.cms",
+     "source": "Times of India",
+     "sources": [
+      "Dawn",
+      "India Narrative",
+      "The Business Standard",
+      "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T22:16+05:30",
+     "score": 6.53,
+     "summary": "Sheikh Hasina's scheduled return to Bangladesh has been delayed, originally set for December 16, now rescheduled before December 31. In her absence, global supporters are gearing up for Bijoy Dibos celebrations on December 16, with the Awami League mobilizing two million followers for her eventual return. As political tensions mount, the party considers utilizing a land route for her homecoming, citing passport…",
+     "image": "https://static.toiimg.com/photo/msid-136385092,imgsize-140824.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Not returning on Dec 16': Hasina reveals fresh timeline for Bangladesh return",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/not-returning-on-december-16-hasina-reveals-fresh-timeline-for-bangladesh-return/articleshow/136384203.cms",
+       "publishedAt": "2026-12-02T22:16+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Not returning on December 16': Hasina reveals fresh timeline for Bangladesh return",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVVzZGRHN3pkUk9wa1Fja3FOa0JfUjAwbUtwYzViWHRGczI1dGJHeFlOQjJkUmZ6THpYUXhzR1EtZUUzRGJOaGRBYnVOUzFNZGI3SzlxMHE0b0ppc2xhVjBpQ19MVFJFc0NYTGdvWS15eGFHNEdtaURvUDU5T2pWVXZKUk5yT2ZydXhocUY5MThoWGNyUVhfSzlIY0J0V3loaUN1Mm5nN1hWaVJ1QzllMS15MXo4UzBrejRFVXB4Q1ZMSjBsazJlTS1lN09nN2xHU3luNV92a3p6QUZLQWVMUG45SjNiUkF3bUd3TTdpcjc?oc=5",
+       "publishedAt": "2026-12-02T22:16+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T23:00+05:30",
    "generatedAt": "2026-12-02T23:22+05:30",
@@ -29047,179 +29211,6 @@
        "title": "Vishy Anand's Gukesh-Sindarov World Championship Predictions",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGdUVUN0dHEwTS1vejRCVThWOU5wMWZKZFZPYlVoMXV3WDBDV2lYMlpWNy1xck9BNGNMZGZrMFlZaEJGTDJtTmRuOUNxajFxSnBGZHRnLUdmUWE2UjNYS0c5WUZGUWw2Z2VKZmJJVkNkRWpaUHY2WG9vR2VuaDNwZ3ZHVkYzM2Z5Z1REelVsMjMyTGts?oc=5",
        "publishedAt": "2026-11-23T16:27+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T18:00+05:30",
-   "generatedAt": "2026-11-23T18:44+05:30",
-   "feeds": 16,
-   "headlines": 348,
-   "stories": [
-    {
-     "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-     "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T18:28+05:30",
-     "score": 8.7,
-     "summary": "The Supreme Court directed Bengal’s 19 SIR appellate tribunals to prioritise appeals by voters whose names were deleted from electoral rolls.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/23/1600x900/logo/Of-38-31-lakh-appeals-filed-over-Bengal-s-SIR--22-_1795438693810_0MXG.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-       "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-       "publishedAt": "2026-11-23T18:28+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "West Bengal SIR: Supreme Court orders ECI, Calcutta High Court to increase Tribunals hearing appeals",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-sir-supreme-court-orders-eci-calcutta-high-court-to-increase-tribunals-hearing-appeals/article71734188.ece",
-       "publishedAt": "2026-11-23T16:15+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Hear pleas of deleted voters first, SC tells Bengal SIR tribunals",
-       "link": "https://timesofindia.indiatimes.com/india/sc-directs-west-bengal-sir-tribunals-to-prioritise-appeals-challenging-voter-exclusion/articleshow/136097298.cms",
-       "publishedAt": "2026-11-23T15:47+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "West Bengal SIR | Defer Appeals Against Inclusions, Prioritise Appeals Filed By Deleted Voters : Supreme...",
-       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZTJubGIySmhKYnNzTVNmVUhZdVhNMjJHVzRpTDVSa3JlZlN2S2RPZ3hmNXJXallHenN2WXhjWU5PQ3Y3U2NhOUtDN0VjdDdFbE05a1c1bFFFVW9SdVp4ekRTRlNVZXQtaEZLSnhwT0lFNmVadEgtdUR2MjZkUHZpVFh5bk5IUTluNWJBS1Q1UmpxNUxMSHhrVGJyc05adE1wWTZsTzRyTl9GMElzSXJMNG1FWDBEWGNuNzlzdlgzSHhjQVJheVJJSGMtbUdMVTNhR2NrTGlFanFQOXd5LVVLYUNVV2JERTBOSXNfVU5qNVFMeFk1SVNsZlRUNmVLS1HSAYQCQVVfeXFMTzJzNnhiUjRReWM4eFhwelVrX2ZDS3NxaHoxNkd2ckIwMXdBeldyUS05TE1rY1ctOE8wcy1RSkxFVUt1RWd2RGM3YXIta2FxMFFvRTQxUmpBc1hFakpjU3ZBbnhvbGVrSXZoa21IU21ka3lsUVhJVXl3UUxpV05VWm1uZzJJeF8xcm1oMm53TGtRZ1otaWZweW5fN2ZRWkEyb1Rnc01QTzJ5NGlTb1B4MXRfV3NfTHExU2h2ZzVlRTJxVnJEX09iOG1Ga3dhNWs4bWpqNFY5SDBveFdnVjlyRVhIWFdQRVYtNGdPbDNxSmZpNWZKQ3JrNXRJek1Ic0h3YmFuaVY?oc=5",
-       "publishedAt": "2026-11-23T15:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh vs Sindarov World C'ship: When and where to watch live in India",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-javokhir-sindarov-world-chess-championship-2026-when-and-where-to-watch-live-streaming-in-india/articleshow/136101538.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T18:14+05:30",
-     "score": 7.67,
-     "summary": "India's Gukesh Dommaraju will defend his world title against Uzbekistan's Javokhir Sindarov in the 2026 FIDE World Chess Championship, beginning November 24 in Geneva. The historic contest features two 20-year-olds and 14 classical games. The winner will receive the larger share of the USD 2.5 million prize fund. Matches begin at 7:30 PM IST, streaming live on FIDE's YouTube and Twitch channels.",
-     "image": "https://static.toiimg.com/photo/msid-136103346,imgsize-83171.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh vs Sindarov World C'ship: When and where to watch live in India",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-javokhir-sindarov-world-chess-championship-2026-when-and-where-to-watch-live-streaming-in-india/articleshow/136101538.cms",
-       "publishedAt": "2026-11-23T18:14+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Vishy Anand's Gukesh-Sindarov World Championship Predictions",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGdUVUN0dHEwTS1vejRCVThWOU5wMWZKZFZPYlVoMXV3WDBDV2lYMlpWNy1xck9BNGNMZGZrMFlZaEJGTDJtTmRuOUNxajFxSnBGZHRnLUdmUWE2UjNYS0c5WUZGUWw2Z2VKZmJJVkNkRWpaUHY2WG9vR2VuaDNwZ3ZHVkYzM2Z5Z1REelVsMjMyTGts?oc=5",
-       "publishedAt": "2026-11-23T16:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nepal PM India visit LIVE: PM Modi announces offshore campus of IIT in Nepal",
-     "link": "https://www.thehindu.com/news/national/nepal-pm-india-visit-balen-shah-begins-bilateral-trip-energy-connectivity-on-agenda-live-updates-november-23-2026/article71733252.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Ministry of External Affairs",
-      "PM India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T18:40+05:30",
-     "score": 7.49,
-     "summary": "Establishment of offshore IIT campus in Nepal, scholarships to Nepali students in India, a development package of over ₹15,000 crore for Nepal announced",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/23/1600x900/logo/Modi-referred-to-the-Saryu-Kamala-Express-weekly-c_1795429872327_awsG.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Nepal PM India visit LIVE: PM Modi announces offshore campus of IIT in Nepal",
-       "link": "https://www.thehindu.com/news/national/nepal-pm-india-visit-balen-shah-begins-bilateral-trip-energy-connectivity-on-agenda-live-updates-november-23-2026/article71733252.ece",
-       "publishedAt": "2026-11-23T18:40+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "India announces $1.6-billion package for Nepal as Modi, Balen Shah unveil joint vision to reset ties",
-       "link": "https://www.hindustantimes.com/india-news/india-unveils-1-6-billion-development-package-for-nepal-as-both-step-up-cooperation-101795429639378.html",
-       "publishedAt": "2026-11-23T15:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "China-to-B'desh cargo ship seized: Chemicals onboard enough to make 100 missiles",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/indonesia-seizes-bangladesh-bound-cargo-ship-carrying-chemicals-from-china-that-could-make-100-missiles/articleshow/136099424.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "News18",
-      "The Avenue Mail",
-      "The Business Standard",
-      "The Jakarta Post",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T16:31+05:30",
-     "score": 7.38,
-     "summary": "The Indonesian Navy detained the MV Star Line cargo vessel off Belawan while it was en route from China to Bangladesh. It was found carrying 405 tonnes of sodium perchlorate, a powerful oxidising agent used in explosives. Additionally, the vessel contained millions of unregistered 4G LTE SIM cards, raising further concerns. Investigations revealed inconsistencies in the ship’s registration documents and cargo…",
-     "image": "https://static.toiimg.com/photo/msid-136099635,imgsize-210422.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "China-to-B'desh cargo ship seized: Chemicals onboard enough to make 100 missiles",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/indonesia-seizes-bangladesh-bound-cargo-ship-carrying-chemicals-from-china-that-could-make-100-missiles/articleshow/136099424.cms",
-       "publishedAt": "2026-11-23T16:31+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Did China Smuggle Chemical For 100 Missiles To Bangladesh? Secret Cargo Seized",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHMteDZVWnlBb3hIOE5DbGRDN3FNVmg4Q1QtakRmTzNsYUxGbm8xOV9ZWFFadFZicTZfSVExMHlNYkt0b2dfQlpuM1JBc1dPV2hCRWxQb05QaVdfRENXdWljY3VGXzhLMkwzRjVWTWxmM3Q2QnVhNWNoSEYtbXlZenRuUnB4cVg0S1AtaWlYSHhVQmVKME1kR2RfdkNWS0I2bmRUMDYzWkpWNG42eUl2dlM4a2hjUdIBvgFBVV95cUxQT0pKTEhyNG1jVnF0S2hpUjZYS2U3RlZQVUdsM1c2TjNrUnA2ZnRqY3ZPNWJaVG1WODRwbmZFYnJmcUlLY25kOU1fLTM0czA0QV9VRWF4ZlR4Y28wclVnQ3VfLWprbkVfSU1OSWktbWhmU3JFczkxX3VPdFlOSEM3bnRCU3J0N21JWkZUcGFybkFlbVdVNHlQbDVOZ0c2UF8xNW1oaEhWMGdkTEI0MlpGR0NZb0VvaFlBLWJVYmV3?oc=5",
-       "publishedAt": "2026-11-23T13:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
-     "source": "BusinessLine",
-     "sources": [
-      "BusinessLine",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T16:33+05:30",
-     "score": 7.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BusinessLine",
-       "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
-       "publishedAt": "2026-11-23T16:33+05:30"
       }
      ]
     }
