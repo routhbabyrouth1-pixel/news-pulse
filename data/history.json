@@ -1,6 +1,180 @@
 {
- "updated": "2026-12-02T05:12+05:30",
+ "updated": "2026-12-02T07:27+05:30",
  "hours": [
+  {
+   "hour": "2026-12-02T07:00+05:30",
+   "generatedAt": "2026-12-02T07:27+05:30",
+   "feeds": 16,
+   "headlines": 127,
+   "stories": [
+    {
+     "title": "Warren Buffett, legendary investor, dies at 96",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNBC",
+      "Mint",
+      "NDTV",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-02T06:51+05:30",
+     "score": 11.4,
+     "summary": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.",
+     "image": "https://c.ndtvimg.com/2026-05/5ohte1as_warren-buffet_625x300_03_May_26.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Warren Buffett, legendary investor, dies at 96",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
+       "publishedAt": "2026-12-02T06:51+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Warren Buffett, Billionaire Investing Legend, Dies At 96",
+       "link": "https://www.ndtv.com/world-news/warren-buffett-dies-legendary-investor-and-ex-berkshire-hathaway-ceo-warren-buffett-dies-at-96-12404461#publisher=newsstand",
+       "publishedAt": "2026-12-02T06:21+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Warren Buffett, billionaire financier and former Berkshire Hathaway CEO, dies at 96",
+       "link": "https://www.livemint.com/news/us-news/warren-buffett-berkshire-hathaway-s-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96-11796171920134.html",
+       "publishedAt": "2026-12-02T06:11+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96/articleshow/136352806.cms",
+       "publishedAt": "2026-12-02T05:49+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Billionaire investor Warren Buffett, the 'Oracle of Omaha', dies at 96",
+       "link": "https://timesofindia.indiatimes.com/business/international-business/billionaire-investor-warren-buffett-the-oracle-of-omaha-dies-at-96/articleshow/136351952.cms",
+       "publishedAt": "2026-12-02T04:58+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFI4c19iN1BhZUdhVlRPd2lLY3JXbjhwMWpRMGdhVnpyOTFqOHN3MERpWGplcGxSVGpoM0Fzam4wcVowSXdrSUdxQjRoU1FNWnZUQ2VPdmpVSW9ETEpra05jNHZlZzVrdi1pbmVUX25EdzMxdEVta0loaU9aMXBCSUUyeC1QeWtwdDJtdjVrNkkxWGMyY3h2aTBsdjNCTDRaQnBXbkZjSlnSAa8BQVVfeXFMT0ZveWlGX2puWk9aTUthTFFBVUlOek0weFFUM3ZDekFMakRRWU0teHM3UkM4VjUxak5qRk5wRE5jRzNkdTBacDVmMzFQUFRDZUk3QWJfX0tSbjZsUUhyaGJhX1lWSGNVWGp4QjNuN25QeWlYWkM0VlFXRG1oWDVSRGZLYkJVbk0zM3BheVM1cjV2S2pYZW56RDhNcjRtanh4QzRPcmdIQ0xmWVV2YnBVcw?oc=5",
+       "publishedAt": "2026-12-02T04:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bangladesh PM Tarique Rahman urges people to resist 'sinister force'",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pm-tarique-rahman-urges-people-to-resist-sinister-force/articleshow/136348151.cms",
+     "source": "Times of India",
+     "sources": [
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "bdnews24.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T02:37+05:30",
+     "score": 6.57,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136348206,imgsize-1006362.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Bangladesh PM Tarique Rahman urges people to resist 'sinister force'",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pm-tarique-rahman-urges-people-to-resist-sinister-force/articleshow/136348151.cms",
+       "publishedAt": "2026-12-02T02:37+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Bangladesh PM Tarique Rahman urges people to resist 'sinister force'",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelB3aHZfZndLUC1iMGl2U19vWXVlZUJNaGlLTjA3aHh2NF9NN1BabmRVSEF0UXFuOXZjdTUyT2VQcHlMal80U1RuZ2o4UmhIZURZRy0yZUkzNDc3MUVCRWJiVEhZZUc1R0ZLWkZSbWI0MjBNNFcxTXpiWERYQVpXd0pnelotdTdpYW9RY3ZoNl92N3RrRU5BaTZHU3MtMUdUbnhhekppU1VaVUc3ckpXOEJNRzgxdE10RzJ1S2FhZEp4eHFqbzVUdkx0UTNmWjRORndVeGE1WmpreS1nNnc?oc=5",
+       "publishedAt": "2026-12-02T02:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google will allow you to opt out of AI training without losing your search history",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpFb2dkVXlKb2x1U0VPUEN0cmpUY0FmWS1PQW50bkdMblF2Y2FMY3EzNVZ2ZHFHUmxYTl9wcjZCdVdSaW1KRjhxdmkyQ3ZZYTRqZHJuM3Yya25BemtKX2FHd2JnMnpTUV9TZVVsb2huVVd1bU43N3oxUy1qcjJiV2NCa1V6enc?oc=5",
+     "source": "The Verge",
+     "sources": [
+      "Brief IA",
+      "TechCrunch",
+      "The Hacker News",
+      "The Verge",
+      "blog.google"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T03:45+05:30",
+     "score": 6.13,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Verge",
+       "title": "Google will allow you to opt out of AI training without losing your search history",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpFb2dkVXlKb2x1U0VPUEN0cmpUY0FmWS1PQW50bkdMblF2Y2FMY3EzNVZ2ZHFHUmxYTl9wcjZCdVdSaW1KRjhxdmkyQ3ZZYTRqZHJuM3Yya25BemtKX2FHd2JnMnpTUV9TZVVsb2huVVd1bU43N3oxUy1qcjJiV2NCa1V6enc?oc=5",
+       "publishedAt": "2026-12-02T03:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI’s GPT-6.2 protein designs show binding in lab tests",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHV1X3c4V3V5cDZpdF9GLVVucHJVQWF3TXBTME5SdGYxdEh6MFcwdkptcTdoVDVXa3lCdjJtd0ZaTzNNZjFCeU9mQmRnejhHbThVSWJSTDhJUWgwdm5CRXlyYUZVN25EWGsxRzhSZXByZ0dUXzE3X01GZ2ZoOG1LLWlBSVFkcDUwUkhGd2FqZTFKaERkbjY2dFBQaU5LUQ?oc=5",
+     "source": "EdTech Innovation Hub",
+     "sources": [
+      "American Society for Biochemistry and Molecular Biology",
+      "BigGo Finance",
+      "EdTech Innovation Hub",
+      "LinkedIn",
+      "News18"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T06:18+05:30",
+     "score": 5.84,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "EdTech Innovation Hub",
+       "title": "OpenAI’s GPT-6.2 protein designs show binding in lab tests",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHV1X3c4V3V5cDZpdF9GLVVucHJVQWF3TXBTME5SdGYxdEh6MFcwdkptcTdoVDVXa3lCdjJtd0ZaTzNNZjFCeU9mQmRnejhHbThVSWJSTDhJUWgwdm5CRXlyYUZVN25EWGsxRzhSZXByZ0dUXzE3X01GZ2ZoOG1LLWlBSVFkcDUwUkhGd2FqZTFKaERkbjY2dFBQaU5LUQ?oc=5",
+       "publishedAt": "2026-12-02T06:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Docker Sandboxes flaw could send AI API keys to attackers via kit updates",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkN3TDNoTWZqTzE5aENvSWx3ZGFBS3VVZzFwaWh5WmszMHRXR2dVbTMyRGl6RmR0Z0tXTlNGYUhYN0R5S0N3UHhMSUhleU4tdVhQNktuYlpNT3Z6NmtnampIbS02bi1Ma0RKUXF2SDFvRkdGajR5ZTduYVVEdjdicHJTZ29icmMyTVhYTERFb0FCMS0yQnotVjJB?oc=5",
+     "source": "MLQ.ai",
+     "sources": [
+      "Endor Labs",
+      "GBHackers News",
+      "MLQ.ai",
+      "The Hacker News",
+      "Wisevoter"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T04:58+05:30",
+     "score": 5.63,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "MLQ.ai",
+       "title": "Docker Sandboxes flaw could send AI API keys to attackers via kit updates",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkN3TDNoTWZqTzE5aENvSWx3ZGFBS3VVZzFwaWh5WmszMHRXR2dVbTMyRGl6RmR0Z0tXTlNGYUhYN0R5S0N3UHhMSUhleU4tdVhQNktuYlpNT3Z6NmtnampIbS02bi1Ma0RKUXF2SDFvRkdGajR5ZTduYVVEdjdicHJTZ29icmMyTVhYTERFb0FCMS0yQnotVjJB?oc=5",
+       "publishedAt": "2026-12-02T04:58+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T05:00+05:30",
    "generatedAt": "2026-12-02T05:12+05:30",
@@ -29051,173 +29225,6 @@
        "title": "Ramayana Box Office Collection Day 17 Live Updates: Ranbir Kapoor’s film eyes Rs 1,650 crore mark",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkVHak5WSi1pbnMtM214LWJLZERYRndwbFFwWXF3c2h6VHNnY3pweFkxYURsa0xqNkVjYS1YSXV4UTN6eFdVNXBHSkZCeG5tQV9fUTlubWhjZFctX1R1ZjI0TkptbmJia1NWUEQ0NEdIRHlaVHBZWUV0Zllic0ZaN3ktaktSRVRxcWVxM0hycXVmV1EtSlJJYW01X3Y4ZmhBelZIZkRwTWJPWkR6c2laSnFrT1VWakhpMUNzSDFkZ0ROR0xnTlZ1cG5SQ1VhUWo3RnNtNDhQbzJzTGM?oc=5",
        "publishedAt": "2026-11-23T09:10+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T07:00+05:30",
-   "generatedAt": "2026-11-23T07:46+05:30",
-   "feeds": 16,
-   "headlines": 111,
-   "stories": [
-    {
-     "title": "Watch: Russian warship bursts into flames amid suspected Ukraine drone attack in Libya",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-russian-warship-hit-by-suspected-ukrainian-drones-at-benghazi-naval-base-bursts-into-flames/articleshow/136085577.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T04:51+05:30",
-     "score": 7.63,
-     "summary": "A suspected Ukrainian sea drone attack targeted a Russian warship at the Benghazi port, causing significant damage. Reports indicate that two drones successfully struck the corvette Merkury while it was docked to refuel. Libyan officials confirmed the incident and conducted an investigation into the attack's origin. Additionally, another drone attack occurred on a Malta-flagged commercial vessel off the coast.",
-     "image": "https://static.toiimg.com/photo/msid-136085591,imgsize-11792616.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Russian warship bursts into flames amid suspected Ukraine drone attack in Libya",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-russian-warship-hit-by-suspected-ukrainian-drones-at-benghazi-naval-base-bursts-into-flames/articleshow/136085577.cms",
-       "publishedAt": "2026-11-23T04:51+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
-       "link": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-       "publishedAt": "2026-11-23T03:03+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-       "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-23T01:58+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Russian warship hit by suspected Ukrainian drones at Benghazi naval base, bursts into flames",
-       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOT2hocENsSm9ubTFJdFFxVnNhcWpiejBSR2hzTU9xY1hIZHQyWFlnX3Q2dkM5REpJcnJKbGVjazYzYXZPS1JldHNNajY4OFl3ckZMSVdzR2dFQjdsYkE5ZGNGRWtuQkpESlFQdVp1UnBON19qQ3c0MVU4YTNPTDRKTmVPMm5DOGlLR09CcmpXRm1kdG13aUJzSF9XVWN3ZTBrMEhHazJXU1lQbG82QmpTYm13WnJUTXRnRm44OVZRLVJneEdENnpOSTdDaDEtWUgxbXJONEctd0ZfdHZmMzdiU1JYMVl2RjRFcDZ1d2tLSlRhNUQxRHp0SHpMek1zRHZMd0xNYnlfejA3dTQ?oc=5",
-       "publishedAt": "2026-11-23T04:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Tempers flare! Pakistan player gives Harshit Rana a fiery send-off, teammate steps in",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tempers-flare-pakistan-player-gives-harshit-rana-a-fiery-send-off-teammate-steps-in-watch/articleshow/136086359.cms",
-     "source": "Times of India",
-     "sources": [
-      "Inshorts",
-      "Moneycontrol.com",
-      "NDTV Sports",
-      "Sangri Today",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T06:53+05:30",
-     "score": 6.99,
-     "summary": "Harshit Rana engaged in verbal disputes with Pakistan A players during the Asia Cup Rising Stars match. This tension began during Pakistan A's innings and continued after his dismissal. Pakistan's Sufyan Moqim exchanged words with Rana as he left the field. India A ultimately lost the match by 48 runs despite strong performances by Tilak Varma and Abhishek Sharma.",
-     "image": "https://static.toiimg.com/photo/msid-136086436,imgsize-37884.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Tempers flare! Pakistan player gives Harshit Rana a fiery send-off, teammate steps in",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tempers-flare-pakistan-player-gives-harshit-rana-a-fiery-send-off-teammate-steps-in-watch/articleshow/136086359.cms",
-       "publishedAt": "2026-11-23T06:53+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Tempers flare! Pakistan player gives Harshit Rana a fiery send-off, teammate steps in - WATCH",
-       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVURMSTVyMjM1RGRmWF9meDhTZEJVcmc0VHE0TGUyZWw3YzRCdVVNTUlXUlprMGtqdy05MWVqN1EySWRBLWJoeWl3Tk9hd2RRdHZ3NFpJeVBOcWRyaFVmNGdsNjNwSUNNblpCd185SnlxSTZqdVotOURaSFdOajBraWpEbThPaE52TDE3Zk45c25qTEcxcDBVUHh4VmJzaGNSOWV4b0hPZ0taa1lpUGprLUtSYzhLemJYeld0TDNNNWM4dl9EYTYtWVdVQzVzdkJyX3B2UlRlM29zVHZBYU83OWZ2bFMzSjJDYXlXT2hVQVRnMGlXbUlvRTN3TzFHMTQ3?oc=5",
-       "publishedAt": "2026-11-23T06:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Go public or stay private: Tata Sons gears up for decision this week",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/go-public-or-stay-private-tata-sons-gears-up-for-decision-this-week/articleshow/136083498.cms",
-     "source": "Times of India",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T02:52+05:30",
-     "score": 6.48,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136083505,imgsize-92750.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Go public or stay private: Tata Sons gears up for decision this week",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/go-public-or-stay-private-tata-sons-gears-up-for-decision-this-week/articleshow/136083498.cms",
-       "publishedAt": "2026-11-23T02:52+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Go public or stay private: Tata Sons gears up for decision this week",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdFR0TzVOaS05aDVsUDRxSHNrbXluRkZXbFctblpRTEtzd1FqQUdQUHpPMU80ZFBQMVJ5aDUwS1UyVzgzcU5rZktPR0R5YXFDalhFV2o5UUhwa1NFSXo2Vk8ya0MwR3hiS2w0SVZ4WXREV3JiYlZsc292UTUzTWJqb0dpM1FfT1ExdFVVVXBhSnZNSDhhbEExMjkwMExRRWszbXEtZ25TMlZ3VXMtWm96U05mLWFSb0VwN1dGTXFtQTFSSDZPNmZsRkNleFVheS1LWmJKUllpTExxZk0yZ1dSNmx6MzBSWDZS?oc=5",
-       "publishedAt": "2026-11-23T02:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "LIVE: The World Championship kicks off – press conference and opening ceremony today",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU9KcFRRdFVQTnV1R01GM2htOXB1eWM1TmU5UW9aVV9kejRWNndRZnpFSmQxcnhvU1J5MkFFLXVFQWE1RjJpOGhJb0FudnBRbWFSQjY2Nnd2djZJX2FERXFGbmhTOHdua0w1VXhHRkV4MDZPRzRpXzlNalVrR0ZMX3dsb1ZlYk1xNHZCX1FIRFNzeXgyLVlWR2xwUjc5aV9BeWVmYjd2WHlLYVU1aVRocg?oc=5",
-     "source": "Chess News | ChessBase",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T07:22+05:30",
-     "score": 6.43,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess News | ChessBase",
-       "title": "LIVE: The World Championship kicks off – press conference and opening ceremony today",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU9KcFRRdFVQTnV1R01GM2htOXB1eWM1TmU5UW9aVV9kejRWNndRZnpFSmQxcnhvU1J5MkFFLXVFQWE1RjJpOGhJb0FudnBRbWFSQjY2Nnd2djZJX2FERXFGbmhTOHdua0w1VXhHRkV4MDZPRzRpXzlNalVrR0ZMX3dsb1ZlYk1xNHZCX1FIRFNzeXgyLVlWR2xwUjc5aV9BeWVmYjd2WHlLYVU1aVRocg?oc=5",
-       "publishedAt": "2026-11-23T07:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Oil Markets Are Betting on a Surplus That Hasn't Arrived Yet",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVp2dGdrck4zdEVLVGNQaUFSUHpuT0NxdUFKdzRob0JQQXZHRTcyYTVIdjd1b216cTBocDJDb0JhVVhSY3RGXzQtNVFqWlRpU3BGUVg4NGhaM1lnN0ZoNXowbXZpTzF5ME9PeWxrVkpORGpIOWViYWpIOXNBZUVLc1ZCSFg3U1hVd3Jya2Fmdm02Z3E1cFNfX0tkSElRbkVJcjI3bnJn0gGrAUFVX3lxTFAxZ2xzZmJBY19mbUFwMUpFenRfUmFGZEF3SHJNZFo2MFdyZEpsckVhMnBsSGY2eHMzTk1UVVZpVU9PdkVzbXpLSUhzV2F6bGxzdTJVX1RKdkh4Y2pzR3ZMYVA4Wi1sSUh3WlFvZmpxQk9vWnZuX0lvY010V0dQZ2dMVDg0UGNBOXhTa1FwamtFcFZRS3JvLWxla2VBVThTWUhiVkpVaUYwdDI5RQ?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "sources": [
-      "Bloomberg.com",
-      "CNBC",
-      "Crude Oil Prices Today | OilPrice.com",
-      "ET EnergyWorld",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T05:30+05:30",
-     "score": 6.37,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Crude Oil Prices Today | OilPrice.com",
-       "title": "Oil Markets Are Betting on a Surplus That Hasn't Arrived Yet",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVp2dGdrck4zdEVLVGNQaUFSUHpuT0NxdUFKdzRob0JQQXZHRTcyYTVIdjd1b216cTBocDJDb0JhVVhSY3RGXzQtNVFqWlRpU3BGUVg4NGhaM1lnN0ZoNXowbXZpTzF5ME9PeWxrVkpORGpIOWViYWpIOXNBZUVLc1ZCSFg3U1hVd3Jya2Fmdm02Z3E1cFNfX0tkSElRbkVJcjI3bnJn0gGrAUFVX3lxTFAxZ2xzZmJBY19mbUFwMUpFenRfUmFGZEF3SHJNZFo2MFdyZEpsckVhMnBsSGY2eHMzTk1UVVZpVU9PdkVzbXpLSUhzV2F6bGxzdTJVX1RKdkh4Y2pzR3ZMYVA4Wi1sSUh3WlFvZmpxQk9vWnZuX0lvY010V0dQZ2dMVDg0UGNBOXhTa1FwamtFcFZRS3JvLWxla2VBVThTWUhiVkpVaUYwdDI5RQ?oc=5",
-       "publishedAt": "2026-11-23T05:30+05:30"
       }
      ]
     }
