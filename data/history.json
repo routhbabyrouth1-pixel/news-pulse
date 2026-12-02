@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-02T16:01+05:30",
+ "updated": "2026-12-02T18:35+05:30",
  "hours": [
+  {
+   "hour": "2026-12-02T18:00+05:30",
+   "generatedAt": "2026-12-02T18:35+05:30",
+   "feeds": 16,
+   "headlines": 337,
+   "stories": [
+    {
+     "title": "Rohit Pawar quits NCP(SP) posts over party’s delimitation stand",
+     "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand/article71769111.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "Rediff.com",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-02T18:22+05:30",
+     "score": 10.27,
+     "summary": "NCP(SP), despite being an ally of the Congress-led INDIA bloc, supported the Delimitation Bill, which was passed in the Lok Sabha on December 1",
+     "image": "https://th-i.thgim.com/public/incoming/7kpexe/article71769119.ece/alternates/LANDSCAPE_1200/PTI11_03_2026_000294B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Rohit Pawar quits NCP(SP) posts over party’s delimitation stand",
+       "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand/article71769111.ece",
+       "publishedAt": "2026-12-02T18:22+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "HT Evening Brief December 2: Kharge's allegation on delimitation vote, Rohit Pawar quits party posts, Gavaskar responds to Gambhir and more",
+       "link": "https://www.hindustantimes.com/india-news/ht-evening-brief-december-2-kharge-delimitation-vote-rohit-pawar-quits-gavaskar-gambhir-and-more-101796214026548.html",
+       "publishedAt": "2026-12-02T18:07+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Rohit Pawar Quits NCP(SP) Posts Over Its Delimitation Support, Meets Top Congress Leader",
+       "link": "https://www.ndtv.com/india-news/rohit-pawar-quits-party-posts-after-ncp-sp-votes-in-favour-of-delimitation-bill-12407297#publisher=newsstand",
+       "publishedAt": "2026-12-02T17:54+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Rohit Pawar quits NCP (SP) posts over delimitation Bill",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rohit-pawar-resigns-from-ncp-sp-posts-over-differences-with-party-on-delimitation-bill/articleshow/136373544.cms",
+       "publishedAt": "2026-12-02T17:32+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Big NCP(SP) split over delimitation vote: Rohit Pawar resigns from all party posts",
+       "link": "https://timesofindia.indiatimes.com/india/big-ncpsp-split-over-delimitation-vote-rohit-pawar-resigns-from-all-party-posts/articleshow/136373044.cms",
+       "publishedAt": "2026-12-02T17:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Special Parliament session on delimitation LIVE: PM Modi to address the Rajya Sabha shortly",
+     "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+     "source": "The Hindu",
+     "sources": [
+      "India Today",
+      "Moneycontrol.com",
+      "NDTV",
+      "PGurus",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "WION"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-02T18:32+05:30",
+     "score": 9.49,
+     "summary": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
+     "image": "https://c.ndtvimg.com/2026-12/8mcl3ygeg_nirmala-sitharaman_625x300_02_December_26.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session on delimitation LIVE: PM Modi to address the Rajya Sabha shortly",
+       "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+       "publishedAt": "2026-12-02T18:32+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: PM Modi To Address Delimitation Debate In Rajya Sabha Shortly",
+       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
+       "publishedAt": "2026-12-02T18:16+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "BJD to support Delimitation in Rajya Sabha",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/bjd-to-support-delimitation-womens-reservation-bills-in-rajya-sabha-rules-out-political-alliance-with-bjp/articleshow/136365291.cms",
+       "publishedAt": "2026-12-02T13:30+05:30"
+      },
+      {
+       "source": "India Today",
+       "title": "Delimitation Bill Live: PM Modi addresses Rajya Sabha during Delimitation debate",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXNGQ1dLbDF0NUw1NmtuZC1YNmFSYUZFMVZvNi1jejNtVEQ2MVJPU3pMZmd0TVZRV1pxbHFtQW9WN3pSS1VfMXJWY1RhT0JTM0JSRHhyVndaam0tX0c4cDNzZVBMUGR2eGx1YlpyajMySEF6V0xYQ1ZpdHVJSlRZSW04OWpyRjg2TjBjZ002QVU4YkduOFQtU2x2YzFaNHZ0ZFV2RDR6MVVyYWtFazRLUFpILTZWUnBmaWVBcWVmOS05ZUh1M2JhVG5aY3BLZkhBSzFF0gHYAUFVX3lxTE1vX0gxOElWb19ReFc0OHZhVGVxY3pJeUFRVWcydDVTVWxuUUNaX3FhbHpfckItVktLbU0zNlNZb09wNy1rczFLWkdlZmpNNTlpMHpVNkE0MVdUaXZxT0tteHJoT0hlVzVVcFMyelJnM3VJRDNhTDVsUnIxcnU5NzVQVFZLVEdnVEdLWm45Mzg4SmxwZEh1am9RSm1Ia21fMUNoaU5fdGc1Y0dHOTdMdG41WjhBeWJKZFdqWTRWWnc5Z0JJUk1DZXlQY2t0SWhyZXBOY3ZrUmRkMA?oc=5",
+       "publishedAt": "2026-12-02T18:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Day After Vote For Delimitation, Supriya Sule's \"With INDIA Bloc\" Remark",
+     "link": "https://www.ndtv.com/india-news/day-after-vote-for-delimitation-supriya-sules-we-are-with-india-bloc-remark-12406494#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Scroll.in",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-02T14:53+05:30",
+     "score": 7.51,
+     "summary": "Supriya Sule underlined that the delimitation exercise has been carried out several times by various governments.",
+     "image": "https://c.ndtvimg.com/2026-12/9mef39jkk_supriya-sule_625x300_02_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Day After Vote For Delimitation, Supriya Sule's \"With INDIA Bloc\" Remark",
+       "link": "https://www.ndtv.com/india-news/day-after-vote-for-delimitation-supriya-sules-we-are-with-india-bloc-remark-12406494#publisher=newsstand",
+       "publishedAt": "2026-12-02T14:53+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘NCP(SP) still with INDIA bloc, Congress indulging in criticisms’: Supriya Sule amid rift over delimitation vote",
+       "link": "https://www.hindustantimes.com/india-news/ncpsp-still-with-india-bloc-congress-indulging-in-criticisms-supriya-sule-delimitation-vote-101796202867440.html",
+       "publishedAt": "2026-12-02T14:48+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Still part of INDIA bloc': Supriya Sule after ugly delimitation showdown with Congress",
+       "link": "https://timesofindia.indiatimes.com/india/still-part-of-india-bloc-supriya-sule-after-ugly-showdown-with-congress-on-delimitation-in-lok-sabha/articleshow/136361792.cms",
+       "publishedAt": "2026-12-02T13:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Still part of INDIA bloc': Supriya Sule after ugly showdown with Congress on delimitation in Lok Sabha",
+       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcDZpRURMczNiQVRWOUpTbGlSQlg5dnZEMzk4bzZ3TWFZUU9ubHpaaENkUlU1UVkxQmlVYjJqUGZqVHY0UzZhaEd1a3NzTDh1N25FTWE4Z1k1ZF95YVhwSXJKRVd0Z0c5STJhSkJxXzhiLWxGNldtYmdFZUotcDFOUW9GLXVGaUtGazlMNDh2cHR5Q1EtWjk1YTA3cjNUdXdCUVpmaHhzTU9kR0puVFNWUmZLeU9fbEhTeENJYU9tajVMT1RVVUlwZmhDZWlyb1ExT1EzT081MkRBUkN5VmstSEtkemViQ2FvdUpMZjhES2tRVEVtTzlGNkJVbW8?oc=5",
+       "publishedAt": "2026-12-02T13:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Have courage, speak on Sharia': Amit Shah hits back at Kharge's 'Manusmriti' jibe",
+     "link": "https://timesofindia.indiatimes.com/india/have-courage-speak-on-sharia-amit-shah-hits-back-at-kharges-manusmriti-jibe/articleshow/136369594.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "PGurus",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T16:15+05:30",
+     "score": 7.11,
+     "summary": "Congress president Mallikarjun Kharge challenged the BJP on women's empowerment during a Rajya Sabha debate. He referenced the Manusmriti and the RSS while discussing women's rights. Union home minister Amit Shah defended the Manusmriti and criticised Kharge for not addressing other religious texts. Kharge replied by emphasizing his personal experience with discrimination within Hinduism. The exchange highlighted…",
+     "image": "https://static.toiimg.com/photo/msid-136370188,imgsize-109523.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Have courage, speak on Sharia': Amit Shah hits back at Kharge's 'Manusmriti' jibe",
+       "link": "https://timesofindia.indiatimes.com/india/have-courage-speak-on-sharia-amit-shah-hits-back-at-kharges-manusmriti-jibe/articleshow/136369594.cms",
+       "publishedAt": "2026-12-02T16:15+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Have courage, speak on Sharia': Amit Shah hits back at Kharge's 'Manusmriti' jibe",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTZHTWdVRS1XWG5mdXJTdGtVNUY5MlpVdTBzZXBFVGNRb0Viem44QkZFUEFxY3ZONXlCcXhZNzMxVFhjNlZIRVdQVkNkelhfQUJkSHAzZC1DX0JkSGgydjgwNnhNZnZJUEhTUkd4Nncza19WT1hOclhEcEltcTBRdHBsTThBMlFIN0VVMVRtQmd5ajRFcmpwenFpYjJEU0NOd2dnclZaSDZRSnhjOUhESUdZTVV5YlBwQVNDOFE0SkZ1Rmd4Z21pME93X0U3ZXB1cnNkVm9mZnkyQms?oc=5",
+       "publishedAt": "2026-12-02T16:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Neha Bora detained after Delhi Police denies permission for march over delimitation, SIR",
+     "link": "https://www.hindustantimes.com/india-news/neha-bora-detained-after-delhi-police-denies-permission-for-march-over-delimitation-sir-101796210631728.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-02T16:59+05:30",
+     "score": 6.92,
+     "summary": "Neha Bora had announced announced a protest march to Parliament at 3pm over delimitation and SIR, urging people to gather at Ramlila Maidan.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/nehabora_1796210798390_fkeK_1796210798547_SRA8_68093a7b-4699-40ca-93fb-1defafb6b980_juGj.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Neha Bora detained after Delhi Police denies permission for march over delimitation, SIR",
+       "link": "https://www.hindustantimes.com/india-news/neha-bora-detained-after-delhi-police-denies-permission-for-march-over-delimitation-sir-101796210631728.html",
+       "publishedAt": "2026-12-02T16:59+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation, SIR",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSGd2UzB2Q0JqMDNCQU43S2ZXWEU2X1B4YThqM3doazREVEFXbHdrdFF3UlFNUDJGU1daWnNlSmk2SHFuWmNSY2xrVW5DN3F5dzR4N1NuRno1N3hBdmpybE9pUmRDcm1XNzZ3eE9WN3ljRkFQVGZpTHQ5UEV6RzY0Vzk0LU9DN1hSdVZCX29fT3FWSG5JZmliZEFrS0VQdENTWGI4dkpmUDVwRWtHaklRRzB2Tmd3UExlTDF0MzZPUUwycmVDeEJwbm5BUnRPRlFqeVBMRGpoYVpKaGgtaTZPUjdR?oc=5",
+       "publishedAt": "2026-12-02T13:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T16:00+05:30",
    "generatedAt": "2026-12-02T16:01+05:30",
@@ -29013,195 +29229,6 @@
        "title": "Supreme Court Suspends Sentence Of Godhra Train Burning Convict On Medical Grounds",
        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTHhTU0VQemE5alJ2TGlqMlF4eHdBLVM2cTRnaV9zZTk4UXNjUE5XMkZwSDNXZDBpRHJuV1NmRzdZYkRWNG13ZHNPOFQzMlJBMGpmREJ5ZEJUMnVvNEZsWE83eVRoNkNtem9tME83TFV0d0tlZTJZY1BYMTdKSlJjQXNQTEpEUGxuZFJHdHBSRmZvUmtSdUFyQXRzTUlrLVZ6WGI1YXdxTF9aOWFUdnVVZUMxbzE5QzJkTjZZT3JHUFhnUdIBxwFBVV95cUxOeFdPbTM4Z3Bnclo4Wm5WLTJ2YnlWSDFGWW9OcUlhcmlrckhOb2VsRTgtQzVwYVdZYkFNY0F0eVpMRWFjYkd1VDlSNXcxc2VqZTVJLUw5X2VuZHkxMWl4bUt2VWZVak9fQlVKQzUtbk8zay1LU0tyNEZWVGNXT3VwRDJ6dzBzb2UzMUs3QXgzU0haS1Z5X3VLNHFZWnk3dHgwck5nNWo3MmdhU1ZHdzZTYTN3eTBTM1MxTk1WT1h5WVFnM29yUnRj?oc=5",
        "publishedAt": "2026-11-23T13:19+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T14:00+05:30",
-   "generatedAt": "2026-11-23T14:52+05:30",
-   "feeds": 16,
-   "headlines": 320,
-   "stories": [
-    {
-     "title": "Nepal PM Balen Shah India Visit LIVE Updates: India, Nepal Ink 8 Agreements During PM Balen Shah's New Delhi Visit",
-     "link": "https://www.ndtv.com/india-news/nepal-pm-balen-shah-india-visit-live-updates-pm-narendra-modi-meeting-today-india-nepal-relations-key-agenda-energy-hydropower-infrastructure-climate-12363775#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "News On AIR",
-      "The Hindu",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T14:43+05:30",
-     "score": 8.73,
-     "summary": "Nepal PM Balen Shah India Visit LIVE Updates: Balen Shah arrived in New Delhi on Sunday for a two-day State visit to India at the invitation of PM Narendra Modi.",
-     "image": "https://c.ndtvimg.com/2026-11/e01roetc_balen-shah_625x300_23_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Nepal PM Balen Shah India Visit LIVE Updates: India, Nepal Ink 8 Agreements During PM Balen Shah's New Delhi Visit",
-       "link": "https://www.ndtv.com/india-news/nepal-pm-balen-shah-india-visit-live-updates-pm-narendra-modi-meeting-today-india-nepal-relations-key-agenda-energy-hydropower-infrastructure-climate-12363775#publisher=newsstand",
-       "publishedAt": "2026-11-23T13:52+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "PM Modi holds bilateral talks with Nepal Prime Minister Balendra Shah; trade, investment, connectivity on agenda",
-       "link": "https://www.thehindu.com/news/national/pm-modi-holds-bilateral-talks-with-nepal-prime-minister-balendra-shah-trade-investment-connectivity-on-agenda/article71733786.ece",
-       "publishedAt": "2026-11-23T13:51+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "PM Modi, Nepal PM hold bilateral talks; connectivity, trade, energy on agenda",
-       "link": "https://timesofindia.indiatimes.com/india/pm-modi-nepal-pm-hold-bilateral-talks-connectivity-trade-energy-on-agenda/articleshow/136091026.cms",
-       "publishedAt": "2026-11-23T11:21+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Nepal PM India visit LIVE: India-Nepal ties ‘as firm as Himalayas, vast as oceans,’ says Balen Shah",
-       "link": "https://www.hindustantimes.com/india-news/nepal-pm-india-visit-live-updates-balendra-balen-shah-pm-modi-meeting-ayodhya-janakpur-train-railway-bilateral-talks-101795403583195.html",
-       "publishedAt": "2026-11-23T09:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Five takeaways from the failed climate talks COP31",
-     "link": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "Financial Times",
-      "Reuters",
-      "The Economist",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T13:16+05:30",
-     "score": 8.23,
-     "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce9/live/11961550-e704-11f1-8d78-e5a497181e56.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Five takeaways from the failed climate talks COP31",
-       "link": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-23T12:03+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkRpNkxWeXdiVHlkMThkYUhfdnc2Zk1mNFZBQVZRakYzZkExcWRlMGZpb2x5My1TdTYyUUNfdHhMSkFXNUlHVWhMbUF5ZHplV3kzYlJ1bFc1MEUxS0ctZ0ZyVnhxRTN1Y2ZWTjdDZTNTTTUwdVg2MEsyc2ZKQWlBQUtoQzhwRTJIYnl3eTZDemVuN3F4Y1lNVmtEcG15bURqRzNHVmp1Y3daeHpfYU90VDBPQUhuUVhZemxzei1aRkRyajlwZnhoVHFZY9IB0gFBVV95cUxQTTFqTkRZaXdNNHN2SWJ6SVNzcElOT19qOXF2VXNyd3pwRjcxQlBGcWpyaXlsUmt1Q19YUWowZkdVU1A2QkFqd0pRNHFyLV9XS2k0SG13VXpfWkI5STRRMVVBcUcxS25zaTVKYjMzREZJV0pBMWpvVDI4X3F3RW1KdVVEUTlaNGVET0RhVkc2VzJaX0E5OGNiYWFOYkVwcnNoTk9zcUlrM3dCU3l3NWxfaUxwX2lIMnhHc2poa2pMbEwyakN4a2dFcS1IRWR2MkdKNFE?oc=5",
-       "publishedAt": "2026-11-23T13:16+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Five takeaways from the failed climate talks COP31",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NWFdXOXBqenhpMmhHNzlYTnpBeU5JLWY4ZkptU3hjT1RFRWdjY0d4ZzJZN281TmYzcDIyVUFEbmZMd1A1NkkzbEFKX2RPU3k4bnRDZEZnVVlyV28?oc=5",
-       "publishedAt": "2026-11-23T12:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delhi court issues non-bailable warrant against Dhruv Rathee in 2018 defamation case",
-     "link": "https://timesofindia.indiatimes.com/india/delhi-court-issues-non-bailable-warrant-against-dhruv-rathee-in-2018-defamation-case/articleshow/136094111.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "Moneycontrol.com",
-      "NDTV",
-      "Scroll.in",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T13:24+05:30",
-     "score": 8.13,
-     "summary": "The case stems from a defamation complaint filed by Vikas Sanskrityayan over a video titled “BJP IT Cell Part II”, which Rathee produced and uploaded in 2018.",
-     "image": "https://static.toiimg.com/photo/msid-136094176,imgsize-37216.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Delhi court issues non-bailable warrant against Dhruv Rathee in 2018 defamation case",
-       "link": "https://timesofindia.indiatimes.com/india/delhi-court-issues-non-bailable-warrant-against-dhruv-rathee-in-2018-defamation-case/articleshow/136094111.cms",
-       "publishedAt": "2026-11-23T13:24+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Delhi court issues non-bailable warrant against Dhruv Rathee in 2018 defamation case",
-       "link": "https://www.hindustantimes.com/india-news/delhi-court-issues-non-bailable-warrant-against-youtuber-dhruv-rathee-in-2018-defamation-case-101795419745615.html",
-       "publishedAt": "2026-11-23T13:15+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Delhi court issues non-bailable warrant against Dhruv Rathee in 2018 defamation case",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTHFDS2hBR19lMmpHa3pBcUxtRlJBWjdPbk9zU3hkdDZkaWNhV2YxNkE3Mnk1Z1JhM05JX01zMlNyVGFPOHRFTUx6dEtEUHpmOGJmMFhqN2dTT2dJek1qc1R0VmpuVC1lTl9vOFZDMHpiZFEtMS1ORGJWM19VVzR2U3cweGUzSTU0RDJwNW5Kblk1b0NMdkxiSVZzQWRXa2xyN0RnZnl3Ml9UT0RwWGh1eFhrQTdweDBQZnNLazB1YjJwUWZFYno0Z1ViZjZ3Sk1iaFlTWldLeER1Y1N0NVNEZkNhZ2RmNlE?oc=5",
-       "publishedAt": "2026-11-23T13:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Scene Box Office Collection Day 18",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnTXF4OFRUaU15MmlTc05YckZ0SmR5cDdxVHRDVHZPZWp0QjA4R2FPZGxHNS1BZlF1enlnQVd1MkhmelFfM0c3NHBwblZNMThoM0NabHpIWGZmem9zN2ZDT2NKYVFCNFhEeTlLb3QtUjRLM3BkN3lmbjR1ajluUQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Wisevoter"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-23T14:16+05:30",
-     "score": 7.97,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Scene Box Office Collection Day 18",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnTXF4OFRUaU15MmlTc05YckZ0SmR5cDdxVHRDVHZPZWp0QjA4R2FPZGxHNS1BZlF1enlnQVd1MkhmelFfM0c3NHBwblZNMThoM0NabHpIWGZmem9zN2ZDT2NKYVFCNFhEeTlLb3QtUjRLM3BkN3lmbjR1ajluUQ?oc=5",
-       "publishedAt": "2026-11-23T14:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India flexes its power muscles, but China leads",
-     "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-a-major-powerhouse-in-asia-pm-modi-second-most-effective-regional-leader-power-index-2026/articleshow/136093464.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Bloomberg.com",
-      "Moneycontrol.com",
-      "NDTV",
-      "The Economic Times",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T13:00+05:30",
-     "score": 7.44,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "India flexes its power muscles, but China leads",
-       "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-a-major-powerhouse-in-asia-pm-modi-second-most-effective-regional-leader-power-index-2026/articleshow/136093464.cms",
-       "publishedAt": "2026-11-23T13:00+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "India strengthens position as Asia's third-largest power, narrows gap with China: Asia Power Index...",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRUlpVmVOcEQyc0V0eHR2WkFZYkhtY2RZa085UGluam03QzFaSk5XQ01WQWFiYXBWM25kZkpKRkpJN3ROeFY0cGRScVJQODhMLTdCek9SMVNQZXBlZ3FwV0puQW5xOHQzdUNSdmtoSExyWXphWThjVDlzbkV4RXhXNTAyTW9NclhoUGk1dXBHTFlRb0dCdVR1eHpLSktENTdLanV2dVBQS1JBdDFiUEZWMTZRZGJCdkw0cEs0WGNNU0FaNXBINnVyaWVFa1p6SEhlMjJZbTFpM3o0Mmk5cE13WnlrVmdmeWo5amxfRGlzcV91dkR0QzlzUTNn0gH_AUFVX3lxTE9MdXBiMlo5Z1lSVDc2NS12XzZrMmRYTDEyT2R2SThwUmVlS0U4bnVFdGFxVmxyeUlHUC0xeEczYlNibkROMkV1S0lfeWt4b21lcmUtSFN0Yl9OTXhyRzhwQ1A0X3FSZlZ0NkZSZHB5ZzhmenVjZXVxSkppaUE1UEFhbjV2ZHpGbEVkNm5pMHJYQVcxd010OVd0c0xmTXNzd1hsODU4WmotT0UtR215RVpjSnhVQXV3Qlh4cElZUzFJVlRNcWVpWjN5MUk4TWRQaFJLalZMVzlTc3I3WkxNZ3lOM09BczNaSlNsbkNpV0VRTDhzaTFqSjFVRVZLbzFMQQ?oc=5",
-       "publishedAt": "2026-11-23T10:29+05:30"
       }
      ]
     }
