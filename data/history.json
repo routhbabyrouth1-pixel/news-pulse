@@ -1,6 +1,178 @@
 {
- "updated": "2026-12-02T12:44+05:30",
+ "updated": "2026-12-02T16:01+05:30",
  "hours": [
+  {
+   "hour": "2026-12-02T16:00+05:30",
+   "generatedAt": "2026-12-02T16:01+05:30",
+   "feeds": 15,
+   "headlines": 305,
+   "stories": [
+    {
+     "title": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Delivers 66.4% Earnings Of His Reported Paycheck For Sooraj Barjatya’s Film!",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BbGVxSWViUml0aXZ1YWRUUURJSzFkSnB3WXFodkc0YjZFUVllUjBCM0tlSDRkS3gtVFBSa0V3U1BqZk0wZ1lJc0RPYXpFb0Z2MHNPTmZ4LXBkWTJhMFppakxR?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "Deccan Chronicle",
+      "GQ India",
+      "IMDb",
+      "India Today",
+      "NDTV",
+      "Sacnilk",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-02T13:41+05:30",
+     "score": 10.67,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Delivers 66.4% Earnings Of His Reported Paycheck For Sooraj Barjatya’s Film!",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BbGVxSWViUml0aXZ1YWRUUURJSzFkSnB3WXFodkc0YjZFUVllUjBCM0tlSDRkS3gtVFBSa0V3U1BqZk0wZ1lJc0RPYXpFb0Z2MHNPTmZ4LXBkWTJhMFppakxR?oc=5",
+       "publishedAt": "2026-12-02T13:41+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Gunmaaster G9 Box Office Collection Day 6",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2Y3NFgtYk81bFppUGxSdHFOTnlwX1B4WDBNZG8wajd6RTlody1zOWdYS3hHUWYwSk05RUpVTmprYVZOR3lJM3J5UVRJWm5ONU5OLXcwTzFKNk01Y24xWUFQNE92ckZFbVNLRWJEbXJlTWZvM013YmdkRUdaSjliZEJZNFI2MGc?oc=5",
+       "publishedAt": "2026-12-02T12:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+     "link": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNBC",
+      "CNN",
+      "NDTV",
+      "Reuters"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-02T12:07+05:30",
+     "score": 8.85,
+     "summary": "Kim Jong Un, who is on his first state visit to Beijing, says his primary strategic task is developing ties with China.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+       "link": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+       "publishedAt": "2026-12-02T11:52+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "North Korea and China pledged closer ties in Kim's first state visit",
+       "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-02T10:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "AISA’s Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation",
+     "link": "https://www.thehindu.com/videos/aisas-neha-bora-announces-protest-march-from-ramlila-maidan-to-parliament-against-delimitation/article71768740.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-02T15:52+05:30",
+     "score": 8.47,
+     "summary": "A day after the Lok Sabha passed the delimitation Bill, the All India Students’ Association, or AISA, has called for a protest march in Delhi against the proposed delimitation exercise and the Special Intensive Revision of electoral rolls, or SIR.",
+     "image": "https://th-i.thgim.com/public/incoming/8i8x4u/article71768733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-02%20at%203.50.05%E2%80%AFPM.png",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "AISA’s Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation",
+       "link": "https://www.thehindu.com/videos/aisas-neha-bora-announces-protest-march-from-ramlila-maidan-to-parliament-against-delimitation/article71768740.ece",
+       "publishedAt": "2026-12-02T15:52+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "No permission to Neha Bora for march to Parliament over delimitation, SIR: Delhi police",
+       "link": "https://www.hindustantimes.com/india-news/no-permission-to-neha-bora-for-march-to-parliament-over-delimitation-sir-delhi-police-101796205110523.html",
+       "publishedAt": "2026-12-02T15:21+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Neha Bora announces fresh protest march after Lok Sabha passes delimitation Bill",
+       "link": "https://timesofindia.indiatimes.com/india/neha-bora-announces-fresh-protest-march-after-lok-sabha-passes-delimitation-bill/articleshow/136364292.cms",
+       "publishedAt": "2026-12-02T12:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+     "link": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+     "source": "The Hindu",
+     "sources": [
+      "DW.com",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "The News Minute"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T15:39+05:30",
+     "score": 7.44,
+     "summary": "Law Minister urges members to pass the legislation by consensus, describing women’s reservation as a historic step towards political justice",
+     "image": "https://th-i.thgim.com/public/incoming/oua4b2/article71768666.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000157B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+       "link": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+       "publishedAt": "2026-12-02T15:39+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "BJD to support Delimitation in Rajya Sabha",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/bjd-to-support-delimitation-womens-reservation-bills-in-rajya-sabha-rules-out-political-alliance-with-bjp/articleshow/136365291.cms",
+       "publishedAt": "2026-12-02T13:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gambhir's experiments with truth",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "Cricinfo",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-02T12:53+05:30",
+     "score": 6.98,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "Gambhir's experiments with truth",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5",
+       "publishedAt": "2026-12-02T12:53+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-02T12:00+05:30",
    "generatedAt": "2026-12-02T12:44+05:30",
@@ -29030,195 +29202,6 @@
        "title": "India strengthens position as Asia's third-largest power, narrows gap with China: Asia Power Index...",
        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRUlpVmVOcEQyc0V0eHR2WkFZYkhtY2RZa085UGluam03QzFaSk5XQ01WQWFiYXBWM25kZkpKRkpJN3ROeFY0cGRScVJQODhMLTdCek9SMVNQZXBlZ3FwV0puQW5xOHQzdUNSdmtoSExyWXphWThjVDlzbkV4RXhXNTAyTW9NclhoUGk1dXBHTFlRb0dCdVR1eHpLSktENTdLanV2dVBQS1JBdDFiUEZWMTZRZGJCdkw0cEs0WGNNU0FaNXBINnVyaWVFa1p6SEhlMjJZbTFpM3o0Mmk5cE13WnlrVmdmeWo5amxfRGlzcV91dkR0QzlzUTNn0gH_AUFVX3lxTE9MdXBiMlo5Z1lSVDc2NS12XzZrMmRYTDEyT2R2SThwUmVlS0U4bnVFdGFxVmxyeUlHUC0xeEczYlNibkROMkV1S0lfeWt4b21lcmUtSFN0Yl9OTXhyRzhwQ1A0X3FSZlZ0NkZSZHB5ZzhmenVjZXVxSkppaUE1UEFhbjV2ZHpGbEVkNm5pMHJYQVcxd010OVd0c0xmTXNzd1hsODU4WmotT0UtR215RVpjSnhVQXV3Qlh4cElZUzFJVlRNcWVpWjN5MUk4TWRQaFJLalZMVzlTc3I3WkxNZ3lOM09BczNaSlNsbkNpV0VRTDhzaTFqSjFVRVZLbzFMQQ?oc=5",
        "publishedAt": "2026-11-23T10:29+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T13:00+05:30",
-   "generatedAt": "2026-11-23T13:00+05:30",
-   "feeds": 12,
-   "headlines": 244,
-   "stories": [
-    {
-     "title": "PM Modi holds bilateral talks with Nepal Prime Minister Balendra Shah; trade, investment, connectivity on agenda",
-     "link": "https://www.thehindu.com/news/national/pm-modi-holds-bilateral-talks-with-nepal-prime-minister-balendra-shah-trade-investment-connectivity-on-agenda/article71733786.ece",
-     "source": "The Hindu",
-     "sources": [
-      "BusinessLine",
-      "Forbes India",
-      "Hindustan Times",
-      "NDTV",
-      "Rediff",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-23T12:53+05:30",
-     "score": 10.48,
-     "summary": "Nepali counterpart Balendra Shah, on a two-day State visit, laid a wreath at Raj Ghat and received a Guard of Honour at Rashtrapati Bhavan before the talks at Hyderabad House",
-     "image": "https://th-i.thgim.com/public/incoming/1zinqi/article71733813.ece/alternates/LANDSCAPE_1200/PTI11_23_2026_000062B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "PM Modi holds bilateral talks with Nepal Prime Minister Balendra Shah; trade, investment, connectivity on agenda",
-       "link": "https://www.thehindu.com/news/national/pm-modi-holds-bilateral-talks-with-nepal-prime-minister-balendra-shah-trade-investment-connectivity-on-agenda/article71733786.ece",
-       "publishedAt": "2026-11-23T12:50+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Nepal PM Balen Shah India Visit LIVE Updates: PM Modi, Nepal PM Balen Shah Hold Bilateral Talks At Hyderabad House",
-       "link": "https://www.ndtv.com/india-news/nepal-pm-balen-shah-india-visit-live-updates-pm-narendra-modi-meeting-today-india-nepal-relations-key-agenda-energy-hydropower-infrastructure-climate-12363775#publisher=newsstand",
-       "publishedAt": "2026-11-23T12:16+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "PM Modi, Nepal PM hold bilateral talks; connectivity, trade, energy on agenda",
-       "link": "https://timesofindia.indiatimes.com/india/pm-modi-nepal-pm-hold-bilateral-talks-connectivity-trade-energy-on-agenda/articleshow/136091026.cms",
-       "publishedAt": "2026-11-23T11:21+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Nepal PM India visit LIVE: PM Modi, Balen Shah hold bilateral talks, discuss key regional and global issues",
-       "link": "https://www.hindustantimes.com/india-news/nepal-pm-india-visit-live-updates-balendra-balen-shah-pm-modi-meeting-ayodhya-janakpur-train-railway-bilateral-talks-101795403583195.html",
-       "publishedAt": "2026-11-23T09:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "New Zealand’s Mitchell, Phillips frustrate India as first Test ends in draw",
-     "link": "https://www.aljazeera.com/sports/2026/11/23/new-zealand-india-first-test-cricket-wtc-phillips-mitchell-nicholls?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "ICC",
-      "Rediff",
-      "Sportstar",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-23T11:28+05:30",
-     "score": 10.24,
-     "summary": "New Zealand rescued a draw on the final day, surviving 120 overs in a fighting display to finish on 239-5 at the close.",
-     "image": "https://static.toiimg.com/photo/msid-136089873,imgsize-119072.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "New Zealand’s Mitchell, Phillips frustrate India as first Test ends in draw",
-       "link": "https://www.aljazeera.com/sports/2026/11/23/new-zealand-india-first-test-cricket-wtc-phillips-mitchell-nicholls?traffic_source=rss",
-       "publishedAt": "2026-11-23T11:28+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "India, New Zealand play out draw in Wellington Test",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/india-new-zealand-play-out-draw-in-wellington-test-after-tough-fightback-from-mitchell-phillips/articleshow/136090208.cms",
-       "publishedAt": "2026-11-23T10:43+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Daryl Mitchell, Phillips defy India as Wellington Test ends in a draw",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/new-zealands-blockathon-frustrates-india-as-wellington-test-ends-in-a-draw/articleshow/136089728.cms",
-       "publishedAt": "2026-11-23T10:25+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "IND vs NZ first Test Day 5: New Zealand batters blunt Indian attack; match ends in draw",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWRMbnRIclEtZTdJT25VQmE0bzlUZ2tlbldscVRjM3BaZVY0eFFHajB0MHdGdXJZaXFLLW9tZ0RWVDloNDc1Y3FIa3FCWUwwNERxd1VQWU1XMlVTWVJGWEtCS0p0d011a1UyUFdxS083Q21JWXlpeUx0NHZRcFZqekRuVlp1R3V3eXVINHVWNEZiUkZiaFlXUlFvN1NRd0RoWnRETy1hWHJfalMyMlRFSmRVUHZyTlh2T2hZNmhB0gHEAUFVX3lxTE4tTkZ2VnhZNkdiUS1qd2NKdGxKOU1TeF9sQlp5UzU3RG9ISnI4YjFYZHhxNkl2Sk0yMm9PbHFtcE81NjlTVWVpa2xPSWxqLXU5V3Jyd1c4TlZHRjhtclZWZmdKQnR2Q05fcXA4WElPR3hySlktV0YxTTlaMTlDZkk3MlVhdnB5Y3g2V25WQ1NQVm5BOFpzZ0djOUkxdVIyWGNESkNCV3ZGM3pNaEtHOGxSX3pKdndQNUhCNGtKdm1uM0ZIMVE?oc=5",
-       "publishedAt": "2026-11-23T10:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Akhilesh Yadav to take final call on SP-Congress seat-sharing, says Samajwadi Party leader",
-     "link": "https://www.hindustantimes.com/india-news/akhilesh-yadav-to-take-final-call-on-sp-congress-seat-sharing-says-samajwadi-party-leader-101795411523532.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Nagaland Post",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T11:07+05:30",
-     "score": 6.77,
-     "summary": "Discussions will assess constituency prospects and potential candidates, while the final decision rests with SP chief Akhilesh Yadav.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/23/1600x900/logo/Akhilesh_Yadav_1794651073693_aDnc_1794651073887_ii_1795412031186_rbiM_1795412031379_kpmH_42100d4e-352a-4911-8dc4-347a0b35988f_9VFE.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Akhilesh Yadav to take final call on SP-Congress seat-sharing, says Samajwadi Party leader",
-       "link": "https://www.hindustantimes.com/india-news/akhilesh-yadav-to-take-final-call-on-sp-congress-seat-sharing-says-samajwadi-party-leader-101795411523532.html",
-       "publishedAt": "2026-11-23T11:07+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Congress-SP seat-sharing talks likely on November 23",
-       "link": "https://www.thehindu.com/news/national/uttar-pradesh/congress-hopeful-of-up-alliance-with-sp-seeks-respectable-seat-sharing/article71731190.ece",
-       "publishedAt": "2026-11-23T09:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Yogi Adityanath pens emotional letter to late mother, recalls a personal moment",
-     "link": "https://timesofindia.indiatimes.com/india/yogi-adityanath-pens-emotional-letter-to-late-mother-recalls-the-day-he-sought-alms-from-her/articleshow/136089042.cms",
-     "source": "Times of India",
-     "sources": [
-      "Press Trust of India",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint",
-      "Times of India",
-      "United News of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T09:44+05:30",
-     "score": 6.51,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136089077,imgsize-231710.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Yogi Adityanath pens emotional letter to late mother, recalls a personal moment",
-       "link": "https://timesofindia.indiatimes.com/india/yogi-adityanath-pens-emotional-letter-to-late-mother-recalls-the-day-he-sought-alms-from-her/articleshow/136089042.cms",
-       "publishedAt": "2026-11-23T09:44+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Yogi Adityanath pens emotional letter to late mother, recalls the day he sought alms from her",
-       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNFFyWFFxWkRMSFRoVkZPRXNVZTJ1QTlGVURoN2VFaWdMQ3NQNHd5c29sTks1SDBWbWM0OHp5Ynp6c2wwVkNrMDY0c01DM0VIWmVRYW1YS0t1enowR1JWRjh5QkNJc2VLZ2htbUxvc0FHbzdvd1pSdXhLOGtULVhaYlRlOEVSRmd6QTNyejhLQzJfbjN4emtwVFBhRGZETFphS0k5QkQtenZUU1VPNFV4UmpMODc1YTdWTlc0OWVEZ2tfMldYSUtSUVBNZGRuN1MyVW5jZzEweWNFNkdnRGhWWW9kbURtRXJyY3RPVk5wTDdtdw?oc=5",
-       "publishedAt": "2026-11-23T09:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Apple Risks Losing the AI Agent War With an Outdated Playbook",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY0NlQ2FFZWVRd2FPTTJ4cjhKU3Vjb1hXdlZ2R1pfN2IxdlBxMDRZWmRMS1FyNXFSamtldk5GcVVPdnlxOFc2cmRsbS12TnFSdGhKeUx5NEF5dFJHUE12WDR2NGpZckk5cm5Ha3YzeXp0RkR2Y1BuTnhDWDczS18tTTlTWFplX0oyQy1SRDhFRS1jbzY3RnlIMWU1eHB1UktHWmpMT003MXV4d2l0bEg0QVp2bWJrWFUzQ3Rsdk5UbG9zNS1rLWlZV0pjejZQUQ?oc=5",
-     "source": "Bloomberg.com",
-     "sources": [
-      "Bloomberg.com",
-      "PhoneArena",
-      "TIKR.com",
-      "The Apple Post",
-      "https://talkingtechandaudio.com/"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T12:32+05:30",
-     "score": 5.98,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Bloomberg.com",
-       "title": "Apple Risks Losing the AI Agent War With an Outdated Playbook",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY0NlQ2FFZWVRd2FPTTJ4cjhKU3Vjb1hXdlZ2R1pfN2IxdlBxMDRZWmRMS1FyNXFSamtldk5GcVVPdnlxOFc2cmRsbS12TnFSdGhKeUx5NEF5dFJHUE12WDR2NGpZckk5cm5Ha3YzeXp0RkR2Y1BuTnhDWDczS18tTTlTWFplX0oyQy1SRDhFRS1jbzY3RnlIMWU1eHB1UktHWmpMT003MXV4d2l0bEg0QVp2bWJrWFUzQ3Rsdk5UbG9zNS1rLWlZV0pjejZQUQ?oc=5",
-       "publishedAt": "2026-11-23T12:32+05:30"
       }
      ]
     }
