@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-03T10:37+05:30",
+ "updated": "2026-12-03T13:55+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T13:00+05:30",
+   "generatedAt": "2026-12-03T13:55+05:30",
+   "feeds": 16,
+   "headlines": 339,
+   "stories": [
+    {
+     "title": "Special Parliament session on delimitation LIVE: There will be no reduction in LS seats of southern states; SC, ST seats too will increase by 50% after delimitation, said Amit Shah",
+     "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bloomberg.com",
+      "NDTV",
+      "PM India",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The Shillong Times",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-03T13:48+05:30",
+     "score": 11.48,
+     "summary": "Opposition protested Union Parliamentary Affairs Minister Kiren Rijiju's \"personal remarks\" against Independent MP Kapil Sibal and demanded an apology; P. Chidambaram initially declines to speak citing reduced time limits but eventually participated in the debate",
+     "image": "https://c.ndtvimg.com/2026-12/yb6zv91l5_rajya-sabha_625x300_03_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session on delimitation LIVE: There will be no reduction in LS seats of southern states; SC, ST seats too will increase by 50% after delimitation, said Amit Shah",
+       "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+       "publishedAt": "2026-12-03T13:37+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: Congress Did Injustice With Shah Bano, Says Amit Shah In Rajya Sabha",
+       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-voting-live-parliament-session-amit-shah-pm-modi-delimitation-bill-congress-india-bloc-12410126#publisher=newsstand",
+       "publishedAt": "2026-12-03T13:34+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Congress did injustice with Shah Bano': Amit Shah in Rajya Sabha - top developments",
+       "link": "https://timesofindia.indiatimes.com/india/high-drama-in-rajya-sabha-opposition-stages-brief-walkout-over-rijijus-remark-top-developments-delimitation-second-bill-women-quota-bill/articleshow/136407029.cms",
+       "publishedAt": "2026-12-03T13:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market Today Live, December 3: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVQ?oc=5",
+     "source": "BusinessLine",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T13:41+05:30",
+     "score": 7.46,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BusinessLine",
+       "title": "Stock Market Today Live, December 3: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVQ?oc=5",
+       "publishedAt": "2026-12-03T13:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
+     "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Live Law",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T13:13+05:30",
+     "score": 7.38,
+     "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+     "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
+       "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+       "publishedAt": "2026-12-03T13:13+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "Supreme Court Dismisses Plea To Ban 'Ramayana' Movie For Alleged Distortion Of Ancient Epic",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5sUUF6YnhxNnB2YU40Q0tCRVFzTkFqNm93Y3VLRHljSllKaHZXSnR2MW9rUG82WW5zUzBDd091OGtqZnY4dVRWdVpMRWtlaVV1RGhWZkU3OTNRbHdydGotOVkyb28zSjBkYjRhTzkwdXJjNkZQOFN0b0F6SGkweGV1QkVKNUFFeWZpVXVMdUN3bE9QXzV3Z0VZaWlVZkRlUy1uNXBBZUt5WTJlOUZHTmZkRlliQ215TmJ6aUdLblFsUXotcnBBZHVB0gHPAUFVX3lxTFBrc1QyUWdPRF9qay10M1JLdFV0azlsdzBqeXdxZ3ZmSXk5N3VCQWVfSUxRVzBSbm11TmNwYTF3c0djc25faGJDdVVxWW1KekFEMmprRXNGYnhZbWtzQkhwMXZxVXh6dExVQVpTdkEwSGs1Mkd2Y3JfWXl5VWxxNzBVUjM5bkZ6ejlMQVdEMWplWjlWZWFIWVZodTJGcmVBX3ZrdnN5aEJrMi1EYjVMUUZ4S25CSDh2dF9lQWVWc0p1eDN2SThIWUlseVo5VGJ2Zw?oc=5",
+       "publishedAt": "2026-12-03T11:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gold and silver rates today across major cities",
+     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Business Standard",
+      "Inshorts",
+      "Livemint",
+      "The Economic Times",
+      "The Shillong Times",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T10:30+05:30",
+     "score": 7.18,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Gold and silver rates today across major cities",
+       "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms",
+       "publishedAt": "2026-12-03T10:30+05:30"
+      },
+      {
+       "source": "Livemint",
+       "title": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZjd5UzBXZ0ZPY1JVVDBaeGpxQmd1R0dwZWhEdXAxUzI4WGpaTWo5b1JzRmZuU0RQcWU3OW1OWHZGSWh2amhnNnhHY1BOLXc3VlQyeWR2MTlvYmJKNVBrNmg3LUk3NGpSakpNcF91YTJYMllpamc4UDVObTVGVkFBQUxHa0FQT1M0X3BHbGF3Q2RlVGQ2d1dHdGhrSktrMzdhSmlmMTFOMF85X25JWU0yalN2MFRPcDA3ajh4eUMtZF9tU3hpS3U2MWhLTTRINl9Valhjd1lWdFFIZjA2SFdaRG1Tejh2cnIxanVLRkNRY3VvUkppMnpDU0dlWlAyZF9xdjNaY2RLONIBjAJBVV95cUxQcndDR1k3NVZwVmhJYXpoRjFqMHBPdk5ad1VOQzZic19WUm1GLWs2blZpbWNGM0c3U1BfVlJ2Qi1fR3hHcVlqc3c1bVdhdkM0VEs0dzhxbHBRZUZja3hlM2hxMWRlOXUyWVVyb0owdUttNDJNM1RpOGhaSHdJS1JaQVlmLUxIUnl3UFFjblNmZEQ4UjY5enNjYVV6ZnR2eUNHZHFhUW5jOTd0amNTajQzcFl5Q3BNOHJ6THlIempjWEZsNW5zNTVhelpWTWJQT0hlUDJyeUZrWW1iNVZRYlBBUEVLQzVESmtmWmxWeThiQm5PNTFNTFU1dDJUaUthVUlVTWFOY2F2Tzl2VXM2?oc=5",
+       "publishedAt": "2026-12-03T09:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SC declines to restrain seven former AAP MPs from voting on delimitation Bills in Rajya Sabha",
+     "link": "https://www.thehindu.com/news/national/sc-refuses-urgent-hearing-on-aap-plea-on-disqualification-of-rebel-rajya-sabha-mps-ahead-of-delimitation-bill-vote/article71772035.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "Live Law",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T12:17+05:30",
+     "score": 7.03,
+     "summary": "When told to approach the House, AAP Rajya Sabha MP pointed out that the disqualification petition filed before the Rajya Sabha Chairman had remained undecided for seven months, with even preliminary proceedings yet to commence",
+     "image": "https://th-i.thgim.com/public/incoming/k3rgbw/article71772046.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000049B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "SC declines to restrain seven former AAP MPs from voting on delimitation Bills in Rajya Sabha",
+       "link": "https://www.thehindu.com/news/national/sc-refuses-urgent-hearing-on-aap-plea-on-disqualification-of-rebel-rajya-sabha-mps-ahead-of-delimitation-bill-vote/article71772035.ece",
+       "publishedAt": "2026-12-03T12:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "SC declines to restrain seven ex-AAP MPs from voting on delimitation bills in Rajya Sabha",
+       "link": "https://www.hindustantimes.com/india-news/sc-declines-to-restrain-seven-ex-aap-mps-from-voting-on-delimitation-bills-in-rajya-sabha-101796276265107.html",
+       "publishedAt": "2026-12-03T11:07+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "BREAKING | Supreme Court Declines To Restrain 7 Rajya Sabha MPs Who Switched From AAP To BJP From...",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeElJdEk1X3FPalJPTlRobHJMZHVpeVM2VlR6N3NmN29MVms4cnRsdWZDaEdPZWJ1VXpUN2lzTWxNczRPVGx3ZXhUWjNxM1lWekE4bnU0SUNKbWdDYW0xcHFDMkNBaXR3VkppaDcxNmQ0d2VKd0VFMDd6dXMzUUFXQnRJQVZZLXVXYXJHMGtuY2M0d1BIRWpyVzRmMDdKcDFVWHpZSFdqZzlIcnlraXRjbi1sWHl1Ukt0OXVTZDh4Qzgyd0NESzUwTUtjWHZZeVBfc0tPRVFGMTZlaHo2bjhTcW52ZEkwZ9IB6wFBVV95cUxPOWZYaGlGVHllUzE2YTZUcDFSUW5IcHRMVWI1dG56WERzcENPRzdMR2FnNFZZZTJzMERRaXNIUkRHaTJxRlBkWEVGV1dGOUVaWGNjc0RscWUtLUNFc1RTMlpBVDZBemVJTUl6TUxXbUhac1QybHFuODB4SkZvdDFpeXRTVm5hWmV6Q2hpZXJUenl3dkFXbWwxMkhTWVJSYzBES0tnSU9iY2xJcUNadVY3Y25nOTYxbGU0TVhhQ3NmZHRaMVJFeWs5LWZjYzBvNUpXLUNPTFZ0eWRvRHNDM1I4VVJQMl9iZV8xS2cw?oc=5",
+       "publishedAt": "2026-12-03T10:45+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T10:00+05:30",
    "generatedAt": "2026-12-03T10:37+05:30",
@@ -28929,203 +29104,6 @@
        "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
        "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
        "publishedAt": "2026-11-23T21:11+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T00:00+05:30",
-   "generatedAt": "2026-11-24T00:28+05:30",
-   "feeds": 16,
-   "headlines": 256,
-   "stories": [
-    {
-     "title": "Republicans voice concerns over Jensen Huang’s Nvidia reinstatement after Trump urged board to rehire CEO – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "CNBC",
-      "NDTV",
-      "NVIDIA Newsroom",
-      "The Economic Times",
-      "The Economist",
-      "The Guardian",
-      "The Hindu",
-      "Times of India",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-24T00:11+05:30",
-     "score": 12.45,
-     "summary": "Several Republican lawmakers raise questions and concerns about Nvidia’s reinstatement of Jensen Huang, saying his ‘behavior does not support reinstatement’ Nvidia shares surge 33% on Huang‘s return – business live Sign up to the Breaking News US email Nvidia ’s shares have surged by 31% at the start of trading following the news. The S+P 500 jumped 4.5% and is recovering nearly half of its brutal losses from last…",
-     "image": "https://i.guim.co.uk/img/media/cef5a8a81b369bba5300d16e44b6bde6336b4772/131_0_3502_2800/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=d340576f04eb84bbe9c7e4fedb6e0dce",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Republicans voice concerns over Jensen Huang’s Nvidia reinstatement after Trump urged board to rehire CEO – live",
-       "link": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-       "publishedAt": "2026-11-24T00:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Huang back: Donald trumps Nvidia board",
-       "link": "https://timesofindia.indiatimes.com/world/us/huang-back-donald-trumps-nvidia-board/articleshow/136109539.cms",
-       "publishedAt": "2026-11-23T22:27+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Jensen Huang Is Back At Nvidia, But Where Is Alice Huang?",
-       "link": "https://www.ndtv.com/world-news/jensen-huang-alice-huang-nvidia-jensen-huang-is-back-at-nvidia-but-where-is-alice-huang-12367715#publisher=newsstand",
-       "publishedAt": "2026-11-23T22:26+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Jensen Huang returns as NVIDIA CEO after intelligence scandal",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-returns-as-nvidia-ceo-after-intelligence-scandal?traffic_source=rss",
-       "publishedAt": "2026-11-23T20:53+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Trump backs Nvidia's reinstatement of Huang as CEO",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-backs-nvidia-boards-decision-to-reinstate-jensen-huang-as-ceo/articleshow/136106347.cms",
-       "publishedAt": "2026-11-23T20:12+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Nvidia reinstates Jensen Huang as CEO after U.S. government input",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdG9sQTRJOUNIWlFvRTdLUkIxbkNzdnBURVBpVGRVcVBSUi1EcWxsUkNRNkdRM2JfRG9qZ1piS0JnMWtBY1M2Y1gzVnktdmZ5RnRIMlRtS3RHa3VPYlVfM0ZoX3pXOHQ0T0tfcVJpX3dqSGRhSVMxV193bGo0Vy1EQjlsNU9Xdkp3LUFuSDQ4VE4zOU5lV0wzTm9QY2FiZGRqOHkyN3lfZHBVajBfM0E2aFRwLVM1Y0l3aVgtQk5DNUtrZ29NMmNJ0gHOAUFVX3lxTE96UjU3bmJXODJIcnpacWVXTDR6UldtbTZtNW5qLVF5ci04S21pZXVkN3gzbWdoTUNvMFVxUmVSeWN1MGZETjRfWnk4SnFRdVpkQXFqLXo5NVRsdkNWYjlVdkRQSmI4QVFGZjJncXd0TnVUTlVVRFZDOVZKbklRUkFLY1dPam1lQXpQa0pERmxBLUJpdzg3MTNvV3RqamZGcWZSc09JLXNfNVFwbWctZ3lUWENYYmxRTW5sczZKeU5pdUdlLTM0MlJmNmp0c3Nn?oc=5",
-       "publishedAt": "2026-11-23T23:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "13 best Black Friday TV deals 2026: OLED TVs start at $799",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTERZLXJQMDJ0NnRZWU5RNTJES2ZObmVTS2pKWFl2Y2Y2ajBDTGZaS0VpR2dmQXA3VTdEN3lJbXc5d2dzSWRiY08waE9aYV8tRXBqM1ZVbk9POE1JUHNTQ0puRVM0ZHl5NFgtS1d2RQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "GSMArena.com",
-      "Gagadget.com",
-      "Gizmodo",
-      "Mashable",
-      "MyBroadband",
-      "PR Newswire",
-      "SamMobile",
-      "Tom's Guide",
-      "Uswitch",
-      "samsung.com"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-23T22:06+05:30",
-     "score": 10.98,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "13 best Black Friday TV deals 2026: OLED TVs start at $799",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTERZLXJQMDJ0NnRZWU5RNTJES2ZObmVTS2pKWFl2Y2Y2ajBDTGZaS0VpR2dmQXA3VTdEN3lJbXc5d2dzSWRiY08waE9aYV8tRXBqM1ZVbk9POE1JUHNTQ0puRVM0ZHl5NFgtS1d2RQ?oc=5",
-       "publishedAt": "2026-11-23T22:06+05:30"
-      },
-      {
-       "source": "Uswitch",
-       "title": "Our best Black Friday phone deals in 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JV0J3UEF4elFCQ2RibzdwZEFvZHJISXdxdGRhekNrNTJBVkpPaGR1NWRjcG1tTUZyMi1oODJiX05zcGpSZXpQWGZNM3ctdnRBRTJmbzFFUGhYMkhtVFY5T0JVMTF3OGdmeVBTSGRWWWphT3JCa1E?oc=5",
-       "publishedAt": "2026-11-23T20:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Scene Box Office Collection Day 18",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnTXF4OFRUaU15MmlTc05YckZ0SmR5cDdxVHRDVHZPZWp0QjA4R2FPZGxHNS1BZlF1enlnQVd1MkhmelFfM0c3NHBwblZNMThoM0NabHpIWGZmem9zN2ZDT2NKYVFCNFhEeTlLb3QtUjRLM3BkN3lmbjR1ajluUQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India",
-      "Wisevoter"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-23T23:46+05:30",
-     "score": 10.94,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Scene Box Office Collection Day 18",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnTXF4OFRUaU15MmlTc05YckZ0SmR5cDdxVHRDVHZPZWp0QjA4R2FPZGxHNS1BZlF1enlnQVd1MkhmelFfM0c3NHBwblZNMThoM0NabHpIWGZmem9zN2ZDT2NKYVFCNFhEeTlLb3QtUjRLM3BkN3lmbjR1ajluUQ?oc=5",
-       "publishedAt": "2026-11-23T23:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hear pleas by deleted voters first, Supreme Court directs Bengal SIR tribunals",
-     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-sir-supreme-court-orders-eci-calcutta-high-court-to-increase-tribunals-hearing-appeals/article71734188.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T22:08+05:30",
-     "score": 6.86,
-     "summary": "The court directed the ECI to increase the number of tribunals and relocate them to central hubs of Kolkata to facilitate expeditious disposal of the backlog of pending appeals",
-     "image": "https://th-i.thgim.com/public/incoming/g0rcaj/article71734189.ece/alternates/LANDSCAPE_1200/TH04-KDR--REVISG7BGOOMFJ.3.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Hear pleas by deleted voters first, Supreme Court directs Bengal SIR tribunals",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-sir-supreme-court-orders-eci-calcutta-high-court-to-increase-tribunals-hearing-appeals/article71734188.ece",
-       "publishedAt": "2026-11-23T22:08+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-       "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-       "publishedAt": "2026-11-23T18:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Police investigating bomb threats against schools in Germany and Denmark",
-     "link": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Insurance Business",
-      "NDTV",
-      "Reuters",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T20:37+05:30",
-     "score": 6.86,
-     "summary": "Bomb threats follow hoax emails sent to schools across Europe earlier in November.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Police investigating bomb threats against schools in Germany and Denmark",
-       "link": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark?traffic_source=rss",
-       "publishedAt": "2026-11-23T20:37+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Schools across Germany, Denmark receive bomb threats",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGR4MmtWVUNBWDdVZlRjckl1UFZmWTVYai1sdDZ1dWFkYXZhUUpQYWVFdzJtOXJyMVlpR1p5dHVtY3hlTGZiU3MxOXZEalpTOTRnd0VIY3hjYldnd2NjbVlXNHcwT1pXUFpIR2pIaFZVRWJQNG80MDEwOWVIeDdHZzRVd0J1eklLNnBGVDFLWTJvd21UZVc3aGtjcERCeWZmM2c?oc=5",
-       "publishedAt": "2026-11-23T19:53+05:30"
       }
      ]
     }
