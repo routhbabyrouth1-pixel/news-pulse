@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-03T22:29+05:30",
+ "updated": "2026-12-04T00:27+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T00:00+05:30",
+   "generatedAt": "2026-12-04T00:27+05:30",
+   "feeds": 16,
+   "headlines": 295,
+   "stories": [
+    {
+     "title": "Gunmaaster G9 Box Office Collection Day 7",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "India Today",
+      "Inshorts",
+      "Lensmen Reviews",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 15,
+     "publishedAt": "2026-12-03T23:30+05:30",
+     "score": 16.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Gunmaaster G9 Box Office Collection Day 7",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
+       "publishedAt": "2026-12-03T23:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Loss-Making SpiceJet Did Not Operate Any Scheduled Flight Today: Report",
+     "link": "https://www.ndtv.com/india-news/loss-making-spicejet-did-not-operate-any-scheduled-flight-today-report-12414226#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "NDTV Profit",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-03T22:26+05:30",
+     "score": 7.88,
+     "summary": "It could not be immediately ascertained whether the airline has temporarily suspended scheduled operations.",
+     "image": "https://c.ndtvimg.com/2026-11/lt6lm0c_spicejet_625x300_13_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Loss-Making SpiceJet Did Not Operate Any Scheduled Flight Today: Report",
+       "link": "https://www.ndtv.com/india-news/loss-making-spicejet-did-not-operate-any-scheduled-flight-today-report-12414226#publisher=newsstand",
+       "publishedAt": "2026-12-03T22:26+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "End of runway? No scheduled flight of SpiceJet for over 24 hours",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/end-of-runway-no-scheduled-flight-of-spicejet-for-over-24-hours/articleshow/136424826.cms",
+       "publishedAt": "2026-12-03T20:50+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "End of runway? No scheduled flight of SpiceJet for over 24 hours",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEk3QXBoNFdGVF83czN1M1ljTlZvQy1vNVZiaUFncndFRHdNUjZ0c0tYYkUzcy01c0V4MlJCMVhqVENoSU51bVZ0QVFpQjZqdHdFMzZ5Wl9EZndzQktQODZhM0VFejNQU21wbFBTbmNlZWIzckNYbUxfd3hsanJtSm1wV2N6N2I2blNydDRRZmlRWjVjeEVac3lSbjBWSEg3VEJMdU8zUEo2bTRzUVNncDFCMVdVSlVidG9Wbi1UbHhyNGdZLVd4cHpqSUNSTXVVejVsUU41dnhqWmFtdjNIZEtwRQ?oc=5",
+       "publishedAt": "2026-12-03T20:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ESPN India",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T23:10+05:30",
+     "score": 7.29,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
+       "publishedAt": "2026-12-03T23:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "IPL",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T21:28+05:30",
+     "score": 7.25,
+     "summary": "A total of 282 players will participate in the IPL 2027 auction scheduled for December 16 in Goa. The player list includes 208 Indian players and 74 overseas players, with 66 slots available. Among the players, 12 are capped Indians, while 196 are uncapped Indians. Additionally, 25 players have registered at the highest reserve price of Rs 2 crore.",
+     "image": "https://static.toiimg.com/photo/msid-136426368,imgsize-71863.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
+       "publishedAt": "2026-12-03T21:28+05:30"
+      },
+      {
+       "source": "IPL",
+       "title": "TATA IPL 2027 Player Auction List Announced",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaURwRlg3U0xrUEdJTDZEYjlNV1lpV3NoMHp0WHUtd3lUeUk1VmpSZW9jazlTMnFLQ2lvcHExM0Fzdkp3YjJpb20zVHhMZW5IY19iWnkxOXFSdmFITXUyUWVQMy1BVEV6aXdQcG5ZS2xaS0ZaNmZMSVFsTUxKSWpQVEdoc1Radw?oc=5",
+       "publishedAt": "2026-12-03T20:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Jensen Huang testimony live updates: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "Bloomberg",
+      "The Economist",
+      "The Hindu",
+      "The Indian Express",
+      "The New York Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T22:51+05:30",
+     "score": 7.23,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Jensen Huang testimony live updates: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
+       "publishedAt": "2026-12-03T22:51+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T22:00+05:30",
    "generatedAt": "2026-12-03T22:29+05:30",
@@ -28859,177 +29020,6 @@
        "title": "Leaked CAD Files Show Apple's Budget iPhone 18e Borrowing Pro-Style Camera Bump",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRN0ZSMnM1Slp4ZUJSQWRsU0lnYkx5OGtlWmZuSG1FQXUzQlZzc3NiMUd5eFJIdmpYeXo4WHgzZGc4cTlfY3BzMnFBS1JlTW1tdkE1NVViMFRjWkRweHcyV3ZDUWxRRFI0RjdvaTBIcUdpdVRfMWc?oc=5",
        "publishedAt": "2026-11-24T02:55+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T04:00+05:30",
-   "generatedAt": "2026-11-24T04:21+05:30",
-   "feeds": 16,
-   "headlines": 174,
-   "stories": [
-    {
-     "title": "Godzilla Minus Zero Box Office Collection Day 4",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Ars Technica",
-      "Collider",
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "NDTV",
-      "NDTV Profit",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-24T00:44+05:30",
-     "score": 12.46,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Godzilla Minus Zero Box Office Collection Day 4",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-       "publishedAt": "2026-11-24T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-     "source": "Hagerty",
-     "sources": [
-      "AppleInsider",
-      "CNET",
-      "CarScoops",
-      "Hagerty",
-      "IGN",
-      "Mashable",
-      "NewsBreak: Local News & Alerts",
-      "The Tribune",
-      "XBOX Wire",
-      "evo India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-24T03:44+05:30",
-     "score": 10.96,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hagerty",
-       "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-       "publishedAt": "2026-11-24T03:44+05:30"
-      },
-      {
-       "source": "XBOX Wire",
-       "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1hHaFNKenloc0xyaG1vVWpJZFR4SlZOcF8taGNRWlk1TUUtTEg3Um5vSkZMQ3BWbTNraFNhWUNIalVmaHVvbFhXWmgxQ1pSOTdHZlN3SDMtMzJmVk5xeURpZ0ZSd3BES244cWhPb3otQmtJUHhqNFZVN3lnUDhwQlJNa1B5M0pacDl1cTAtNNIBlAFBVV95cUxQRnBQa0tCc245S0pfV1JoUl9WS1NWeF9uc2ZyZGhsZi1JazNuN2FYUndVcVpCRFR0a0xpSktQT1ZicEFFenNzOV9aX3ctU1I4ekNhb1o4NkJiVGVEa0F6NGtZY0VGRXZWSjZ1NU5MSUNnZ3dXRnZJVHlMUEQ0Q1RraDktX2RMajVNLXF1WEJzajRzQVJB?oc=5",
-       "publishedAt": "2026-11-24T03:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-     "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ANI News",
-      "Hindustan Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T01:19+05:30",
-     "score": 7.99,
-     "summary": "In posts on X, Mr. Das said he was stopped at the immigration counter at the Delhi airport before boarding his 1 a.m. flight to London",
-     "image": "https://th-i.thgim.com/public/incoming/3qgwb2/article71736224.ece/alternates/LANDSCAPE_1200/PTI10_12_2026_000033A.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-       "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-       "publishedAt": "2026-11-24T01:19+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Coward government': CJP's Saurav Das says he was stopped from flying to London",
-       "link": "https://timesofindia.indiatimes.com/india/coward-government-cjps-saurav-das-says-he-was-stopped-from-flying-for-lecture-at-university-of-oxford/articleshow/136112962.cms",
-       "publishedAt": "2026-11-24T00:28+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "CJP's Saurav Das claims he was stopped at Delhi airport, barred from flying to London for Oxford lecture",
-       "link": "https://www.hindustantimes.com/india-news/cjps-saurav-das-says-stopped-at-delhi-airport-barred-from-flying-to-london-lecture-at-oxford-university-101795456221713.html",
-       "publishedAt": "2026-11-23T23:24+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Coward government': CJP's Saurav Das says he was stopped from flying for lecture at University of Oxfor",
-       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOamJZa0ItZjhxd0pPbWo0ZXNKM0NKb1NEcGpES0pOam5ueGtFXzhtNW53WHN5dG9kMDZpcmNVMERXMmlRZHFQTmUtRktNaURfdkQ1VjVMZkNvelV1bllISUREbU5Jb25IazhrVm5JVUNKQy1kdWwwQjhYYTdicUZKeUo4ZEZuVXhQMjFJY3NrZTRucXlsRWs2SEtkdlVaZlJEZEVIc3Nfd29mZzdBRVR4ODJvVnVpMGpndm1EX3BEblpBbXZiUE5vOXFkRkpERnlFMTNzaXVFbFNBdGtTVWJ1Z01fcjM1VzdYVzMxSEVsRzcxZG1kTG1FZGJYbE5idw?oc=5",
-       "publishedAt": "2026-11-24T00:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Identifying phage host receptors using TraDIS",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-     "source": "ASM Journals",
-     "sources": [
-      "ASM Journals",
-      "Hoodline",
-      "The Badger Herald",
-      "The Shillong Times",
-      "WBUR"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T03:11+05:30",
-     "score": 5.84,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ASM Journals",
-       "title": "Identifying phage host receptors using TraDIS",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-       "publishedAt": "2026-11-24T03:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Catch up on MobLand Season 2 with Paramount+'s $2.99 Black Friday MEGA deal",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0c2bDFRM3U2YWk0Q3ZRaGd0NF81M3c3Y2RnaHhYTDNiMlUzb3VkYVlOdVFJUGF0bW0tRFcweF9fRE5Jai1leUVKd2xXNXE5ejFmS0YxelNVcTNUdjB5bXBDNTktaGlseEx2enozaVdyTk54QmQ4bEptdm5WN0VaVjF2aUdEbUFjVk1Nc0h0WkFiU19aMF9ZZ29qaw?oc=5",
-     "source": "Yahoo",
-     "sources": [
-      "9to5Mac",
-      "Cleveland.com",
-      "GamesRadar+",
-      "Mashable",
-      "Yahoo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T22:30+05:30",
-     "score": 5.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Yahoo",
-       "title": "Catch up on MobLand Season 2 with Paramount+'s $2.99 Black Friday MEGA deal",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0c2bDFRM3U2YWk0Q3ZRaGd0NF81M3c3Y2RnaHhYTDNiMlUzb3VkYVlOdVFJUGF0bW0tRFcweF9fRE5Jai1leUVKd2xXNXE5ejFmS0YxelNVcTNUdjB5bXBDNTktaGlseEx2enozaVdyTk54QmQ4bEptdm5WN0VaVjF2aUdEbUFjVk1Nc0h0WkFiU19aMF9ZZ29qaw?oc=5",
-       "publishedAt": "2026-11-23T22:30+05:30"
       }
      ]
     }
