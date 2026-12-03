@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-03T19:38+05:30",
+ "updated": "2026-12-03T22:29+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T22:00+05:30",
+   "generatedAt": "2026-12-03T22:29+05:30",
+   "feeds": 16,
+   "headlines": 319,
+   "stories": [
+    {
+     "title": "Gunmaaster G9 Box Office Collection Day 7",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "India Today",
+      "Inshorts",
+      "Lensmen Reviews",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "Telugu360",
+      "The Times of India",
+      "Youth Ki Awaaz",
+      "Zee Business"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-03T20:30+05:30",
+     "score": 11.7,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Gunmaaster G9 Box Office Collection Day 7",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
+       "publishedAt": "2026-12-03T20:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Jensen Huang testimony live updates: Jensen Huang testimony live: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "Bloomberg.com",
+      "CNBC",
+      "NDTV",
+      "TechCrunch",
+      "The Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T22:21+05:30",
+     "score": 7.48,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Jensen Huang testimony live updates: Jensen Huang testimony live: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
+       "publishedAt": "2026-12-03T22:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlpWZGx5VzBIYjJuNG5MWlpVZWthV0RxRzRmWUZWN1BjRzVJcm92M0oyUHV5RzVzRVNIWHBZaGM3X09vSHJMbVpNUURTZi10NXhMbTFORHdGal9lUWVDTkRtM1dkM1hjdVdSY3dxSVRMd3ZzV3liRl9UTzJNMGlmRjVMUVE2RERSYjM1V0N5S1BKSmVtWGdxVk5DQXlCdDZjcHpR?oc=5",
+     "source": "Yahoo Finance",
+     "sources": [
+      "Bloomberg.com",
+      "CNBC",
+      "Deccan Herald",
+      "Facebook",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T21:45+05:30",
+     "score": 7.38,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Yahoo Finance",
+       "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlpWZGx5VzBIYjJuNG5MWlpVZWthV0RxRzRmWUZWN1BjRzVJcm92M0oyUHV5RzVzRVNIWHBZaGM3X09vSHJMbVpNUURTZi10NXhMbTFORHdGal9lUWVDTkRtM1dkM1hjdVdSY3dxSVRMd3ZzV3liRl9UTzJNMGlmRjVMUVE2RERSYjM1V0N5S1BKSmVtWGdxVk5DQXlCdDZjcHpR?oc=5",
+       "publishedAt": "2026-12-03T21:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "IPL",
+      "Sportstar",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T21:28+05:30",
+     "score": 7.33,
+     "summary": "A total of 282 players will participate in the IPL 2027 auction scheduled for December 16 in Goa. The player list includes 208 Indian players and 74 overseas players, with 66 slots available. Among the players, 12 are capped Indians, while 196 are uncapped Indians. Additionally, 25 players have registered at the highest reserve price of Rs 2 crore.",
+     "image": "https://static.toiimg.com/photo/msid-136426368,imgsize-71863.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
+       "publishedAt": "2026-12-03T21:28+05:30"
+      },
+      {
+       "source": "IPL",
+       "title": "TATA IPL 2027 Player Auction List Announced",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaURwRlg3U0xrUEdJTDZEYjlNV1lpV3NoMHp0WHUtd3lUeUk1VmpSZW9jazlTMnFLQ2lvcHExM0Fzdkp3YjJpb20zVHhMZW5IY19iWnkxOXFSdmFITXUyUWVQMy1BVEV6aXdQcG5ZS2xaS0ZaNmZMSVFsTUxKSWpQVEdoc1Radw?oc=5",
+       "publishedAt": "2026-12-03T20:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India news: Rajya Sabha approves delimitation bill after fiery debate",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5",
+     "source": "DW.com",
+     "sources": [
+      "BBC",
+      "DW.com",
+      "ET Government",
+      "NDTV",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-03T21:19+05:30",
+     "score": 7.31,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "DW.com",
+       "title": "India news: Rajya Sabha approves delimitation bill after fiery debate",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5",
+       "publishedAt": "2026-12-03T21:19+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T19:00+05:30",
    "generatedAt": "2026-12-03T19:38+05:30",
@@ -28884,174 +29030,6 @@
        "title": "Catch up on MobLand Season 2 with Paramount+'s $2.99 Black Friday MEGA deal",
        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0c2bDFRM3U2YWk0Q3ZRaGd0NF81M3c3Y2RnaHhYTDNiMlUzb3VkYVlOdVFJUGF0bW0tRFcweF9fRE5Jai1leUVKd2xXNXE5ejFmS0YxelNVcTNUdjB5bXBDNTktaGlseEx2enozaVdyTk54QmQ4bEptdm5WN0VaVjF2aUdEbUFjVk1Nc0h0WkFiU19aMF9ZZ29qaw?oc=5",
        "publishedAt": "2026-11-23T22:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T03:00+05:30",
-   "generatedAt": "2026-11-24T03:21+05:30",
-   "feeds": 16,
-   "headlines": 191,
-   "stories": [
-    {
-     "title": "Godzilla Minus Zero Box Office Collection Day 4",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Ars Technica",
-      "Collider",
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "NDTV",
-      "NDTV Profit",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-24T00:44+05:30",
-     "score": 12.64,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Godzilla Minus Zero Box Office Collection Day 4",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-       "publishedAt": "2026-11-24T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-     "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ANI News",
-      "Hindustan Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T01:19+05:30",
-     "score": 9.16,
-     "summary": "In posts on X, Mr. Das said he was stopped at the immigration counter at the Delhi airport before boarding his 1 a.m. flight to London",
-     "image": "https://th-i.thgim.com/public/incoming/3qgwb2/article71736224.ece/alternates/LANDSCAPE_1200/PTI10_12_2026_000033A.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-       "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-       "publishedAt": "2026-11-24T01:19+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Coward government': CJP's Saurav Das says he was stopped from flying to London",
-       "link": "https://timesofindia.indiatimes.com/india/coward-government-cjps-saurav-das-says-he-was-stopped-from-flying-for-lecture-at-university-of-oxford/articleshow/136112962.cms",
-       "publishedAt": "2026-11-24T00:28+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "CJP's Saurav Das claims he was stopped at Delhi airport, barred from flying to London for Oxford lecture",
-       "link": "https://www.hindustantimes.com/india-news/cjps-saurav-das-says-stopped-at-delhi-airport-barred-from-flying-to-london-lecture-at-oxford-university-101795456221713.html",
-       "publishedAt": "2026-11-23T23:24+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Coward government': CJP's Saurav Das says he was stopped from flying for lecture at University of Oxfor",
-       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOamJZa0ItZjhxd0pPbWo0ZXNKM0NKb1NEcGpES0pOam5ueGtFXzhtNW53WHN5dG9kMDZpcmNVMERXMmlRZHFQTmUtRktNaURfdkQ1VjVMZkNvelV1bllISUREbU5Jb25IazhrVm5JVUNKQy1kdWwwQjhYYTdicUZKeUo4ZEZuVXhQMjFJY3NrZTRucXlsRWs2SEtkdlVaZlJEZEVIc3Nfd29mZzdBRVR4ODJvVnVpMGpndm1EX3BEblpBbXZiUE5vOXFkRkpERnlFMTNzaXVFbFNBdGtTVWJ1Z01fcjM1VzdYVzMxSEVsRzcxZG1kTG1FZGJYbE5idw?oc=5",
-       "publishedAt": "2026-11-24T00:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "CrowdStrike snaps up Zscaler in $44 billion deal as cyber threats mount",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUdmOUFLaEppLU9uMl80V2x1RTg4YWg3VUc5cWZsVzNfUWJBN2pFY3BhTndKanI0U2gzZHMzZVdpeWlkVkdBMkxGZkEtNFYyYmhteTQ5MHM0NnhkN2lfVk1WcDRxZDluQzVXNll2OWhodnVmaG9qNm15SWdweEM4YmxSWXVKd21mNW9uWW82MHUyWlJLTEE?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Bloomberg.com",
-      "CNBC",
-      "CTech",
-      "Financial Times",
-      "Moneycontrol.com",
-      "Reuters",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T00:01+05:30",
-     "score": 7.94,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "CrowdStrike snaps up Zscaler in $44 billion deal as cyber threats mount",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUdmOUFLaEppLU9uMl80V2x1RTg4YWg3VUc5cWZsVzNfUWJBN2pFY3BhTndKanI0U2gzZHMzZVdpeWlkVkdBMkxGZkEtNFYyYmhteTQ5MHM0NnhkN2lfVk1WcDRxZDluQzVXNll2OWhodnVmaG9qNm15SWdweEM4YmxSWXVKd21mNW9uWW82MHUyWlJLTEE?oc=5",
-       "publishedAt": "2026-11-24T00:01+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/sp-congress-kick-off-seat-sharing-talks-for-up-polls/article71735827.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T22:44+05:30",
-     "score": 5.48,
-     "summary": "The meeting held at the residence of Congress Rajya Sabha MP Pramod Tiwari in New Delhi lasted just about 20 minutes, and the two sides are likely meet again November 24 to take the negotiations forward",
-     "image": "https://th-i.thgim.com/public/incoming/lbmnmn/article71735897.ece/alternates/LANDSCAPE_1200/PTI11_23_2026_000133B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks",
-       "link": "https://www.thehindu.com/news/national/uttar-pradesh/sp-congress-kick-off-seat-sharing-talks-for-up-polls/article71735827.ece",
-       "publishedAt": "2026-11-23T22:44+05:30"
-      },
-      {
-       "source": "The New Indian Express",
-       "title": "UP polls: SP-Congress seat-sharing talks last 15 minutes, final agreement in three days",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQazNLU0FhQW8zbmROM2ZNMW1HR2xySFZYNUNxNlZOX2dqN3Roa19nNHdBTUZJMWNSTVpRd3ltRFlwd0phWXVsNE1teFFQa1dnUjRYcUVUMlZHeWFMMWt0a3ppdU5DTUhzancwakg2OU9LbE13b0ZhYUFuQ1lQLVh6Sk5sZGV5SUZ3eFBxV0xUcVhRYkhrbU9QWGRiSmRMbWVmZ25ZalgyWjVoT3QzNk9TNjBfUFhSV09xRzNGWDBEYlRxN01zbF9RcXV4YVZwXzZQbkwteEVTT1RYdlhGQkNTYlZwdGZVdw?oc=5",
-       "publishedAt": "2026-11-23T21:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
-     "link": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "The Guardian",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T21:55+05:30",
-     "score": 5.47,
-     "summary": "Russia has reacted with fury to Ukraine's continued campaign targeting its naval and merchant shipping.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
-       "link": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
-       "publishedAt": "2026-11-23T21:53+05:30"
       }
      ]
     }
