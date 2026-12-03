@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-03T16:51+05:30",
+ "updated": "2026-12-03T19:38+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T19:00+05:30",
+   "generatedAt": "2026-12-03T19:38+05:30",
+   "feeds": 16,
+   "headlines": 333,
+   "stories": [
+    {
+     "title": "Rajya Sabha passes Delimitation Bill with 177 votes in favour and 65 against",
+     "link": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html",
+     "source": "Mint",
+     "sources": [
+      "BBC",
+      "DW.com",
+      "Drishti IAS",
+      "Mint",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-03T16:28+05:30",
+     "score": 8.97,
+     "summary": "The Rajya Sabha passed three bills on women’s representation and delimitation by 177 votes to 65. Amit Shah called the vote a historic step for women’s political participation. The package proposes expanding the Lok Sabha to 850 seats and state assemblies to 650.",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/03/1600x900/ANI-20261203167-0_1796290022625_fxLX_1796290027612_D9OZ_42b5703b-84b6-4f75-9c42-fd868c90ef22_iMQz.jpg",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Rajya Sabha passes Delimitation Bill with 177 votes in favour and 65 against",
+       "link": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html",
+       "publishedAt": "2026-12-03T14:55+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session, LIVE: Rajya Sabha passes Delimitation Bill; House adjourned sine die",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXd5R0ZKRF8xWDREMjlRYmlzeE5yOUdWeXM1NG51S2Y4R0g4Y2M0aDVqRWdRdTVLU245blhmLV93Z2lQak1WTmh4Y2NQX29jdTNYdjlmdHlNaGJFdXlpOGNFOG1SakdUNDliTlZmd0o1MVdsWHI3VzJqV25RYmJKSkxoVExZZWFsb1NMOE9aYjUtbVpBV1lQazd4YXdtenhwTDVMdE1qVFdnZ1UtVFVoNVJidUV4Q2E0TDBOdDRyZGF0dTZ6eVlpbDQ1Wkc4Q2NxOEswME5nZ1otcFYyOXk2VEw5ZTFEbHk2?oc=5",
+       "publishedAt": "2026-12-03T16:28+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Delimitation: Rajya Sabha passes Modi government's bills to expand parliament",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYkNOYUpHeGFYcTdWcDE1QXhWWERlbURlTG9Wc080TERpY0lkNXhKemRRVml6TVFEU1AxSHl3SDNiUkw0NF9uVGhKZ3Fsd0RscHlUZG5TQjRXS2c?oc=5",
+       "publishedAt": "2026-12-03T16:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 14",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjN5MHEwQUlJZmJWM3JpSGUxTTA3dVlwS1hxSEVJbEJJd2ttck5vNG04bllIMlZZaW42YVJHVWhoYUlTT25Bd1dueWRPVldMSFE1WHoxZ1RCbmlybDVuM1ltWWFXNGd1ODJpeE1MZXJuRXpwbUR4VnpvRUpmX3I3bEdUNzl4ckJMYzJFRmZDTQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "India Today",
+      "NDTV",
+      "Sacnilk",
+      "Telugu360",
+      "The Times of India",
+      "Youth Ki Awaaz",
+      "Zee Business"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-03T16:33+05:30",
+     "score": 8.52,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 14",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjN5MHEwQUlJZmJWM3JpSGUxTTA3dVlwS1hxSEVJbEJJd2ttck5vNG04bllIMlZZaW42YVJHVWhoYUlTT25Bd1dueWRPVldMSFE1WHoxZ1RCbmlybDVuM1ltWWFXNGd1ODJpeE1MZXJuRXpwbUR4VnpvRUpmX3I3bEdUNzl4ckJMYzJFRmZDTQ?oc=5",
+       "publishedAt": "2026-12-03T16:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"Day To Be Remembered\": PM Modi After Parliament Clears Delimitation Bill",
+     "link": "https://www.ndtv.com/india-news/day-to-be-remembered-pm-narendra-modi-after-parliament-clears-delimitation-bill-12412710#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "NarendraModi.in",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T18:10+05:30",
+     "score": 7.51,
+     "summary": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 to implement women's quota in the Lok Sabha and state assemblies was passed by the Rajya Sabha with the required two-thirds majority.",
+     "image": "https://c.ndtvimg.com/2026-12/icdidgxi7_pm-modi_650x400_02_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "\"Day To Be Remembered\": PM Modi After Parliament Clears Delimitation Bill",
+       "link": "https://www.ndtv.com/india-news/day-to-be-remembered-pm-narendra-modi-after-parliament-clears-delimitation-bill-12412710#publisher=newsstand",
+       "publishedAt": "2026-12-03T18:10+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'A day that'll be remembered forever!' PM after Parliament clears delimitation Bills",
+       "link": "https://timesofindia.indiatimes.com/india/a-day-thatll-be-remembered-forever-pm-modi-after-parliament-clears-delimitation-bills/articleshow/136415617.cms",
+       "publishedAt": "2026-12-03T16:52+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘Historic day for women’: NDA leaders cheer after Parliament clears delimitation bills",
+       "link": "https://www.hindustantimes.com/india-news/delimitation-bill-passed-rajya-sabha-womens-reservation-constitutional-amendment-parliament-pm-modi-mallikarjun-kharge-amit-shah-rahul-gandhi-101796289371731.html",
+       "publishedAt": "2026-12-03T16:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'A day that'll be remembered forever!' PM Modi after Parliament clears delimitation Bills",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWdmN0Y0b3ZWdS1IdlEyTWstTGNYS1UwOFI4R0tZSWV6N0xDcGZhLTVNVml4SzZhaThweHpUNXFxM3BTczNoaG5rNFBuSldsX1c4T3RTZi1QV2xvUTJYc09rZ0pCRVZwdHpNNHFpSjJCU0xoVlExRXpYT1FEOXBEaEZHeFU3S1RfcmNscmNScl90SVpfYzBwel9BcUpjTVJuUmFtbGEwVXFBWkVIcHBLQ0gyY2xoNUlVRi02Z1RzV25kQ2JpN214TlB0RWVfNUlfMTByNlJ2ZHFfdzF2TFY2LTVWVWdzaUdE?oc=5",
+       "publishedAt": "2026-12-03T16:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Kattmullah' row in RS as Amit Shah targets Congress over Shah Bano, triple talaq",
+     "link": "https://timesofindia.indiatimes.com/india/kattmullah-uproar-in-rajya-sabha-as-amit-shah-targets-congress-over-shah-bano-case-triple-talaq/articleshow/136411668.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T15:08+05:30",
+     "score": 7.0,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136411951,imgsize-130902.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Kattmullah' row in RS as Amit Shah targets Congress over Shah Bano, triple talaq",
+       "link": "https://timesofindia.indiatimes.com/india/kattmullah-uproar-in-rajya-sabha-as-amit-shah-targets-congress-over-shah-bano-case-triple-talaq/articleshow/136411668.cms",
+       "publishedAt": "2026-12-03T15:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘Kattmullah’: Uproar in Rajya Sabha as Amit Shah targets Congress over Shah Bano case, triple talaq",
+       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRWxvdWxSSlRRUXFmN0JnR1EzajZlTk9Rbzl5MjdCbFo2c3pnOUhER21hTlpCZlo2N3l0dGEyMmdrNGJxRWtXMEg3WnZYWWxCclNKUU1pcUtvSUo2QUVFLVQwTEdsUEt6NnRrMlA2WGRuMU8tbGlxVnc3VGkzRXVlSlFKMmdjanVXS3pTOXNYU2RGUmFMWmEwNmZ3aXVDcHk0Z3BIX2xNU05LaTc1UGNFRFlzYVNsd1lSdUFHX09HMmowWkpUOF9tbEEtZVZpUUlVUVdxaXo5a1ptUnFkOVFJclVaVnJPWVVGb1RpVjlNZEVXM3RkMmc?oc=5",
+       "publishedAt": "2026-12-03T15:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Why drag patriotism into it?' Ashwin slams Gambhir; says India coach 'crossed line'",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-drag-patriotism-into-it-ashwin-hits-out-at-gautam-gambhir-says-india-coach-crossed-line/articleshow/136410747.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T14:51+05:30",
+     "score": 6.7,
+     "summary": "\"Why is it that if you don't pick someone, don't win the match, or if someone asks why this player wasn't picked, you then have to start talking about patriotism? What does that have to do with patriotism?\" Ashwin said on his YouTube channel.",
+     "image": "https://static.toiimg.com/photo/msid-136411328,imgsize-109604.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Why drag patriotism into it?' Ashwin slams Gambhir; says India coach 'crossed line'",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-drag-patriotism-into-it-ashwin-hits-out-at-gautam-gambhir-says-india-coach-crossed-line/articleshow/136410747.cms",
+       "publishedAt": "2026-12-03T14:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Why drag patriotism into it?' Ashwin hits out at Gautam Gambhir; says India coach 'crossed line'",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSWFGRUdMS0tZWkV3endyWlpJOXRNMC1pczhIdmR1d0FTWmR3NGpaMV9KcElGdVRkb1JTeE1oTzBscTZOQ2Rhc1R5UXRaQ21Pb1R5V0lBNVptZnIyRnJpSUc4ZmYwMDk2WTNobnZXQ2NGUDQyckhaZmU1bC1JbFMzeUpoSmtxRDhFeUY3ZWhRcFREamZTdVc3ekl2aV8yb1BhNWdnWlVIVHNJSFRQUXdYUHk5aXlHMFJXdUM3MUFBbTNWQ0MxSEsxcEJmdDhjMEd1TlFQSXRKajZ0dlE5cGpDMWROMW5iREE4ZGhXa1l1b08ybzhkZUdJT0NKZEtody15M25z?oc=5",
+       "publishedAt": "2026-12-03T14:51+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T16:00+05:30",
    "generatedAt": "2026-12-03T16:51+05:30",
@@ -28869,183 +29052,6 @@
        "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
        "link": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
        "publishedAt": "2026-11-23T21:53+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T02:00+05:30",
-   "generatedAt": "2026-11-24T02:21+05:30",
-   "feeds": 16,
-   "headlines": 218,
-   "stories": [
-    {
-     "title": "Godzilla Minus Zero Box Office Collection Day 4",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Ars Technica",
-      "Aurora Sentinel",
-      "Collider",
-      "Deccan Chronicle",
-      "NDTV",
-      "NDTV Profit",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-24T00:44+05:30",
-     "score": 12.79,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Godzilla Minus Zero Box Office Collection Day 4",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-       "publishedAt": "2026-11-24T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "13 best Black Friday TV deals 2026: OLED TVs start at $799",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTERZLXJQMDJ0NnRZWU5RNTJES2ZObmVTS2pKWFl2Y2Y2ajBDTGZaS0VpR2dmQXA3VTdEN3lJbXc5d2dzSWRiY08waE9aYV8tRXBqM1ZVbk9POE1JUHNTQ0puRVM0ZHl5NFgtS1d2RQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "9to5Google",
-      "Insight News",
-      "Mashable",
-      "PR Newswire",
-      "SamMobile",
-      "T3",
-      "TechRadar",
-      "Uswitch",
-      "Yahoo Tech",
-      "samsung.com"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-23T22:06+05:30",
-     "score": 10.4,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "13 best Black Friday TV deals 2026: OLED TVs start at $799",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CTERZLXJQMDJ0NnRZWU5RNTJES2ZObmVTS2pKWFl2Y2Y2ajBDTGZaS0VpR2dmQXA3VTdEN3lJbXc5d2dzSWRiY08waE9aYV8tRXBqM1ZVbk9POE1JUHNTQ0puRVM0ZHl5NFgtS1d2RQ?oc=5",
-       "publishedAt": "2026-11-23T22:06+05:30"
-      },
-      {
-       "source": "Uswitch",
-       "title": "Our best Black Friday phone deals in 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JV0J3UEF4elFCQ2RibzdwZEFvZHJISXdxdGRhekNrNTJBVkpPaGR1NWRjcG1tTUZyMi1oODJiX05zcGpSZXpQWGZNM3ctdnRBRTJmbzFFUGhYMkhtVFY5T0JVMTF3OGdmeVBTSGRWWWphT3JCa1E?oc=5",
-       "publishedAt": "2026-11-23T20:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang returns as NVIDIA CEO after intelligence scandal",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-returns-as-nvidia-ceo-after-intelligence-scandal?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "CNBC",
-      "Forbes",
-      "NVIDIA Newsroom",
-      "The Hindu",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T23:45+05:30",
-     "score": 8.07,
-     "summary": "Jensen Huang is reinstated as NVIDIA’s CEO after reports he was targeted in an alleged foreign intelligence operation.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Jensen Huang returns as NVIDIA CEO after intelligence scandal",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-returns-as-nvidia-ceo-after-intelligence-scandal?traffic_source=rss",
-       "publishedAt": "2026-11-23T20:53+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Nvidia reinstates Jensen Huang as CEO after U.S. government input",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdG9sQTRJOUNIWlFvRTdLUkIxbkNzdnBURVBpVGRVcVBSUi1EcWxsUkNRNkdRM2JfRG9qZ1piS0JnMWtBY1M2Y1gzVnktdmZ5RnRIMlRtS3RHa3VPYlVfM0ZoX3pXOHQ0T0tfcVJpX3dqSGRhSVMxV193bGo0Vy1EQjlsNU9Xdkp3LUFuSDQ4VE4zOU5lV0wzTm9QY2FiZGRqOHkyN3lfZHBVajBfM0E2aFRwLVM1Y0l3aVgtQk5DNUtrZ29NMmNJ0gHOAUFVX3lxTE96UjU3bmJXODJIcnpacWVXTDR6UldtbTZtNW5qLVF5ci04S21pZXVkN3gzbWdoTUNvMFVxUmVSeWN1MGZETjRfWnk4SnFRdVpkQXFqLXo5NVRsdkNWYjlVdkRQSmI4QVFGZjJncXd0TnVUTlVVRFZDOVZKbklRUkFLY1dPam1lQXpQa0pERmxBLUJpdzg3MTNvV3RqamZGcWZSc09JLXNfNVFwbWctZ3lUWENYYmxRTW5sczZKeU5pdUdlLTM0MlJmNmp0c3Nn?oc=5",
-       "publishedAt": "2026-11-23T23:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-     "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T01:19+05:30",
-     "score": 7.33,
-     "summary": "In posts on X, Mr. Das said he was stopped at the immigration counter at the Delhi airport before boarding his 1 a.m. flight to London",
-     "image": "https://th-i.thgim.com/public/incoming/3qgwb2/article71736224.ece/alternates/LANDSCAPE_1200/PTI10_12_2026_000033A.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "CJP’s Saurav Das claims he was stopped at Delhi airport from travelling to U.K.",
-       "link": "https://www.thehindu.com/news/national/cjps-saurav-das-claims-he-was-stopped-at-delhi-airport-from-travelling-to-uk/article71736209.ece",
-       "publishedAt": "2026-11-24T01:19+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Coward government': CJP's Saurav Das says he was stopped from flying to London",
-       "link": "https://timesofindia.indiatimes.com/india/coward-government-cjps-saurav-das-says-he-was-stopped-from-flying-for-lecture-at-university-of-oxford/articleshow/136112962.cms",
-       "publishedAt": "2026-11-24T00:28+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "CJP's Saurav Das claims he was stopped at Delhi airport, barred from flying to London for Oxford lecture",
-       "link": "https://www.hindustantimes.com/india-news/cjps-saurav-das-says-stopped-at-delhi-airport-barred-from-flying-to-london-lecture-at-oxford-university-101795456221713.html",
-       "publishedAt": "2026-11-23T23:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/sp-congress-kick-off-seat-sharing-talks-for-up-polls/article71735827.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "National Herald",
-      "The Hindu",
-      "The New Indian Express",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-23T22:44+05:30",
-     "score": 6.9,
-     "summary": "The meeting held at the residence of Congress Rajya Sabha MP Pramod Tiwari in New Delhi lasted just about 20 minutes, and the two sides are likely meet again November 24 to take the negotiations forward",
-     "image": "https://th-i.thgim.com/public/incoming/lbmnmn/article71735897.ece/alternates/LANDSCAPE_1200/PTI11_23_2026_000133B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks",
-       "link": "https://www.thehindu.com/news/national/uttar-pradesh/sp-congress-kick-off-seat-sharing-talks-for-up-polls/article71735827.ece",
-       "publishedAt": "2026-11-23T22:44+05:30"
-      },
-      {
-       "source": "The New Indian Express",
-       "title": "UP polls: SP-Congress seat-sharing talks last 15 minutes, final agreement in three days",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQazNLU0FhQW8zbmROM2ZNMW1HR2xySFZYNUNxNlZOX2dqN3Roa19nNHdBTUZJMWNSTVpRd3ltRFlwd0phWXVsNE1teFFQa1dnUjRYcUVUMlZHeWFMMWt0a3ppdU5DTUhzancwakg2OU9LbE13b0ZhYUFuQ1lQLVh6Sk5sZGV5SUZ3eFBxV0xUcVhRYkhrbU9QWGRiSmRMbWVmZ25ZalgyWjVoT3QzNk9TNjBfUFhSV09xRzNGWDBEYlRxN01zbF9RcXV4YVZwXzZQbkwteEVTT1RYdlhGQkNTYlZwdGZVdw?oc=5",
-       "publishedAt": "2026-11-23T21:46+05:30"
       }
      ]
     }
