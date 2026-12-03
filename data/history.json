@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-03T07:45+05:30",
+ "updated": "2026-12-03T10:37+05:30",
  "hours": [
+  {
+   "hour": "2026-12-03T10:00+05:30",
+   "generatedAt": "2026-12-03T10:37+05:30",
+   "feeds": 16,
+   "headlines": 235,
+   "stories": [
+    {
+     "title": "Trump seeks $1.5 trillion US military budget",
+     "link": "https://economictimes.indiatimes.com/news/defence/trump-seeks-1-5-trillion-us-military-budget-for-fy27-warns-congress-against-cuts/articleshow/136397820.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Benzinga",
+      "Forbes",
+      "Hindustan Times",
+      "Middle East Eye",
+      "Speaks Media",
+      "TRT World",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India",
+      "TradingView"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-03T07:56+05:30",
+     "score": 10.93,
+     "summary": "US President Donald Trump has urged Congress to approve a $1.5 trillion defence budget for fiscal 2027, saying the spending is essential to maintain America's military edge over China. He warned that cuts could jeopardise national security, claiming Beijing spends over $4 trillion on its armed forces. The proposed budget includes major investments in drones, munitions and artificial intelligence.",
+     "image": "https://static.toiimg.com/photo/msid-136394892,imgsize-1480190.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Trump seeks $1.5 trillion US military budget",
+       "link": "https://economictimes.indiatimes.com/news/defence/trump-seeks-1-5-trillion-us-military-budget-for-fy27-warns-congress-against-cuts/articleshow/136397820.cms",
+       "publishedAt": "2026-12-03T07:56+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Trump seeks $1.5 trillion military budget to match China's might",
+       "link": "https://timesofindia.indiatimes.com/world/us/trump-seeks-1-5-trillion-military-budget-to-match-chinas-might/articleshow/136394849.cms",
+       "publishedAt": "2026-12-03T04:47+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Trump seeks $1.5 trillion military budget to match China's might",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONU15YUdBaXNTR1pBbTRpQ0ZRMHAwQl9zMklkZmYwVEtlWFNOOGhKSTVFdEU0Q29udjVNSzNKWS1QaHFEenQtRXBpWGtBVWlDaGlabzA0RzNCbmVPOFBPbnB0VWxXcHVvNUxKSnplS00zanBnaEVzcWdEcFRycy1rWUhSOEJERnM3RjRDcFdaMVZVSEJac3otdkdQTklfNzJJbzc0RTlsdENUVEtWcUx5ek9uZUFnOGduZFFTeG1lRFRzRjdvN25vSS1rSnF2QQ?oc=5",
+       "publishedAt": "2026-12-03T04:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Aries Horoscope Today: December 3, 2026",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiUmhDYnB2MWVNWnBuTHZ1by1vZml6RnVnemdyTm5RcmY1NENST1E0WnBzRk5raXh0TUV1aXdNNk5Zb2RSLWFPYm1uZmVqeGROYjJNODZva2pBdlFmaUpzeloxMHpES3dpY09BNVlOV29jeUd1?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "Deccan Herald",
+      "ETV Bharat",
+      "Hindustan Times",
+      "India Today",
+      "Odisha TV",
+      "The Indian Express",
+      "The Times of India",
+      "Vogue India",
+      "iDiva"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-03T05:50+05:30",
+     "score": 9.41,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Aries Horoscope Today: December 3, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiUmhDYnB2MWVNWnBuTHZ1by1vZml6RnVnemdyTm5RcmY1NENST1E0WnBzRk5raXh0TUV1aXdNNk5Zb2RSLWFPYm1uZmVqeGROYjJNODZva2pBdlFmaUpzeloxMHpES3dpY09BNVlOV29jeUd1?oc=5",
+       "publishedAt": "2026-12-03T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "24 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
+     "link": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Hindustan Times",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-03T07:31+05:30",
+     "score": 8.78,
+     "summary": "Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country's energy network and other critical infrastructure, like major bridges.",
+     "image": "https://c.ndtvimg.com/2024-11/cian042_russia-ukraine-war-afp_625x300_19_November_24.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "24 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
+       "link": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431#publisher=newsstand",
+       "publishedAt": "2026-12-03T07:31+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Russian strikes kill 17 across Ukraine, damage German embassy in Kyiv",
+       "link": "https://timesofindia.indiatimes.com/world/europe/russian-drone-strikes-kill-17-across-ukraine-damage-german-embassy-in-kyiv/articleshow/136396348.cms",
+       "publishedAt": "2026-12-03T06:59+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+       "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-03T05:45+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+       "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+       "publishedAt": "2026-12-03T05:18+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "24 killed, German embassy in Kyiv hit as Russia strikes Ukraine with ‘shahed’ drones | World News",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODdxQXU0c1JULVNLZ2tnbGVISTFOZWh5YUdvZllHOGl1QmQ4MnBNNVg4RHo0TUdxM2FrMVNHbERXUk9JUUdqWTUwYmVuTGFUSGpQenp6cXB2OW9kQWpXSG5acG9jUGVBTlVKMFpvcWVKLUlPcnptcVhHWVg0V1lLVHhKZkF6WHU3eVNyTW1qb25rMmlJM3RNQThTZ0llREdIY0tEM0U3UWhMM2Ztb2RDYld3bHJXUGIySTVnRUJwcFNreUpJRldmNnVGLW9iNUhDSExJ0gHYAUFVX3lxTE92YkxXQWF3cFJKVkhDRVZkZFNuMmJuNkxfMEVZTnk4RmQtNV95Q0VoeFUwTF9mWFk4R1B5eVJjUW0ybjVkSERFVHpEa1hCNnBqU0F2V3Q1VlJJVE95VWZrQkpWaXNOSnAxbUpEdFZtbk0xQnp0SDRXZ2FBZ2U3TU9QRmJ0bkNrS1MxVDlxenp0RndSd0YtckxLOGpua2pfRHI5bmpYZWpLbHJVLVZzRUxKOTU2OWxjUEtOdUlzNUViMjkxRmx0RHRnT09NNmhJVzNveW1NSm90SA?oc=5",
+       "publishedAt": "2026-12-03T05:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "GIFT Nifty rises 160 pts, signals firm start for Sensex, Nifty after two-day slide; RBI policy, crude oil...",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbEpGaml1RHU3R1VVM0FjZnZtMmROM0c1OHVhaWQwRFQ3S0s2Y0VmeVpialA0OWt6dFBwTTRSRmN4aHpKWjhRejFTdDI3TlBNVG8yaUFsTGV5dXBEMkR0LXd4N2t5RHlBaU5aQ1NnZ3NIbUktVU9rdlM3bTdCNkEyZHQ1VVNpLUlhM3g5djlXV0lSOVFzUmR6Mk9kUFR4bmc5OXU3TkNvcjRmMmNkZVZHX1B6Rk9ZdWJiQXJiYzVnXzEyQnFWSG1meUV5YW8wTnRQYzJsZG52alFlVE9zRTJPQVF2Q2xpZW5DMmtfdFh2YkVPazlJSWhLaHhEalZRODlLaDdkM3pn0gGLAkFVX3lxTE1OTFVLLTd1Q3UtN0xwSlVOTm1TeHRRNE9wWXpkNi16djBwcFdCaDdBWnA3eV9xZTQ1MWJQZGYxSWxxM0NYRG42RHpwWExobXljUjUwYVpqWUtieFFQWHRaVW03NmVRXzNtNS1QT1lPaVZpcUtTOGRhWXpvSEpoZFNKU1dlcDcxYlZ4U2l4eVRUUWFrZUFDOHF1OFVva1l1cGhvVkIzWVVhQ1BsTkZQMmczbDZJWVlGVWY1aWlhcW5jR3J0dm84eHd3RmhabkEwaUZDbVR3RnU1bUxRSjNZVE5pNGhGYjhzTk5BWkRMbjRwN19hc0kxVHhhZVQ4S21RX0EzYnNZZmpfbWtaQQ?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "Moneycontrol.com",
+      "The Economic Times",
+      "The Hindu",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T08:29+05:30",
+     "score": 8.14,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "GIFT Nifty rises 160 pts, signals firm start for Sensex, Nifty after two-day slide; RBI policy, crude oil...",
+       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbEpGaml1RHU3R1VVM0FjZnZtMmROM0c1OHVhaWQwRFQ3S0s2Y0VmeVpialA0OWt6dFBwTTRSRmN4aHpKWjhRejFTdDI3TlBNVG8yaUFsTGV5dXBEMkR0LXd4N2t5RHlBaU5aQ1NnZ3NIbUktVU9rdlM3bTdCNkEyZHQ1VVNpLUlhM3g5djlXV0lSOVFzUmR6Mk9kUFR4bmc5OXU3TkNvcjRmMmNkZVZHX1B6Rk9ZdWJiQXJiYzVnXzEyQnFWSG1meUV5YW8wTnRQYzJsZG52alFlVE9zRTJPQVF2Q2xpZW5DMmtfdFh2YkVPazlJSWhLaHhEalZRODlLaDdkM3pn0gGLAkFVX3lxTE1OTFVLLTd1Q3UtN0xwSlVOTm1TeHRRNE9wWXpkNi16djBwcFdCaDdBWnA3eV9xZTQ1MWJQZGYxSWxxM0NYRG42RHpwWExobXljUjUwYVpqWUtieFFQWHRaVW03NmVRXzNtNS1QT1lPaVZpcUtTOGRhWXpvSEpoZFNKU1dlcDcxYlZ4U2l4eVRUUWFrZUFDOHF1OFVva1l1cGhvVkIzWVVhQ1BsTkZQMmczbDZJWVlGVWY1aWlhcW5jR3J0dm84eHd3RmhabkEwaUZDbVR3RnU1bUxRSjNZVE5pNGhGYjhzTk5BWkRMbjRwN19hc0kxVHhhZVQ4S21RX0EzYnNZZmpfbWtaQQ?oc=5",
+       "publishedAt": "2026-12-03T08:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+     "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Shillong Times",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-03T10:27+05:30",
+     "score": 7.72,
+     "summary": "Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha",
+     "image": "https://c.ndtvimg.com/2026-12/vr3fellsc_delimitation_625x300_02_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+       "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+       "publishedAt": "2026-12-03T10:27+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Delimitation Bill LIVE Updates: Rajya Sabha To Vote On Delimitation Bill Today",
+       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-voting-live-parliament-session-amit-shah-pm-modi-delimitation-bill-congress-india-bloc-12410126#publisher=newsstand",
+       "publishedAt": "2026-12-03T09:17+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Delimitation, women's quota bills enter final test as Rajya Sabha set to vote today",
+       "link": "https://timesofindia.indiatimes.com/india/delimitation-womens-quota-bills-enter-final-test-as-rajya-sabha-set-to-vote-today/articleshow/136397497.cms",
+       "publishedAt": "2026-12-03T07:41+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-03T07:00+05:30",
    "generatedAt": "2026-12-03T07:45+05:30",
@@ -28931,201 +29126,6 @@
        "title": "Schools across Germany, Denmark receive bomb threats",
        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGR4MmtWVUNBWDdVZlRjckl1UFZmWTVYai1sdDZ1dWFkYXZhUUpQYWVFdzJtOXJyMVlpR1p5dHVtY3hlTGZiU3MxOXZEalpTOTRnd0VIY3hjYldnd2NjbVlXNHcwT1pXUFpIR2pIaFZVRWJQNG80MDEwOWVIeDdHZzRVd0J1eklLNnBGVDFLWTJvd21UZVc3aGtjcERCeWZmM2c?oc=5",
        "publishedAt": "2026-11-23T19:53+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-23T23:00+05:30",
-   "generatedAt": "2026-11-23T23:27+05:30",
-   "feeds": 16,
-   "headlines": 258,
-   "stories": [
-    {
-     "title": "Trump says he spoke to Nvidia board directly about Jensen Huang and insists CEO’s return doesn’t pose a national security risk – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "CNBC",
-      "NDTV",
-      "NVIDIA Newsroom",
-      "The Economic Times",
-      "The Guardian",
-      "The Hindu",
-      "Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-23T23:06+05:30",
-     "score": 11.44,
-     "summary": "US president praises Nvidia’s reinstatement of Jensen Huang as CEO, calling it ‘the correct and proper decision’ Nvidia shares surge 33% on Huang‘s return – business live Sign up to the Breaking News US email Nvidia ’s shares have surged by 31% at the start of trading following the news. The S+P 500 jumped 4.5% and is recovering nearly half of its brutal losses from last week, which was one of its worst since the…",
-     "image": "https://i.guim.co.uk/img/media/a94542ac44d8473a942c043557210bd7e7e2d98a/17_0_2055_1645/master/2055.jpg?width=140&quality=85&auto=format&fit=max&s=e633ec1bbe2c14257a07187d55bac276",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Trump says he spoke to Nvidia board directly about Jensen Huang and insists CEO’s return doesn’t pose a national security risk – live",
-       "link": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-       "publishedAt": "2026-11-23T23:06+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Jensen Huang Is Back At Nvidia, But Where Is Alice Huang?",
-       "link": "https://www.ndtv.com/world-news/jensen-huang-alice-huang-nvidia-jensen-huang-is-back-at-nvidia-but-where-is-alice-huang-12367715#publisher=newsstand",
-       "publishedAt": "2026-11-23T22:26+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Huang out, Huang back: Why Trump intervened in Nvidia's CEO drama",
-       "link": "https://timesofindia.indiatimes.com/world/us/huang-out-huang-back-why-donald-trump-intervened-in-nvidias-ceo-drama/articleshow/136108611.cms",
-       "publishedAt": "2026-11-23T21:53+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Jensen Huang returns as NVIDIA CEO after intelligence scandal",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-returns-as-nvidia-ceo-after-intelligence-scandal?traffic_source=rss",
-       "publishedAt": "2026-11-23T20:53+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Trump backs Nvidia's reinstatement of Huang as CEO",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-backs-nvidia-boards-decision-to-reinstate-jensen-huang-as-ceo/articleshow/136106347.cms",
-       "publishedAt": "2026-11-23T20:12+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Nvidia reinstates Jensen Huang as CEO after U.S. government input",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdG9sQTRJOUNIWlFvRTdLUkIxbkNzdnBURVBpVGRVcVBSUi1EcWxsUkNRNkdRM2JfRG9qZ1piS0JnMWtBY1M2Y1gzVnktdmZ5RnRIMlRtS3RHa3VPYlVfM0ZoX3pXOHQ0T0tfcVJpX3dqSGRhSVMxV193bGo0Vy1EQjlsNU9Xdkp3LUFuSDQ4VE4zOU5lV0wzTm9QY2FiZGRqOHkyN3lfZHBVajBfM0E2aFRwLVM1Y0l3aVgtQk5DNUtrZ29NMmNJ0gHOAUFVX3lxTE96UjU3bmJXODJIcnpacWVXTDR6UldtbTZtNW5qLVF5ci04S21pZXVkN3gzbWdoTUNvMFVxUmVSeWN1MGZETjRfWnk4SnFRdVpkQXFqLXo5NVRsdkNWYjlVdkRQSmI4QVFGZjJncXd0TnVUTlVVRFZDOVZKbklRUkFLY1dPam1lQXpQa0pERmxBLUJpdzg3MTNvV3RqamZGcWZSc09JLXNfNVFwbWctZ3lUWENYYmxRTW5sczZKeU5pdUdlLTM0MlJmNmp0c3Nn?oc=5",
-       "publishedAt": "2026-11-23T20:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "How much, if anything, have you seen and heard about the release of the video game Grand Theft Auto 6?",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NblRUUG5PdTlvY2VvR2RnWjBlelFwdVJneWRCLWhTV1ZqbERaMXczYUNwWE1Oel9uUmR6enBHSE8tVk1jWWhac2Zlc2VqalFfMy1OMm9heGZOTTN4NUI1cVZTaUhYUQ?oc=5",
-     "source": "YouGov",
-     "sources": [
-      "Creative Bloq",
-      "Gulf News",
-      "Her Campus",
-      "India Today",
-      "LBC",
-      "SMH.com.au",
-      "The Conversation",
-      "The Verge",
-      "Yahoo",
-      "YouGov"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-23T22:05+05:30",
-     "score": 10.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "YouGov",
-       "title": "How much, if anything, have you seen and heard about the release of the video game Grand Theft Auto 6?",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NblRUUG5PdTlvY2VvR2RnWjBlelFwdVJneWRCLWhTV1ZqbERaMXczYUNwWE1Oel9uUmR6enBHSE8tVk1jWWhac2Zlc2VqalFfMy1OMm9heGZOTTN4NUI1cVZTaUhYUQ?oc=5",
-       "publishedAt": "2026-11-23T22:05+05:30"
-      },
-      {
-       "source": "The Conversation",
-       "title": "What Grand Theft Auto VI can teach us about virtual romance",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTdrWTdvWFdQbTNXT2d5OFJlalRMckRkN2htV3EySFFLeElKYldKT3R2d1VuQzRaN0JrNktETWtfOC1NTXB3aUczc09qUFNGb2tndHJJSkpUcG9KaFZRbDN4WUdGOGFYb21jS3ZLMnM0eXVzMEVUS3FhbldUZmtTRjBjMlVJcHdDek9rRjkwRzRBbDJSaVFaTk1R?oc=5",
-       "publishedAt": "2026-11-23T17:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "ENE Repeat Box Office Collection Day 5",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBQYzFFUGYwLTRBczV3SjZPRUdlSkhwTDAzY1pzRFAwR3NQSGdLQmlVclFPZVFSQjJWaUFTVy1aeDB6eXdVV0pUNUR0eV9jeFFrZ1NYaGtEVTNpcVl3Uk5ISktGMkFQQlNTMWdpZlMtaVdRcnVna0NURTRwUGxNUzZiNA?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-23T21:48+05:30",
-     "score": 8.76,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBQYzFFUGYwLTRBczV3SjZPRUdlSkhwTDAzY1pzRFAwR3NQSGdLQmlVclFPZVFSQjJWaUFTVy1aeDB6eXdVV0pUNUR0eV9jeFFrZ1NYaGtEVTNpcVl3Uk5ISktGMkFQQlNTMWdpZlMtaVdRcnVna0NURTRwUGxNUzZiNA?oc=5",
-       "publishedAt": "2026-11-23T21:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hear pleas by deleted voters first, Supreme Court directs Bengal SIR tribunals",
-     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-sir-supreme-court-orders-eci-calcutta-high-court-to-increase-tribunals-hearing-appeals/article71734188.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T22:08+05:30",
-     "score": 7.0,
-     "summary": "The court directed the ECI to increase the number of tribunals and relocate them to central hubs of Kolkata to facilitate expeditious disposal of the backlog of pending appeals",
-     "image": "https://th-i.thgim.com/public/incoming/g0rcaj/article71734189.ece/alternates/LANDSCAPE_1200/TH04-KDR--REVISG7BGOOMFJ.3.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Hear pleas by deleted voters first, Supreme Court directs Bengal SIR tribunals",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-sir-supreme-court-orders-eci-calcutta-high-court-to-increase-tribunals-hearing-appeals/article71734188.ece",
-       "publishedAt": "2026-11-23T22:08+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Deleted voters’ appeals to get priority, Supreme Court tells Bengal SIR tribunals",
-       "link": "https://www.hindustantimes.com/india-news/deleted-voters-appeals-to-get-priority-supreme-court-tells-bengal-sir-tribunals-101795438702289.html",
-       "publishedAt": "2026-11-23T18:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India announces  ₹15k-cr package for Nepal as PM Shah wraps up maiden visit",
-     "link": "https://www.livemint.com/news/india/india-announces-rs-15k-cr-package-for-nepal-as-pm-shah-wraps-up-maiden-visit-11795437079875.html",
-     "source": "Mint",
-     "sources": [
-      "BBC",
-      "Ministry of External Affairs",
-      "Mint",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-23T19:19+05:30",
-     "score": 6.81,
-     "summary": "The development cooperation package is aimed at supporting Nepal’s reconstruction efforts following the devastating floods in August, strengthening its long-term development and improving its capacity to deal with future disasters.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/23/1600x900/logo/NEPAL-FLOODS--30_1787804353861_1787804370268_717cb038-f0b2-4168-b219-7635132f101e_1795441345833_9LiY_f6f3e2f9-c85b-42b9-9c1a-a7114649d973_llPs.JPG",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "India announces  ₹15k-cr package for Nepal as PM Shah wraps up maiden visit",
-       "link": "https://www.livemint.com/news/india/india-announces-rs-15k-cr-package-for-nepal-as-pm-shah-wraps-up-maiden-visit-11795437079875.html",
-       "publishedAt": "2026-11-23T19:19+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Nepal PM Balendra Shah visit: India to give $1.62bn economic package",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BSHRycnFnTGJEUzFNUElLc1NZSV8yczlGNnFXdWJKa2NhRDBZb2R0bkhsZF9RRXpmOG42LW9kYjdKbUIzamZMcno0ajlJa1l5V2dxbmdVVnA4RUk?oc=5",
-       "publishedAt": "2026-11-23T19:09+05:30"
       }
      ]
     }
