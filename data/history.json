@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-04T02:32+05:30",
+ "updated": "2026-12-04T04:12+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T04:00+05:30",
+   "generatedAt": "2026-12-04T04:12+05:30",
+   "feeds": 16,
+   "headlines": 225,
+   "stories": [
+    {
+     "title": "Mayan - Beyond The Shadows Box Office Collection Day 1",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1hmNnYweFpzU0libWNUeGwyWF83NUNpNDdtN182dVN6MHN2aDNLY19PZkdHZ2ItNW9ZcmFqcDRTZk0xZGwzNlBOOFphM2dtYUgweFR3cnRwRE5hVEpFVV9DUUFZVGE1M0I1VV96dlJNZXF2SGdBUjNnWFJPV3ZzcVpNaVFzR3lNZDkyUFUzVWNXV1RKWFA4?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "IMDb",
+      "India Today",
+      "Inshorts",
+      "Lensmen Reviews",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 14,
+     "publishedAt": "2026-12-04T01:00+05:30",
+     "score": 14.77,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Mayan - Beyond The Shadows Box Office Collection Day 1",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1hmNnYweFpzU0libWNUeGwyWF83NUNpNDdtN182dVN6MHN2aDNLY19PZkdHZ2ItNW9ZcmFqcDRTZk0xZGwzNlBOOFphM2dtYUgweFR3cnRwRE5hVEpFVV9DUUFZVGE1M0I1VV96dlJNZXF2SGdBUjNnWFJPV3ZzcVpNaVFzR3lNZDkyUFUzVWNXV1RKWFA4?oc=5",
+       "publishedAt": "2026-12-04T01:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Bloomberg.com",
+      "MS NOW",
+      "The Guardian",
+      "The Times of India",
+      "Times of India",
+      "WSJ"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T03:42+05:30",
+     "score": 8.05,
+     "summary": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy.",
+     "image": "https://static.toiimg.com/photo/msid-136428921,imgsize-56534.cms",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+       "publishedAt": "2026-12-04T03:42+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Let Jensen go': Trump defends Nvidia CEO amid Senate hearing over 'chip smuggling'",
+       "link": "https://timesofindia.indiatimes.com/world/us/let-jensen-go-trump-defends-nvidia-ceo-amid-tense-senate-hearing-over-chip-smuggling-to-china/articleshow/136428601.cms",
+       "publishedAt": "2026-12-03T22:35+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Let Jensen go': Trump defends Nvidia CEO amid tense Senate hearing over 'chip smuggling' to China",
+       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTDRFQlJZQVN0TGRjSDNsUXZONjdmMUM0d2FOcGtMZGMwV0lSTmRSeVNKNDlqak5wQzNKZkRIenRyVU92SDJIZXp4cjZoanhldnRlMUwweWY0TG52Mkd6WmdPX0Zud2JyUmM4d1Q2NklqaFhJOHdVRVNaSGpqc25BUklLLV9ObFBKYkQxU1hHYkNTNU1BVkw2YWx6N2FkM2QxT19INHAtcXYyVDkybGpLdHB3MDlfTmpoVE5hREdTUnI2dmNaWWZoZ3B1R2dFN2h3MWdhdnVJUmxCTE9aVGlvbHdPTWxDQlpWMThTU3kzOTA0ei1SbUpF?oc=5",
+       "publishedAt": "2026-12-03T22:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+     "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "ET Datacenters",
+      "MarketWatch",
+      "Simply Wall St",
+      "The Economic Times",
+      "The New York Times",
+      "upi"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T03:42+05:30",
+     "score": 7.97,
+     "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+       "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+       "publishedAt": "2026-12-04T02:15+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "What Nvidia's Jensen revealed about Alice Huang",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/what-jensen-huang-revealed-about-alice-huang-during-senate-hearing-when-they-first-met-when-their-relationship-ended-and-more/articleshow/136430332.cms",
+       "publishedAt": "2026-12-03T23:15+05:30"
+      },
+      {
+       "source": "MarketWatch",
+       "title": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdaQ2xhSGpVQ0ZIX3hqVUJnYlNEVzVtZHVyMnpUb0lBRkRSdmtKalZKdEJJdi1kcV9fcTRTRmx3WE9ycnk2dlhrZGhOdTBpdVlFUEREWFJidEhxaXhhVXAwYWxCc29iZ2Jvd1JlWmVUYnp5TTB1WkliRHFueC1KSU5CNG5xTE5ucUtwZkwxNmk4cXVOeEthdkFsUk1pejB0Mi1qMjR2Uk8?oc=5",
+       "publishedAt": "2026-12-04T03:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IPL 2027 CSK Auction | CSK's Players List, Price, Top Buys, Auction Strategy",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXFocUYxRzV1ZlQyMXFScTJ0MXJJLUFVSkwwMzM5dWlmd2g5a3JDbW01U0lUM2ZXWXFxVUhkc0poZ1prd25lYjFESVd4UUdjQmpLZ0EtcGVUblcxU01lcnBOd0xsZXVjVF9Jdk94U1dobGotWHVGR0dDQjFmWlloc0RKamVrcTMxdGJzTg?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "ESPN India",
+      "IPL",
+      "India Today",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T01:33+05:30",
+     "score": 7.31,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "IPL 2027 CSK Auction | CSK's Players List, Price, Top Buys, Auction Strategy",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXFocUYxRzV1ZlQyMXFScTJ0MXJJLUFVSkwwMzM5dWlmd2g5a3JDbW01U0lUM2ZXWXFxVUhkc0poZ1prd25lYjFESVd4UUdjQmpLZ0EtcGVUblcxU01lcnBOd0xsZXVjVF9Jdk94U1dobGotWHVGR0dDQjFmWlloc0RKamVrcTMxdGJzTg?oc=5",
+       "publishedAt": "2026-12-04T01:33+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDF4b3NHSVZVbFpUaFBQVkJ4R1lJZzdteTFjbFpnUFFhX1lwbDB3Vkphc0JvVUF0UjA5R2ZJZGMtUzdJLWJ4OExiYmI2dlY4UmtsamNtbmZPa245YnRsc2FOWVVLVXpHMF9UekNtMHp6dDNrWE1XZjRwTkdWMURaVWtCOF8ySlhSNEtmSzZtVWNsbnB5TXpVWXJPNUttSVA5Z1hkMFN5NmtGNFdQNWtQaHR6LTBSaG9oY1RTZDJ2QVN1eVZabGtwUkE3X00tQQ?oc=5",
+       "publishedAt": "2026-12-04T01:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Marvel's Iron Man Locks In 2027 Release With First Trailer",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE0tZkFMSTlfcEFabE5PVEV5blBLaXhHRUsySnd1NnZpOEZYRlRJaFBBT01Zc2JWSUxjWFJKZ09qSmZHZmNlTGNmRTdEMFREemd0TDlCZDN4NjNmMjZJci03ejJibFJqNWR3X3dxdEZGeEo5T2tEVEhEc0cyUnN1cklod2Q0YXJzZmlZX2lMSVZidWFSQ0gtVw?oc=5",
+     "source": "Game Informer",
+     "sources": [
+      "Empire",
+      "Epic Games",
+      "Game Informer",
+      "NDTV Profit",
+      "The Hollywood Reporter",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T03:14+05:30",
+     "score": 7.21,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Game Informer",
+       "title": "Marvel's Iron Man Locks In 2027 Release With First Trailer",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE0tZkFMSTlfcEFabE5PVEV5blBLaXhHRUsySnd1NnZpOEZYRlRJaFBBT01Zc2JWSUxjWFJKZ09qSmZHZmNlTGNmRTdEMFREemd0TDlCZDN4NjNmMjZJci03ejJibFJqNWR3X3dxdEZGeEo5T2tEVEhEc0cyUnN1cklod2Q0YXJzZmlZX2lMSVZidWFSQ0gtVw?oc=5",
+       "publishedAt": "2026-12-04T03:14+05:30"
+      },
+      {
+       "source": "NDTV Profit",
+       "title": "Iron Man Game Trailer Out: Marvel Reveals First Look, 2027 Release Confirmed",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWG56V3ZINEdXZkRYbS1ScmpUc1VWSDVyb0JSMFlmMGl5TzRHczR0WHZnQlp4aE1mMlQ4Nm5QQnlBekFEellxMWRDOVBvdmx1SUlDR2FvTXZoN2lfMDd5YmZHQ1gzR3JYeXNlbnlvNmhzeThSa0FhOTRiZHhSY0E2VHJGTXlVUHkxeGN6YjRjWEp4Vkp2YlhUenplbzRROVR1WFFZU05Nb0s5ZzN2eEk3UGpwQ2dETDd0aDVNTnUzWDAtUQ?oc=5",
+       "publishedAt": "2026-12-03T23:46+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T02:00+05:30",
    "generatedAt": "2026-12-04T02:32+05:30",
@@ -28840,154 +29022,6 @@
      "sourceCount": 5,
      "publishedAt": "2026-11-24T03:11+05:30",
      "score": 5.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ASM Journals",
-       "title": "Identifying phage host receptors using TraDIS",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-       "publishedAt": "2026-11-24T03:11+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T06:00+05:30",
-   "generatedAt": "2026-11-24T06:33+05:30",
-   "feeds": 16,
-   "headlines": 103,
-   "stories": [
-    {
-     "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-     "source": "Hagerty",
-     "sources": [
-      "CNET",
-      "CarScoops",
-      "Hagerty",
-      "IGN",
-      "Mashable",
-      "The Tribune",
-      "XBOX Wire",
-      "Yahoo Tech",
-      "ZDNET",
-      "evo India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-24T04:03+05:30",
-     "score": 10.64,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hagerty",
-       "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-       "publishedAt": "2026-11-24T04:03+05:30"
-      },
-      {
-       "source": "XBOX Wire",
-       "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1hHaFNKenloc0xyaG1vVWpJZFR4SlZOcF8taGNRWlk1TUUtTEg3Um5vSkZMQ3BWbTNraFNhWUNIalVmaHVvbFhXWmgxQ1pSOTdHZlN3SDMtMzJmVk5xeURpZ0ZSd3BES244cWhPb3otQmtJUHhqNFZVN3lnUDhwQlJNa1B5M0pacDl1cTAtNNIBlAFBVV95cUxQRnBQa0tCc245S0pfV1JoUl9WS1NWeF9uc2ZyZGhsZi1JazNuN2FYUndVcVpCRFR0a0xpSktQT1ZicEFFenNzOV9aX3ctU1I4ekNhb1o4NkJiVGVEa0F6NGtZY0VGRXZWSjZ1NU5MSUNnZ3dXRnZJVHlMUEQ0Q1RraDktX2RMajVNLXF1WEJzajRzQVJB?oc=5",
-       "publishedAt": "2026-11-24T03:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Godzilla Minus Zero Box Office Collection Day 4",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Ars Technica",
-      "Collider",
-      "Deccan Chronicle",
-      "NDTV Profit",
-      "Sacnilk",
-      "Telugu Cinema",
-      "Telugu360",
-      "The Hindu",
-      "玩具人 TOY PEOPLE"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-24T01:26+05:30",
-     "score": 9.22,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Godzilla Minus Zero Box Office Collection Day 4",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTFvV1B0NzJGQ1JDTlJtN3hMbVVNTDhBQ05zTGJpcXdaV3Q3ZFNZVU93WU1qZ2N4N2xVeTQzeVNncjNLRHBFb2swTlFWRnpkaHY5T3NxWXVTU3VUNG95WVlUc3ZjUF9hcGcxSHZvTWFtUlNLaGY4QUt1Y0JMdTFsZW1IS1JLcElWYXdkSkRMcw?oc=5",
-       "publishedAt": "2026-11-24T01:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Save Big on HBO Max, Apple TV Plus and Roku With Black Friday 2026 Streaming Deals, From $2 a Month",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mMTZza0Rjb1NzMG1INzJzbm4yV0hJa3E4MVdVbVdVWGJwZEpVTXFYRy12NHI4b2pMOUx0eVVjUHlpVlpvajA3SDR3UGk0THhoeW9uVVN4Q25PS1JvRjZEWlJBLVFMTnROTDJtblRjdFRQRGpGRjF5U05B?oc=5",
-     "source": "CNET",
-     "sources": [
-      "CNET",
-      "Cleveland.com",
-      "IMDb",
-      "Mashable",
-      "PCMag"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T03:40+05:30",
-     "score": 6.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "CNET",
-       "title": "Save Big on HBO Max, Apple TV Plus and Roku With Black Friday 2026 Streaming Deals, From $2 a Month",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mMTZza0Rjb1NzMG1INzJzbm4yV0hJa3E4MVdVbVdVWGJwZEpVTXFYRy12NHI4b2pMOUx0eVVjUHlpVlpvajA3SDR3UGk0THhoeW9uVVN4Q25PS1JvRjZEWlJBLVFMTnROTDJtblRjdFRQRGpGRjF5U05B?oc=5",
-       "publishedAt": "2026-11-24T03:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Leaked CAD Files Show Apple's Budget iPhone 18e Borrowing Pro-Style Camera Bump",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRN0ZSMnM1Slp4ZUJSQWRsU0lnYkx5OGtlWmZuSG1FQXUzQlZzc3NiMUd5eFJIdmpYeXo4WHgzZGc4cTlfY3BzMnFBS1JlTW1tdkE1NVViMFRjWkRweHcyV3ZDUWxRRFI0RjdvaTBIcUdpdVRfMWc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "Engadget",
-      "Forbes",
-      "GSMArena.com",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T02:55+05:30",
-     "score": 5.89,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Leaked CAD Files Show Apple's Budget iPhone 18e Borrowing Pro-Style Camera Bump",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRN0ZSMnM1Slp4ZUJSQWRsU0lnYkx5OGtlWmZuSG1FQXUzQlZzc3NiMUd5eFJIdmpYeXo4WHgzZGc4cTlfY3BzMnFBS1JlTW1tdkE1NVViMFRjWkRweHcyV3ZDUWxRRFI0RjdvaTBIcUdpdVRfMWc?oc=5",
-       "publishedAt": "2026-11-24T02:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Identifying phage host receptors using TraDIS",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-     "source": "ASM Journals",
-     "sources": [
-      "ASM Journals",
-      "Hoodline",
-      "The Badger Herald",
-      "The Shillong Times",
-      "WBUR"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T03:11+05:30",
-     "score": 5.48,
      "summary": "",
      "image": null,
      "articles": [
