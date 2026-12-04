@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-04T22:36+05:30",
+ "updated": "2026-12-04T23:32+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T23:00+05:30",
+   "generatedAt": "2026-12-04T23:32+05:30",
+   "feeds": 14,
+   "headlines": 279,
+   "stories": [
+    {
+     "title": "Nine Indians missing among 122 still serving in Russian Army, India seeks answers from Moscow",
+     "link": "https://www.hindustantimes.com/india-news/nine-indians-missing-among-122-still-serving-in-russian-army-india-seeks-answers-from-moscow-101796393581302.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "Arab News",
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "The Economic Times",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Pioneer",
+      "The Statesman",
+      "The Times of Israel"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-04T22:28+05:30",
+     "score": 12.12,
+     "summary": "India says 325 nationals have been recruited into the Russian Army so far, 140 have secured early discharge and 51 have died in the Ukraine war.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/The-MEA-says-nine-Indians-have-been-classified-as-_1796393573600_QGbZ.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Nine Indians missing among 122 still serving in Russian Army, India seeks answers from Moscow",
+       "link": "https://www.hindustantimes.com/india-news/nine-indians-missing-among-122-still-serving-in-russian-army-india-seeks-answers-from-moscow-101796393581302.html",
+       "publishedAt": "2026-12-04T19:43+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "9 Indians missing in Russian Army: MEA",
+       "link": "https://economictimes.indiatimes.com/nri/latest-updates/122-indians-remain-with-russian-army-9-confirmed-missing-india-seeks-clarity-from-moscow/articleshow/136454426.cms",
+       "publishedAt": "2026-12-04T18:23+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "World news LIVE: 9 Indians missing among 122 still with Russian Army, MEA says",
+       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOGx4alRMVV83eVgtdmFSX3pMVTZTOWlxejNQRm1Vazd1QVN2V2poNTh2U3hQZHNhQWFHVDllbDRyaFBuQ1lYeElDSXdfTV9RNlE5VmZwTTRFNjNYbXdKakl2WV8xdVNpd1B0N3VrdHRHT1J0b3lzTXhrYjBwbjViOWlCQUFzRHpPZnU1QnduV1hhQU43Z19zLU5YSVpEUnZTWXdRbkdpcUlNRnhjOFA0Q2d3OG5nR1pGLTAza3VOdEJzeFNpRGhrcGdnendJaEY2cmU1WkhVWGhRUEN1NzdieWpkTjUyNVc1TmRxZXktSdIB9gFBVV95cUxNWC1xUjJETEd4RUdmZV9VZGVaTWlidWFTRHVUWXpPUjFnSWNyT2lKRXZ2a3BRSTJYcDQ3eEpFSUtDSm9mWHljcUpsZkpQSHBVcGd0QkZRNWdtZW1HRVJCd2lpS0JqQ09HMjZPTWlqTWlubUFHMDlySEV6cGc3Q0R3SUoxTnU2SjJXYXFxbkxsZGdDQkZ5aWszYVZrYUlnMlllVFItSGlQRmFfcDZrVTlkb1BmYVRjZ2hmajV2YTJLckp5bmtxeW1iM0FfWVhuU2hCS1BYZ0c0QkRRcjkxS2Z4RVZ3YjhnZU56Y1Bxc0dNRWtRYTZlTnc?oc=5",
+       "publishedAt": "2026-12-04T22:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Inshorts",
+      "Pinkvilla",
+      "Sacnilk",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T22:09+05:30",
+     "score": 8.92,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
+       "publishedAt": "2026-12-04T22:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Samson dropped; KL Rahul named vice-captain as India announce squads for SL series",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sanju-samson-dropped-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series/articleshow/136456069.cms",
+     "source": "Times of India",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "ICC",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T20:24+05:30",
+     "score": 7.98,
+     "summary": "The Sri Lanka series will begin in Visakhapatnam on December 13. The second ODI will be played in Bengaluru on December 16, while Ahmedabad will host the final match on December 19. Seven players who were part of India's squad for the New Zealand tour have been left out for the Sri Lanka series.",
+     "image": "https://static.toiimg.com/photo/msid-136456259,imgsize-55047.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Samson dropped; KL Rahul named vice-captain as India announce squads for SL series",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sanju-samson-dropped-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series/articleshow/136456069.cms",
+       "publishedAt": "2026-12-04T19:13+05:30"
+      },
+      {
+       "source": "ICC",
+       "title": "India announce white-ball squads for Sri Lanka series",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2s1NEpDMHZibEM2NFVjcV9EY1o3TDFhX3kwZmZJbWhDWk85b2RoX2hQbzVrSUhyZ3IzbkxsVkRYWjZVWXR6SFlDd2R4SVZ3dzJtQkpDUi1BRFlhZ0pmc2NmWUduREk3MTg1QmZJLTNkWDVLUzJmM0Rpbm9aSkozLUhLei1EMGh3U1EzcXBlSQ?oc=5",
+       "publishedAt": "2026-12-04T20:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India's top 50 brands cross ₹12.67 lk cr in value",
+     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/indias-top-50-brands-grow-10-to-cross-rs-12-67-lakh-crore-in-value-tcs-retains-no-1-spot/articleshow/136460019.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Indian Express",
+      "The New Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T21:50+05:30",
+     "score": 7.8,
+     "summary": "This comes after members of Opposition alliance – including 7 MPs from NCP(SP) and 3 from RJD – voted in favour of the Constitution (132nd Amendment) Bill, 2026",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/india_bloc_1796395849099_hMLm_1796395849248_LiDV_69763739-53aa-4d86-839d-19029ea9775f_RKIB.jpg",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "India's top 50 brands cross ₹12.67 lk cr in value",
+       "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/indias-top-50-brands-grow-10-to-cross-rs-12-67-lakh-crore-in-value-tcs-retains-no-1-spot/articleshow/136460019.cms",
+       "publishedAt": "2026-12-04T21:50+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "INDIA bloc ‘indefinitely’ postpones Bhopal rally amid rift over cross-voting by 10 MPs",
+       "link": "https://www.hindustantimes.com/india-news/india-bloc-indefinitely-postpones-bhopal-rally-amid-rift-over-cross-voting-by-10-mps-on-delimitation-women-reservation-bills-parliament-101796393957486.html",
+       "publishedAt": "2026-12-04T20:22+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "India News Live Updates, 4 December 2026: Mamata Banerjee promises action against Kirti Azad over cross-voting",
+       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQRG1sdUMyWHhNelBnXzBIR0N4bHpjRzVtMmtCcGtZUlltamZzeS1TbjQ3X00xblBVczFtNlVrNzdPT0V3c1JFNXhWTlpCNC12LXZ0bmpONzVGOUptMVlJRnIxVlBvMDh5UDVxNW1ibGlSSk1IaV91dTZUY0hYc1JzdDBMNnhYUDhjZHM3Z05DRHN4MGlmNE9RZVQwQjZBOHViazFEMmMzTG5MbnNVbkhSMWpnWksyeDdnSHEtYThsbC1MV1Nyc3VsUVoxZVp3ZEhOT1k5cGU5VFUxTFZWZmV2MzNwdm9fYXlGLVRPNjYxMzhtcy1pRkZYZHJxTVdZNTFTQUlvUG1WYTFtVWFEeGE0dUsxWms2QzU5MXFkMkYwM3RRVHZPSDZ1cEYwSE1pdGVGN1hsa0htOHJRYzhBZ3BFcFNxTXNzZ9IBzAJBVV95cUxNMERvU1ZCQXROT2lQMmZNQUpQXzVGMzE2eDR1b3FpNFdJRk5ZQXNucTdwYUFiSjVuRFFDRUZON2JUWjROd2FjM21DY0V0dGZfT3pibktZbmNGQk03Wjl6VklTNHpuOGVvNWJlMjF6VUJvRXZScGxraWZvd3h4dV9xd0hWVm1yaVhhQzZFLThJMjh4UndjWjQzckxlNWd2cEU1SWpoQktiMTlzTGdNWm9hWVNxMEV1ajBaMXNXRjV3cnR1MVFQZE1JY0Y5QVhPT3BfMHBnSWEteG5fa2pESVdrTS1Zc0RJT3dSREp1V3JfazRKVlNOSkpwWmlRYm1lMFAzMF9RZGU1Y1NwdUNXSXdndUpqQ1Vack1obTFIdkZYRTFjQ3B6a3VJU3RyZHNuOFMtU1gzWl8wSkllZU1VVXNEcHRDT1BZZ2FzdDNtMQ?oc=5",
+       "publishedAt": "2026-12-04T18:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Croma's Everything Apple sale brings iPhone 18 Pro down to Rs 1,05,642 and MacBook Air M5 to Rs 94,872",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRGsyQWl3MkVDYlNXb3hadEFUY3dsNktON1l4QXVuM3NqVkNzR3dfbW9pa1gwNzktY05FMlZucmhZUS02LXNxSTVmV0pKWjVTUWZwMW9WMHhDTm1rQkNYM3hMenRFVU96RmNDc21hUkJRY1UwbE1LekhSV2tsUFF4MzdCTHpERTg4ajJ4WGxYU2ZnTmlYOHZzbGhBWHhtS3FSZHVUcnRNSFhhY0pZQ09DVm5YZ3hWcWhMUC1jOWRYc3BKRTRKX3R0X0llQndFbXh0UTVYdldGRWFNZTBlSlF1c2tvOGhjWkNuT1pGVzZHTWRWd1pLLXhoUWxpVVdHTHpkcXZWb2lFbUxJblZmZmfSAZMCQVVfeXFMTVVXZjEySngydTNlcWhNcjZZd1lJaHp3blAwWldzdEVQNFBmN2UzNHgxRFNsV2ZmQnpIMDZGUTh4M0ZWZnhmanhWWlZmdkd5QURqNUZSM2NmMGIxSnVUVkFZa0FxX1Etd0FrQ1JNUDFoU21hSTRVNkhwNjRZN2ZGdDd2ZWN0WW15Sy1PSzBnQTNIcGNBbnNtaVFybXM0ckh1ZjFmMGFDY0NXOFZ5VmxfanhzUV9MS1kyS1l5dnlBVm5LQ2F2bjROU05SWEc5SFI3cm1vTjFUQ0hqM1dSb1lVeUZwc1hXMS12RzVXeElOMGpVRkdWZHlQRl9BbkdVWXg3NVctcHpZSXRteGVUQlI1Rld3VEk?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "Beebom Gadgets",
+      "Business Today",
+      "Digit",
+      "Gizbot",
+      "Moneycontrol.com",
+      "The Times of India",
+      "Zamin.uz"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T18:44+05:30",
+     "score": 7.5,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "Croma's Everything Apple sale brings iPhone 18 Pro down to Rs 1,05,642 and MacBook Air M5 to Rs 94,872",
+       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRGsyQWl3MkVDYlNXb3hadEFUY3dsNktON1l4QXVuM3NqVkNzR3dfbW9pa1gwNzktY05FMlZucmhZUS02LXNxSTVmV0pKWjVTUWZwMW9WMHhDTm1rQkNYM3hMenRFVU96RmNDc21hUkJRY1UwbE1LekhSV2tsUFF4MzdCTHpERTg4ajJ4WGxYU2ZnTmlYOHZzbGhBWHhtS3FSZHVUcnRNSFhhY0pZQ09DVm5YZ3hWcWhMUC1jOWRYc3BKRTRKX3R0X0llQndFbXh0UTVYdldGRWFNZTBlSlF1c2tvOGhjWkNuT1pGVzZHTWRWd1pLLXhoUWxpVVdHTHpkcXZWb2lFbUxJblZmZmfSAZMCQVVfeXFMTVVXZjEySngydTNlcWhNcjZZd1lJaHp3blAwWldzdEVQNFBmN2UzNHgxRFNsV2ZmQnpIMDZGUTh4M0ZWZnhmanhWWlZmdkd5QURqNUZSM2NmMGIxSnVUVkFZa0FxX1Etd0FrQ1JNUDFoU21hSTRVNkhwNjRZN2ZGdDd2ZWN0WW15Sy1PSzBnQTNIcGNBbnNtaVFybXM0ckh1ZjFmMGFDY0NXOFZ5VmxfanhzUV9MS1kyS1l5dnlBVm5LQ2F2bjROU05SWEc5SFI3cm1vTjFUQ0hqM1dSb1lVeUZwc1hXMS12RzVXeElOMGpVRkdWZHlQRl9BbkdVWXg3NVctcHpZSXRteGVUQlI1Rld3VEk?oc=5",
+       "publishedAt": "2026-12-04T18:44+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Croma Everything Apple sale: iPhone 18 Pro at Rs 1,05,642, MacBook Air M5 at Rs 94,872",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY1ZzT2V5THRNQnBOeW9DNEVYalZZNENBNEt0Nkx2R3Z0SDc2Y0k2SjVWZW1ZekYxeDQyTnV4QTB1X1c4cG1saVFRc2RKX3hwaEdoWEFzaVNEX3pDdno2TkFETWloQ0RBUl9EbUJPNWNmTm9xYkNaRldWUDhfNHhiQVJVMnY5V2NHQ1haZ0Z6aWF1WW1reUFNRGJiQnFPQUlMWGR3SmVxWlhqZFN4aXU4czhNX2pDeFN2X1Q1RVpKVkpQd2ZVQklXUVB2bE80bmtmMnpHdy1hUVFHMmJNSzNpaW14QTJFZ0dBa2ZDWExhWXRkTUlaaW04U9IB_gFBVV95cUxPdnlSWTdwaG5YenlXd0dSNkxVWENBbjVDT3VDZmJtNWV4VUpZNU5EdUZWZFRtTVZqaks3TmV5ZENGVm5wLUR2OWF3eEVqMEFCV1k3SUkwWG4wUi1CV01zRGVsalNWWXlPQTZELVAxdUt2WUc0eDNpWVNFTEhIcWF0cWlmM2lPUEFZNUs0NlNnLW9VUkZuSTRBWllOb1UyZ05vS0pJYkdpQlFVeV9IRGRMc1VWNEt2QjBSVGtEbWhlNmlOaG0ybHJPc2t5TmNFWmhPQkxoSW96N3Y5SnBJUk5HeG0wcVViZG1wdTBHa0Y0SzlEVGNjMDJ0VXp5UWUwdw?oc=5",
+       "publishedAt": "2026-12-04T17:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T22:00+05:30",
    "generatedAt": "2026-12-04T22:36+05:30",
@@ -28748,201 +28931,6 @@
        "title": "HBO Max's Black Friday deal is top dog once again: Get half off a year of streaming",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYU03Ykt0QzlfRU43cUhucGdaeFU3OTVPN2Znak5CdXlXN0pLWDgwejR6eVFGX0NKMkljbUg2T0l2T2hNaUFGanVtcUpXUDBzWnZyYV96bFpmWVQwNkJiZVl4SzZjTURYTDY4SG5pZlJjRWREbE1YZjlR?oc=5",
        "publishedAt": "2026-11-24T23:34+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T22:00+05:30",
-   "generatedAt": "2026-11-24T22:37+05:30",
-   "feeds": 15,
-   "headlines": 258,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Collider",
-      "Deccan Chronicle",
-      "Gulte",
-      "NDTV",
-      "News18",
-      "Pinkvilla",
-      "Sacnilk",
-      "Telegraph India",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 13,
-     "publishedAt": "2026-11-24T21:22+05:30",
-     "score": 13.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-       "publishedAt": "2026-11-24T21:22+05:30"
-      },
-      {
-       "source": "News18",
-       "title": "Ramayana Box Office Collection Day 19: Makers Announce Tickets For Rs 99 As Film Earns Rs 1,700 Crore World",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX3N4SkI4djZ0dVQ5NDBkb25PRS1VLWVvZzB4d3FKOUpDN2NieHFidVhZVlFQanJQT05xUXpQVUxIU0VSY3hOdnJ3T01ycDNCNnZnNmJOSFNWZFJpTGRPQXVRRl90X2NZUHJjcXBNeGc0U0RnbzNOLW8zVktvc0g4MnBfSi1la1VXaE0xMTVXOVhCM0xST0JSTHFvYUhiMjd3WFZpRGxHWE9KNVlLQ29GUDZDcFlPaVc5SXpXcG5XaVVlT0M5YlBuVnFZNkRCZFZRc005cUJ3RDRpQ0Z2Tmo4dUZYbzk4bEhtRjFXanJtX0d4Nnc2VXfSAfsBQVVfeXFMTUdIWjM1MzlBYUdGX2VKS2xSUXZ1T2VjVFBITG1tR1JIUW5zQmxqZi02QlRyYTlGbm1UbDBQUlFNZ3lJZl9xZm8yaGtWYVVwRUNsRGFRYkdEX0VpWDNxMXB2Uzc5Y0NVWDVhOEdiMnl2TVdhUi0teTZyY3diN1RxNnFkbGVkV0NEQnpiSkRrNXRzcFY0bXExcy1fS0kzV195NDVTS2lRRG9oSXdYdHhjV0sxSnlSNXJacDJ2a1ZlaUFZZTZadGRZbzNGbGVCaUxfRG9jRzRtendEYjAzdmxxaGQyZERRSERaOHhwdkl5ci1KcXdqekc0SlpYaE0?oc=5",
-       "publishedAt": "2026-11-24T19:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "UK police arrest two after break-in at Prince William’s country residence",
-     "link": "https://www.aljazeera.com/news/2026/11/24/police-arrest-two-after-break-in-at-prince-william-and-kates-country-home?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "NDTV",
-      "Page Six",
-      "Rediff.com",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T22:16+05:30",
-     "score": 9.0,
-     "summary": "The arrests were made at a property on ⁠⁠⁠⁠the royal family's Sandringham estate in Norfolk, eastern England.",
-     "image": "https://static.toiimg.com/photo/msid-136130203,imgsize-124296.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "UK police arrest two after break-in at Prince William’s country residence",
-       "link": "https://www.aljazeera.com/news/2026/11/24/police-arrest-two-after-break-in-at-prince-william-and-kates-country-home?traffic_source=rss",
-       "publishedAt": "2026-11-24T20:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Intruders break into Prince William's country home; two men arrested",
-       "link": "https://timesofindia.indiatimes.com/world/uk/intruders-break-into-prince-williams-country-home-two-men-arrested/articleshow/136129465.cms",
-       "publishedAt": "2026-11-24T17:46+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Intruders Break Into Prince William, Kate Middleton's Country Home: Report",
-       "link": "https://www.ndtv.com/world-news/intruders-break-into-prince-william-kate-middletons-country-home-report-12370911#publisher=newsstand",
-       "publishedAt": "2026-11-24T17:37+05:30"
-      },
-      {
-       "source": "Rediff.com",
-       "title": "LIVE! Burglary at Prince William, Kate's country retreat in UK",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CcllHcENVOWhEeUI2V2RHLXRTN2ZiMDV0dGNvaGdnQ01IemV4bzRnb2NrcnJ1Q1RQMGtVQmpiT000ZTZqQUhsc1pNRndwSDlkU2hOeC1uU3NRZTZFV3dMQXJnc254WEJ2MGppU0h2a1dqdw?oc=5",
-       "publishedAt": "2026-11-24T22:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "From fastest ton to most sixes: List of records Sooryavanshi created against UAE",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/from-fastest-double-century-to-most-sixes-list-of-records-vaibhav-sooryavanshi-shattered-with-his-204-against-uae/articleshow/136135915.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "ICC",
-      "Sky Sports",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T22:11+05:30",
-     "score": 8.43,
-     "summary": "In a stunning display of batting prowess during the Asia Cup, Vaibhav Sooryavanshi smashed an incredible 204 runs off just 53 balls against the UAE. His performance set a new benchmark with a whopping 28 sixes and seven fours, while also achieving the fastest century in List A cricket history at a mere 28 balls. India A clinched the match, successfully chasing a target of 250 runs.",
-     "image": "https://static.toiimg.com/photo/msid-136137053,imgsize-91622.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "From fastest ton to most sixes: List of records Sooryavanshi created against UAE",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/from-fastest-double-century-to-most-sixes-list-of-records-vaibhav-sooryavanshi-shattered-with-his-204-against-uae/articleshow/136135915.cms",
-       "publishedAt": "2026-11-24T22:11+05:30"
-      },
-      {
-       "source": "Sky Sports",
-       "title": "Vaibhav Sooryavanshi smashes fastest hundred and double century in List A cricket during India A's victory over UAE",
-       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYlZyTVIySk9UQk94QzRic1NqcElZVTU2MTYyTXZUSGZzdDVKZ1ZSeVR3cWtWb0xYeFRMMWpMY0FnclYyZmhlU2FlVDkyenp1YnZ5MXJXWmNOMFFXalBjRlk3NU90Y3BSMEMzZXhiNXd1RjMzb0NFcUVjaGxJbGpVV3ppODFrOGVXMlQ4Zzg1UzVCTVRiSDlmVHRoc3lQWFpRUXV0dUhtdWx0LUlaZmtpWmVvenROVHpKRDZjaU5JZW9wQWlCdmFRSTRYMThFX3JjWWR5Y180S20yU1N2aEUxbWhCZktDOElaZzlmRlZ4YWJJR29r?oc=5",
-       "publishedAt": "2026-11-24T18:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Why Jensen Huang return to Nvidia matters to America's AI ambitions",
-     "link": "https://timesofindia.indiatimes.com/world/us/why-jensen-huang-return-to-nvidia-matters-to-americas-ai-ambitions/articleshow/136136354.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "CNBC",
-      "Moneycontrol.com",
-      "NDTV",
-      "Reuters",
-      "Times of India",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T21:40+05:30",
-     "score": 8.22,
-     "summary": "Jensen Huang's return to Nvidia comes on the heels of a vigorous pressure campaign led by Donald Trump. This scenario underscores the complex relationship between corporate governance and national security, particularly in the fast-evolving AI sector. Huang's leadership is deemed crucial for sustaining America's tech dominance amidst rising scrutiny over Nvidia's dealings with China.",
-     "image": "https://static.toiimg.com/photo/msid-136136389,imgsize-66581.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Why Jensen Huang return to Nvidia matters to America's AI ambitions",
-       "link": "https://timesofindia.indiatimes.com/world/us/why-jensen-huang-return-to-nvidia-matters-to-americas-ai-ambitions/articleshow/136136354.cms",
-       "publishedAt": "2026-11-24T21:40+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Jensen Huang’s Nvidia return: Who are the big winners and losers?",
-       "link": "https://www.aljazeera.com/features/2026/11/24/jensen-huangs-nvidia-return-whore-the-big-winners-and-losers?traffic_source=rss",
-       "publishedAt": "2026-11-24T19:09+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "Nvidia slips as investors assess risks surrounding Jensen Huang's return as CEO",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbERtM1I2R2ppaTRaSVMyQWI1dVltR0ZOYnNxMThZdzZUZ29RRm80Zk52LTNpbWRhSHRqT2FfMXdJMnBDRm5nZjd5eDk1V2huNDZla1Y3QjYxYndYUXdOaF9hcDZ2Q29Ka19vV2lGVF82NW1DLXFvZEdTQlpMX2VycnIyRFhWcjN2b0d6dHhOOUw5QjJ2NGxuUGo3Y3kxOFZhOGtaRF9Jem9zSzF3ZXZpN29HSzZDblVRX3Q2TFNYc2k3ZEdVVUxRV2lEYWVJTEZhX05YVGprTnJpRkF3WmpR0gHkAUFVX3lxTE1RU1U5Tnd3N2U3YllrVVptaThpRGJpMVh3b1pFeVBmYmEzOWM0bXQ5Q2Q5R1NkWU5iSUJSNFpQeDNPN3JneTZzRWQwbkZzNDVEMUxVbUtpTy1mM2tYVXJTbjlkbzlibnc5NXc5aDBsN0g3LWUwTUZoNDVFYVFmZUIzM0RLTG4wR1dITmJGeDN3cnlYVllpamF1OS1GWVFRY1lkVFFlS2hNWVVRR19Jc3dxTmNEcDYwcWNQUGVDOHdsbDJ4UTBrbmYzTmZyMGkxNHN1eEJ1M0ljYllBQ3RqMm5BUlZwZw?oc=5",
-       "publishedAt": "2026-11-24T18:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju v Javokhir Sindarov – live",
-     "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "Telegraph India",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T22:29+05:30",
-     "score": 7.73,
-     "summary": "Youngest title match in chess history starts Tuesday Sindarov and Gukesh open Game 1 with Berlin defense Explainer: all your pre-match questions, answered Preview: Gukesh vows to win title ‘all over again’ Sindarov interview: ‘I can’t play games just for fun’ Play through 22 famous world championship games Bluesky Bryan at @BryanAGraham or email him The players have shaken hands and we’re off! We have a Berlin…",
-     "image": "https://i.guim.co.uk/img/media/47e448ea1820c92474f615b713655bba8e109163/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=548b4fe70fa59abac33c4720153dd1b9",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju v Javokhir Sindarov – live",
-       "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-       "publishedAt": "2026-11-24T22:29+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "How To Watch FIDE World Championship 2026 Game 1",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-       "publishedAt": "2026-11-24T18:52+05:30"
       }
      ]
     }
