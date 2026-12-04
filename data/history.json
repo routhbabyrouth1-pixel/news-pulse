@@ -1,6 +1,205 @@
 {
- "updated": "2026-12-04T14:37+05:30",
+ "updated": "2026-12-04T16:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T16:00+05:30",
+   "generatedAt": "2026-12-04T16:28+05:30",
+   "feeds": 16,
+   "headlines": 348,
+   "stories": [
+    {
+     "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+     "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T15:56+05:30",
+     "score": 10.41,
+     "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party’s win the polls",
+     "image": "https://th-i.thgim.com/public/incoming/2zpuxg/article71776320.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-04%20at%201.33.46%20PM.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+       "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+       "publishedAt": "2026-12-04T15:56+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘Will not contest Punjab assembly polls, will work across state’: Captain Amarinder Singh after rejoining Congress",
+       "link": "https://www.hindustantimes.com/india-news/will-not-contest-punjab-assembly-polls-will-work-across-state-captain-amarinder-singh-after-rejoining-congress-101796369882844.html",
+       "publishedAt": "2026-12-04T13:09+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Welcome home, captain sahab': Amarinder Singh quits BJP, rejoins Congress; Rahul reacts",
+       "link": "https://timesofindia.indiatimes.com/india/homecoming-for-captain-amarinder-singh-quits-bjp-returns-to-congress-ahead-of-2027-punjab-elections/articleshow/136443453.cms",
+       "publishedAt": "2026-12-04T12:30+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Ex-Punjab CM Capt Amarinder Singh rejoins Congress",
+       "link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/punjab-elections-2027-capt-amarinder-singh-to-rejoin-congress/articleshow/136442254.cms",
+       "publishedAt": "2026-12-04T11:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gunmaaster G9 Box Office Collection Day 8",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEQxdVVqWW56Y3dvczNlVEpuWjNrSmJraVdwVFdGU2Z5cTNjaHVhS1hhY1B4MWZWTmI4aGpBN2JIWFNnbk1BY1VnWTJTclg2bGxLVnJDSVB1aUFQQzBVWG9JOE1EcEIyVEJkZXZtV2IwT1JOQ18za1NWMzdhNnQwSTZFMFNXb28?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Hindustan Times",
+      "IMDb",
+      "Inshorts",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "Telegraph India",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T14:34+05:30",
+     "score": 10.18,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Gunmaaster G9 Box Office Collection Day 8",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEQxdVVqWW56Y3dvczNlVEpuWjNrSmJraVdwVFdGU2Z5cTNjaHVhS1hhY1B4MWZWTmI4aGpBN2JIWFNnbk1BY1VnWTJTclg2bGxLVnJDSVB1aUFQQzBVWG9JOE1EcEIyVEJkZXZtV2IwT1JOQ18za1NWMzdhNnQwSTZFMFNXb28?oc=5",
+       "publishedAt": "2026-12-04T14:34+05:30"
+      },
+      {
+       "source": "IMDb",
+       "title": "Maatrubhumi Box Office Day 1 Advance Booking (Final): Records Salman Khan’s Lowest Opening-Day Pre-Sales Post-covid!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uR0wyU3FSanNHYU9oWTZ3b2FJUXBfRTdHSlc0YkJ4RnFJZUEtdWxBenZJMktHei0tMEJFV2ZvRUs4OHByNV9UajFjcFlUMDdUa1VkVzhQZW1JbG1oMkd2MTFwNGc1X1E?oc=5",
+       "publishedAt": "2026-12-04T11:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Five killed in fire at Russian nuclear research centre",
+     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T15:20+05:30",
+     "score": 9.31,
+     "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident…",
+     "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Five killed in fire at Russian nuclear research centre",
+       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+       "publishedAt": "2026-12-04T15:20+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-04T14:51+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "5 Killed In Fire At Russia's Main Nuclear Research Centre",
+       "link": "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787#publisher=newsstand",
+       "publishedAt": "2026-12-04T14:49+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Five staff members killed in emergency at Russian nuclear research facility",
+       "link": "https://timesofindia.indiatimes.com/world/europe/five-staff-members-killed-in-emergency-at-russian-nuclear-research-facility/articleshow/136446943.cms",
+       "publishedAt": "2026-12-04T14:30+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+       "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+       "publishedAt": "2026-12-04T14:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
+     "source": "BigGo Finance",
+     "sources": [
+      "Bam Smack Pow",
+      "BigGo Finance",
+      "Empire",
+      "Epic Games",
+      "Game Informer",
+      "Gematsu",
+      "Nerdist"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T15:05+05:30",
+     "score": 9.27,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BigGo Finance",
+       "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
+       "publishedAt": "2026-12-04T15:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Madan Mitra, TMC MLA who recently joined rebel camp, dies in Kolkata at 72, a day after celebrating birthday",
+     "link": "https://www.hindustantimes.com/india-news/madan-mitra-dies-tmc-mla-who-recently-joined-rebel-camp-led-by-ritabrata-banerjee-dies-kolkata-101796370582536.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T13:21+05:30",
+     "score": 7.86,
+     "summary": "Madan Mitra was rushed to a private hospital in Kolkata on Friday after complaining of chest pain. The doctors declared him dead.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/madan_mitra_1796370943417_LD36_1796370968188_h9KU_97ab4a87-5583-4240-9de4-b67c4b464cfa_xL7L.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Madan Mitra, TMC MLA who recently joined rebel camp, dies in Kolkata at 72, a day after celebrating birthday",
+       "link": "https://www.hindustantimes.com/india-news/madan-mitra-dies-tmc-mla-who-recently-joined-rebel-camp-led-by-ritabrata-banerjee-dies-kolkata-101796370582536.html",
+       "publishedAt": "2026-12-04T13:21+05:30"
+      },
+      {
+       "source": "Telegraph India",
+       "title": "Madan Mitra passes away, Kamarhati MLA dies of heart attack a day after birthday",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRU0wSF9JZUUwbFRCdWNVSlFhdkJNSXdSSFhReU1IaGNDNGhPR1djMTdjXzc5UnNPVS1tTjkxXzZaZGNBQzkwTGF0akc1UjhjMEN5dnN1TGdJQTh5Q2pwZDYwdWs3RFBJUmFEaFhRRUtpcHZPU0FpQ1FOS2tOZG1SY3JNczl3TGdGYzNpRHNHckRCVDN3Snp1TQ?oc=5",
+       "publishedAt": "2026-12-04T13:17+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T14:00+05:30",
    "generatedAt": "2026-12-04T14:37+05:30",
@@ -28728,213 +28927,6 @@
        "title": "Uttar Pradesh Assembly elections: 26 seats offered to Congress, says Samajwadi Party",
        "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-samajwadi-party-congress-alliance/article71737686.ece",
        "publishedAt": "2026-11-24T13:34+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T14:00+05:30",
-   "generatedAt": "2026-11-24T14:30+05:30",
-   "feeds": 12,
-   "headlines": 273,
-   "stories": [
-    {
-     "title": "Nvidia live: Markets surge as Jensen Huang returns as CEO",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/11/24/nvidia-live-markets-surge-as-jensen-huang-returns-as-ceo?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNBC",
-      "Financial Times",
-      "Forbes",
-      "NDTV",
-      "NVIDIA Newsroom",
-      "The Economic Times",
-      "The Guardian",
-      "The Hindu",
-      "The New York Times"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-24T11:54+05:30",
-     "score": 12.67,
-     "summary": "Huang's reinstatement breathes new life into an AI market rally days after shares in the tech giant were dumped.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c94d/live/cfb736f0-e78a-11f1-a5c2-c57ab9df3111.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Nvidia live: Markets surge as Jensen Huang returns as CEO",
-       "link": "https://www.aljazeera.com/news/liveblog/2026/11/24/nvidia-live-markets-surge-as-jensen-huang-returns-as-ceo?traffic_source=rss",
-       "publishedAt": "2026-11-24T11:54+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-       "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T10:06+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Krishnamoorthi seeks hearing with Nvidia CEO Huang",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/us-congressman-krishnamoorthi-demands-public-congressional-hearing-with-nvidia-ceo-jensen-huang/articleshow/136119394.cms",
-       "publishedAt": "2026-11-24T09:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Jensen Huang Confessed To More Affairs Before Returning As Nvidia CEO: Report",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTNoR0VYbC1kd0JSTXM1Z01IcW9uNGMwRG1uOVA3N2VqbUJWMVVkLVhjSVNoY2pnbzdRa1VSWUJiRktTWUJmVEE1M2NyU0d1STZjLUFlZXF0bzFkY2h2R3M2Qlk2YlU1RTR0bDRob0g1TFV6OVMyVFdsMEVYX0tFWkYwVVB0ZzJ5VWt2TE1CcGlSLTlvOVVud1F2Sm9tV3ZxdmN2eUNLMk9nek04Z3FuZW5aenpPV2Vr?oc=5",
-       "publishedAt": "2026-11-24T10:01+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘Bada bhai becomes CM’: Amit Shah pitches Sukhbir Badal as face of BJP-SAD alliance in Punjab",
-     "link": "https://www.hindustantimes.com/india-news/bada-bhai-becomes-cm-amit-shah-pitches-sukhbir-singh-badal-as-face-of-bjp-sad-alliance-in-punjab-101795509015212.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T14:06+05:30",
-     "score": 10.43,
-     "summary": "The BJP and Shiromani Akali Dal announced their alliance for the upcoming Punjab Assembly polls on Tuesday.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/24/1600x900/PTI11-24-2026-000102B-0_1795509193606_wwJL_1795509235509_ZQsp_11014757-a0de-4d18-973b-c652966aac58_40tE.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘Bada bhai becomes CM’: Amit Shah pitches Sukhbir Badal as face of BJP-SAD alliance in Punjab",
-       "link": "https://www.hindustantimes.com/india-news/bada-bhai-becomes-cm-amit-shah-pitches-sukhbir-singh-badal-as-face-of-bjp-sad-alliance-in-punjab-101795509015212.html",
-       "publishedAt": "2026-11-24T14:06+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Bada bhai will be CM': Amit Shah after BJP-SAD announce alliance in Punjab",
-       "link": "https://timesofindia.indiatimes.com/india/bada-bhai-will-be-cm-amit-shah-after-bjp-sad-announce-alliance-in-punjab/articleshow/136123852.cms",
-       "publishedAt": "2026-11-24T14:03+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Punjab polls 2027: Amit Shah hints who will be CM",
-       "link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/who-will-be-cm-if-bjp-akali-dal-alliance-wins-punjab-elections-in-2027-amit-shah-answers/articleshow/136124259.cms",
-       "publishedAt": "2026-11-24T13:56+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "BJP, Akalis Ally In Punjab, Amit Shah Says \"Bada Bhai\" Will Be Chief Minister",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeENHOTllUlZXRVE1NUFaN2g1MEwwUWEwdndjM3hBa1Y5VUMtc29CYWVNRldrSk5DY2ZHWFB0c29XVGdPR2Z3aUszMUZRbXowc0NTcXJfa19aTUU2WEJSQmFzNzJxWUl1N2Q1UWlnc0FVbU9IMUxRMURoajVFa25oSUN2aWp2Z3hpUURhYzNIYU5xc0NRZTRzSnFtMjVkek8xMmkzcE5UMmVaVHlld1pZcVV2SzZzRW8?oc=5",
-       "publishedAt": "2026-11-24T13:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-     "link": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Mint",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T13:05+05:30",
-     "score": 9.51,
-     "summary": "Hasina urges Dhaka to arrange her return on the national airline, as government says she can only be extradited.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5191/live/b1f565b0-e7c1-11f1-b55c-09f84acff1b4.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-       "link": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-       "publishedAt": "2026-11-24T13:05+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-       "link": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T11:53+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on Victory Day, asks for Biman flight from Delhi",
-       "link": "https://www.livemint.com/news/world/sheikh-hasina-seeks-to-return-to-bangladesh-on-victory-day-asks-for-biman-flight-from-delhi-11795495923829.html",
-       "publishedAt": "2026-11-24T10:46+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FQWpjSnU2cHlDQTZNSDJTNHFKbGJKSFNGS3ZKdkZsTS02Wk5tRFNRV0JEd2Iyd3d3LTRWLUVUY096aTFqMGhaVW81Ql9mMVNQdGtsV3hYdHQ2Mm8?oc=5",
-       "publishedAt": "2026-11-24T11:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pope Francis' Private Diary Reveals Visions Of Devil And Hell",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUZqMGEtTnJBODlaZHluZ1BXQkhmbGtnS2REUlJGUS0wM2sxTUloaHRBZG9laFJSRHV5TnRpMFd6S2VyU1BGNWh0RkJ1bkxFdm1tMGl4eXNXQTRiT1JxSnZ3dDd4U1pzLWxsWUtjVnJOV1I0U1pWNXZHclRvNFV4N3VxaVJyZ2FMSnZtVmdkaHlDMWZjM3JnTmpUM2ZwYUp6eWJB0gGrAUFVX3lxTFB3VS1uUE1RZTQ1OWVmYU1LN3BfSVJVSnFBc1BINXRPZnd3LVk5SnJuRS1NYk94eTdwbkJEWEZYVGQzRGNnVEx5d0lqdzRGM05GbzFZQ2ZiZjlFVkZ5SmV5Sm5xWkFyNXZMXzZLQ2wxN3VzSFFVRlFHZjVxbURqR05qaU1ncXJjam4yQnpQcERyaWFOdmhLQU82ejlxeThHN1ZaX1AwUjk5RU5DYw?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "CNN",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "Vatican News"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T12:42+05:30",
-     "score": 7.2,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Pope Francis' Private Diary Reveals Visions Of Devil And Hell",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUZqMGEtTnJBODlaZHluZ1BXQkhmbGtnS2REUlJGUS0wM2sxTUloaHRBZG9laFJSRHV5TnRpMFd6S2VyU1BGNWh0RkJ1bkxFdm1tMGl4eXNXQTRiT1JxSnZ3dDd4U1pzLWxsWUtjVnJOV1I0U1pWNXZHclRvNFV4N3VxaVJyZ2FMSnZtVmdkaHlDMWZjM3JnTmpUM2ZwYUp6eWJB0gGrAUFVX3lxTFB3VS1uUE1RZTQ1OWVmYU1LN3BfSVJVSnFBc1BINXRPZnd3LVk5SnJuRS1NYk94eTdwbkJEWEZYVGQzRGNnVEx5d0lqdzRGM05GbzFZQ2ZiZjlFVkZ5SmV5Sm5xWkFyNXZMXzZLQ2wxN3VzSFFVRlFHZjVxbURqR05qaU1ncXJjam4yQnpQcERyaWFOdmhLQU82ejlxeThHN1ZaX1AwUjk5RU5DYw?oc=5",
-       "publishedAt": "2026-11-24T12:42+05:30"
-      }
-     ]
-    },
-    {
-     "title": "11 killed as bus collides with truck in UAE's Ras Al Khaimah",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/11-killed-as-bus-collides-with-truck-in-uaes-ras-al-khaimah/articleshow/136121525.cms",
-     "source": "Times of India",
-     "sources": [
-      "Gulf News",
-      "Khaleej Times",
-      "Reuters",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T11:43+05:30",
-     "score": 6.6,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136121673,imgsize-84528.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "11 killed as bus collides with truck in UAE's Ras Al Khaimah",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/11-killed-as-bus-collides-with-truck-in-uaes-ras-al-khaimah/articleshow/136121525.cms",
-       "publishedAt": "2026-11-24T11:43+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Bus and truck collision kills 11 in UAE's Ras Al Khaimah",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFM2TDhwNU9ELWxXVHpJVnZ6ZmV2SHJmVjZUaXIxWHM5d3lZV3Z2djNYazdBRDVxVmFnV3JhcnlXc0NhR29QZHkyWUVDN2dPcDRtZ2tJRjVHbm5ia3d6T0I4QUxwcUJueW9Hd3h3Y09sanZhVE5XMHFlSldpVFRRWGVRSmdHVEsxbUdnTmNHdkoyWGNY?oc=5",
-       "publishedAt": "2026-11-24T11:12+05:30"
       }
      ]
     }
