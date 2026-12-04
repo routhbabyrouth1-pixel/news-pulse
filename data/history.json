@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-04T10:40+05:30",
+ "updated": "2026-12-04T12:47+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T12:00+05:30",
+   "generatedAt": "2026-12-04T12:47+05:30",
+   "feeds": 17,
+   "headlines": 362,
+   "stories": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC News",
+      "Bloomberg.com",
+      "Forbes",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T12:46+05:30",
+     "score": 9.09,
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-04T12:46+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "New affair, AI chips smuggled to China, and more: What Jensen Huang revealed in bruising testimony",
+       "link": "https://indianexpress.com/article/explained/explained-global/jensen-huang-affairs-chips-china-testimony-10991046/",
+       "publishedAt": "2026-12-04T12:29+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Painful lesson': Jensen Huang's handwritten notes at US Senate hearing go viral",
+       "link": "https://timesofindia.indiatimes.com/world/us/more-careful-painful-lesson-jensen-huangs-handwritten-notes-at-us-senate-hearing-go-viral/articleshow/136437950.cms",
+       "publishedAt": "2026-12-04T07:53+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "\"You Think You Can Land On Sun If...?\" Jensen Huang Mocked At Senate Hearing",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVMzaEQ1ckRlYTNNSHR4VVBkTVpvTTBEU0FFN2ZOcHgxWWhFMjVPTWE3TE02bm5fc1FDS3BZeU1weFpDMWU4MW9wOU5KNnZqaG1VTXdSamE0WnpRVGlMMXZWZEFobXpHajJfVDdvNlpmTElwdTBLdHg1R2VZTm53UkNnUW1Ocjl6a1FSMHhtS0hHYW9SaDdJUzYzRk1Ma29vQUZXQmtjMA?oc=5",
+       "publishedAt": "2026-12-04T07:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian woman found buried in London park, Met police launch murder probe",
+     "link": "https://indianexpress.com/article/world/indian-woman-uk-london-park-met-police-murder-probe-gujarat-10990978/",
+     "source": "The Indian Express",
+     "sources": [
+      "BBC",
+      "India Today",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T12:24+05:30",
+     "score": 9.02,
+     "summary": "UK police initiated a murder investigation after discovering 24-year-old Urvashiben Rashikbhai Sakariya's body buried in a park. She arrived in the UK from Gujarat in June and is believed to have died in September. The authorities are appealing to anyone who met or interacted with her during her stay in the country. Detectives are focused on gathering information to understand her movements and activities.",
+     "image": "https://images.indianexpress.com/2026/12/Uk-met-police.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Indian woman found buried in London park, Met police launch murder probe",
+       "link": "https://indianexpress.com/article/world/indian-woman-uk-london-park-met-police-murder-probe-gujarat-10990978/",
+       "publishedAt": "2026-12-04T12:24+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Body discovered by dog walker': Indian woman found buried in London park",
+       "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
+       "publishedAt": "2026-12-04T09:14+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Gujarati woman's body found buried in London park",
+       "link": "https://economictimes.indiatimes.com/nri/latest-updates/gujarati-womans-body-found-buried-in-london-park-uk-police-launch-murder-probe/articleshow/136437795.cms",
+       "publishedAt": "2026-12-04T07:48+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Body discovered by dog walker': UK police probe murder after 24-year-old Indian woman found buried in pa",
+       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQl9yenlCVDNDMkdwSVNWNV93N3JRMXdGOXlVakxQTTFhRmpaRXo3TnU0VlBsUlQzVmJEOVJzRlZ4X0RyUTZYUF80NnJrYzNaeVVXaXdFZTdia2Y4ZmFaMjl6V2VoREU0ZWZPZGlDRllMZE55V1Q0R0hGTU1WRVFqeGlhT1JrdUVRbXc2aTB5SXBjdExxU0c0M0lyejZaanBYQklvX0U1VVd2S0ZOeE0yOFZ4ckdRRjZyaXhRMDd4MUJFajZtd3hJeEw2THNfVHJMeVhUTG5BQTI3bndtdXdBUUtLTWJKUi0yY05yZG02UEZKWnFPYWl6TWRHVzlXdDlIQUo0MWlR?oc=5",
+       "publishedAt": "2026-12-04T09:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bilkis Bano moves Supreme Court, questions bail granted to two gangrape convicts",
+     "link": "https://timesofindia.indiatimes.com/india/bilkis-bano-moves-supreme-court-questions-bail-granted-to-two-gangrape-convicts/articleshow/136443356.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "Live Law",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T12:21+05:30",
+     "score": 8.68,
+     "summary": "Ms. Bano submitted that repeated requests from her lawyer's side for copies of the case papers in the Supreme Court has been denied as she was not made a party in the appeal",
+     "image": "https://static.toiimg.com/photo/msid-136443428,imgsize-121918.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Bilkis Bano moves Supreme Court, questions bail granted to two gangrape convicts",
+       "link": "https://timesofindia.indiatimes.com/india/bilkis-bano-moves-supreme-court-questions-bail-granted-to-two-gangrape-convicts/articleshow/136443356.cms",
+       "publishedAt": "2026-12-04T12:21+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Supreme Court to hear Bilkis Bano plea to implead her in convicts’ appeal, access case papers",
+       "link": "https://www.thehindu.com/news/national/bilkis-bano-supreme-court-hearing-december-4-2026/article71775888.ece",
+       "publishedAt": "2026-12-04T11:55+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Supreme Court to hear Bilkis Bano's plea against bail granted to 2 gang rape case convicts",
+       "link": "https://www.hindustantimes.com/india-news/supreme-court-to-hear-bilkis-banos-plea-against-bail-granted-to-2-gangrape-case-convicts-101796355825966.html",
+       "publishedAt": "2026-12-04T10:17+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Bilkis Bano Moves Supreme Court Against Bail To 2 Gangrape Convicts",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3Y5UnlySUNQNUZxSW5HYi03MWpMLUxFS2JXakJYWVVOQUlMY3I1UnUyZ1VUNmZKWDYyRzlRUlJNOTlUVEE5QXJHUWc5ZE1xMXQtTEkzTGllblBuYXVKZWFKbm1ZRGI1ZENpNHJFQzM3Vzc5cXBGUVlYcUZaUlRnU1Q0SlZBcEFHbUlreC1USnYxaG1iQUxHckpMZGZHZnhTNnVvd1RBYWFjTldtMGV3MWhDeDQ3YU5VMXo4Ni14SUlxb0E0YXfSAc4BQVVfeXFMUDk5X1BQSjVIdGlTME5OX2VkUEtxVXVkbnhUTmRmbWlqVXpEZ1ZpVzdLQXlJUFIwYldvazROT0hGcDdHUVZENExKQ05BV1Q3OVZvcjFPWmkzN0YyTnN6a0s5QU9wX0pNZ1JaQVBHZnpUZmxDN2t1a19obWxIYnlldWhuVkV0bkZ0LXNMYThXcWs0aWF6MkNiRUNaaGE0QV9xLUowRGYyTDBkMG5fYjRNWUtPS20wMWR2Wkl3NEhsVHh1eklFNDdHUEFtS002T2c?oc=5",
+       "publishedAt": "2026-12-04T09:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gold rates today: Check prices across brands",
+     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-4-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136440835.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "BusinessLine",
+      "Jagran Josh",
+      "Livemint",
+      "The Economic Times",
+      "The Indian Express",
+      "ThePrint",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T10:53+05:30",
+     "score": 7.93,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/gold-prices-1-1.png",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Gold rates today: Check prices across brands",
+       "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-4-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136440835.cms",
+       "publishedAt": "2026-12-04T10:53+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Gold Rate Today, December 4: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+       "link": "https://indianexpress.com/article/india/gold-rate-today-december-4-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10990982/",
+       "publishedAt": "2026-12-04T10:15+05:30"
+      },
+      {
+       "source": "Livemint",
+       "title": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcldFV2pLdDA4STJ6ZnFFc1picWxCYi1ESHFQYkxLNUc1ZmlXWGM1UmRTdUd4VjdSUDB1UUNGU0hValJ3RVFzRlhBc0R3bEtqYm5ZR3pNUi1OVEFINkVmY1F0U2duWTZSQkFXNXZQVldvZDdZUHpuT0g2aWViVGM1RjJHdm9ZakpnMEduSkNHcm51M3g4NjFQUFpJWGJYUXJwUm44WTl1UE9hcWEyUE1La3FNZk8xeklEckdBT0Z4SkRuZ1d2Rk9jekIxYlZQeVpuSmVPVTYwVmk1aEttVkd2Y0NMdEVCZmVjdG5XdlZnUmJDNXZDMXZCSENhVFZ6ZkFk0gGGAkFVX3lxTFBBbWJVLWxTUDU4d3VSaV9lYi12Rk9hQ0NDUldkckMxRHdiRkNBT19MdUV2eVRGRlNRNTZrNGo0NWlWM1pWLVNud2NRVnhGOUVWTU1OcFJ4bTNLaXo3NlJLRG1nQU1PNnhka1lRX0xiblJzTjl5SjVMd2xVRmZyZmVJMUM4bWR0TFVaTGpjRE1YWjM1Q2pkYk1yZXlXTEpkNmtvUTNyTko3MjhqV093c1hKTzlERkNMNEVFUjhoY2NhRFJOSEE3cUNMbUdtREUzVFl5eGFWMUFOcVFscDZ1MGFYS0h6Z0xhVE41cjA5dVV4LXFaZDlVVE5FSjZ3RlFWRFJ4WlIyQWc?oc=5",
+       "publishedAt": "2026-12-04T09:04+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into Gautam Gambhir",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tried-to-ruin-kl-rahuls-career-ex-india-captain-tears-into-head-coach-gautam-gambhir/articleshow/136441889.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV Sports",
+      "News18",
+      "Rediff.com",
+      "Sangri Today",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T11:22+05:30",
+     "score": 7.51,
+     "summary": "Kris Srikkanth has accused Gautam Gambhir of mismanaging KL Rahul's batting position during his coaching tenure. He highlighted Rahul's outstanding performance in the recent Test series against New Zealand. Srikkanth also criticized the treatment of players like Yashasvi Jaiswal and Vaibhav Sooryavanshi under Gambhir's leadership. He expressed concerns about India remaining in a state of transition without…",
+     "image": "https://static.toiimg.com/photo/msid-136442193,imgsize-69140.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into Gautam Gambhir",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tried-to-ruin-kl-rahuls-career-ex-india-captain-tears-into-head-coach-gautam-gambhir/articleshow/136441889.cms",
+       "publishedAt": "2026-12-04T11:22+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into head coach Gautam Gambhir",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE53bk9OLTY5bDBZaXVEcEcyRXdQc19LR1d3S1gtLXBRaU9xemZLbFNucGY4NjNaRmV1cTNkcWtDY3lZVEE4N2VJS29Lb2M4aUc4QkhGVkExMUFicllIVFFkclhIOVlNbkdMVVFxWmt3V0JEOGlrUzl6SThfN0RzUGpzY3VVak12ZnlYYVpyVm90S05udFJYWDlTVjJBWFVkNFlXdnhyQWpCNlJfRkRxX2hEUThWUzVvb2U1cUV4RTlQdHFRLW41TjlZOXZONEFNRVNZQWo4dl9TX3o4SU9rWFZsdzBDWTk3cjE5Z01odEhIQmNNMm1hRXZR?oc=5",
+       "publishedAt": "2026-12-04T11:22+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T10:00+05:30",
    "generatedAt": "2026-12-04T10:40+05:30",
@@ -28755,212 +28971,6 @@
        "link": "https://economictimes.indiatimes.com/news/india/india-stepped-up-to-the-plate-with-rs-15000-crore-relief-package-for-nepal-former-envoy-manjeev-singh-puri/articleshow/136121747.cms",
        "publishedAt": "2026-11-24T11:48+05:30"
       },
-      {
-       "source": "Al Jazeera",
-       "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkxXYjZDcEV1OENMUFpwT2VQdFhnLXk0WlI5eEk3U3BuU0FjU2IzLVhOMHF3VjN4Rll3TlBMaEw2STl4OF94TFU4R1hZSEpiejBVaDJhRktPakRucm9CZEZ6ZHhJRVhuTmU5TVpSYW80MUtSRFlSczlacV9PM2dqWDliSHRWWTJNVkFoVkhzS0zSAZYBQVVfeXFMTUFuX0ZxSkliTGxLNm4zV3BWTFk2M0QyaTc0elRtOFhzdm5FVTlBeTNIQlh2TUU2UW1sOG5MNDhrQnp3UllfaUFSa0xSUk1SQmRmUEFHNUI2ajVEQWFXR2tidW41ZlJkNGtMb0FZcy10dFpOUEFrUzV6TGQyN19DQzc4YVpZYlpkSE05d3N4UzZmN0c5NTNR?oc=5",
-       "publishedAt": "2026-11-24T07:20+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T11:00+05:30",
-   "generatedAt": "2026-11-24T11:30+05:30",
-   "feeds": 17,
-   "headlines": 324,
-   "stories": [
-    {
-     "title": "India news Live Updates, 24 November 2026: Over 5,600 cops guard Thirupparankundram hill in Madurai ahead of Deepathoon lamp lighting",
-     "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-november-2026-thirupparankundram-security-deepathoon-delhi-road-sweeping-machines-delay-10975898/",
-     "source": "The Indian Express",
-     "sources": [
-      "Business Today",
-      "ETV Bharat",
-      "Hindustan Times",
-      "India Today",
-      "Odisha TV",
-      "OrissaPOST",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "Vogue India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-24T09:52+05:30",
-     "score": 10.91,
-     "summary": "Viduthalai Chiruthaigal Katchi (VCK) chief Thol. Thirumavalavan confirmed that police denied the party permission to hold a procession in the area on Tuesday.",
-     "image": "https://images.indianexpress.com/2026/11/Photo-2026-11-24T093508.287.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "India news Live Updates, 24 November 2026: Over 5,600 cops guard Thirupparankundram hill in Madurai ahead of Deepathoon lamp lighting",
-       "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-november-2026-thirupparankundram-security-deepathoon-delhi-road-sweeping-machines-delay-10975898/",
-       "publishedAt": "2026-11-24T09:52+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Security tightened at Madurai hill ahead of ceremonial lamp lighting ritual",
-       "link": "https://www.hindustantimes.com/india-news/security-tightened-at-madurai-hill-ahead-of-lamp-lighting-festival-deepathoon-arulmigu-subramaniya-swamy-temple-101795489224621.html",
-       "publishedAt": "2026-11-24T08:42+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Gemini Horoscope Today: November 24, 2026",
-       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fMkdWb09CbENaN3VBWEVndUN2SlNVOTdpcU5sV2ZGVF9kN3BBV0FXV3NaUXlIbzR4aEVpNHR6WmlPc25xdnM4WExPMUcteXVxRElQcEtQNjZUX3o0Z19FMnQ5ZTl1SU1XMDRvVENBbUphTDFNR3B3?oc=5",
-       "publishedAt": "2026-11-24T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan jolted by 4.1 magnitude earthquake",
-     "link": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-jolted-by-4-1-magnitude-earthquake/articleshow/136120541.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "Mint",
-      "NDTV",
-      "Reuters",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T11:01+05:30",
-     "score": 9.11,
-     "summary": "As HT reported earlier, jolts were also felt in various parts of Bihar, including Purnea, Katihar, Araria, Kishanganj, Saharsa, Madhepura, Supaul, etc.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/24/1600x900/logo/Reuters_Seismograph_2020-07-23T180035Z_1740852222__1795495921352_oDgV_1795495921617_aor8_40075906-dcb4-4804-8325-bee41c14a3fe_5Lbq.jpg",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Pakistan jolted by 4.1 magnitude earthquake",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-jolted-by-4-1-magnitude-earthquake/articleshow/136120541.cms",
-       "publishedAt": "2026-11-24T11:01+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Tremors felt in North Bengal, Sikkim as 5.3 magnitude earthquake jolts Nepal",
-       "link": "https://www.hindustantimes.com/india-news/tremors-felt-in-north-bengal-sikkim-as-5-3-magnitude-earthquake-jolts-nepal-101795495156370.html",
-       "publishedAt": "2026-11-24T10:27+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "5.3 Magnitude Earthquake Hits Nepal, Tremors Felt Across India, Bhutan, China",
-       "link": "https://www.ndtv.com/world-news/5-3-magnitude-earthquake-hits-nepal-tremors-felt-across-india-bhutan-china-12368620#publisher=newsstand",
-       "publishedAt": "2026-11-24T08:36+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Earthquake of magnitude 5.3 strikes Nepal's Koshi province, tremors felt in parts of India",
-       "link": "https://www.livemint.com/news/world/earthquake-magnitude-5-3-strikes-nepal-koshi-tremors-felt-in-india-bihar-sikkim-latest-news-11795485690333.html",
-       "publishedAt": "2026-11-24T07:37+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "5.3 magnitude earthquake jolts Nepal; tremors felt across parts of eastern India",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0t3al9wdmFRSG9IQm1ZR1otcThFa29XczV5aXM5T0dFYkp3aG5RY0l3QmZJQVh1TUdZa0lrZ1kxM3ZfUzZaNllDWEVvYmVXYmx3MXV1akVEcmJFQ0JBZFM1V3BFNUZJa2FoT0Y5QWpYWW56RnNlX0NjU2VNTE1QX29udHdQelREZTdZOHVrSnlieXg5eHZ5YnBPWmQ0dHE3Q2JXQm1sbmswbmtxNXlpVzFnUmxHajU3MnZaUVYxZzllS2JGSHlqU2JSa3ZhZw?oc=5",
-       "publishedAt": "2026-11-24T07:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sheikh Hasina seeks to return to Bangladesh on Victory Day, asks for Biman flight from Delhi",
-     "link": "https://www.livemint.com/news/world/sheikh-hasina-seeks-to-return-to-bangladesh-on-victory-day-asks-for-biman-flight-from-delhi-11795495923829.html",
-     "source": "Mint",
-     "sources": [
-      "Mint",
-      "NDTV",
-      "Reuters",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T10:46+05:30",
-     "score": 8.38,
-     "summary": "Ousted Prime Minister Sheikh Hasina has reportedly urged the Bangladeshi government to arrange her return on the flag carrier, Biman Bangladesh Airlines.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/24/1600x900/logo/Hasina_1795495982847_glE4_1795495982985_1P65_490e3859-da57-458c-a73e-5bd118293c1b_MtF5.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on Victory Day, asks for Biman flight from Delhi",
-       "link": "https://www.livemint.com/news/world/sheikh-hasina-seeks-to-return-to-bangladesh-on-victory-day-asks-for-biman-flight-from-delhi-11795495923829.html",
-       "publishedAt": "2026-11-24T10:46+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Sheikh Hasina To Return To Bangladesh On December 16 After 2 Years In India",
-       "link": "https://www.ndtv.com/world-news/sheikh-hasina-to-return-to-bangladesh-on-december-16-after-2-years-report-12368756#publisher=newsstand",
-       "publishedAt": "2026-11-24T09:21+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Sheikh Hasina requests Dec 16 return, picks Bangladesh Victory Day for comeback",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-requests-december-16-return-picks-bangladesh-victory-day-for-comeback/articleshow/136118389.cms",
-       "publishedAt": "2026-11-24T09:11+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "EXCLUSIVE: Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQTZ3QXNQYmJqMENPRDZLVFAyS3JkUmhjaWxHLUF6TkwzejRmTTZHaERqdmd5NkZmMVVOMEZCaW1MWnlIS3hMVE5BUjJiRTNoMy1RdXUtUVpibnhicDgxZ0JHOUNuYmRDVTNrLVpTVUFaUVM5UDVaZExqR3hTSkxrNU9nSG5aMG9sc2hsMmFvTkstR2g4Qk1UZDMzM2JSaE1yTHVtSV9qaTRPbzN1U2F3UWM4S0hyT2FpaWc?oc=5",
-       "publishedAt": "2026-11-24T08:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock market holiday today: Are BSE, NSE closed on November 24 for Guru Nanak Jayanti",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-holiday-today-are-bse-nse-closed-on-november-24-for-guru-nanak-jayanti/articleshow/136118430.cms",
-     "source": "Times of India",
-     "sources": [
-      "Business Standard",
-      "Jagran Josh",
-      "Livemint",
-      "NDTV",
-      "The Times of India",
-      "Times of India",
-      "Upstox"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T09:09+05:30",
-     "score": 8.36,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136118551,imgsize-144835.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Stock market holiday today: Are BSE, NSE closed on November 24 for Guru Nanak Jayanti",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-holiday-today-are-bse-nse-closed-on-november-24-for-guru-nanak-jayanti/articleshow/136118430.cms",
-       "publishedAt": "2026-11-24T09:09+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Stock Market Holiday: Share Markets Shut For Guru Nanak Jayanti Today. Are Banks Closed Too?",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQmlMUlRkZDVudkRmMF9SQ016dE1Vb1dVQnBEc3RvUHpxaGgtZUUwTXZwd3NFbUxYMjZwZWVsQkdTd3VpOFN5NFRaMFc1Z3Z6WDZGeFJTNFVrRUpaR1JTeVNKVHpRVmFJT29HUGdRU3NZX29tVUZ0MWZueE1NN056QTVHaE5Obk9WbnA4UHBtLUJuMlZkemNoRnM1NWFwUHRONlh4MHhxa05OenhaSmxnR09sSmM0dnNaSEtqdk9TTlhGSGxLR1dTNnZVc3lyVWw0aEpUWlA3VkFYd9IB4gFBVV95cUxQdkZUcTRIc3oyRTRJd05wNEFTelhHQ05US1RXMzIydERjX1VPNi1HV0FjRXZoSEdkVTZsbnpRRHFOX0xvQ2hfOXJPSXJCM21wNVdranVpcmtWQmFESmx1QjNLMUxLc3ZOYUQ1M1NJQkVldTY5UElYaWpCOE9QTC1NNG8xU3h6bl9NYUNtYUt5WTVoSEdyOEVTSXFWa3Z1c3JzWEdsVzN4MjNQVmNvRUN2MmVBd3otajMxa0cxMURxQ2o1UUw5WEdaSnIxMm0teUNHWVdYVFNHN2NTVnhtbnVwRjBn?oc=5",
-       "publishedAt": "2026-11-24T06:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkxXYjZDcEV1OENMUFpwT2VQdFhnLXk0WlI5eEk3U3BuU0FjU2IzLVhOMHF3VjN4Rll3TlBMaEw2STl4OF94TFU4R1hZSEpiejBVaDJhRktPakRucm9CZEZ6ZHhJRVhuTmU5TVpSYW80MUtSRFlSczlacV9PM2dqWDliSHRWWTJNVkFoVkhzS0zSAZYBQVVfeXFMTUFuX0ZxSkliTGxLNm4zV3BWTFk2M0QyaTc0elRtOFhzdm5FVTlBeTNIQlh2TUU2UW1sOG5MNDhrQnp3UllfaUFSa0xSUk1SQmRmUEFHNUI2ajVEQWFXR2tidW41ZlJkNGtMb0FZcy10dFpOUEFrUzV6TGQyN19DQzc4YVpZYlpkSE05d3N4UzZmN0c5NTNR?oc=5",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Ministry of External Affairs",
-      "NarendraModi.in",
-      "PM India",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T07:20+05:30",
-     "score": 7.8,
-     "summary": "",
-     "image": null,
-     "articles": [
       {
        "source": "Al Jazeera",
        "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
