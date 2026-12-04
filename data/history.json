@@ -1,6 +1,161 @@
 {
- "updated": "2026-12-04T04:12+05:30",
+ "updated": "2026-12-04T06:44+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T06:00+05:30",
+   "generatedAt": "2026-12-04T06:44+05:30",
+   "feeds": 16,
+   "headlines": 144,
+   "stories": [
+    {
+     "title": "IPL 2027 auction: Franchises leave all Bangladesh players out of final list",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-franchises-leave-all-bangladesh-players-out-of-final-list/articleshow/136430084.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "ESPN India",
+      "IPL",
+      "India Today",
+      "Telegraph India",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-04T06:00+05:30",
+     "score": 9.63,
+     "summary": "The 11 Bangladesh players who had put their names forward were Hasan Mahmud, Parvez Hossain Emon, Ripon Mondol, Rishad Hossain, Saif Hassan, Shak Mahedi Hasan, Shamim Hossain, Shoriful Islam, Tanzim Hasan Sakib, Towhid Hridoy and Md Rubel. None of them found a place in the final list.",
+     "image": "https://static.toiimg.com/photo/msid-136430547,imgsize-41457.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IPL 2027 auction: Franchises leave all Bangladesh players out of final list",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-franchises-leave-all-bangladesh-players-out-of-final-list/articleshow/136430084.cms",
+       "publishedAt": "2026-12-04T06:00+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDF4b3NHSVZVbFpUaFBQVkJ4R1lJZzdteTFjbFpnUFFhX1lwbDB3Vkphc0JvVUF0UjA5R2ZJZGMtUzdJLWJ4OExiYmI2dlY4UmtsamNtbmZPa245YnRsc2FOWVVLVXpHMF9UekNtMHp6dDNrWE1XZjRwTkdWMURaVWtCOF8ySlhSNEtmSzZtVWNsbnB5TXpVWXJPNUttSVA5Z1hkMFN5NmtGNFdQNWtQaHR6LTBSaG9oY1RTZDJ2QVN1eVZabGtwUkE3X00tQQ?oc=5",
+       "publishedAt": "2026-12-04T01:35+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "IPL 2027 CSK Auction | CSK's Players List, Price, Top Buys, Auction Strategy",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXFocUYxRzV1ZlQyMXFScTJ0MXJJLUFVSkwwMzM5dWlmd2g5a3JDbW01U0lUM2ZXWXFxVUhkc0poZ1prd25lYjFESVd4UUdjQmpLZ0EtcGVUblcxU01lcnBOd0xsZXVjVF9Jdk94U1dobGotWHVGR0dDQjFmWlloc0RKamVrcTMxdGJzTg?oc=5",
+       "publishedAt": "2026-12-04T01:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
+     "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Euronews.com",
+      "NDTV",
+      "News On AIR"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T05:16+05:30",
+     "score": 6.51,
+     "summary": "Rubio's remarks to US allies during a meeting in Brussels sharply contrast with repeated assertions by US President Donald Trump and his Ukraine peace negotiators, Jared Kushner and Steve Witkoff, that Moscow wants a deal to end the conflict.",
+     "image": "https://c.ndtvimg.com/2026-12/7qven6e0a_marco-rubio_625x300_04_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
+       "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
+       "publishedAt": "2026-12-04T05:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bitcoin plunges on encryption warnings",
+     "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Bloomberg",
+      "Investopedia",
+      "Investor's Business Daily",
+      "Reuters",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T02:48+05:30",
+     "score": 6.41,
+     "summary": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Bitcoin plunges on encryption warnings",
+       "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+       "publishedAt": "2026-12-04T01:59+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Stocks rise, bitcoin tumbles on encryption worries",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+       "publishedAt": "2026-12-04T02:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdaQ2xhSGpVQ0ZIX3hqVUJnYlNEVzVtZHVyMnpUb0lBRkRSdmtKalZKdEJJdi1kcV9fcTRTRmx3WE9ycnk2dlhrZGhOdTBpdVlFUEREWFJidEhxaXhhVXAwYWxCc29iZ2Jvd1JlWmVUYnp5TTB1WkliRHFueC1KSU5CNG5xTE5ucUtwZkwxNmk4cXVOeEthdkFsUk1pejB0Mi1qMjR2Uk8?oc=5",
+     "source": "MarketWatch",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Bloomberg",
+      "MarketWatch",
+      "The New York Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T03:42+05:30",
+     "score": 5.99,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "MarketWatch",
+       "title": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdaQ2xhSGpVQ0ZIX3hqVUJnYlNEVzVtZHVyMnpUb0lBRkRSdmtKalZKdEJJdi1kcV9fcTRTRmx3WE9ycnk2dlhrZGhOdTBpdVlFUEREWFJidEhxaXhhVXAwYWxCc29iZ2Jvd1JlWmVUYnp5TTB1WkliRHFueC1KSU5CNG5xTE5ucUtwZkwxNmk4cXVOeEthdkFsUk1pejB0Mi1qMjR2Uk8?oc=5",
+       "publishedAt": "2026-12-04T03:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google Labs Launches Pillowfort, an AI Game Builder Built With Monument Valley's Ustwo",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42dF9zTW5OSWt1VEU0SWdKYUhqdzdsZzhWZ0NJNXdGY2p2d05oQk84cUdXXzR1clIzMUpoQUl0RGR6eHVJaXNqdXZmQTM3N2Rpa1FJN2txdE5MMUJ2NFNmZHFSYUVXbks3VHkyalN1Q1RJUDI2ZEE?oc=5",
+     "source": "BigGo Finance",
+     "sources": [
+      "BigGo Finance",
+      "GameDev.net",
+      "Instagram",
+      "TechCrunch",
+      "blog.google"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T00:55+05:30",
+     "score": 5.78,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BigGo Finance",
+       "title": "Google Labs Launches Pillowfort, an AI Game Builder Built With Monument Valley's Ustwo",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42dF9zTW5OSWt1VEU0SWdKYUhqdzdsZzhWZ0NJNXdGY2p2d05oQk84cUdXXzR1clIzMUpoQUl0RGR6eHVJaXNqdXZmQTM3N2Rpa1FJN2txdE5MMUJ2NFNmZHFSYUVXbks3VHkyalN1Q1RJUDI2ZEE?oc=5",
+       "publishedAt": "2026-12-04T00:55+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T04:00+05:30",
    "generatedAt": "2026-12-04T04:12+05:30",
@@ -28854,182 +29009,6 @@
        "title": "NZ vs IND, 2026: Blair Tickner ruled out of second India Test with hamstring injury; Matt Fisher called up",
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWFZRVlPMFo0bW1hVUV6WTZIYnN6QjJwRldybmhRdWhqYmYtYW5jNUFfUVo2anhGMWxuV0NDTGRFU0tZR05GQXNNb1BtdWxiaE5zMXYxSU1ZdW8wc0c5WkIwSlZvVmJJMDQ2MmJwUF93U3N5b29xaUJVZjJQLXJNRmdTbmFNM1c0bU5Kb0k1eC00ai04MUszdktIbUt2VzUza21uWDZaTUo?oc=5",
        "publishedAt": "2026-11-24T06:25+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T07:00+05:30",
-   "generatedAt": "2026-11-24T07:48+05:30",
-   "feeds": 16,
-   "headlines": 111,
-   "stories": [
-    {
-     "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-     "source": "Hagerty",
-     "sources": [
-      "AppleInsider",
-      "Beebom",
-      "CNET",
-      "CarScoops",
-      "GameDaily",
-      "Hagerty",
-      "IGN",
-      "Mashable",
-      "NewsBreak: Local News & Alerts",
-      "Polygon.com",
-      "XBOX Wire",
-      "ZDNET"
-     ],
-     "sourceCount": 14,
-     "publishedAt": "2026-11-24T04:03+05:30",
-     "score": 14.5,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hagerty",
-       "title": "7 Cool Cars We’d Rock in Grand Theft Auto VI",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWJGLXpLd2k2TkplakUwMnIybkV1bHd6LXVNX2pZeUlhNUhZdGV4Zng0Z2YydDdJb2F0aVdsWWpZZVJSaXExdzVxZlZQZEhrbW5ORUdOdHR2UGt6SXJaQTI4blRRQzg2cVdHNkZuM2RMYTNCZGlESnNVY3VNaEVBdU5NeU1lYnhjU3p1VTEtOVRtdw?oc=5",
-       "publishedAt": "2026-11-24T04:03+05:30"
-      },
-      {
-       "source": "XBOX Wire",
-       "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1hHaFNKenloc0xyaG1vVWpJZFR4SlZOcF8taGNRWlk1TUUtTEg3Um5vSkZMQ3BWbTNraFNhWUNIalVmaHVvbFhXWmgxQ1pSOTdHZlN3SDMtMzJmVk5xeURpZ0ZSd3BES244cWhPb3otQmtJUHhqNFZVN3lnUDhwQlJNa1B5M0pacDl1cTAtNNIBlAFBVV95cUxQRnBQa0tCc245S0pfV1JoUl9WS1NWeF9uc2ZyZGhsZi1JazNuN2FYUndVcVpCRFR0a0xpSktQT1ZicEFFenNzOV9aX3ctU1I4ekNhb1o4NkJiVGVEa0F6NGtZY0VGRXZWSjZ1NU5MSUNnZ3dXRnZJVHlMUEQ0Q1RraDktX2RMajVNLXF1WEJzajRzQVJB?oc=5",
-       "publishedAt": "2026-11-24T03:10+05:30"
-      },
-      {
-       "source": "games.gg",
-       "title": "Grand Theft Auto 6 Clonin' Keys Mission: Steal the Zorrusso for Randy",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEhxVXY4STFidlFfNVZ5NHNNanBpdk9Ma1Q3azc2Rm9jamstOGpKYjZvTWFKYmd3S2l5RGctUDFzYXE5U3FPazVMWXYyb2pHRVBBbGEtX0ZnQ2cwLTMxd0Y0TmtidG1lM2xqbTBmdy14YXM4WTQ1OU54aElheGlLRjJ1OGRjQmVEVEZfRlBSYmphUHBmbUJBQkVPVQ?oc=5",
-       "publishedAt": "2026-11-24T02:42+05:30"
-      }
-     ]
-    },
-    {
-     "title": "NZ vs IND, 2026: Blair Tickner ruled out of second India Test with hamstring injury; Matt Fisher called up",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWFZRVlPMFo0bW1hVUV6WTZIYnN6QjJwRldybmhRdWhqYmYtYW5jNUFfUVo2anhGMWxuV0NDTGRFU0tZR05GQXNNb1BtdWxiaE5zMXYxSU1ZdW8wc0c5WkIwSlZvVmJJMDQ2MmJwUF93U3N5b29xaUJVZjJQLXJNRmdTbmFNM1c0bU5Kb0k1eC00ai04MUszdktIbUt2VzUza21uWDZaTUo?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "ICC",
-      "Sportstar",
-      "Stuff",
-      "iSPORT.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T06:25+05:30",
-     "score": 5.96,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "NZ vs IND, 2026: Blair Tickner ruled out of second India Test with hamstring injury; Matt Fisher called up",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWFZRVlPMFo0bW1hVUV6WTZIYnN6QjJwRldybmhRdWhqYmYtYW5jNUFfUVo2anhGMWxuV0NDTGRFU0tZR05GQXNNb1BtdWxiaE5zMXYxSU1ZdW8wc0c5WkIwSlZvVmJJMDQ2MmJwUF93U3N5b29xaUJVZjJQLXJNRmdTbmFNM1c0bU5Kb0k1eC00ai04MUszdktIbUt2VzUza21uWDZaTUo?oc=5",
-       "publishedAt": "2026-11-24T06:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US adds Megaspeed, AI firm at center of Nvidia scandal, to trade blacklist",
-     "link": "https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "NDTV",
-      "The Guardian",
-      "Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T07:17+05:30",
-     "score": 5.91,
-     "summary": "Singapore-based company entangled in scandal over alleged spy Alice Huang’s affair with Jensen Huang The US commerce department published an official notice on Monday adding the Singapore-based company Megaspeed, and its subsidiaries in Thailand and Malaysia, to a trade blacklist. Megaspeed, an Nvidia partner which has been under investigation by US authorities since 2024 over whether it diverted AI chips to China…",
-     "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5008e11d41bb54401d680d8bcbf82767",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "US adds Megaspeed, AI firm at center of Nvidia scandal, to trade blacklist",
-       "link": "https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia",
-       "publishedAt": "2026-11-24T07:17+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "US blacklists Megaspeed, firm linked to alleged Chinese spy in Nvidia scandal",
-       "link": "https://timesofindia.indiatimes.com/world/us/us-blacklists-nvidia-linked-megaspeed-over-alleged-ai-chip-diversion-to-china/articleshow/136116753.cms",
-       "publishedAt": "2026-11-24T06:39+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "US adds Megaspeed, firm at centre of Nvidia scandal, to export control list",
-       "link": "https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list?traffic_source=rss",
-       "publishedAt": "2026-11-24T06:22+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-       "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T04:46+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "US To Blacklist Megaspeed Chip Firm Linked To Nvidia Scandal: Report",
-       "link": "https://www.ndtv.com/world-news/us-to-blacklist-megaspeed-chip-firm-linked-to-nvidia-scandal-report-12368237#publisher=newsstand",
-       "publishedAt": "2026-11-24T02:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US Eyes Iran As Possible Culprit In Dozens Of New Cyberattacks Against Ships: WSJ",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcS1RVENrSy1NRWZPZ1NZX2tvbThuNEZheHFweGs1RW9YV0ZEc0tYRHdZWXhpZ3VxWkMzNWxuaTA5UUpXcGM0cDh0WmlWSDB2c25yYzhvYnZmdW4yR3pVaHRQQjl1LWtob0VyMENmaTVNTmJtemhoX3h2bUY4Q2cxemJuaUNYblFhM0pNdNIBkgFBVV95cUxNUUk5WmJ4OW1FMUZkMjlncDg5YTROSjh1OC1oY2xEYVM1V0syWnpuckZCUks2YmY4a2RiV3VQLV9oeHdPMktiUzhULTY5eE8zZndUUmR3dkJpdGhxV0hUemROamlBVHNkMnYwMTU4T2hJQjdLT3FFQ0ZPOThSOUNnNTM1dC1VbGc3d3A4eTZPejFFQQ?oc=5",
-     "source": "Forex Factory",
-     "sources": [
-      "Financial Times",
-      "Forex Factory",
-      "Reuters",
-      "The Maritime Executive",
-      "The Next Web"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T05:32+05:30",
-     "score": 5.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Forex Factory",
-       "title": "US Eyes Iran As Possible Culprit In Dozens Of New Cyberattacks Against Ships: WSJ",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcS1RVENrSy1NRWZPZ1NZX2tvbThuNEZheHFweGs1RW9YV0ZEc0tYRHdZWXhpZ3VxWkMzNWxuaTA5UUpXcGM0cDh0WmlWSDB2c25yYzhvYnZmdW4yR3pVaHRQQjl1LWtob0VyMENmaTVNTmJtemhoX3h2bUY4Q2cxemJuaUNYblFhM0pNdNIBkgFBVV95cUxNUUk5WmJ4OW1FMUZkMjlncDg5YTROSjh1OC1oY2xEYVM1V0syWnpuckZCUks2YmY4a2RiV3VQLV9oeHdPMktiUzhULTY5eE8zZndUUmR3dkJpdGhxV0hUemROamlBVHNkMnYwMTU4T2hJQjdLT3FFQ0ZPOThSOUNnNTM1dC1VbGc3d3A4eTZPejFFQQ?oc=5",
-       "publishedAt": "2026-11-24T05:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Identifying phage host receptors using TraDIS",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-     "source": "ASM Journals",
-     "sources": [
-      "ASM Journals",
-      "Hoodline",
-      "The Badger Herald",
-      "The Shillong Times",
-      "WBUR"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T03:11+05:30",
-     "score": 5.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ASM Journals",
-       "title": "Identifying phage host receptors using TraDIS",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMHp2THRNM1JJRXJXdHZMSFVqeklvRXNsSWpBc3Q2WWFQQmpUazdiUW9vdFhSZF9DMV9oYUttMWlYZ2RWRk5jWTlERFdGeVhoS085LVNFVGhodTZo?oc=5",
-       "publishedAt": "2026-11-24T03:11+05:30"
       }
      ]
     }
