@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-04T09:10+05:30",
+ "updated": "2026-12-04T10:40+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T10:00+05:30",
+   "generatedAt": "2026-12-04T10:40+05:30",
+   "feeds": 16,
+   "headlines": 237,
+   "stories": [
+    {
+     "title": "Aries Horoscope Today: December 4, 2026",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43eS04dDhOUUlNcFIybWRsN0FJcl9mRE41RVM0YWtfRTJBTzB3WEdJaGNmejg1SF9xLXBiRzBCMHpLdkpCY19DX1hsY2hXRWttb1U1LTF5eEJNRVlTMGQyMk9ORDR1ZmNCZ0RxR2Y0Uk9lbUNa?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "AstroVed",
+      "ETV Bharat",
+      "India Today",
+      "OrissaPOST",
+      "Outlook India",
+      "Susan Miller Astrology Zone",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India",
+      "Vogue India",
+      "Yahoo",
+      "YourTango"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-04T05:50+05:30",
+     "score": 12.41,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Aries Horoscope Today: December 4, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43eS04dDhOUUlNcFIybWRsN0FJcl9mRE41RVM0YWtfRTJBTzB3WEdJaGNmejg1SF9xLXBiRzBCMHpLdkpCY19DX1hsY2hXRWttb1U1LTF5eEJNRVlTMGQyMk9ORDR1ZmNCZ0RxR2Y0Uk9lbUNa?oc=5",
+       "publishedAt": "2026-12-04T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "RBI MPC Meeting LIVE updates: Governor announces increase in repo rate by 50 bps",
+     "link": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ET Government",
+      "ETCFO.com",
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T10:30+05:30",
+     "score": 8.47,
+     "summary": "The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit",
+     "image": "https://c.ndtvimg.com/2026-12/xlkvs44xk_rpi-mpc-live_625x300_04_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "RBI MPC Meeting LIVE updates: Governor announces increase in repo rate by 50 bps",
+       "link": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+       "publishedAt": "2026-12-04T10:30+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "RBI MPC Meeting LIVE Updates: Governor Sanjay Malhotra Raises Repo Rate To 0.5% Amid Inflation Concerns",
+       "link": "https://www.ndtv.com/business-news/rbi-mpc-meeting-live-updates-repo-rate-decision-today-governor-sanjay-malhotra-announcement-12415016#publisher=newsstand",
+       "publishedAt": "2026-12-04T10:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Body discovered by dog walker': Indian woman found buried in London park",
+     "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "London Evening Standard",
+      "NewsBytes",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T09:14+05:30",
+     "score": 7.86,
+     "summary": "UK police initiated a murder investigation after discovering 24-year-old Urvashiben Rashikbhai Sakariya's body buried in a park. She arrived in the UK from Gujarat in June and is believed to have died in September. The authorities are appealing to anyone who met or interacted with her during her stay in the country. Detectives are focused on gathering information to understand her movements and activities.",
+     "image": "https://static.toiimg.com/photo/msid-136439319,imgsize-34640.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Body discovered by dog walker': Indian woman found buried in London park",
+       "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
+       "publishedAt": "2026-12-04T09:14+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Gujarati woman's body found buried in London park",
+       "link": "https://economictimes.indiatimes.com/nri/latest-updates/gujarati-womans-body-found-buried-in-london-park-uk-police-launch-murder-probe/articleshow/136437795.cms",
+       "publishedAt": "2026-12-04T07:48+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Body discovered by dog walker': UK police probe murder after 24-year-old Indian woman found buried in pa",
+       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQl9yenlCVDNDMkdwSVNWNV93N3JRMXdGOXlVakxQTTFhRmpaRXo3TnU0VlBsUlQzVmJEOVJzRlZ4X0RyUTZYUF80NnJrYzNaeVVXaXdFZTdia2Y4ZmFaMjl6V2VoREU0ZWZPZGlDRllMZE55V1Q0R0hGTU1WRVFqeGlhT1JrdUVRbXc2aTB5SXBjdExxU0c0M0lyejZaanBYQklvX0U1VVd2S0ZOeE0yOFZ4ckdRRjZyaXhRMDd4MUJFajZtd3hJeEw2THNfVHJMeVhUTG5BQTI3bndtdXdBUUtLTWJKUi0yY05yZG02UEZKWnFPYWl6TWRHVzlXdDlIQUo0MWlR?oc=5",
+       "publishedAt": "2026-12-04T09:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"Bajrangi Bhaijaan Vibes, Mindblowing Climax\": Internet Reviews Salman Khan's Maatrubhumi",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejFSZ3FWdGx5THJ1elBBTGZZQ1c3My1PNFl5QlRHSWpEWHN4WkRUaGJEckFldV9aNTFRY0FRUThvaU1CTFp2a1pnOGp5T2dWcWhOdUVlMEhHNlg4dWltTEtEeko4WmNKRG1RS2J6bUY0b3ZLTmtoWkFEcllSd182SVMyNVEzVEoxUTZsYmM3Z2U0UTk3TTRNQWVKVzR2dVZuZ3Nrdm1aZ3ZQUkNJZk9pMEhsYUdoeXNVemUxT0F3cHhyYWUxbV840gHPAUFVX3lxTE9za0JOTmxMOXNGMGZTN3hBRzk5aXBCOFpZS3VSUTNVSXF0SWExQjZmOXo3YkFpSDFWM0s3Z3N0THUyVW01cHg4UU4ycWVfQ2xiNWk0YUZDUEtsd3BxWTJUZmNIOUVlOHdtdDVRVnBUUVp0NVJVTjlZeFNCbU15eVZyQ0FHaHBxZF9zRGJxbFpGQmFBTDgxT1JJNW16UWJaQVFaaGpvSFp4U1cxbnBKOXJfUHhFNXhOTHRYd1BLR19kdFhzMnExTmtwTWtoZ05mQQ?oc=5",
+     "source": "NDTV",
+     "sources": [
+      "Film Information",
+      "NDTV",
+      "Telangana Today",
+      "The Economic Times",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T09:23+05:30",
+     "score": 7.29,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "\"Bajrangi Bhaijaan Vibes, Mindblowing Climax\": Internet Reviews Salman Khan's Maatrubhumi",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejFSZ3FWdGx5THJ1elBBTGZZQ1c3My1PNFl5QlRHSWpEWHN4WkRUaGJEckFldV9aNTFRY0FRUThvaU1CTFp2a1pnOGp5T2dWcWhOdUVlMEhHNlg4dWltTEtEeko4WmNKRG1RS2J6bUY0b3ZLTmtoWkFEcllSd182SVMyNVEzVEoxUTZsYmM3Z2U0UTk3TTRNQWVKVzR2dVZuZ3Nrdm1aZ3ZQUkNJZk9pMEhsYUdoeXNVemUxT0F3cHhyYWUxbV840gHPAUFVX3lxTE9za0JOTmxMOXNGMGZTN3hBRzk5aXBCOFpZS3VSUTNVSXF0SWExQjZmOXo3YkFpSDFWM0s3Z3N0THUyVW01cHg4UU4ycWVfQ2xiNWk0YUZDUEtsd3BxWTJUZmNIOUVlOHdtdDVRVnBUUVp0NVJVTjlZeFNCbU15eVZyQ0FHaHBxZF9zRGJxbFpGQmFBTDgxT1JJNW16UWJaQVFaaGpvSFp4U1cxbnBKOXJfUHhFNXhOTHRYd1BLR19kdFhzMnExTmtwTWtoZ05mQQ?oc=5",
+       "publishedAt": "2026-12-04T09:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'No issue with such decisions': Ben Stokes reacts to Jansen's shock IPL exit",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-issue-with-players-making-such-decisions-ben-stokes-reacts-to-marco-jansens-shock-ipl-exit/articleshow/136438917.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "The Hindu",
+      "The Shillong Times",
+      "The Times of India",
+      "Times of India",
+      "sports.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T09:16+05:30",
+     "score": 7.07,
+     "summary": "Ben Stokes has expressed support for players who choose to focus on their international careers. He highlighted the decisions of Marco Jansen and Harry Brook to step away from IPL commitments. Stokes stated that increasing demands on players necessitate such sacrifices for longevity in international cricket. He anticipates ongoing challenges for the 50-over format compared to Test cricket.",
+     "image": "https://static.toiimg.com/photo/msid-136438954,imgsize-29006.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'No issue with such decisions': Ben Stokes reacts to Jansen's shock IPL exit",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-issue-with-players-making-such-decisions-ben-stokes-reacts-to-marco-jansens-shock-ipl-exit/articleshow/136438917.cms",
+       "publishedAt": "2026-12-04T09:16+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit",
+       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQejYtODFGRTBBTzlfSkg4QU5TbExhSnN4RW9TSWkyN2wxUXpVeHItUk1scDR3Z3A0SDljbUxyMGZ2R1hqUzB1OUo3bzBGYkZ3VHc4S0s4S1ZaaS1ha3VqbThoX2hIcmY1VE5KYVV3d3o3bUl0NXBNVFRIQm5FYkRRejU0OVhNUkk5Y2FXZjBQOUlsVndFejZROU5rLUpmbmNHSkRVdDRhbkxBbU5BX1BSZ2NZOWZlcXdMWm5TNnBtR3Z4ZFdjVzJwNzNzbF9zaHd4LVVEOVRnYnY3NkdXY0ZjZTFFeFE5cjNxMWh2MDg4ZzdWNU8zbjdXeTl2NXdpSEhDR3hGeWN3?oc=5",
+       "publishedAt": "2026-12-04T09:16+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T09:00+05:30",
    "generatedAt": "2026-12-04T09:10+05:30",
@@ -28790,186 +28958,6 @@
      "sourceCount": 6,
      "publishedAt": "2026-11-24T07:20+05:30",
      "score": 7.8,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkxXYjZDcEV1OENMUFpwT2VQdFhnLXk0WlI5eEk3U3BuU0FjU2IzLVhOMHF3VjN4Rll3TlBMaEw2STl4OF94TFU4R1hZSEpiejBVaDJhRktPakRucm9CZEZ6ZHhJRVhuTmU5TVpSYW80MUtSRFlSczlacV9PM2dqWDliSHRWWTJNVkFoVkhzS0zSAZYBQVVfeXFMTUFuX0ZxSkliTGxLNm4zV3BWTFk2M0QyaTc0elRtOFhzdm5FVTlBeTNIQlh2TUU2UW1sOG5MNDhrQnp3UllfaUFSa0xSUk1SQmRmUEFHNUI2ajVEQWFXR2tidW41ZlJkNGtMb0FZcy10dFpOUEFrUzV6TGQyN19DQzc4YVpZYlpkSE05d3N4UzZmN0c5NTNR?oc=5",
-       "publishedAt": "2026-11-24T07:20+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T10:00+05:30",
-   "generatedAt": "2026-11-24T10:33+05:30",
-   "feeds": 16,
-   "headlines": 222,
-   "stories": [
-    {
-     "title": "US adds Megaspeed, AI firm at center of Nvidia scandal, to trade blacklist",
-     "link": "https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNBC",
-      "NDTV",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T09:10+05:30",
-     "score": 8.07,
-     "summary": "Singapore-based company entangled in scandal over alleged spy Alice Huang’s affair with Jensen Huang The US commerce department published an official notice on Monday adding the Singapore-based company Megaspeed, and its subsidiaries in Thailand and Malaysia, to a trade blacklist. Megaspeed, an Nvidia partner which has been under investigation by US authorities since 2024 over whether it diverted AI chips to China…",
-     "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5008e11d41bb54401d680d8bcbf82767",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "US adds Megaspeed, AI firm at center of Nvidia scandal, to trade blacklist",
-       "link": "https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia",
-       "publishedAt": "2026-11-24T07:17+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "US adds Megaspeed to trade blacklist as Nvidia’s Huang returns as CEO",
-       "link": "https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list?traffic_source=rss",
-       "publishedAt": "2026-11-24T06:22+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-       "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T04:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sheikh Hasina To Return To Bangladesh On December 16 After 2 Years In India",
-     "link": "https://www.ndtv.com/world-news/sheikh-hasina-to-return-to-bangladesh-on-december-16-after-2-years-report-12368756#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "Rediff.com",
-      "Reuters",
-      "The Business Standard",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T09:21+05:30",
-     "score": 7.55,
-     "summary": "This is the first time Hasina, who has hinted at her eventual return for months, has set a specific date for her homecoming.",
-     "image": "https://c.ndtvimg.com/2026-08/3ai05ukk_sheikh-hasina_625x300_06_August_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Sheikh Hasina To Return To Bangladesh On December 16 After 2 Years In India",
-       "link": "https://www.ndtv.com/world-news/sheikh-hasina-to-return-to-bangladesh-on-december-16-after-2-years-report-12368756#publisher=newsstand",
-       "publishedAt": "2026-11-24T09:21+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Sheikh Hasina requests Dec 16 return, picks Bangladesh Victory Day for comeback",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-requests-december-16-return-picks-bangladesh-victory-day-for-comeback/articleshow/136118389.cms",
-       "publishedAt": "2026-11-24T09:11+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "EXCLUSIVE: Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQTZ3QXNQYmJqMENPRDZLVFAyS3JkUmhjaWxHLUF6TkwzejRmTTZHaERqdmd5NkZmMVVOMEZCaW1MWnlIS3hMVE5BUjJiRTNoMy1RdXUtUVpibnhicDgxZ0JHOUNuYmRDVTNrLVpTVUFaUVM5UDVaZExqR3hTSkxrNU9nSG5aMG9sc2hsMmFvTkstR2g4Qk1UZDMzM2JSaE1yTHVtSV9qaTRPbzN1U2F3UWM4S0hyT2FpaWc?oc=5",
-       "publishedAt": "2026-11-24T08:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock market holiday today: Are BSE, NSE closed on November 24 for Guru Nanak Jayanti",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-holiday-today-are-bse-nse-closed-on-november-24-for-guru-nanak-jayanti/articleshow/136118430.cms",
-     "source": "Times of India",
-     "sources": [
-      "Business Standard",
-      "Livemint",
-      "Moneycontrol.com",
-      "NDTV",
-      "Times of India",
-      "Upstox"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T09:09+05:30",
-     "score": 7.52,
-     "summary": "Stock Market News: Trading in equity derivatives will also remain suspended. The currency derivatives segment will remain closed as well.",
-     "image": "https://static.toiimg.com/photo/msid-136118551,imgsize-144835.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Stock market holiday today: Are BSE, NSE closed on November 24 for Guru Nanak Jayanti",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-holiday-today-are-bse-nse-closed-on-november-24-for-guru-nanak-jayanti/articleshow/136118430.cms",
-       "publishedAt": "2026-11-24T09:09+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Stock Market Holiday: Share Markets Shut For Guru Nanak Jayanti Today. Are Banks Closed Too?",
-       "link": "https://www.ndtv.com/business-news/stock-market-holiday-november-24-nse-nifty-bse-sensex-shut-for-guru-nanak-jayanti-are-banks-closed-12368491#publisher=newsstand",
-       "publishedAt": "2026-11-24T06:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Earthquake in Nepal triggers tremors across north Bengal, Sikkim",
-     "link": "https://www.thehindu.com/news/national/earthquake-in-nepal-west-bengal-sikkim-triggers-tremors/article71737091.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Business Standard",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T09:09+05:30",
-     "score": 7.14,
-     "summary": "The tremors were felt at around 7 a.m., prompting people in several areas to rush out of their homes",
-     "image": "https://th-i.thgim.com/public/sport/cricket/52rboh/article71737104.ece/alternates/LANDSCAPE_1200/Seismology.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Earthquake in Nepal triggers tremors across north Bengal, Sikkim",
-       "link": "https://www.thehindu.com/news/national/earthquake-in-nepal-west-bengal-sikkim-triggers-tremors/article71737091.ece",
-       "publishedAt": "2026-11-24T09:09+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "5.3 Magnitude Earthquake Hits Nepal, Tremors Felt Across India, Bhutan, China",
-       "link": "https://www.ndtv.com/world-news/5-3-magnitude-earthquake-hits-nepal-tremors-felt-across-india-bhutan-china-12368620#publisher=newsstand",
-       "publishedAt": "2026-11-24T08:36+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "5.3 magnitude earthquake jolts Nepal; tremors felt across parts of eastern India",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/magnitude-5-3-earthquake-strikes-nepals-koshi-province/articleshow/136117310.cms",
-       "publishedAt": "2026-11-24T07:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India pledges $1.6bn in flood relief for Nepal as Balendra Shah visits Modi",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkxXYjZDcEV1OENMUFpwT2VQdFhnLXk0WlI5eEk3U3BuU0FjU2IzLVhOMHF3VjN4Rll3TlBMaEw2STl4OF94TFU4R1hZSEpiejBVaDJhRktPakRucm9CZEZ6ZHhJRVhuTmU5TVpSYW80MUtSRFlSczlacV9PM2dqWDliSHRWWTJNVkFoVkhzS0zSAZYBQVVfeXFMTUFuX0ZxSkliTGxLNm4zV3BWTFk2M0QyaTc0elRtOFhzdm5FVTlBeTNIQlh2TUU2UW1sOG5MNDhrQnp3UllfaUFSa0xSUk1SQmRmUEFHNUI2ajVEQWFXR2tidW41ZlJkNGtMb0FZcy10dFpOUEFrUzV6TGQyN19DQzc4YVpZYlpkSE05d3N4UzZmN0c5NTNR?oc=5",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Ministry of External Affairs",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-24T07:20+05:30",
-     "score": 6.96,
      "summary": "",
      "image": null,
      "articles": [
