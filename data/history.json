@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-05T01:40+05:30",
+ "updated": "2026-12-05T03:22+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T03:00+05:30",
+   "generatedAt": "2026-12-05T03:22+05:30",
+   "feeds": 17,
+   "headlines": 237,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 1",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW9iMmpFU1AybU5yNU1NVENfNy1ib21pZEttQ2NvQjNmMUtQZWRBUVBicmJYVDdYY1VUM1BVckU4WDYyT3ZZdVpKVms1U1RPTnpYLW5IUlNYYU9rUG9MMHZvc2dBcmxnN2J2ZWd6MzdwLWQ3WUo3eXZENUFZOEhHN0JGb2lfbDA?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "NDTV",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "https://www.cinemaspeak.in/"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-04T23:54+05:30",
+     "score": 10.61,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 1",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW9iMmpFU1AybU5yNU1NVENfNy1ib21pZEttQ2NvQjNmMUtQZWRBUVBicmJYVDdYY1VUM1BVckU4WDYyT3ZZdVpKVms1U1RPTnpYLW5IUlNYYU9rUG9MMHZvc2dBcmxnN2J2ZWd6MzdwLWQ3WUo3eXZENUFZOEhHN0JGb2lfbDA?oc=5",
+       "publishedAt": "2026-12-04T23:54+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "The Times of India",
+      "Times of India",
+      "Xinhua",
+      "Yahoo"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T02:24+05:30",
+     "score": 8.22,
+     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+       "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T02:24+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
+       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-condemns-flagrant-airspace-violation-after-military-jet-flies-over-havana/articleshow/136460949.cms",
+       "publishedAt": "2026-12-04T22:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
+       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdmFzSkhmZndkWEFpNEtsdTUwYzNJcnBVcEU2a05STlhiSjBtRzRRTVJpMjQ1RmhnalozMkN0M09DWHItVVJNelZQcXZzUmk1VEpIc21kRXRLb0RRWHpNRkZtTy1sZGx5OVJTRURiNUVGTXdSZnpwSno3UXZaVlRpdVZLcjAtOTFFZXp1d2RYRlZ6Z0I3cHFDSmlIbnNHZE1teHduUmYzakNJOGN3S3BIakJIRU5FVTNvdG5jV0V5aFRzQ2tIR3U5MzIwNDMySmRNd3JIbllkSVV0TURILVJwbElqR2x2dTRxZFZTeVFlYUdjdw?oc=5",
+       "publishedAt": "2026-12-04T22:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T23:30+05:30",
+     "score": 6.86,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-04T23:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+     "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "Rediff.com",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T00:05+05:30",
+     "score": 6.59,
+     "summary": "PMs Modi, Carney to seal India-Canada Comprehensive Economic Partnership Agreement (CEPA), deals on defence and energy, attend Indian diaspora rally in Toronto first; Mr. Modi’s first bilateral visit to Canada since 2015;",
+     "image": "https://th-i.thgim.com/public/incoming/kr35vd/article71778760.ece/alternates/LANDSCAPE_1200/20251123210L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+       "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
+       "publishedAt": "2026-12-05T00:05+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi to visit Canada on December 11-12; first bilateral trip since 2015",
+       "link": "https://www.hindustantimes.com/india-news/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-101796401444819.html",
+       "publishedAt": "2026-12-04T22:00+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'New partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
+       "link": "https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms",
+       "publishedAt": "2026-12-04T21:48+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Building new partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
+       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONlJ6TDFySVZUeHdwVWJuam1OcWh3bXFHQjBzU1FTc0xKOXhvNGs5OERkYlcwWXN3MVVuZGlxSlRoQ2FsOFBvUUVDVE5HVHZub1J0cnpmT0d5OWZtUFRUOHNUNXlRQ0EwX1dQcjRLWDUxOWd0VUxxSUx5NWVMZC14d0VqNTc5NXJDY25uQUphT3U2VEdhUVZHSkRQdXp1VzBDcUIxWUxLR2d4bE11MlluUGpiM1BRczhPVzdoSnlrdE1BOEZkTUJpbFpaeUZWZXhsdnVEazVMcnJBdlRybEg0LWhVWExacEpUNGh2TFN3?oc=5",
+       "publishedAt": "2026-12-04T21:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
+     "link": "https://timesofindia.indiatimes.com/world/china/china-fires-satellite-based-weapon-at-missile-in-unprecedented-space-test-report/articleshow/136461318.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Reuters",
+      "Space",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T23:16+05:30",
+     "score": 6.37,
+     "summary": "In a groundbreaking demonstration, China executed a space weapons test aimed at intercepting an Earth-launched missile with a specially designed orbital projectile. This test utilized the Shiyan-33 satellite, originally purported for scientific research. US officials are expressing alarm that such advancements may disrupt military communications, posing a future threat to American satellites. This development…",
+     "image": "https://static.toiimg.com/photo/msid-136462306,imgsize-29095.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
+       "link": "https://timesofindia.indiatimes.com/world/china/china-fires-satellite-based-weapon-at-missile-in-unprecedented-space-test-report/articleshow/136461318.cms",
+       "publishedAt": "2026-12-04T23:16+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUTdMQ2h3ZTQzRlBCelNHOUlXckhnd0tOX0dyYXZjQnpma3N5MzBndk5uT3Vabk1DeGF0bnU4NVl6RHRwOVlVTFhzOWhuUjlTU2p2ZEZfLWZmREdjNE4tclgtNTBVNE5vRC1QUnFJR196RXNRdXRSd18tVXhZSGpsQW9NSTg5OXpWd0RzSmFQSHdaUU5ERDdnWkhvVTJERjhwREFONGIwbzVnNi04WWs1cXVtckNfeHZ0ZkF3amlrdWpCcWNlblJucUdXX3lNeDJDZml2aGhEVGQxX1p6SFhpb3psWTFEZC1ac2fSAe8BQVVfeXFMTzFZQ2hGbDFkOEQ1RnBCMXB0QW9UTmJzOS1ySFBXM0xVbGxKNnJTNkRWY25pZGlxZVF4eGhZZFplREd5WTVBWXZDQlF1NU1US2ZOUGNvenMxNW5GbURzdVhlYTg5N2FHRXU4Rkt6RDRFcFZKY2trLWNwY1kzM0o5RzZQTDg0ZzZkYVFFY0h1TmFpUHZVUmlJUkxXaktpQWdoSk1WcktpY3htUGVORlA0aUVscjNOZGRCVkNVYk1td01Bc0R0UmtMa1YyZWJ5b0RnTU81ZjdnUWswc0FKYnFfOVZVcC15elJidTdCTWlPZk0?oc=5",
+       "publishedAt": "2026-12-04T23:16+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T01:00+05:30",
    "generatedAt": "2026-12-05T01:40+05:30",
@@ -28749,190 +28927,6 @@
        "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
        "publishedAt": "2026-11-24T22:29+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T02:00+05:30",
-   "generatedAt": "2026-11-25T02:22+05:30",
-   "feeds": 17,
-   "headlines": 267,
-   "stories": [
-    {
-     "title": "Indians among 13 killed in UAE bus-truck crash, 14 injured",
-     "link": "https://timesofindia.indiatimes.com/india/indians-among-13-killed-in-uae-bus-truck-crash-14-injured/articleshow/136136806.cms",
-     "source": "Times of India",
-     "sources": [
-      "Gulf News",
-      "Hindustan Times",
-      "NDTV",
-      "Reuters",
-      "Telangana Today",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T22:03+05:30",
-     "score": 8.47,
-     "summary": "In a heartbreaking incident in Ras Al Khaimah, thirteen lives were tragically lost, including several Indian nationals, as confirmed by the Indian consulate in Dubai. A bus with 41 passengers collided with a parked truck, resulting in this devastating accident. Emergency teams quickly responded, transporting the injured to local hospitals for care. The consulate has established a helpline for those seeking further…",
-     "image": "https://static.toiimg.com/photo/msid-136136922,imgsize-61557.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Indians among 13 killed in UAE bus-truck crash, 14 injured",
-       "link": "https://timesofindia.indiatimes.com/india/indians-among-13-killed-in-uae-bus-truck-crash-14-injured/articleshow/136136806.cms",
-       "publishedAt": "2026-11-24T22:03+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Indians among 13 killed in UAE’s Ras Al Khaimah bus-truck collision",
-       "link": "https://indianexpress.com/article/india/indians-killed-uae-ras-al-khaimah-bus-truck-collision-10976934/",
-       "publishedAt": "2026-11-24T21:17+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Indians among 13 killed in UAE bus-truck accident; Indian consulate assures all possible assistance",
-       "link": "https://www.hindustantimes.com/india-news/indians-among-13-killed-in-uae-accident-indian-consulate-assures-all-possible-assistance-101795534235905.html",
-       "publishedAt": "2026-11-24T21:01+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Indians Among 13 Killed In Bus-Truck Collision In UAE",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTNBSE1LUUhpRWd0azRBNGJ1dUFjQUpUbFZXM2pxRG84SkNvWW45aXdOZkpkbnhEN2wtZDZHVXBsd1lvbWd1NnNQVXcydUo5QWpxR3h3RjRYaktWWkNwMmpicVRhTEJiWWtfdU5TOE9HM2xqcHNaVE94OHdTdTlPSG5lemJRaUdXdWpMbW1OaGJNOUZSTndKMHBR?oc=5",
-       "publishedAt": "2026-11-24T20:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Inside ‘Avengers: Doomsday,’ Marvel’s ‘most ambitious project we’ve ever attempted’",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSWJtYnNvbzZHcWsza1c3T0ZRendHX0xxRFdfbXk5VHVxbjd0VFJpdWVMM0dGN3BUazVPYkRLdWRYR2dLZVRFUWQyWnRxaHBKQ2t2VWtULVU0OFdSRDcwQ0JHcXBTNnBGSV92dWU1VEs?oc=5",
-     "source": "Entertainment Weekly",
-     "sources": [
-      "Bollywood Hungama",
-      "Entertainment Weekly",
-      "Livemint",
-      "Mid-Day",
-      "NDTV",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T22:30+05:30",
-     "score": 8.1,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Entertainment Weekly",
-       "title": "Inside ‘Avengers: Doomsday,’ Marvel’s ‘most ambitious project we’ve ever attempted’",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSWJtYnNvbzZHcWsza1c3T0ZRendHX0xxRFdfbXk5VHVxbjd0VFJpdWVMM0dGN3BUazVPYkRLdWRYR2dLZVRFUWQyWnRxaHBKQ2t2VWtULVU0OFdSRDcwQ0JHcXBTNnBGSV92dWU1VEs?oc=5",
-       "publishedAt": "2026-11-24T22:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "Press Trust of India",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T23:37+05:30",
-     "score": 7.79,
-     "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e165/live/ec246c40-e825-11f1-93d4-6d580946ad80.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-       "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VNUtERkNONUJCS0FzdTgzcW1QQlJzX0lLQ0tqaEpOLTZ0WnRUaEl6TE9zQ2JKLWdjc2VtRjBnUWJtOG9QdmsyZ3hJcXRYMnNETVphVE9JWFB0bEk?oc=5",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-     "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Guardian",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T01:34+05:30",
-     "score": 7.62,
-     "summary": "Sindarov and Gukesh play to 38-move draw in Game 1 Explainer: all your pre-match questions, answered Sindarov interview: ‘I can’t play games just for fun’ Play through 22 famous world championship games The players have shaken hands and we’re off! We have a Berlin defense of the Ruy Lopez ( 1 e4 e5 2 Nf3 Nc6 3 Bb5 Nf6 ), one of the most thoroughly analyzed openings in modern chess. The Berlin famously helped…",
-     "image": "https://i.guim.co.uk/img/media/ff74655d2b2693af717a530bd7a81126acee9c9d/514_0_6633_5307/master/6633.jpg?width=140&quality=85&auto=format&fit=max&s=7f4b9a09b4ff8b14dd673ecb2af4a689",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-       "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-       "publishedAt": "2026-11-25T01:34+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Gukesh battles Sindarov, clock in Game 1 before escaping with a draw",
-       "link": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-1-draw-world-championship-2026-10977132/",
-       "publishedAt": "2026-11-25T00:30+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "How To Watch FIDE World Championship 2026 Game 1",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-       "publishedAt": "2026-11-24T22:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
-     "link": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
-     "source": "The Guardian",
-     "sources": [
-      "Business Insider",
-      "Forbes",
-      "Indian Television Dot Com",
-      "The Guardian",
-      "WIRED",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T02:02+05:30",
-     "score": 7.02,
-     "summary": "Huang acknowledges he violated code of conduct by having affairs, but denied Trump was instrumental in his return Jensen Huang apologized to staff on Tuesday for the tumult he’s caused at Nvidia. The company’s CEO acknowledged he violated the code of conduct for having extramarital affairs, but pushed back on the reports that Donald Trump was instrumental in his reinstatement as chief executive. “I made some…",
-     "image": "https://i.guim.co.uk/img/media/a73808018c1aee9c4e492cbde53796d16e234aa8/0_667_1218_973/master/1218.jpg?width=140&quality=85&auto=format&fit=max&s=58d792ab17e4d7be4d15fc17de1e385b",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
-       "link": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
-       "publishedAt": "2026-11-25T02:02+05:30"
-      },
-      {
-       "source": "WIRED",
-       "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0haY3VteXI4WHdtVU91OTBHeWZKRUh0N3NXVERfaFNMWktoeDNRN3FocHJNTnpsSkNuVExVbkRIUFRLY1VBVHg4NV81cEsxRTZlLUpUenRWc0ZpU1NsMXNvaTgwUHIzNWtteC0weGYya3ZwZGtBUWpaYkxDMkkwcXpLYnFuSVFBYmgybl9hQkdndkpxNWdra2hGOG9NY1lNcnlhMmJfbXk2cEdp?oc=5",
-       "publishedAt": "2026-11-24T23:14+05:30"
       }
      ]
     }
