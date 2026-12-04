@@ -1,6 +1,195 @@
 {
- "updated": "2026-12-04T16:28+05:30",
+ "updated": "2026-12-04T17:32+05:30",
  "hours": [
+  {
+   "hour": "2026-12-04T17:00+05:30",
+   "generatedAt": "2026-12-04T17:32+05:30",
+   "feeds": 16,
+   "headlines": 332,
+   "stories": [
+    {
+     "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "Firstpost",
+      "Hindustan Times",
+      "IMDb",
+      "India Today",
+      "Inshorts",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "The Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-04T15:56+05:30",
+     "score": 9.92,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
+       "publishedAt": "2026-12-04T15:56+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Gunmaaster G9 Box Office Collection Day 8",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEQxdVVqWW56Y3dvczNlVEpuWjNrSmJraVdwVFdGU2Z5cTNjaHVhS1hhY1B4MWZWTmI4aGpBN2JIWFNnbk1BY1VnWTJTclg2bGxLVnJDSVB1aUFQQzBVWG9JOE1EcEIyVEJkZXZtV2IwT1JOQ18za1NWMzdhNnQwSTZFMFNXb28?oc=5",
+       "publishedAt": "2026-12-04T14:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+     "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T17:06+05:30",
+     "score": 8.43,
+     "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party’s win the polls",
+     "image": "https://th-i.thgim.com/public/incoming/2zpuxg/article71776320.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-04%20at%201.33.46%20PM.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+       "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+       "publishedAt": "2026-12-04T17:06+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘Will not contest Punjab assembly polls, will work across state’: Captain Amarinder Singh after rejoining Congress",
+       "link": "https://www.hindustantimes.com/india-news/will-not-contest-punjab-assembly-polls-will-work-across-state-captain-amarinder-singh-after-rejoining-congress-101796369882844.html",
+       "publishedAt": "2026-12-04T13:09+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Welcome home, captain sahab': Amarinder Singh quits BJP, rejoins Congress; Rahul reacts",
+       "link": "https://timesofindia.indiatimes.com/india/homecoming-for-captain-amarinder-singh-quits-bjp-returns-to-congress-ahead-of-2027-punjab-elections/articleshow/136443453.cms",
+       "publishedAt": "2026-12-04T12:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Five killed in fire at Russian nuclear research centre",
+     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-04T15:20+05:30",
+     "score": 8.38,
+     "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident…",
+     "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Five killed in fire at Russian nuclear research centre",
+       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+       "publishedAt": "2026-12-04T15:20+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-04T14:51+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "5 Killed In Fire At Russia's Main Nuclear Research Centre",
+       "link": "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787#publisher=newsstand",
+       "publishedAt": "2026-12-04T14:49+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Five staff members killed in emergency at Russian nuclear research facility",
+       "link": "https://timesofindia.indiatimes.com/world/europe/five-staff-members-killed-in-emergency-at-russian-nuclear-research-facility/articleshow/136446943.cms",
+       "publishedAt": "2026-12-04T14:30+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+       "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+       "publishedAt": "2026-12-04T14:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
+     "source": "BigGo Finance",
+     "sources": [
+      "BigGo Finance",
+      "Empire",
+      "Epic Games",
+      "Gematsu",
+      "IGN"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T15:05+05:30",
+     "score": 7.09,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BigGo Finance",
+       "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
+       "publishedAt": "2026-12-04T15:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'We got some proof': England secretly filmed Australia over ball-tampering suspicions",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-finally-got-some-proof-england-secretly-filmed-australia-over-ball-tampering-suspicions-during-ashes/articleshow/136449019.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "Cricket World",
+      "The Guardian",
+      "The Shillong Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-04T15:45+05:30",
+     "score": 7.0,
+     "summary": "Paul Farbrace, England's assistant coach during the series, has revealed that the England and Wales Cricket Board (ECB) camera crew was specifically instructed to film Australian fielders. England wanted to understand how Australia were getting the ball to reverse swing, especially during the third Test in Perth.",
+     "image": "https://static.toiimg.com/photo/msid-136449225,imgsize-52256.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'We got some proof': England secretly filmed Australia over ball-tampering suspicions",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-finally-got-some-proof-england-secretly-filmed-australia-over-ball-tampering-suspicions-during-ashes/articleshow/136449019.cms",
+       "publishedAt": "2026-12-04T15:45+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'We finally got some proof': England secretly filmed Australia over ball-tampering suspicions during Ashe",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPR2dnMkFPc0hGZ0puSmc4NTd2MGN4QXp5YW9Wei0zdUllMGk0LXZwS1BGQURtbVk0S0dqWDluU0xQU2dzR3lwdXN0anVtdUwzOEhTRlVQQWRKRkpJQ3FtSWJqcEt3LXBwY0lWWnVscjZWbnNZZjUtVkQ2WkNFTHI4Wjdnd1ItNmtGNXphaDJEaTNFaFpwajMxdjFiY2hpRUZxMlZGMFUyekJpTVBNVlRqeVNNR3l0WEVoTldkWmEwRFVEWUVnOEpxWFY0YThHZ1loZzdEaXdHeVVnazRWWVRvOENjSUt4ZWVfMTgtc0RQcFZyNTRDbnduUjJDQk1Qczd2Nk96ZW9kbFVQRWFaN29EdVVmaw?oc=5",
+       "publishedAt": "2026-12-04T15:45+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-04T16:00+05:30",
    "generatedAt": "2026-12-04T16:28+05:30",
@@ -28748,185 +28937,6 @@
        "title": "When Priyanka Gandhi slapped boy who teased her after Emergency",
        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMDBnVkZsWjBkNENnUjg0dG1rcWVUU2NRcnpxLXdvTTMzajByOEEwMm5xbVFmTU9OZmFhMW1BbXdRbkUxeXp0anJ1U2lGanVXWGkxb0txem85Uk5MT1hUcENhT1I3QkdIb1ZfSVEyYWVwZmNQMmY1ZDFaRGZSbFZ0dXRNQlJXSGdZU0o1Nm53aHM0NVJJQnVRSEVVcUdueVdEU3lzdEpwYmlRd052N3ZZeWtoSjBMbDdKQ1pBcHZTbzhUVDB4YkVCZ3h3NHVaelBtQ2FCT0xiSWlrRllUbGc?oc=5",
        "publishedAt": "2026-11-24T14:54+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-24T15:00+05:30",
-   "generatedAt": "2026-11-24T15:37+05:30",
-   "feeds": 15,
-   "headlines": 300,
-   "stories": [
-    {
-     "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-     "link": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "India Today",
-      "Mint",
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T13:09+05:30",
-     "score": 9.09,
-     "summary": "Hasina urges Dhaka to arrange her return on the national airline, as government says she can only be extradited.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5191/live/b1f565b0-e7c1-11f1-b55c-09f84acff1b4.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Sheikh Hasina plans to return to Bangladesh from exile on December 16",
-       "link": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss",
-       "publishedAt": "2026-11-24T13:05+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-       "link": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T11:53+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Sheikh Hasina seeks to return to Bangladesh on Victory Day, asks for Biman flight from Delhi",
-       "link": "https://www.livemint.com/news/world/sheikh-hasina-seeks-to-return-to-bangladesh-on-victory-day-asks-for-biman-flight-from-delhi-11795495923829.html",
-       "publishedAt": "2026-11-24T10:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-     "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "CNBC",
-      "NDTV",
-      "NVIDIA Newsroom",
-      "Telegraph India",
-      "The Economic Times",
-      "The Guardian"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-24T15:12+05:30",
-     "score": 9.03,
-     "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c94d/live/cfb736f0-e78a-11f1-a5c2-c57ab9df3111.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-       "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T15:12+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Nvidia live: Markets surge as Jensen Huang returns as CEO",
-       "link": "https://www.aljazeera.com/news/liveblog/2026/11/24/nvidia-live-markets-surge-as-jensen-huang-returns-as-ceo?traffic_source=rss",
-       "publishedAt": "2026-11-24T11:54+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Krishnamoorthi seeks hearing with Nvidia CEO Huang",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/us-congressman-krishnamoorthi-demands-public-congressional-hearing-with-nvidia-ceo-jensen-huang/articleshow/136119394.cms",
-       "publishedAt": "2026-11-24T09:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Nvidia's Board Was No Match For Trump Or Jensen Huang's Backers",
-       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYXBrT3B0UzNBc3lac3BGMzNKcWFqUEFERWVOYzBxQjFuWXVldWpaUExSX0JmRkd1cEFWRkZDWm5Kd1BEZHZtbl8zaGlnOTNEZ01ESE5ra1RnYWR6NFlpLVd6NGRLQjhFY2hTWU1acnpHczZKX2Z1Qnd0ekR2b21jYzhTMVhCTUZNdW9zQUY0U3lneDlycFhGamhOREtRVk5PS0NOUWdfVGl4a2ljOGJHcDlhSE10R0w0OTMwaXdQMVZoZU8yMlNmZGRoV3J4Q2lHOTR6NnF0Tno4TVVWQlhQRU5zRWVWOUNLdmc?oc=5",
-       "publishedAt": "2026-11-24T11:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram 'deepathoon' row LIVE: Tamil Nadu BJP chief arrested, tight security in hillock on Karthigai Deepam day",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/karthigai-deepam-deepathoon-lighting-2026-live-updates-november-24-tamil-nadu/article71737406.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Live Law",
-      "NDTV",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T15:31+05:30",
-     "score": 8.48,
-     "summary": "An interim order allowing lamp lighting on the 'Deepathoon' just one time, a review petition pending hearing, and a security blanket around the hill towm amid the festival of lights. All eyes are on Thirupparankundram",
-     "image": "https://th-i.thgim.com/public/incoming/dcjqyz/article71737876.ece/alternates/LANDSCAPE_1200/9871_15_11_2026_21_3_46_1_TPKSOORASAMHARAM__01.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram 'deepathoon' row LIVE: Tamil Nadu BJP chief arrested, tight security in hillock on Karthigai Deepam day",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/karthigai-deepam-deepathoon-lighting-2026-live-updates-november-24-tamil-nadu/article71737406.ece",
-       "publishedAt": "2026-11-24T15:31+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Deepam row: TN BJP chief placed under house arrest",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/karthigai-deepam-row-tamil-nadu-bjp-chief-nainar-nagenthran-placed-under-house-arrest/articleshow/136123045.cms",
-       "publishedAt": "2026-11-24T13:12+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Wisevoter"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-24T13:27+05:30",
-     "score": 7.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-       "publishedAt": "2026-11-24T13:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Uttar Pradesh Assembly elections: 26 seats offered to Congress, says Samajwadi Party",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-samajwadi-party-congress-alliance/article71737686.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Deccan Herald",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T13:34+05:30",
-     "score": 7.16,
-     "summary": "Uttar Pradesh Assembly has 403 seats. The second round of discussions between the SP and Congress on seat-sharing is underway",
-     "image": "https://th-i.thgim.com/public/incoming/5nwfdz/article71737720.ece/alternates/LANDSCAPE_1200/PTI11_01_2026_000476B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Uttar Pradesh Assembly elections: 26 seats offered to Congress, says Samajwadi Party",
-       "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-samajwadi-party-congress-alliance/article71737686.ece",
-       "publishedAt": "2026-11-24T13:34+05:30"
       }
      ]
     }
