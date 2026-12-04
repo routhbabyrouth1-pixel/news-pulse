@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-05T03:22+05:30",
+ "updated": "2026-12-05T04:23+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T04:00+05:30",
+   "generatedAt": "2026-12-05T04:23+05:30",
+   "feeds": 16,
+   "headlines": 203,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "Inshorts",
+      "NDTV",
+      "Pinkvilla",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 13,
+     "publishedAt": "2026-12-05T00:39+05:30",
+     "score": 13.59,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
+       "publishedAt": "2026-12-05T00:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3JTZXY5WHFLR0xGTXdXeHJQeWg1ZjlpVEs3alg2eFozZkZMaG5pQkdJQ2dLYml3VWNTa0dCUjdyQ3VnYnk2Snd0NG41cHc5b2ZNUlI2eDNTREVVckloTDZ4ZEF1NDl0Q3JuUTlna0tJR09uTmpVRWFKcjEyNjkxX1Q0dzdjTUMxa1BQSWNn?oc=5",
+     "source": "Decrypt",
+     "sources": [
+      "Bloomberg.com",
+      "CNBC",
+      "Decrypt",
+      "FXStreet",
+      "The Block",
+      "The Guardian",
+      "TradingView",
+      "WSJ",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-05T00:14+05:30",
+     "score": 9.81,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Decrypt",
+       "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3JTZXY5WHFLR0xGTXdXeHJQeWg1ZjlpVEs3alg2eFozZkZMaG5pQkdJQ2dLYml3VWNTa0dCUjdyQ3VnYnk2Snd0NG41cHc5b2ZNUlI2eDNTREVVckloTDZ4ZEF1NDl0Q3JuUTlna0tJR09uTmpVRWFKcjEyNjkxX1Q0dzdjTUMxa1BQSWNn?oc=5",
+       "publishedAt": "2026-12-05T00:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "The Times of India",
+      "Times of India",
+      "Xinhua",
+      "Yahoo"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T02:24+05:30",
+     "score": 7.97,
+     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+       "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T02:24+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
+       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-condemns-flagrant-airspace-violation-after-military-jet-flies-over-havana/articleshow/136460949.cms",
+       "publishedAt": "2026-12-04T22:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
+       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdmFzSkhmZndkWEFpNEtsdTUwYzNJcnBVcEU2a05STlhiSjBtRzRRTVJpMjQ1RmhnalozMkN0M09DWHItVVJNelZQcXZzUmk1VEpIc21kRXRLb0RRWHpNRkZtTy1sZGx5OVJTRURiNUVGTXdSZnpwSno3UXZaVlRpdVZLcjAtOTFFZXp1d2RYRlZ6Z0I3cHFDSmlIbnNHZE1teHduUmYzakNJOGN3S3BIakJIRU5FVTNvdG5jV0V5aFRzQ2tIR3U5MzIwNDMySmRNd3JIbllkSVV0TURILVJwbElqR2x2dTRxZFZTeVFlYUdjdw?oc=5",
+       "publishedAt": "2026-12-04T22:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Opposition to obstruction': PM Modi targets Congress over women's quota, says party 'exposed'",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzNDcVRWODE0dXV0enlLUnJjNmpqdWg0ZHpmRnY1enlObjU5Z240c01NazBmdUNacnpMUVEyaU5tMTNRU2t0b1dwUTVxbWNQYUd2Y25uenVRcHZZZXVRTVFPR1AweGRkY0U3ZGVhd1E0eUlidWRzbkg0am1mYUYtSlFIbERaOEo2dUk0Rm9TYzhXeUNORk9SQjRBbV92YlhXcHZ1dnBTQ25JT25ZZ3ZNQTJuMmxfcFE2bzZiX0lwUmFwYjRDaldBa0RpcjM3TnBGZ3d2UjNOVk5PZDZmcGg3aEtTQWpoajFabFE?oc=5",
+     "source": "The New Indian Express",
+     "sources": [
+      "ET Government",
+      "NarendraModi.in",
+      "News On AIR",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T00:41+05:30",
+     "score": 6.88,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The New Indian Express",
+       "title": "'Opposition to obstruction': PM Modi targets Congress over women's quota, says party 'exposed'",
+       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzNDcVRWODE0dXV0enlLUnJjNmpqdWg0ZHpmRnY1enlObjU5Z240c01NazBmdUNacnpMUVEyaU5tMTNRU2t0b1dwUTVxbWNQYUd2Y25uenVRcHZZZXVRTVFPR1AweGRkY0U3ZGVhd1E0eUlidWRzbkg0am1mYUYtSlFIbERaOEo2dUk0Rm9TYzhXeUNORk9SQjRBbV92YlhXcHZ1dnBTQ25JT25ZZ3ZNQTJuMmxfcFE2bzZiX0lwUmFwYjRDaldBa0RpcjM3TnBGZ3d2UjNOVk5PZDZmcGg3aEtTQWpoajFabFE?oc=5",
+       "publishedAt": "2026-12-05T00:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-04T23:30+05:30",
+     "score": 6.68,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-04T23:30+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T03:00+05:30",
    "generatedAt": "2026-12-05T03:22+05:30",
@@ -28771,162 +28929,6 @@
        "title": "Nvidia's Huang said he violated code of conduct, source says",
        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREIyb09ET2cwa3ZHekpYQnpBWFo5YlBseEduVVpKTUJsM3UzWXhCVHk2SFlNempwczc3NFpjWWtsLTBuQzkwX01DSWowcUFhaVVxOVZrNEh1YXJLcHJwenRhc3VyQWVkSW1zRll3NXRKTWhlTnhwZ1Y3RXhaNl9wakY0OGNid0x4RkdjNThHSGZMdVVVYTgxV2xZZDR5NVZzNXk3RXczTU1RUThya1JrRFV5Wnp3a3V3bzVDaWljbnlWN20t?oc=5",
        "publishedAt": "2026-11-25T03:48+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T03:00+05:30",
-   "generatedAt": "2026-11-25T03:26+05:30",
-   "feeds": 16,
-   "headlines": 223,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-25T00:43+05:30",
-     "score": 8.61,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s4LUxNNWxNVmF5clFXMEh0QWhfaDFkbG9sbVN2bFlETDVsb0FXRUNRTEtEcnRpTFpHb3FvMmc0cXFmejdDazFLcFRwQS1TTjEyeDhoV1RCbEthd1pEamo2SHpvcEhUUndWVjJCMENTOXRXbkZqbXU0UDY2Mkh0Y2lIQk4xMGxyNkNfRFVB?oc=5",
-       "publishedAt": "2026-11-25T00:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "HBO Max's Black Friday deal is top dog once again: Get half off a year of streaming",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYU03Ykt0QzlfRU43cUhucGdaeFU3OTVPN2Znak5CdXlXN0pLWDgwejR6eVFGX0NKMkljbUg2T0l2T2hNaUFGanVtcUpXUDBzWnZyYV96bFpmWVQwNkJiZVl4SzZjTURYTDY4SG5pZlJjRWREbE1YZjlR?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Louder",
-      "Mashable",
-      "The Verge",
-      "Treasure Coast News",
-      "Yahoo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T01:13+05:30",
-     "score": 7.13,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "HBO Max's Black Friday deal is top dog once again: Get half off a year of streaming",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYU03Ykt0QzlfRU43cUhucGdaeFU3OTVPN2Znak5CdXlXN0pLWDgwejR6eVFGX0NKMkljbUg2T0l2T2hNaUFGanVtcUpXUDBzWnZyYV96bFpmWVQwNkJiZVl4SzZjTURYTDY4SG5pZlJjRWREbE1YZjlR?oc=5",
-       "publishedAt": "2026-11-25T01:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T23:37+05:30",
-     "score": 6.66,
-     "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e165/live/ec246c40-e825-11f1-93d4-6d580946ad80.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-       "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Saurav Das CJP: Indian government has 'lost the plot' says 'cockroach' party leader after being barred from UK flight",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VNUtERkNONUJCS0FzdTgzcW1QQlJzX0lLQ0tqaEpOLTZ0WnRUaEl6TE9zQ2JKLWdjc2VtRjBnUWJtOG9QdmsyZ3hJcXRYMnNETVphVE9JWFB0bEk?oc=5",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-     "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T02:03+05:30",
-     "score": 6.52,
-     "summary": "Sindarov and Gukesh play to 38-move draw in Game 1 Explainer: all your pre-match questions, answered Sindarov interview: ‘I can’t play games just for fun’ Play through 22 famous world championship games The players have shaken hands and we’re off! We have a Berlin defense of the Ruy Lopez ( 1 e4 e5 2 Nf3 Nc6 3 Bb5 Nf6 ), one of the most thoroughly analyzed openings in modern chess. The Berlin famously helped…",
-     "image": "https://i.guim.co.uk/img/media/ff74655d2b2693af717a530bd7a81126acee9c9d/514_0_6633_5307/master/6633.jpg?width=140&quality=85&auto=format&fit=max&s=7f4b9a09b4ff8b14dd673ecb2af4a689",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-       "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-       "publishedAt": "2026-11-25T01:34+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-       "publishedAt": "2026-11-25T02:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic Stock Drops Below $83 IPO Price On Day 4 Of Trading",
-     "link": "https://www.ndtv.com/world-news/anthropic-stock-drops-below-83-ipo-price-on-day-4-of-trading-12372365#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Business Insider",
-      "Digg",
-      "Financial Times",
-      "NDTV",
-      "Reuters",
-      "The Motley Fool"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T22:55+05:30",
-     "score": 6.36,
-     "summary": "About 10 minutes into trading, shares of the artificial intelligence company stood at $80.14, down 8.6 per cent.",
-     "image": "https://c.ndtvimg.com/2026-05/44jeg4kk_anthropic_625x300_07_May_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Anthropic Stock Drops Below $83 IPO Price On Day 4 Of Trading",
-       "link": "https://www.ndtv.com/world-news/anthropic-stock-drops-below-83-ipo-price-on-day-4-of-trading-12372365#publisher=newsstand",
-       "publishedAt": "2026-11-24T22:55+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
-       "publishedAt": "2026-11-24T22:29+05:30"
       }
      ]
     }
