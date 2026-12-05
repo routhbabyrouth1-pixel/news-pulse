@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-05T21:15+05:30",
+ "updated": "2026-12-05T22:19+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T22:00+05:30",
+   "generatedAt": "2026-12-05T22:19+05:30",
+   "feeds": 16,
+   "headlines": 266,
+   "stories": [
+    {
+     "title": "'Maatrubhumi: May War Rest in Peace' box office collection day 2",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-day-2-live-salman-khans-film-adds-rs-1-95-crore-to-the-tally-total-inches-toward-rs-10-crore-mark/articleshow/136478248.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cinema Express",
+      "Deccan Chronicle",
+      "IMDb",
+      "India Today",
+      "Moneycontrol.com",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 14,
+     "publishedAt": "2026-12-05T21:27+05:30",
+     "score": 14.97,
+     "summary": "Salman Khan's 'Maatrubhumi: May War Rest in Peace' opened modestly on December 4, earning Rs 6.75 crore net amid controversies and legal hurdles. On Day 2, it added Rs 1.95 crore net by 3 pm, taking its India total to Rs 8.70 crore net. The High Court ordered a song removed.",
+     "image": "https://static.toiimg.com/photo/msid-136478320,imgsize-339453.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Maatrubhumi: May War Rest in Peace' box office collection day 2",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-day-2-live-salman-khans-film-adds-rs-1-95-crore-to-the-tally-total-inches-toward-rs-10-crore-mark/articleshow/136478248.cms",
+       "publishedAt": "2026-12-05T16:39+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaFYxM2tScEVLZzdOTmJscXBhMHJodUplMUJiYWZCMGhDWWVNTm1pc2FXQW8xaEdoRmNsTEZpc2xlZmk3eGVEaHpXcU9LTlZqQ2pVcFY1TkpReWxqUE5WV0pkTVlaTXAzOXBxUFY0SV9tTHR5bHdmMlpoSVc?oc=5",
+       "publishedAt": "2026-12-05T21:27+05:30"
+      },
+      {
+       "source": "IMDb",
+       "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
+       "publishedAt": "2026-12-05T19:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
+     "link": "https://www.ndtv.com/india-news/over-600-000-russian-troops-killed-in-ukraine-in-war-uk-spy-agency-chief-12422752#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "Bloomberg.com",
+      "CNN",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T21:05+05:30",
+     "score": 7.84,
+     "summary": "The new estimate of Russian casualties is about 100,000 higher than the estimate released in September by Air Chief Marshal Sir Richard Knighton, Britain's chief of the defense staff.",
+     "image": "https://c.ndtvimg.com/2022-03/2mej6kl_russian-troops-reuters_625x300_02_March_22.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
+       "link": "https://www.ndtv.com/india-news/over-600-000-russian-troops-killed-in-ukraine-in-war-uk-spy-agency-chief-12422752#publisher=newsstand",
+       "publishedAt": "2026-12-05T21:05+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy",
+       "link": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
+       "publishedAt": "2026-12-05T17:25+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaE1ubm04MmVfakRTckIxM21rT0Q5WDduSzUza1E1bzd5d3NpdUF4T0VTb04zYWhIeVp4eTJ4WW53M0NSbHJsX3FtdFBTRzRQMk5PY2xKRG9ZUFgzSTZpMmI1aklEOFhMc3RkMmVGZUl2NkJITjNuTzJFU0NMU0hLczRQeFhBZFpGMUQxaXlLVXVIQ3pWOU5OZGROLWFtaVIwODRYR05ZMUV1cnFWa2UycEJhSDhtcTZGLWNkb0hYRmFPd2liSUxEVGFIdUZrMWthbGtZUUwyeXVhUHFNVTRSYkxGb1o2Wl9ZVUFTUUdqX1hKTFA1UjZBdUlR?oc=5",
+       "publishedAt": "2026-12-05T17:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/wages-will-have-to-improve-sitharaman-to-nudge-india-inc-after-pm-modis-message/articleshow/136482340.cms",
+     "source": "Times of India",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "Hindustan Times",
+      "Press Trust of India",
+      "The Times of India",
+      "Times of India",
+      "TradingView"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T19:16+05:30",
+     "score": 7.74,
+     "summary": "Union finance minister Nirmala Sitharaman emphasised the need for businesses to enhance wage growth for employees. She noted the increase in corporate profits since the 2019 tax cut and expressed plans for government engagement. Sitharaman indicated confidence in continued economic growth despite global challenges and rising interest rates. Pre-Budget consultations included feedback from Gen Z regarding education…",
+     "image": "https://static.toiimg.com/photo/msid-136482517,imgsize-66148.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/wages-will-have-to-improve-sitharaman-to-nudge-india-inc-after-pm-modis-message/articleshow/136482340.cms",
+       "publishedAt": "2026-12-05T19:16+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbU1OOWVBeGQ1Zm1RVnZOMlIzeW1vaGVkOVROT1hodVBZczhuUllyQXpWRjkwQXFyQjRxODU4VEl4VjdLRHEwU25wX1VUME1melF0WVdpbVVRZlNsVVljdTZVdjJWRUxEVUp0NERYRE54UjRVVDdXb3ZaaHVKNzFEWmVrZG5pempOLWFrbnUzTTV2TGFPcGt4eWJtbHU4dmxjdG91MmlVbUJLUU1zR1VKS1Q5LVNxY1cyVkdVUDA3RHVEWWpRTWdiWHpTVzZ4X2pWYVhsaWpYMkF5cFgxVGtKTG5kRTVuNWc2cVRfT21GWXdxb1JkQ0dTMw?oc=5",
+       "publishedAt": "2026-12-05T19:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan: Militants storm mining project and take foreign hostages",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+     "source": "DW.com",
+     "sources": [
+      "BBC",
+      "DW.com",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T20:35+05:30",
+     "score": 7.21,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "DW.com",
+       "title": "Pakistan: Militants storm mining project and take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+       "publishedAt": "2026-12-05T20:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "BJP wants to draw new map of India through delimitation: Kharge",
+     "link": "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ET Government",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T21:23+05:30",
+     "score": 6.88,
+     "summary": "Congress president says the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament",
+     "image": "https://th-i.thgim.com/public/newsletter/the-evening-wrap/mev7iw/article71780751.ece/alternates/LANDSCAPE_1200/thvli%20Mallikarjun%20Kharge.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "BJP wants to draw new map of India through delimitation: Kharge",
+       "link": "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece",
+       "publishedAt": "2026-12-05T21:23+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "'BJP wants to remain in power forever': Kharge",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-wants-to-remain-in-power-forever-kharge-accuses-party-of-using-delimitation-to-win-polls/articleshow/136478313.cms",
+       "publishedAt": "2026-12-05T16:45+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "India News Highlights, 5 December 2026: Mallikarjun Kharge says BJP wants to redraw constituencies to win elections",
+       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLVFYejhWenNuYV9Kd2lWTzJrTXRjTXliVGdLS19kRWUxY2J4dEpNZnF1ekpjTFFTcDRhVFZtY2h2U2UxUklQcTdkYmhxMl9uX2RzdDZucmJoVTNwNEhlcU1hd3AtdkxaRTFvUnNxQS1MRGJKNlRlSC1mbE9DUnotSXhSdVhneGdvZ0prUWlCMUFsU3RHSFFseVM5R3FNTmlaZ1lhWlhfZ2hwbFJmX0hxZ3hiZlotajNFUlZQSlhZR3JOQ1g5TTVDb0VKQkgxSXJtazU0NGJJVndIU2tXTk96QmpXLUtoUFhyZUNzQ0g1bjlzaW5MTUlabk1RYmZNYk8yTE93eFJBZjZtdDV4OXY2OU9qd01QN1VLUmfSAaACQVVfeXFMT1lzaUljWUZkSk82MWxncFVuTUttdEozMXRUZmc1eS1OajJOX01NRGs5bHEzX1NWQjFBQVEtV2ptb041eS1RN3l3bmwtREkwMUtfNUxRemU2WXhVYUdiNk00TWZGcHl0VjhRNmNVSHhseGV1OXI1SWM5MzJqb25SM1pmMUNMS3c4Mlp6em9LME91b1lxRnRFYzk4Vzc1bF9ZMlF6bkdDdTJyWEJYYVl6azdYVzFhRXl5ZExoQmk5N0x1NzAteDl0UXJ0aWNBNjJvOFJHdlVrTVZlTVpKZ2ROT2VnZ1lqdEZlQzd1WUtfQmdKcFE4Q3E1YS1YeUMwcFBtU0RpWkR3dFFaWnZlWDJuWklRRzRmaU12MmNBU1VSd2NF?oc=5",
+       "publishedAt": "2026-12-05T19:25+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T21:00+05:30",
    "generatedAt": "2026-12-05T21:15+05:30",
@@ -28860,185 +29047,6 @@
        "title": "Israeli strike in Gaza kills senior Hamas official, his wife and children",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjhScXl6TmVkaUZxMzJLaW1XOTN1dEpRY1d2b3llSkdpSU14VWlNekt3dFlac2c2TDUxdngzdy1Mek5xWjdZaWJEZ3BCanhQS2lZT2VjajRibmxkYk5LOHVvV1JMX3NpVEpWOXZRUV9mT1piZWotanZlaUYxSTdiQllJdnZ6cm5XRGtHWGRSV1QtZ1JieS1PYzlXQUVZOG4y0gGmAUFVX3lxTE41SFVvaGJDZThRdmdkWTluZFdUVC1lX19tUldWTW52Z0ZncUZJRnA5akdXbnpvbGJGTW5CR21GM09BUUJTaW5GY0NFZEhsMmJtME1jZ18wNnpMSlhQRGp4WjBZWkdtYlNDUHpRYXVHaXB5UFdFRzFWbDdhaGRfSG1GT1FlVDFENUdkWFZueFFjRkNvanFFcWJRNy1BVjFPNkxnSFU5R2c?oc=5",
        "publishedAt": "2026-11-25T23:18+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T23:00+05:30",
-   "generatedAt": "2026-11-25T23:23+05:30",
-   "feeds": 16,
-   "headlines": 304,
-   "stories": [
-    {
-     "title": "ENE Repeat Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVDNTQlJkOGVtWjhkajJhOGEySWtqSlR3RlZVeFZlQWhTSm5JdU9VRWgwb2Qwb1hZNjJjTU9mUVU4Z2FaMk85dlAyYzNSY0JKdE43VXI5ZEx5a1Y1UTRSUXQtVFVjVE5RR1FKZjFzSnRYbTNiT2J0MHk3d2ljU3RrYUR6UQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "Gulte",
-      "IMDb",
-      "IndiaGlitz",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-25T22:45+05:30",
-     "score": 12.39,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVDNTQlJkOGVtWjhkajJhOGEySWtqSlR3RlZVeFZlQWhTSm5JdU9VRWgwb2Qwb1hZNjJjTU9mUVU4Z2FaMk85dlAyYzNSY0JKdE43VXI5ZEx5a1Y1UTRSUXQtVFVjVE5RR1FKZjFzSnRYbTNiT2J0MHk3d2ljU3RrYUR6UQ?oc=5",
-       "publishedAt": "2026-11-25T22:45+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Day 20: 2nd 1000 Crore Film Of Bollywood Fails To Grab The Fastest 4-Digit Crown From Dhurandhar 2!",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14LWZ3YVExX3BnbnF1UG1QdEJMR2VQTWVYNnk3dDlrSTMwVjJrbUdaR1J4UWJxWDdyS1VaQWxETDdNWjB6TFhJUTZCRzVSMG5kS0h2R0ViNkJTd2hvcVZ4RkpnN0JfSGs?oc=5",
-       "publishedAt": "2026-11-25T17:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump announces new trade tariffs: Which countries are affected?",
-     "link": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "NDTV",
-      "Scroll.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T21:55+05:30",
-     "score": 9.26,
-     "summary": "The US is planning tariffs on 14 economies it accuses of using subsidies to help their industries overproduce.",
-     "image": "https://c.ndtvimg.com/2025-04/5h5bn5sc_donald-trump-tariffs-announcement-afp_625x300_03_April_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Trump announces new trade tariffs: Which countries are affected?",
-       "link": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target?traffic_source=rss",
-       "publishedAt": "2026-11-25T20:24+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "US Proposes Up To 20% Tariffs On 14 Countries Including India, China",
-       "link": "https://www.ndtv.com/world-news/us-proposes-up-to-20-tariffs-on-14-countries-including-india-china-12376400#publisher=newsstand",
-       "publishedAt": "2026-11-25T19:33+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "U.S. announces new 25% tariffs on India, second-highest among 14 countries against whom action was taken",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFOY0thSEtyVEZhM0ZieEd1SllxLVBNVzVMdW1HTF9Zdjc5Sm5jcFBHU3Z6NWx1RlVjN0xZWWZqWjNJa1QwenVCTmFuOHRkN1hBYXlIRXpmalFKNERZYTdDLWl4ZmU0THBvTWRSdmNVQ3Z4Mjh0cFJTR19iYVdCRVROVmxObDdnbmpBdW9OOVVlNnpvRlA2S193QkZ3cHhwV1lIbnpUd3nSAa8BQVVfeXFMTTNEaFZldldFYTVqS21rYVBEUnVqa2pEWTZ6LUwwQm5YZnRvSHhRUFczSWp3WWx6SGxyajViWjRpYjdjdVNCM1hWQmxrWXk0cnpySUJFTVR5TDdkWEVadlUwZmZKZWJyVmFld0hVd0pLZ2RGUWx2S0U1MHI0ZVVjUE1DczRmOE50V3NYNWNBZWFtS3c5SEZaYW80WU4tOWxSZUp3T3lLZlBLbkFmbHQ3NA?oc=5",
-       "publishedAt": "2026-11-25T21:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US Proposes 25% Tariff On India. It Could Come Down With Trade Deal",
-     "link": "https://www.ndtv.com/india-news/us-proposes-25-tariff-on-india-it-could-come-down-with-trade-deal-12377080#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Reuters",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T21:39+05:30",
-     "score": 9.21,
-     "summary": "These new tariffs would not be added to existing ones aimed at combating forced labour or certain sector-specific tariffs, a senior US official said.",
-     "image": "https://c.ndtvimg.com/2023-02/u21on5eo_us-india_625x300_10_February_23.jpg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "US Proposes 25% Tariff On India. It Could Come Down With Trade Deal",
-       "link": "https://www.ndtv.com/india-news/us-proposes-25-tariff-on-india-it-could-come-down-with-trade-deal-12377080#publisher=newsstand",
-       "publishedAt": "2026-11-25T21:39+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "US proposes up to 25% ‘excess capacity’ tariff on India, 17% if trade deal is signed",
-       "link": "https://www.hindustantimes.com/india-news/us-proposes-25-per-cent-excess-capacity-tariff-on-india-says-it-won-t-stack-on-existing-duties-101795612473250.html",
-       "publishedAt": "2026-11-25T18:48+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-       "publishedAt": "2026-11-25T19:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Chennai Regional Passport Office asked Saurav Das to clarify place of birth, advised not to use passport: MEA",
-     "link": "https://www.thehindu.com/news/national/saurav-das-served-show-cause-notice-over-passport-details-after-inputs-from-relevant-authorities-mea/article71742773.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T23:12+05:30",
-     "score": 8.47,
-     "summary": "The co-convenor of the Cockroach Janata Party was stopped from boarding a flight to London at the Indira Gandhi International Airport here on Monday night after failing to respond to a show-cause notice",
-     "image": "https://th-i.thgim.com/public/incoming/sp4ndd/article71743643.ece/alternates/LANDSCAPE_1200/TH24-Vijaita-SuGICGRFIL6.7.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Chennai Regional Passport Office asked Saurav Das to clarify place of birth, advised not to use passport: MEA",
-       "link": "https://www.thehindu.com/news/national/saurav-das-served-show-cause-notice-over-passport-details-after-inputs-from-relevant-authorities-mea/article71742773.ece",
-       "publishedAt": "2026-11-25T23:12+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Saurav Das was asked for clarification on place of birth, advised not to use passport for 7 days: MEA",
-       "link": "https://www.hindustantimes.com/india-news/mea-on-saurav-das-london-travel-curb-show-cause-notice-over-birthplace-query-passport-application-process-101795610014748.html",
-       "publishedAt": "2026-11-25T18:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh plays quick draw with white pieces in game 2 of World Chess Championship",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHFPU2RPZzZweW9iUTZsY0cxb3F3Nk50VUh6UlpIeXV0SmVnVF9YUW8tQncxN3VlbURBN1JHVTBaQnFCY0pVV080Y3pQcExyMG1FWUQ0ZW1VNmc0OEdnMHRJR19iQ0RJdU14UTlYNXdvT01weGQzaDNoLS1rNnNCUmhNb3NFMDktQm5WMmF3d1h2MUxJQzRFcHhGc2xBV0psdWxIMkU1MkN1OHdRTjNwWQ?oc=5",
-     "source": "ESPN India",
-     "sources": [
-      "ChessBase India",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T17:45+05:30",
-     "score": 6.56,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ESPN India",
-       "title": "Gukesh plays quick draw with white pieces in game 2 of World Chess Championship",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHFPU2RPZzZweW9iUTZsY0cxb3F3Nk50VUh6UlpIeXV0SmVnVF9YUW8tQncxN3VlbURBN1JHVTBaQnFCY0pVV080Y3pQcExyMG1FWUQ0ZW1VNmc0OEdnMHRJR19iQ0RJdU14UTlYNXdvT01weGQzaDNoLS1rNnNCUmhNb3NFMDktQm5WMmF3d1h2MUxJQzRFcHhGc2xBV0psdWxIMkU1MkN1OHdRTjNwWQ?oc=5",
-       "publishedAt": "2026-11-25T17:45+05:30"
       }
      ]
     }
