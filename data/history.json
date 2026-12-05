@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-05T23:16+05:30",
+ "updated": "2026-12-06T00:20+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T00:00+05:30",
+   "generatedAt": "2026-12-06T00:20+05:30",
+   "feeds": 16,
+   "headlines": 235,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Cinema Express",
+      "Deccan Chronicle",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-05T23:32+05:30",
+     "score": 11.97,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+       "publishedAt": "2026-12-05T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan: Militants storm mining project and take foreign hostages",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+     "source": "DW.com",
+     "sources": [
+      "ABC News & Headlines – Australian Broadcasting Corporation",
+      "DW.com",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T23:59+05:30",
+     "score": 7.44,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "DW.com",
+       "title": "Pakistan: Militants storm mining project and take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+       "publishedAt": "2026-12-05T23:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+     "source": "Times of India",
+     "sources": [
+      "ANI News",
+      "Khel Now",
+      "News18",
+      "The News Mill",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T23:14+05:30",
+     "score": 7.07,
+     "summary": "In a video shared by the International Cricket Council (ICC) on Instagram, Rohit Sharma recalled his own experience of losing the captaincy. He said he had shifted his focus to batting and contributing to the team, keeping his goal of playing in the World Cup in mind.",
+     "image": "https://static.toiimg.com/photo/msid-136486940,imgsize-44872.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'I was captain once upon a time, and then I am not': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc1d0MDdaUFphVzRqU2tGTjJ1Tkp0RzBoWFVfOXNMOV9aV0pIa1ZLTVlaa215a2hiOTN5REZvMmMtZVQ1Qy05OVR6VE5TSjg5VDJ6NHkwdjBmUExEa1NwNEtaR2plR1FOODVwdU9qaXpzVkhTT2JwLWgtYVg2N0R4Vl84X1k2X0RmaTFET01Rd0dnMU9BTFNUemljX19MaFF1M1hWY1UtdE9JQnh2dW82WnlGbmZ5aHZzRktWYlFkQWhPZFRWYy0tMEQyMjc0WGZIbXlYTy1vMTdCc2x5dG5DMVRtRWMwbXFjektaa0NVZW9GOGR3dHFzc01PQ2k0aE9sQzJr?oc=5",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined",
+     "link": "https://www.ndtv.com/world-news/us-launches-h-1b-visa-audit-to-investigate-if-american-workers-are-sidelined-12422856#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "The Economic Times",
+      "The South Shore Press",
+      "The Times of India",
+      "immigration-analytics.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T21:31+05:30",
+     "score": 7.03,
+     "summary": "The review will cover two programmes run by the Employment and Training Administration (ETA), the H-1B visas and Permanent Labour Certification (PERM).",
+     "image": "https://c.ndtvimg.com/2024-12/40iqstbo_h1b-visa-istock_625x300_05_December_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined",
+       "link": "https://www.ndtv.com/world-news/us-launches-h-1b-visa-audit-to-investigate-if-american-workers-are-sidelined-12422856#publisher=newsstand",
+       "publishedAt": "2026-12-05T21:31+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T20:13+05:30",
+     "score": 6.82,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-05T20:13+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T23:00+05:30",
    "generatedAt": "2026-12-05T23:16+05:30",
@@ -28886,152 +29033,6 @@
        "title": "Stock Market Today: Nasdaq, S&P 500 Pare Losses as AI Stocks Bounce Off Morning Lows; Nvidia Down 5%",
        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
        "publishedAt": "2026-11-26T01:26+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T01:00+05:30",
-   "generatedAt": "2026-11-26T01:25+05:30",
-   "feeds": 16,
-   "headlines": 271,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 6",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZjVks1NG1lQ0J1MWp4WXgwS2h6SGwyOC03WFhjeFRaQ0p6T0ZSWU02ZjRZbjh4Q1NGMzUwN3FuVE15WEFSMUsyQVYxOUlUWHhhSnB2OGxtYlNCZnpLaTNmdVg1aTBvQktHam9DQl84NzRyZkFQS0FsSmJxbGZ6bklZd29LQzBaSF9zTlpR?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "Gulte",
-      "IndiaGlitz",
-      "NDTV",
-      "Nagaland Post",
-      "Pinkvilla",
-      "Rediff.com",
-      "Sacnilk",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-26T00:26+05:30",
-     "score": 11.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 6",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZjVks1NG1lQ0J1MWp4WXgwS2h6SGwyOC03WFhjeFRaQ0p6T0ZSWU02ZjRZbjh4Q1NGMzUwN3FuVE15WEFSMUsyQVYxOUlUWHhhSnB2OGxtYlNCZnpLaTNmdVg1aTBvQktHam9DQl84NzRyZkFQS0FsSmJxbGZ6bklZd29LQzBaSF9zTlpR?oc=5",
-       "publishedAt": "2026-11-26T00:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T23:56+05:30",
-     "score": 7.25,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-       "publishedAt": "2026-11-25T23:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Smoke seen from a mile away as army detonates US stockpile of bomb-making chemicals in Iowa",
-     "link": "https://www.theguardian.com/us-news/2026/nov/25/iowa-controlled-blast-lead-azide",
-     "source": "The Guardian",
-     "sources": [
-      "AP News",
-      "Army.mil",
-      "BBC",
-      "CNN",
-      "India Today",
-      "The Guardian"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T23:54+05:30",
-     "score": 7.12,
-     "summary": "Controlled blast to dispose of lead azide risks releasing plumes of toxic chemicals in 100-mile radius The US army detonated the nation’s entire stockpile of the the bomb-making material lead azide in Iowa on Wednesday morning, despite an outpouring of public concern about potential health and environmental effects. The controlled blast, which took place at about 10.00am ET, was to dispose of 9,700lb (4,400kg) of…",
-     "image": "https://i.guim.co.uk/img/media/0fcf154781a9c5157d16068123164b527040fcc0/367_0_1833_1466/master/1833.jpg?width=140&quality=85&auto=format&fit=max&s=a8c0638a7b921696350db323a86b067e",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Smoke seen from a mile away as army detonates US stockpile of bomb-making chemicals in Iowa",
-       "link": "https://www.theguardian.com/us-news/2026/nov/25/iowa-controlled-blast-lead-azide",
-       "publishedAt": "2026-11-25T23:54+05:30"
-      },
-      {
-       "source": "India Today",
-       "title": "US Army blows up tons of bomb-making chemicals in Iowa, plumes of smoke seen in sky",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ1gxZFBJbHlITER1WktOdHpGbW13eUVSRk9VWVBNdU1vT1dwTENKS3JzMjR3d2E3Yi10eThmNlNWWHhGbmMxRGphMEJ3eHU4SG9pRDlSdmhmZ2JhN21TRGEwelJyTUNpa0p4MXFabmE2aHQ1YkozZGxNTk1lWkc4ZW5DTlIyeGI0RnpXbjhSRkE2YWU4Sjd6NzdRSGhlZU9yR2RRWTkzZjRWMUszOVhLNGp5STZYcGRRNDZhLWk2R1dKUld1SkFBZ3NqaUg5U2otNkNVSGZhR1U3dlNu?oc=5",
-       "publishedAt": "2026-11-25T20:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hanuman Ansh OTT Release Date: When and Where to Watch Bollywood's Surprise Blockbuster That Rewrote Box Office Records",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeUYyaGVVdE5yZTQxOWZ6cmZERm1GNlpkNl9uS29YUFNaRUdPOEllMVA0YXVORzYwMlZ5OGFRekhoYXlPZHhRT1dXM2p3VVg0SXFiWWdRS3FKWnFWTllqMW9wd2h3dGJjYV9rUUh6MF9yRTJGWnZhZ1pBMEtPVnc4T3VuYVpybUZKNjk5NVhqakY5VThPYWhmMG83Y3lxbGN3aWxSVnFGWjA1d09UVTNrMXNWdGFEczRPajMtbkxMZ21MOVlKamRVSzA0M2N4Z09tTzBuTGItaVFGV3RFMS1j?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Moneycontrol.com",
-      "NDTV",
-      "Sacnilk",
-      "The Indian Express",
-      "Variety"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T20:43+05:30",
-     "score": 6.72,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Hanuman Ansh OTT Release Date: When and Where to Watch Bollywood's Surprise Blockbuster That Rewrote Box Office Records",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeUYyaGVVdE5yZTQxOWZ6cmZERm1GNlpkNl9uS29YUFNaRUdPOEllMVA0YXVORzYwMlZ5OGFRekhoYXlPZHhRT1dXM2p3VVg0SXFiWWdRS3FKWnFWTllqMW9wd2h3dGJjYV9rUUh6MF9yRTJGWnZhZ1pBMEtPVnc4T3VuYVpybUZKNjk5NVhqakY5VThPYWhmMG83Y3lxbGN3aWxSVnFGWjA1d09UVTNrMXNWdGFEczRPajMtbkxMZ21MOVlKamRVSzA0M2N4Z09tTzBuTGItaVFGV3RFMS1j?oc=5",
-       "publishedAt": "2026-11-25T20:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Today: S&P 500, Nasdaq Tumble as Nvidia Paces AI Sell-Off Ahead of Holiday Break",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
-     "source": "Investopedia",
-     "sources": [
-      "BBC",
-      "CNBC",
-      "Investopedia",
-      "WSJ",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T23:19+05:30",
-     "score": 6.4,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Investopedia",
-       "title": "Stock Market Today: S&P 500, Nasdaq Tumble as Nvidia Paces AI Sell-Off Ahead of Holiday Break",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
-       "publishedAt": "2026-11-25T23:19+05:30"
       }
      ]
     }
