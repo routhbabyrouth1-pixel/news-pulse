@@ -1,6 +1,210 @@
 {
- "updated": "2026-12-05T11:28+05:30",
+ "updated": "2026-12-05T12:37+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T12:00+05:30",
+   "generatedAt": "2026-12-05T12:37+05:30",
+   "feeds": 16,
+   "headlines": 223,
+   "stories": [
+    {
+     "title": "Who is Michael Waltz? Meet Army veteran, former Green Beret now appointed as Trump’s new White House press secretary",
+     "link": "https://www.livemint.com/news/us-news/who-is-michael-waltz-meet-army-veteran-former-green-beret-now-appointed-as-trump-s-new-white-house-press-secretary-11796451142848.html",
+     "source": "Mint",
+     "sources": [
+      "BBC News",
+      "CNBC",
+      "CNN",
+      "Mint",
+      "NDTV",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-05T11:51+05:30",
+     "score": 10.17,
+     "summary": "US President Donald Trump has named UN Ambassador Michael Waltz as the next White House press secretary. A former Green Beret, congressman, and national security adviser, Waltz will take over the role on January 1, 2027, following a turbulent year in the Trump administration.",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/USA-TRUMP-PRESS-SECRETARY-0_1796451172175_0nd1_1796451189495_n3yF_3cb900dc-dcb4-45bd-ad44-f1853c65c726_ohw8.JPG",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Who is Michael Waltz? Meet Army veteran, former Green Beret now appointed as Trump’s new White House press secretary",
+       "link": "https://www.livemint.com/news/us-news/who-is-michael-waltz-meet-army-veteran-former-green-beret-now-appointed-as-trump-s-new-white-house-press-secretary-11796451142848.html",
+       "publishedAt": "2026-12-05T11:51+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Trump picks Mike Waltz as next White House press secretary",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+       "publishedAt": "2026-12-05T11:14+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+       "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T10:55+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Trump has a new man to face the White House press",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms",
+       "publishedAt": "2026-12-05T09:59+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Mike Waltz to replace Karoline Leavitt as White House press secretary, Trump announces",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObURTYks2UGp2M1dQemNaeHRYNEVYaEVhNF81OFFIV05nbjdERUtBZjlJbzVRcTlhbTVSUHlCaUtmUm95VzU0Nm10WTM4djBpUU41TndCbXFHRmdsV1Jxa2VCTnlNSHBLVGllWUJYbXZEaEJ0NmRKZ3BIeHoxN0lNamJ0aS1Ld3JQa0pGdTgyNGlQR2FzTUNWdkJTdndYSEVMa0R5MHNjOXFWRUdkUF93bTJCdFNTZXhBbWdrSlQ3NXVmeEM1TE1tc09LTnV0ZkNwMXZqelY0T3VPM1lLNkZsa3NOMkpfRThuRXhUbdIB8gFBVV95cUxPMWlycFQwczdEci0tRDRadUVqZ3Nwa0Z0ZUwwM196Ul9FeGsxd0FrZ3A5ck45Z1BoYkE0Und1Unh5aDlaUngzNjNsWWU2VkJzSEhGNjlicDBfM04ydG1hWHRIMW00Rm5yQ2xiWmhmNXhUb1UzS2djV2NpeTNGQk9FWXhuOGhjNXNScVV5NEtROGp4VzNheVMzRkFfVEdRM0NIOEJFSHVZVEFPM21RLWdGSDdPVDZqY3I0TVVuWWlpWDIybEpQR3NsbXQyRVdpQjQ0czVUSm1QSkFiWFUyc3JodVRfNm53UW9mMDZlSHBHNi1ZZw?oc=5",
+       "publishedAt": "2026-12-05T10:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Alias Rukmini Box Office Collection Day 2",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Outlook Luxe",
+      "Rediff.com",
+      "Sacnilk",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T11:09+05:30",
+     "score": 9.26,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+       "publishedAt": "2026-12-05T11:09+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmsxemVqNGJNUlhOcUIyR0tpeS03eUduMFFwREhhalpqN2xVZDhfS1pfQjJHbDRIMXcxclhSSlBGMXRZbjJqUWhVbW9FYVlYRGtsTGhVTXNTMmd4LU9MU3B1UVYtZWNDdEVmcjZZcnFzZFhPZUVjSTlmNzBZQnlRcjlqVnFiNVkxWHctbmotUGJ3TGRKUC1PZlBYOWhkMHZIQjF1TUVHWVhZMzFtZWlTcmpsei1QWjF5Q0VsYtIBwwFBVV95cUxNRVdKLVZZX3MwOUNKai1LT1BhT3NOQ1IwMXlGSnFqaDFKb1JDUC1SREJSaVNsMnpCWUh3a21RUkN4cUpFd3RqMngtdnlhamt4X3dNb2NnZ3Atc0Q2NEZkdGRCZHBRZi1Nd2pOM09nMm9FaUhXR0g2TG5LNlJzaHdOQnlyZHdvbHBOdW42UHJtSkN0WVN5NkR2T21lbC1XUXl4V2FJLTNMeXIySkQ3SEVhenZPWjlraWxJYW11R2RfdzhheFE?oc=5",
+       "publishedAt": "2026-12-05T10:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T11:35+05:30",
+     "score": 8.58,
+     "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Highway tunnel fire in China kills 26, state media reports",
+       "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T11:35+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+       "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+       "publishedAt": "2026-12-05T10:12+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Highway tunnel fire in China kills 26, state media reports",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNEswdFJVcjlOaW55eUFDSEFCdVdpUmdPQWVZOVJIZ0paRUxaajF6UVJUQnR6UWlnQ1NmdFNFSnhkazIzUVJZRTRVUzUzOWV1aHBQc0kySU11OG8?oc=5",
+       "publishedAt": "2026-12-05T11:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+     "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CNN",
+      "DW.com",
+      "India Today",
+      "Reuters",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T11:10+05:30",
+     "score": 8.51,
+     "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+       "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+       "publishedAt": "2026-12-05T08:40+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Barrick's Pakistan gold mine hit by attack, many killed",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/barrick-minings-gold-and-copper-project-in-pakistan-hit-by-attack-foreign-nationals-among-those-targeted-balochistan-liberation-army-balochistan-liberation-front-bla-blf-killed/articleshow/136468846.cms",
+       "publishedAt": "2026-12-05T07:45+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+       "publishedAt": "2026-12-05T07:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
+     "link": "https://timesofindia.indiatimes.com/world/us/i-made-the-first-move-what-jensen-huang-told-lawmakers-about-affair-with-alice-huang/articleshow/136470679.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "Business Insider",
+      "CNBC",
+      "CNN",
+      "The New York Times",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T09:55+05:30",
+     "score": 8.05,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136470736,imgsize-2005571.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
+       "link": "https://timesofindia.indiatimes.com/world/us/i-made-the-first-move-what-jensen-huang-told-lawmakers-about-affair-with-alice-huang/articleshow/136470679.cms",
+       "publishedAt": "2026-12-05T09:55+05:30"
+      },
+      {
+       "source": "Business Insider",
+       "title": "5 new details about Jensen Huang's affair, from who made the first move to hooking up in China",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWk9RUFBaMm9KMGVCZ0NhbTBiSEljcDZuNjhuY2IyajNDS0J4a1QyS2lzM3lsZG0ySEVmZzltOVJmTEphVHNJcE83d0hBaWR0N0lwc0o3X09majBINWt3SUlUNVQwXzVwOEVTUG44VEJ1STJMdjJCSHVHVF9WMUNoQ0NJLU50Q21pbkZJZnVyMDdYa0x0N3h5RA?oc=5",
+       "publishedAt": "2026-12-05T08:48+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T11:00+05:30",
    "generatedAt": "2026-12-05T11:28+05:30",
@@ -28759,218 +28963,6 @@
        "title": "US-Iran News Live Updates: 2 Indians among 11 injured in Saudi attack",
        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3ZxbkdTVmVwTnVlcHhLSUxNcXZPcjY0WHhFdGkzdXpyMFNIQXpSQUtnQmU5azZUMVdpc1ZHSVhNYmtjcTR1bmZIQmFZRm1PNjY0R2xaMDFqUXJiY0tfWi1mZGtmMEZESWd4eEdBQmVFaWs1VDItTUVMRjNDQkhUaWdVZFd4eEVJcVZjQ2o1dG13UVptVU8yTW9BcC0zZUljeTNvNFg2VDhYTXFKTGhScUtLd2RWNktCWEk2TFZlMEhIT1FhMTJXRklaYzJHX0tTeXFWb1lYVTF4SV9tMVE?oc=5",
        "publishedAt": "2026-11-25T12:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T11:00+05:30",
-   "generatedAt": "2026-11-25T11:32+05:30",
-   "feeds": 16,
-   "headlines": 258,
-   "stories": [
-    {
-     "title": "Current Affairs 25 November 2026",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RE1QVE8wOE1mTjZzNmZ3X3ZiV3R1ZjRfRjdPNloyOE8xelpnaDJlNDhzaXByck5vdUZWa2RjTG1qdEdwanlrSnBtLWRlNDFoT1cyTmxDNjl3WnRXSWhrVWJJcDJoVzVEUGc?oc=5",
-     "source": "AffairsCloud",
-     "sources": [
-      "AffairsCloud",
-      "Bankersadda",
-      "ETV Bharat",
-      "India Today",
-      "News18",
-      "Odisha TV",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "Vajiram & Ravi",
-      "Vogue India",
-      "Yahoo"
-     ],
-     "sourceCount": 13,
-     "publishedAt": "2026-11-25T07:00+05:30",
-     "score": 13.34,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "AffairsCloud",
-       "title": "Current Affairs 25 November 2026",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RE1QVE8wOE1mTjZzNmZ3X3ZiV3R1ZjRfRjdPNloyOE8xelpnaDJlNDhzaXByck5vdUZWa2RjTG1qdEdwanlrSnBtLWRlNDFoT1cyTmxDNjl3WnRXSWhrVWJJcDJoVzVEUGc?oc=5",
-       "publishedAt": "2026-11-25T07:00+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 25, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tYmRYY3MwcERjalMwVm5LLXdRaWRpQlgzS0ppQjBWM0xBNDVNc2xzSnU4QWg4enJzaG9fOXF3NVVORTQ5LU1FVjh6MkgzMW1pSDIzTU50Mm81V2dINUVhekh0UWhNSy1tbHRFVmlfdmNsdlF0c3c?oc=5",
-       "publishedAt": "2026-11-25T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Miss Universe 2026 Winner Live Updates: Jennifer Barreto of Puerto Rico wins the crown, India’s Kaziah Liz Mejo misses out",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVJza0o1ajJ5V0pKU2JKdGdwRDNzcGZ1NGNqS3NmTnNjeXZuYVcxSGZLX0tHRFZ2ZzB5YzhOejZydkV5YmtSa0RwOTAxMXBjT2gzaEt5WVB0UUs1eEhFZnl4QUpPNkpvTVB4a2szS2RlczRzcUotV3Q5LXBZUkp5VHB1OVk1NUVBUE9kOUFTc19uUHVFWWozWVNRSVhjZVFrWU1kX0ZuRmU5a1o1em5GenJIMUZVc0I0YkM2Mkdob2VBdU5BM0NNXzdkTGZ6Wk8wb0HSAdgBQVVfeXFMUG5SMWRMQl9Bdm9UT2dLeEx4Z2IwUEhmR1RVOVRXb1haeGVUR1hhMDNXbmdNMzBaMTN4NXkzcHNkUVFoN3VnR1RSekNLNjBXTmszU0tyRHM1RlU4T21CTUJkTXhCNjdPeWhETVV4ZXl6cVV3QS1Wc2QzVnc5amlYVHp2ZHd3V0taMl9XQ1lUMzkwdXpPY1Vmc3ZURUNGMjBZcm1kSDZRSnQ1dDFpMFRCT3h6eFdwTDdVNVVIT3loZVk5YTVSeTB2TS1Xc0F0T1dvT0pYN3h6aVZy?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Business Insider",
-      "Gulf News",
-      "HOLA",
-      "MARCA",
-      "Moneycontrol.com",
-      "NDTV",
-      "Outlook India",
-      "The Indian Express",
-      "WWD"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T11:13+05:30",
-     "score": 10.45,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Miss Universe 2026 Winner Live Updates: Jennifer Barreto of Puerto Rico wins the crown, India’s Kaziah Liz Mejo misses out",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVJza0o1ajJ5V0pKU2JKdGdwRDNzcGZ1NGNqS3NmTnNjeXZuYVcxSGZLX0tHRFZ2ZzB5YzhOejZydkV5YmtSa0RwOTAxMXBjT2gzaEt5WVB0UUs1eEhFZnl4QUpPNkpvTVB4a2szS2RlczRzcUotV3Q5LXBZUkp5VHB1OVk1NUVBUE9kOUFTc19uUHVFWWozWVNRSVhjZVFrWU1kX0ZuRmU5a1o1em5GenJIMUZVc0I0YkM2Mkdob2VBdU5BM0NNXzdkTGZ6Wk8wb0HSAdgBQVVfeXFMUG5SMWRMQl9Bdm9UT2dLeEx4Z2IwUEhmR1RVOVRXb1haeGVUR1hhMDNXbmdNMzBaMTN4NXkzcHNkUVFoN3VnR1RSekNLNjBXTmszU0tyRHM1RlU4T21CTUJkTXhCNjdPeWhETVV4ZXl6cVV3QS1Wc2QzVnc5amlYVHp2ZHd3V0taMl9XQ1lUMzkwdXpPY1Vmc3ZURUNGMjBZcm1kSDZRSnQ1dDFpMFRCT3h6eFdwTDdVNVVIT3loZVk5YTVSeTB2TS1Xc0F0T1dvT0pYN3h6aVZy?oc=5",
-       "publishedAt": "2026-11-25T11:13+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Puerto Rico's Jennifer Barreto Crowned Miss Universe 2026 Winner",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamtjcWhkbmluYmdaZ0dlUWNZQlYxeDJPRGIybUlyeFZGTG9oUVo2MFkzVjdXUkhqVldKQnQ2U3BEdl9KZEJkSXVQV2R6MHFia1o1dXhDdE1neTN6V0JEdnZFSV9pNXZicWlEWlJCb3FYNG5YMGZNcUNjUGxlZEFnb2FSM1JRUnc5VW00S080U0FEMW9qQ3E5SWdheWdnRUkwNjIxSTNB?oc=5",
-       "publishedAt": "2026-11-25T09:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "After Ensuring His Nvidia Comeback, Trump Says He May Pardon Jensen Huang",
-     "link": "https://www.ndtv.com/world-news/after-ensuring-his-nvidia-comeback-trump-says-he-may-pardon-jensen-huang-12373243#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "CNBC",
-      "Mint",
-      "NDTV",
-      "The Economic Times",
-      "The Economist",
-      "The Hindu",
-      "Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T08:44+05:30",
-     "score": 10.28,
-     "summary": "Trump also said he has thought about having the US government take a stake in Nvidia, saying, \"It's probably not too late.\"",
-     "image": "https://c.ndtvimg.com/2026-11/56qsvsvs_trump-jensen-huang_625x300_25_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "After Ensuring His Nvidia Comeback, Trump Says He May Pardon Jensen Huang",
-       "link": "https://www.ndtv.com/world-news/after-ensuring-his-nvidia-comeback-trump-says-he-may-pardon-jensen-huang-12373243#publisher=newsstand",
-       "publishedAt": "2026-11-25T08:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Trump says Huang pardon is ‘always an option’",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-jensen-huang-pardon-is-always-an-option-floats-us-stake-in-nvidia/articleshow/136145963.cms",
-       "publishedAt": "2026-11-25T07:54+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Trump says pardon to Nvidia CEO Jensen Huang ‘an option’ but wants him to ‘tell the truth’ to Congress",
-       "link": "https://www.livemint.com/news/us-news/trump-willing-to-pardon-jensen-huang-if-necessary-says-i-want-him-to-just-tell-the-truth-before-congress-next-week-11795569164841.html",
-       "publishedAt": "2026-11-25T06:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "‘Always an option’: Trump open to pardoning Nvidia CEO Jensen Huang",
-       "link": "https://timesofindia.indiatimes.com/world/us/its-always-an-option-trump-open-to-pardoning-nvidia-ceo-jensen-huang-urges-him-not-to-plead-fifth-before-congress/articleshow/136144738.cms",
-       "publishedAt": "2026-11-25T05:57+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Nvidia's Jensen Huang says he is in therapy as comeback rally fades",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUVDaGNpcDdfWkJ0ZEpvTXRkSmNxVm5Ha1hZbjZSRnRvOWRRaFB6cWNxNU5odTl5dl9lT19LenRFaVA2ZUFpR1RsZjBqdTVjcTJOTFp0ck9HU3BVb3loUVVmczhLN253WkhNRUlfUjdxelJYNnk5dW1QQTFndkJhem1hb2VJb1JFSGstVUxXLVNodlVfUEZtWnlYa1FaZVE5YzFMZHlfazl2MGNSZGdMcHFtUGNXbG1BYWs3UTBiMnhmakJodURoRzN30gHQAUFVX3lxTE5TbUMtbUZlTVp4QVhVS2ttVl9WdzMwY21lRGY2Q2N1aWtwS3RJSTJUQTJJQ1EzcmF1U0M1RlV0akdxVUw2c1JCblhoTHAxVi0xbEh4VWpOLUx1QmJwWWpkZ1BWOHE5RER3MWlqQ2lUb1dLd2NNUUx0VEVFNFpwT0JDRmtGTnhQaDdPYkh6N3ljcm1DQk9jMW1VVEx2bG1IRDg5dGRwQy0zVjJuUFlqblJhZThTVDBHMVJDRFBXbWFKR1BNLTRrOUVMZDh3YTNHeDE?oc=5",
-       "publishedAt": "2026-11-25T07:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "6 missing after Cessna plane crashes off Mississippi coast in US",
-     "link": "https://timesofindia.indiatimes.com/world/us/2-children-among-6-feared-missing-after-aircraft-crashes-into-waters-off-mississippi/articleshow/136146338.cms",
-     "source": "Times of India",
-     "sources": [
-      "Athens Daily Review",
-      "CNN",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "WLOX"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T08:26+05:30",
-     "score": 8.98,
-     "summary": "A search operation is under way off Mississippi’s coast after a Cessna aircraft carrying six people, including two children, crashed near Horn Island on Tuesday. The US Coast Guard has deployed rescue teams and recovered aircraft debris, a life raft and three life jackets. However, no passengers had been located as of the latest update. The NTSB will lead the investigation.",
-     "image": "https://static.toiimg.com/photo/msid-136146498,imgsize-1707039.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "6 missing after Cessna plane crashes off Mississippi coast in US",
-       "link": "https://timesofindia.indiatimes.com/world/us/2-children-among-6-feared-missing-after-aircraft-crashes-into-waters-off-mississippi/articleshow/136146338.cms",
-       "publishedAt": "2026-11-25T08:26+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Rescue crews search for six people after plane crash off Mississippi coast",
-       "link": "https://www.theguardian.com/us-news/2026/nov/24/mississippi-plane-crash",
-       "publishedAt": "2026-11-25T07:47+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "2 children among 6 feared missing after aircraft crashes into waters off Mississippi",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPekltMjFvdFYwdzVSTm9LYll5V1kxSlAzMVRBck1CTzAxajVIZ21KT1A2RjQ3aXk5WkpVR1NYUjlLd3lhb1NXN0xwazM2dDduMUJwVjgyNjRRQ1YwellLQU16cDA2WmdnVHg2R1kwcWxSd1N3aU4ydl85aGI2M3dIVllidWRaVmRQOHVhYXF3ZVQxQ2pCM2ZMV2lYaUh6ejhnRHFETE5EVnBXbGNWQjZiemxDLVlDU1hvN1Q0T054VHJoLUp1Z2gzdUxjTjIwT1JSbXg2MGdqOGVueEthcHBNLWJ2N1lsenMwMGZB?oc=5",
-       "publishedAt": "2026-11-25T08:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Moment Chinese space mission lifts off with first Pakistan astronaut aboard",
-     "link": "https://www.bbc.co.uk/news/videos/cmz74l0yzzvyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Dawn",
-      "NDTV",
-      "Reuters",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T09:16+05:30",
-     "score": 8.0,
-     "summary": "China launched its Shenzhou-24 space mission to bring three astronauts to its Tiangong space station.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b78/live/6330c460-e889-11f1-a094-5fdc692f3e33.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Moment Chinese space mission lifts off with first Pakistan astronaut aboard",
-       "link": "https://www.bbc.co.uk/news/videos/cmz74l0yzzvyo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-25T08:58+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Pakistani astronaut launches into space aboard Chinese rocket",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/pakistani-astronaut-launches-into-space-aboard-chinese-rocket?traffic_source=rss",
-       "publishedAt": "2026-11-25T08:14+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Shenzhou 24: Pakistan's first astronaut goes to space aboard Chinese rocket",
-       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waThhbmJqRWF3ZGt6anVBb3I2WUNiams4QmFhbkUzbU5KSkNxd2lyUm56RVdjb3NXMU8wQVkyTVl6NVZuN2tyVTNfcU5MLXBKWHItR1ZB?oc=5",
-       "publishedAt": "2026-11-25T09:16+05:30"
       }
      ]
     }
