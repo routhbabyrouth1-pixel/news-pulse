@@ -1,6 +1,239 @@
 {
- "updated": "2026-12-05T12:37+05:30",
+ "updated": "2026-12-05T14:20+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T14:00+05:30",
+   "generatedAt": "2026-12-05T14:20+05:30",
+   "feeds": 16,
+   "headlines": 242,
+   "stories": [
+    {
+     "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+     "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNN",
+      "Mint",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-05T12:29+05:30",
+     "score": 10.99,
+     "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+     "image": "https://i.guim.co.uk/img/media/80b8029e336a5e1a5beebb2432acdce634ba142b/912_470_4052_3242/master/4052.jpg?width=140&quality=85&auto=format&fit=max&s=24f60fba4d8920a4ecd92734167b3e40",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+       "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+       "publishedAt": "2026-12-05T12:29+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Trump picks Mike Waltz as next White House press secretary",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+       "publishedAt": "2026-12-05T12:27+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Who is Michael Waltz? Meet Army veteran, former Green Beret now appointed as Trump’s new White House press secretary",
+       "link": "https://www.livemint.com/news/us-news/who-is-michael-waltz-meet-army-veteran-former-green-beret-now-appointed-as-trump-s-new-white-house-press-secretary-11796451142848.html",
+       "publishedAt": "2026-12-05T11:51+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+       "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T10:55+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Mike Waltz to replace Karoline Leavitt as White House press secy, Trump announces",
+       "link": "https://timesofindia.indiatimes.com/world/us/mike-waltz-to-replace-karoline-leavitt-as-white-house-press-secretary-trump-announces/articleshow/136470823.cms",
+       "publishedAt": "2026-12-05T10:03+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Trump has a new man to face the White House press",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms",
+       "publishedAt": "2026-12-05T09:59+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Mike Waltz to replace Karoline Leavitt as White House press secretary, Trump announces",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObURTYks2UGp2M1dQemNaeHRYNEVYaEVhNF81OFFIV05nbjdERUtBZjlJbzVRcTlhbTVSUHlCaUtmUm95VzU0Nm10WTM4djBpUU41TndCbXFHRmdsV1Jxa2VCTnlNSHBLVGllWUJYbXZEaEJ0NmRKZ3BIeHoxN0lNamJ0aS1Ld3JQa0pGdTgyNGlQR2FzTUNWdkJTdndYSEVMa0R5MHNjOXFWRUdkUF93bTJCdFNTZXhBbWdrSlQ3NXVmeEM1TE1tc09LTnV0ZkNwMXZqelY0T3VPM1lLNkZsa3NOMkpfRThuRXhUbdIB8gFBVV95cUxPMWlycFQwczdEci0tRDRadUVqZ3Nwa0Z0ZUwwM196Ul9FeGsxd0FrZ3A5ck45Z1BoYkE0Und1Unh5aDlaUngzNjNsWWU2VkJzSEhGNjlicDBfM04ydG1hWHRIMW00Rm5yQ2xiWmhmNXhUb1UzS2djV2NpeTNGQk9FWXhuOGhjNXNScVV5NEtROGp4VzNheVMzRkFfVEdRM0NIOEJFSHVZVEFPM21RLWdGSDdPVDZqY3I0TVVuWWlpWDIybEpQR3NsbXQyRVdpQjQ0czVUSm1QSkFiWFUyc3JodVRfNm53UW9mMDZlSHBHNi1ZZw?oc=5",
+       "publishedAt": "2026-12-05T10:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Alias Rukmini Box Office Collection Day 2",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "IMDb",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "TeluguOne",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-05T13:30+05:30",
+     "score": 10.36,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+       "publishedAt": "2026-12-05T13:30+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmsxemVqNGJNUlhOcUIyR0tpeS03eUduMFFwREhhalpqN2xVZDhfS1pfQjJHbDRIMXcxclhSSlBGMXRZbjJqUWhVbW9FYVlYRGtsTGhVTXNTMmd4LU9MU3B1UVYtZWNDdEVmcjZZcnFzZFhPZUVjSTlmNzBZQnlRcjlqVnFiNVkxWHctbmotUGJ3TGRKUC1PZlBYOWhkMHZIQjF1TUVHWVhZMzFtZWlTcmpsei1QWjF5Q0VsYtIBwwFBVV95cUxNRVdKLVZZX3MwOUNKai1LT1BhT3NOQ1IwMXlGSnFqaDFKb1JDUC1SREJSaVNsMnpCWUh3a21RUkN4cUpFd3RqMngtdnlhamt4X3dNb2NnZ3Atc0Q2NEZkdGRCZHBRZi1Nd2pOM09nMm9FaUhXR0g2TG5LNlJzaHdOQnlyZHdvbHBOdW42UHJtSkN0WVN5NkR2T21lbC1XUXl4V2FJLTNMeXIySkQ3SEVhenZPWjlraWxJYW11R2RfdzhheFE?oc=5",
+       "publishedAt": "2026-12-05T10:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "December 4, 2026",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5",
+     "source": "Letters from an American | Heather Cox Richardson | Substack",
+     "sources": [
+      "Cricinfo",
+      "Futurism",
+      "Inshorts",
+      "Letters from an American | Heather Cox Richardson | Substack",
+      "Live Law",
+      "National Herald",
+      "NewsBytes",
+      "Scroll.in",
+      "The Indian Express"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-05T13:41+05:30",
+     "score": 10.0,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Letters from an American | Heather Cox Richardson | Substack",
+       "title": "December 4, 2026",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5",
+       "publishedAt": "2026-12-05T13:41+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "BHU vs BHR Cricket Scorecard, 3rd Match at Gelephu, December 05, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOemE3RXd5elFxQV94WU1yM3VsZjhzVUJONFN5VXNVWS1MRkh3WF9zT3pkMTEtNU9NVV9GbGg2Q3VEaFJnUEo5M2ZoajR1dEhVYVB4TGpnUlFlS2YtNGlMemxHUm5WRi1hQXFuSDV1VFM2Vm1yeXI0cXlnMGNtcVczLTB3RlJ1eG5nWHhwUFcyS05paG1iTHllbTg1TGlwLUk0ekRXWXZ2X0dEekhFQXc5UGdldFdLTzRVeVBuWXFtUzUxQQ?oc=5",
+       "publishedAt": "2026-12-05T12:48+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "UPPSC PCS Prelims 2026 | Allahabad High Court Refuses To Stay December 6 Examination",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVpqSEJfZW9pS2FyMFJYemp6aTRvUnlDSVRTUmJIY0t6Z1o0eXQtX2paUERTMFlfM04wcmRGYmVzV3B2MjNNRElMVUhyUG1IYWQ1NjVJSDdHOXc1SEUzR1VDaFlLS0N1UVFJQ1Vsb2Q3YldvYlJNX1VJbzU1cS1OeU1XM2JjWGlnX3BuWjhtYmFheUUtRjNKX1piRkp5VDY0cjg0eTFrbzdZZWNo0gGyAUFVX3lxTE9PQ1hMaVo3R2lyYWNpRThhWU5vdHVRT05wOFNDS2h5QTUwMFdIRkpkTW82MmpyTzk2NXEtRVZEUHI1Q0tvZXpNcDhfX1lPTUdDaVpJTDluaU9LejhYT2FpVzZZOEFobm9HZjhDdEJvbGo1d2sxOWlPY25PVTUzRUdLNnpSa0UzNm9qSklzUjZhNFdsUzJ0Z2hCcmZ4WXcwWXF1Wk5MNGJnR3I1RjVKSkVPeFE?oc=5",
+       "publishedAt": "2026-12-05T10:02+05:30"
+      }
+     ]
+    },
+    {
+     "title": "3rd-Year IIT Madras BTech Student Found Dead At Campus",
+     "link": "https://www.ndtv.com/india-news/3rd-year-iit-madras-btech-student-found-dead-at-campus-12420334#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The News Minute",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T11:31+05:30",
+     "score": 8.28,
+     "summary": "According to IIT Madras, the student belongs to Tamil Nadu, and he was a bright and diligent student with a strong academic record.",
+     "image": "https://c.ndtvimg.com/2026-07/cihhkk5c_as_625x300_01_July_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "3rd-Year IIT Madras BTech Student Found Dead At Campus",
+       "link": "https://www.ndtv.com/india-news/3rd-year-iit-madras-btech-student-found-dead-at-campus-12420334#publisher=newsstand",
+       "publishedAt": "2026-12-05T11:31+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "IIT Madras student found dead on campus; probe underway",
+       "link": "https://www.hindustantimes.com/india-news/iit-madras-student-found-dead-on-campus-probe-underway-101796449995412.html",
+       "publishedAt": "2026-12-05T11:28+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "B.Tech student ends life in IIT Madras",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/btech-student-ends-his-life-in-iit-madras/article71779987.ece",
+       "publishedAt": "2026-12-05T11:04+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "IIT-Madras BTech student dies by suicide, first such case on campus in 3 years",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZW54V0Vpbm1YUWZ0VVBteDdaOEhBeWRQSW5CWXJaZU80OE1Jd1h0Z1hTWXlFcEJXNmxua200aVJ5VWN6dTMwaVJTZkZLekdOQ3pCcGg4OW16VDh4dWd2RHJoN1FxSnZKMFlpNktJU2dFQnlFZ19fNjdDcjRyRGVpTk1GVG9nOFNiZW9sMkloamgyTDNndll4ZGUycnFQa2hXREtqT3FlTi02ejE3UnNoNXZxNy10Y2RSV3hYN0ZSSUpxUFF2TnlrakRwODMtN1h4NUxLOFBaYVNMQkd2Smhuanh0ZllVOW_SAewBQVVfeXFMTzZqU2pWa0Jsa2FnT3k2Z19FbGJoM1NxZHF0U2RKbWlTSXp6enNBeDdBR2l1MHBIWjJpakR0M2xvRXVFelVDVERaaGEybDB4Y0dXWVpERmtCc0hSYU1XSDZERVlFOXltZ1V5ZG0yRnQ4VFVXQ1cwbU14ajFVOFlwQTJxUTlPR1o5UVpJNTJRR25rVHFBZ1VsUkhoUF9xbEhDMVRUbFBpRFhLbzhrNS1UX3NmMHdEelBuOFpQTnUxV2pyR2tDT2NYR0M4QjFybTZlcE5BSWo2UktodHpwdmFocndJRUlMZS1ub08zR1U?oc=5",
+       "publishedAt": "2026-12-05T08:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV Sports",
+      "Telegraph India",
+      "The Economic Times",
+      "The Quint",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T10:50+05:30",
+     "score": 7.91,
+     "summary": "Kapil Dev has voiced his concerns over Gautam Gambhir's recent remarks targeting past players and commentators, notably including critiques aimed at Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle. In a press conference, Gambhir called into question the significance of outsiders' views on selection choices. Kapil urged Gambhir to embrace constructive criticism and stressed the importance of maintaining respectful…",
+     "image": "https://static.toiimg.com/photo/msid-136471841,imgsize-1745948.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms",
+       "publishedAt": "2026-12-05T10:50+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Kapil Dev slams Gambhir's 'below the belt' remarks",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/kapil-dev-slams-gambhir-says-remarks-against-gavaskar-hit-below-the-belt/articleshow/136471566.cms",
+       "publishedAt": "2026-12-05T10:38+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbDNkYnpadE42cjdkejl5NEFKRXZJUWM4ZUgxSlUzaVFkLUZhMHdXb0JaQVExaVZJZk5LT3p5Zms1WC0zRjN0am5GNFFCUm1rb0NpT2NGN2s3VHZrQ2dsbXFyLVJkNUhiRXVENzlGS0N6MWJqTnNGUGtMSjZaTXgyUDhidTZqNWFOTGptWUdmaWRfS3J5WDlpRnQyT3ZTeXNacXdycGNVU0tVVFYwTHNhQV91dXpTV1JfbjQ2SFFreTk3RmhmVGNzUnBINzVwWnFLSUt0VjRRekZOMEZ3RjBld1R3WlU4Zw?oc=5",
+       "publishedAt": "2026-12-05T10:50+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T12:00+05:30",
    "generatedAt": "2026-12-05T12:37+05:30",
@@ -28748,221 +28981,6 @@
        "title": "Couldn't Do Deepathoon Lamp Lighting As Temple Devasthanam Didn't Authorise : Madurai Collector To...",
        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEQyWkZrUjRkS2VlU1FZYkR6cXIzV0xmVkU2NzRRYVlsMWhYNnRscGlFVURyWU5OOGgwRUhsOEp2NURNc21BR0lfUVlWeDk2cVh1TEFLWEFKblZxeUthMVNGanVnU0lmTS1FS1ZGMTVKdkhlQjJldFgwMllicmgxaVJqd1paQUUxZjFSVk9FSmE4V3FWWTlCLUFWR0oxRExxeS02S3E2YVNDS1NSb3E0OUtkSkxjV2R5cHNnM1FjdXg3SFZUMnFiZTBQNjJxaGRwVEhCY0laR25iSkZ5X1NrSnRyN0plcU9ycnowcGZTMWExaHpvT2hiMVdIVHXSAYICQVVfeXFMT0ZjWm1PNXJiNXNYb29GdExWSlpIVUlOaUp3SGJSV3pGMFNEbFoxdU80WmVxS2x3bmxraVp5Y0ZkSXJpb210SVVqdms4emQwUlFmeGtBd1plaERHWlI5cjRnSG1zSlVXcDdpd053RGFsM28xc1R4U0FZR05JdkZZTjRZNFFaQllqdzUzNmpnWDlEb1FBQk0weHI3WmFXM0xnZDFxeWUzUFF2TTRUNFBuaExkZEZMbU40aE5laTkwUWFPNUJQdTl4eUxWdDRKTmVJSDdwTFFFd1FmTE5VQVZhbXk3QURETm4xWFpPN2VLSzQtLXlMaWFjUHFCNXN4Rm95MUtB?oc=5",
        "publishedAt": "2026-11-25T12:39+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T12:00+05:30",
-   "generatedAt": "2026-11-25T12:46+05:30",
-   "feeds": 16,
-   "headlines": 292,
-   "stories": [
-    {
-     "title": "Miss Universe 2026 Winner Live Updates: Jennifer Barreto of Puerto Rico wins the crown, India’s Kaziah Liz Mejo misses out",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVJza0o1ajJ5V0pKU2JKdGdwRDNzcGZ1NGNqS3NmTnNjeXZuYVcxSGZLX0tHRFZ2ZzB5YzhOejZydkV5YmtSa0RwOTAxMXBjT2gzaEt5WVB0UUs1eEhFZnl4QUpPNkpvTVB4a2szS2RlczRzcUotV3Q5LXBZUkp5VHB1OVk1NUVBUE9kOUFTc19uUHVFWWozWVNRSVhjZVFrWU1kX0ZuRmU5a1o1em5GenJIMUZVc0I0YkM2Mkdob2VBdU5BM0NNXzdkTGZ6Wk8wb0HSAdgBQVVfeXFMUG5SMWRMQl9Bdm9UT2dLeEx4Z2IwUEhmR1RVOVRXb1haeGVUR1hhMDNXbmdNMzBaMTN4NXkzcHNkUVFoN3VnR1RSekNLNjBXTmszU0tyRHM1RlU4T21CTUJkTXhCNjdPeWhETVV4ZXl6cVV3QS1Wc2QzVnc5amlYVHp2ZHd3V0taMl9XQ1lUMzkwdXpPY1Vmc3ZURUNGMjBZcm1kSDZRSnQ1dDFpMFRCT3h6eFdwTDdVNVVIT3loZVk5YTVSeTB2TS1Xc0F0T1dvT0pYN3h6aVZy?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Gold Derby",
-      "Gulf News",
-      "HOLA",
-      "Moneycontrol.com",
-      "NDTV",
-      "Outlook India",
-      "The Indian Express",
-      "Webull",
-      "Yahoo"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T12:06+05:30",
-     "score": 10.64,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Miss Universe 2026 Winner Live Updates: Jennifer Barreto of Puerto Rico wins the crown, India’s Kaziah Liz Mejo misses out",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVJza0o1ajJ5V0pKU2JKdGdwRDNzcGZ1NGNqS3NmTnNjeXZuYVcxSGZLX0tHRFZ2ZzB5YzhOejZydkV5YmtSa0RwOTAxMXBjT2gzaEt5WVB0UUs1eEhFZnl4QUpPNkpvTVB4a2szS2RlczRzcUotV3Q5LXBZUkp5VHB1OVk1NUVBUE9kOUFTc19uUHVFWWozWVNRSVhjZVFrWU1kX0ZuRmU5a1o1em5GenJIMUZVc0I0YkM2Mkdob2VBdU5BM0NNXzdkTGZ6Wk8wb0HSAdgBQVVfeXFMUG5SMWRMQl9Bdm9UT2dLeEx4Z2IwUEhmR1RVOVRXb1haeGVUR1hhMDNXbmdNMzBaMTN4NXkzcHNkUVFoN3VnR1RSekNLNjBXTmszU0tyRHM1RlU4T21CTUJkTXhCNjdPeWhETVV4ZXl6cVV3QS1Wc2QzVnc5amlYVHp2ZHd3V0taMl9XQ1lUMzkwdXpPY1Vmc3ZURUNGMjBZcm1kSDZRSnQ1dDFpMFRCT3h6eFdwTDdVNVVIT3loZVk5YTVSeTB2TS1Xc0F0T1dvT0pYN3h6aVZy?oc=5",
-       "publishedAt": "2026-11-25T12:06+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Puerto Rico's Jennifer Barreto Crowned Miss Universe 2026 Winner",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamtjcWhkbmluYmdaZ0dlUWNZQlYxeDJPRGIybUlyeFZGTG9oUVo2MFkzVjdXUkhqVldKQnQ2U3BEdl9KZEJkSXVQV2R6MHFia1o1dXhDdE1neTN6V0JEdnZFSV9pNXZicWlEWlJCb3FYNG5YMGZNcUNjUGxlZEFnb2FSM1JRUnc5VW00S080U0FEMW9qQ3E5SWdheWdnRUkwNjIxSTNB?oc=5",
-       "publishedAt": "2026-11-25T09:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC issues notice to Delhi Police on pleas by Sharjeel Imam, Umar Khalid seeking bail in UAPA case",
-     "link": "https://www.thehindu.com/news/national/sharjeel-imam-umar-khalid-bail-supreme-court-notice-to-delhi-police-on-pleas-in-uapa-delhi-riots-case/article71741295.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Live Law",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T12:04+05:30",
-     "score": 9.38,
-     "summary": "In their pleas before the top court, the activists have sought bail, contending that the prosecution has failed to examine protected witnesses and the one-year embargo imposed by the Supreme Court is nearing its expiry",
-     "image": "https://th-i.thgim.com/public/incoming/e52unt/article71741302.ece/alternates/LANDSCAPE_1200/doc7d2j62t90awg32fx7st.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "SC issues notice to Delhi Police on pleas by Sharjeel Imam, Umar Khalid seeking bail in UAPA case",
-       "link": "https://www.thehindu.com/news/national/sharjeel-imam-umar-khalid-bail-supreme-court-notice-to-delhi-police-on-pleas-in-uapa-delhi-riots-case/article71741295.ece",
-       "publishedAt": "2026-11-25T12:04+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "SC refuses interim bail to Umar Khalid, Sharjeel Imam, asks Delhi Police to respond",
-       "link": "https://timesofindia.indiatimes.com/india/sc-refuses-interim-bail-to-umar-khalid-sharjeel-imam-asks-delhi-police-to-respond/articleshow/136150616.cms",
-       "publishedAt": "2026-11-25T11:54+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "SC denies Umar Khalid interim bail",
-       "link": "https://economictimes.indiatimes.com/news/india/delhi-riots-sc-denies-interim-bail-to-umar-khalid-sharjeel-imam/articleshow/136150611.cms",
-       "publishedAt": "2026-11-25T11:54+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "SC refuses interim bail to Umar Khalid, Sharjeel Imam, asks Delhi Police to respond",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeEgxXzZ5RkxTZEI4OFJLcktjZEtNXzBTWkNGT3JuN2dJYzgtZU5oSnA2VFg1UVNDWG5NS25melhnWUo2cHdGd0tFT1h6d2wwRnJBOU9kOTNUMXNrXzVZbUtUMEpyaW5EVmw0UXhqU205aTZjcmZuM002aC1ycFNwbVJfZVRfakozQzY2dmhNQ05SREI0UnF0RE9xUG9HdkRMN3FPTzdQejY1SU9mSG52SDVJT1JfTk11dVlHV3JFa2kyUC02UTRhelZhUFAwSDFuMTJYZWZPS18zTnU3NXNYLWNzVQ?oc=5",
-       "publishedAt": "2026-11-25T11:54+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Issues Notice To Delhi Police On Umar Khalid, Sharjeel Imam Bail Pleas; Refuses To Consider ...",
-       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT0RPdXNNLWdwcDdsQWtPeUswUnFIY0tXVUc4MC1MMXBwMzl5R3Vrdk9yV3QtTmtOYlUtVXVLeW1uXzQwOEZNb0F0MFVSb2V3RzNic1RneGJBSTk4Y1g2UmczQjFfSVAyYVlHQlF0c0ZkOGNPczZRR3dseVFmdmxEdnJFMW1UUXJxeWdxb3lUNHdGNGxsSjNXcVB4ZV8wWWtLU3ZmVUpsa0xTNVlxaDREUUlxT2tQNzhCVVI2dk5EaTJoaWo0QV9nbVFqMWtHR2paMm8xeVRnZnZ5endNY3g1LUxXeFRQRThjNG1qVVJ5ejlrYXdsMlpz0gH8AUFVX3lxTE13ZmQ2dnhVNGpqbmgyQWRnaWRJNVhONjA5OWtCc3BwS2t6SVFNNC1USW1zWEhUOXo5c1lfaU1sQWRLbklONGQ0UTMxRGRCWUx2TjBzSEVCVDU5eXR4eDkxRW5GWmxrZjl6ZS1yXzlPSF80eDgwRExKTEZZdGx1U1FsV2szTklxOG8wclFQcE5Qa0hYX0d4MjVyZFZYeG94XzRJa0dmWTJRUUdJcjYwTzdLSjY0UVNvcWlFSFlKVmxXcGYwRkg2bmhmaFpOQUo0c3NETGs0RkZtZS1tOGtqQW9hZUFOem5DNUZSaEcwU1p1OXYybGQzNmlrbDRyUQ?oc=5",
-       "publishedAt": "2026-11-25T11:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "2 Children Among 6 Killed In Mississippi Plane Crash",
-     "link": "https://www.ndtv.com/world-news/2-children-among-6-killed-in-mississippi-plane-crash-12373820#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "CNN",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India",
-      "WLOX"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T11:41+05:30",
-     "score": 8.32,
-     "summary": "Divers found the bodies in the fuselage of the aircraft after the Cessna 210 went down in the Gulf of Mexico between Pascagoula, Mississippi, and Horn Island.",
-     "image": "https://c.ndtvimg.com/2026-06/2a96mijs_aeroplane-_625x300_12_June_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "2 Children Among 6 Killed In Mississippi Plane Crash",
-       "link": "https://www.ndtv.com/world-news/2-children-among-6-killed-in-mississippi-plane-crash-12373820#publisher=newsstand",
-       "publishedAt": "2026-11-25T11:41+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Rescue crews search for six people after plane crash off Mississippi coast",
-       "link": "https://www.theguardian.com/us-news/2026/nov/24/mississippi-plane-crash",
-       "publishedAt": "2026-11-25T07:47+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "2 children among 6 feared missing after aircraft crashes into waters off Mississippi",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPekltMjFvdFYwdzVSTm9LYll5V1kxSlAzMVRBck1CTzAxajVIZ21KT1A2RjQ3aXk5WkpVR1NYUjlLd3lhb1NXN0xwazM2dDduMUJwVjgyNjRRQ1YwellLQU16cDA2WmdnVHg2R1kwcWxSd1N3aU4ydl85aGI2M3dIVllidWRaVmRQOHVhYXF3ZVQxQ2pCM2ZMV2lYaUh6ejhnRHFETE5EVnBXbGNWQjZiemxDLVlDU1hvN1Q0T054VHJoLUp1Z2gzdUxjTjIwT1JSbXg2MGdqOGVueEthcHBNLWJ2N1lsenMwMGZB?oc=5",
-       "publishedAt": "2026-11-25T08:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘Will take Bangladesh by Dec 16’: Bengal minister’s controversial remark amid tensions over alleged Hindu killings",
-     "link": "https://www.hindustantimes.com/india-news/will-take-bangladesh-by-dec-16-bengal-minister-s-controversial-remark-amid-tensions-over-alleged-hindu-killings-101795578727205.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "MillenniumPost",
-      "Moneycontrol.com",
-      "The Hindu",
-      "The Statesman",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T10:31+05:30",
-     "score": 7.68,
-     "summary": "Sheikh Hasina's spokesperson said that the former PM intended to travel from Delhi to Dhaka on December 16 aboard Bangladesh's national carrier.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/25/1600x900/logo/aniii_1795579285777_6T18_1795579292202_9ikM_3e417575-9d8b-4f3a-bd4a-336fb1fdef70_kBX9.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘Will take Bangladesh by Dec 16’: Bengal minister’s controversial remark amid tensions over alleged Hindu killings",
-       "link": "https://www.hindustantimes.com/india-news/will-take-bangladesh-by-dec-16-bengal-minister-s-controversial-remark-amid-tensions-over-alleged-hindu-killings-101795578727205.html",
-       "publishedAt": "2026-11-25T09:35+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Will take Bangladesh by Dec 16': Bengal minister vows revenge for killings of Hindus",
-       "link": "https://timesofindia.indiatimes.com/india/will-take-bangladesh-by-december-16-bengal-minister-arjun-singh-vows-revenge-for-killings-of-hindus/articleshow/136146719.cms",
-       "publishedAt": "2026-11-25T09:00+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "Bengal minister vows to 'avenge' killings of Hindus: 'Will take over Bangladesh by December...",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORi1CZ0g0THlrUDVjUmZ6Z2ZmZi1RZmFvcTRHc01rN1VwbjdIMlBNQXByYUFUUm1VRTRMVUZWR0JUdmJKbGl4MTdETmRPcVNIS3QwM2wwS2RmbVRVNHFPVUpJaWxGQW5KU0RseHRpOGVhMy1XakNsbWo0b3RuaTRRWXlEaERJR3dwa0FicDFFVkVmRWV3U3NRcVNrelpSX2NlbXY4YVFXb0dYY1lGZkZjQ2prTi0xWFhGQV9sMTBxcUI4ckx0V19CRW9yaktBU0hsOFNjZExxbE1mb1Bp0gHiAUFVX3lxTE5tRTNSbHJwX2lSaURwUkI3SjNsMV9wVnhIelMzXzJvN3c3aGh0RUlYbzBNODNFYXZtR2VjRGhtYk9FZGVuZ21KOWVBU3VwODYyZi1lX0RxMExnZlViQUx5LUwxMkxTZzR0eFFfWkV4bVFEcGV0RDR6S00xSmtwSVF2c21wdFBMUE8zTjNtckRqOG9BQVNxSHlqemUtRDd2OWQxVHV3STRTeVJTNUgzZHp0MFE0dXZsUzJUbmZKejZtaDdmem5oV2xWT21aSTExNEI2TjF2cWhFMzhJSzlFb0ZmQ1E?oc=5",
-       "publishedAt": "2026-11-25T10:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India \"Strongly Condemns\" Riyadh Tower Attack That Injured 2 Indians",
-     "link": "https://www.ndtv.com/india-news/india-mea-strongly-condemns-riyadh-tower-attack-that-injured-2-indians-12373525#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "Hindustan Times",
-      "Ministry of External Affairs",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T12:30+05:30",
-     "score": 7.46,
-     "summary": "The MEA said such attacks endangered civilian lives, violated Saudi Arabia's sovereignty and undermined regional security and stability.",
-     "image": "https://c.ndtvimg.com/2026-11/3rpojfk8_riyadh-tower-attack-reuters_625x300_25_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "India \"Strongly Condemns\" Riyadh Tower Attack That Injured 2 Indians",
-       "link": "https://www.ndtv.com/india-news/india-mea-strongly-condemns-riyadh-tower-attack-that-injured-2-indians-12373525#publisher=newsstand",
-       "publishedAt": "2026-11-25T11:43+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike",
-       "link": "https://www.thehindu.com/news/national/houthi-attack-in-saudi-capital-riyadh-indians-injured/article71740914.ece",
-       "publishedAt": "2026-11-25T11:28+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "India condemns Riyadh tower attack that injured 2 Indians, calls for end to strikes",
-       "link": "https://www.hindustantimes.com/india-news/india-condemns-riyadh-tower-attack-that-injured-2-indians-calls-for-end-to-strikes-101795580997656.html",
-       "publishedAt": "2026-11-25T10:02+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "US-Iran News Live Updates: 2 Indians among 11 injured in Saudi attack",
-       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3ZxbkdTVmVwTnVlcHhLSUxNcXZPcjY0WHhFdGkzdXpyMFNIQXpSQUtnQmU5azZUMVdpc1ZHSVhNYmtjcTR1bmZIQmFZRm1PNjY0R2xaMDFqUXJiY0tfWi1mZGtmMEZESWd4eEdBQmVFaWs1VDItTUVMRjNDQkhUaWdVZFd4eEVJcVZjQ2o1dG13UVptVU8yTW9BcC0zZUljeTNvNFg2VDhYTXFKTGhScUtLd2RWNktCWEk2TFZlMEhIT1FhMTJXRklaYzJHX0tTeXFWb1lYVTF4SV9tMVE?oc=5",
-       "publishedAt": "2026-11-25T12:30+05:30"
       }
      ]
     }
