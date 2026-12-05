@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-06T00:20+05:30",
+ "updated": "2026-12-06T01:24+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T01:00+05:30",
+   "generatedAt": "2026-12-06T01:24+05:30",
+   "feeds": 16,
+   "headlines": 230,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Cinema Express",
+      "Deccan Chronicle",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-05T23:32+05:30",
+     "score": 9.8,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+       "publishedAt": "2026-12-05T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
+     "link": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-executed-by-firing-squad-at-fort-hood-first-us-military-execution-since-1961/articleshow/136489071.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNN",
+      "Reuters",
+      "The Guardian",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T01:17+05:30",
+     "score": 9.28,
+     "summary": "Nidal Malik Hasan was executed by firing squad at Fort Hood, Texas, for killing 13 people in 2009. His execution marked the first military execution since 1961 and the only firing squad execution since World War II. Around 70 people attended the execution, which did not include details made public. Hasan's last-minute appeals to halt the execution were rejected by the Supreme Court shortly before its occurrence.",
+     "image": "https://static.toiimg.com/photo/msid-136489090,imgsize-1455328.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
+       "link": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-executed-by-firing-squad-at-fort-hood-first-us-military-execution-since-1961/articleshow/136489071.cms",
+       "publishedAt": "2026-12-06T01:17+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "US military executes Fort Hood attacker by firing squad",
+       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-06T01:12+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "US executes Fort Hood shooter by military firing squad",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+       "publishedAt": "2026-12-06T00:59+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+       "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+       "publishedAt": "2026-12-06T00:54+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Nidal Hasan execution today: Fort Hood shooter set to die by firing squad after Supreme Court rejects las",
+       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONlZIREphdEc1cGZyOUxQZVJvcEpvOUNxWlJZYlFHY0pjdWlpanRCak1RNlp2WGxoUWJPQ0M1b2lzcVRhS1BTXzJrVmVKdTNoOHNwQ1pDUkRocUZVR0cxNTNiaG4wMm9lOFZUWFFzck5oZVdfb1daV0J0NFVUcm1vTFQ5VGYtSG5lRndRWURGM0R3di1qdDNSd1Z6aFhDMmFRYXVrZjlEVFd4RjlzSFlIMGdOU3J4bWhfYnlZVjJad0VxRldYME9UcnVBZ1MtSFpBVkVYSXk4UUd4N0YxeXBhOHM5YTgyVmY3aW45MmxjSmg5LWVwRXNIaFQxaVFFQmNJYW1wOGtOQkVoN3dwZ2lIRjBKV0l4R1d5cG1iRndfemtKYTZJSHdDOFFLVTI1NGVDdlk2aEtYRDBhRFQzclFiaTZJQW5uVENFa2fSAc8CQVVfeXFMT3NVOHBOaXBZbWtLQ3JCVkxJR29IbGhYcFBXNFBySF82RGlwVG5jY3VlanhFZFJtbTNWMG9NTHpWUEFOeVp4VG1HTnhXNU1TYU5acDJURUdBc2tJMGd1Z1dSZ2hHeW1Ta05XQlZMR2RCOGNTU1c5VjUwQzVKd1JjczlBS1BpTzdoX1Q4a1FRVVA3Z19rYXNHZGFVMlNKUFQ1eVR0S2FtQWNEczFyZDFPRTBieHNYVHVKclVVaEJaeVVSZmUtd2NKdnZBX3NUYzY4cjhFbVAzUUxrYlNBSGRjZlJuZjVYZ1BpNTluZGdhSEhzbEdwMGp1TjNWR1VlY1U1bTJrcjBnQm95dG1GNDEyM0tfYzlfdVU3RWRDZW80WnJiS1pKRHFTV3hHZDlVOTdzdENUeDdZd1g1ZXBiSUhBNHdUYnNhck5IRHY3TDlock0?oc=5",
+       "publishedAt": "2026-12-05T19:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+     "source": "Times of India",
+     "sources": [
+      "Khel Now",
+      "NDTV Sports",
+      "News18",
+      "The Times of India",
+      "Times of India",
+      "www.cricketnews.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T23:14+05:30",
+     "score": 6.85,
+     "summary": "In a video shared by the International Cricket Council (ICC) on Instagram, Rohit Sharma recalled his own experience of losing the captaincy. He said he had shifted his focus to batting and contributing to the team, keeping his goal of playing in the World Cup in mind.",
+     "image": "https://static.toiimg.com/photo/msid-136486940,imgsize-44872.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'I was captain once upon a time, and then I am not': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc1d0MDdaUFphVzRqU2tGTjJ1Tkp0RzBoWFVfOXNMOV9aV0pIa1ZLTVlaa215a2hiOTN5REZvMmMtZVQ1Qy05OVR6VE5TSjg5VDJ6NHkwdjBmUExEa1NwNEtaR2plR1FOODVwdU9qaXpzVkhTT2JwLWgtYVg2N0R4Vl84X1k2X0RmaTFET01Rd0dnMU9BTFNUemljX19MaFF1M1hWY1UtdE9JQnh2dW82WnlGbmZ5aHZzRktWYlFkQWhPZFRWYy0tMEQyMjc0WGZIbXlYTy1vMTdCc2x5dG5DMVRtRWMwbXFjektaa0NVZW9GOGR3dHFzc01PQ2k0aE9sQzJr?oc=5",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T20:13+05:30",
+     "score": 6.63,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-05T20:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-chip-off-the-old-block-trump-shields-huang-as-congress-probes-sexcapades-and-security/articleshow/136485002.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "CNBC",
+      "Telegraph India",
+      "The New York Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T21:34+05:30",
+     "score": 6.53,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136485057,imgsize-134364.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
+       "link": "https://timesofindia.indiatimes.com/world/us/a-chip-off-the-old-block-trump-shields-huang-as-congress-probes-sexcapades-and-security/articleshow/136485002.cms",
+       "publishedAt": "2026-12-05T21:34+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
+       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYndVMHMtaGN4dWlJZmRTYjgzUHB1T3RrUlk2SkhPMmRlckdDWnctam9FRHN4ODlocTRfYkw1Smg2Tk04ZUVGUWxkZ0NETHFzQjFlb3doM1VVU0E3REtwUk5qSVVremhEaE9xeGFhTTR4bW8wR2FyLXUydWVCRDBzNHFUQmQtSWFZMjIyTGQ3TDJUQWVyWlU5N2FxVFBhcTR3RE1mczNoN213LVV3aC1lb2ZIeFVENTVTTnV4RW5Ydzc2R20wZ09fVnBaLU9yZmwtLTVtMmcyZklkaFRqVWZwSzdHdTlUUE5SNjNxRjEzMA?oc=5",
+       "publishedAt": "2026-12-05T21:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T00:00+05:30",
    "generatedAt": "2026-12-06T00:20+05:30",
@@ -28875,162 +29053,6 @@
       {
        "source": "Investopedia",
        "title": "Markets News, Nov. 25, 2026: Nasdaq, S&P 500 Close Lower as AI Trade Remains Under Pressure; Nvidia Falls 4%",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
-       "publishedAt": "2026-11-26T01:26+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T02:00+05:30",
-   "generatedAt": "2026-11-26T02:24+05:30",
-   "feeds": 16,
-   "headlines": 254,
-   "stories": [
-    {
-     "title": "Ramayana Box Office Day 20: 2nd 1000 Crore Film Of Bollywood Fails To Grab The Fastest 4-Digit Crown From Dhurandhar 2!",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcGIzbkR4cVNNSHpqSzdkTmJGY2R5U0NXN2ktcjFwR0NjbldjaWc4VVlydkhoSlV1OFBZblpiVlFYVzBKRnJESmtDRy13TVI0UU1mRHhmcVNhWGdBRmZRN3FURQ?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Deccan Chronicle",
-      "IMDb",
-      "IndiaGlitz",
-      "Koimoi",
-      "NDTV",
-      "Nagaland Post",
-      "Sacnilk",
-      "The Hans India",
-      "The Hindu",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-26T01:56+05:30",
-     "score": 13.42,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Day 20: 2nd 1000 Crore Film Of Bollywood Fails To Grab The Fastest 4-Digit Crown From Dhurandhar 2!",
-       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcGIzbkR4cVNNSHpqSzdkTmJGY2R5U0NXN2ktcjFwR0NjbldjaWc4VVlydkhoSlV1OFBZblpiVlFYVzBKRnJESmtDRy13TVI0UU1mRHhmcVNhWGdBRmZRN3FURQ?oc=5",
-       "publishedAt": "2026-11-26T01:56+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 6",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmNmUFRZdnRaQkQwcC1wWHhRWWZST3JzSGM5WHZSMTNMWGhVXzRCaVRHQWNmZmtzRi0xQ1R4aUdjR2RwUXY2bkRfYmNFTTRPSEc2eVFBX0NLTmpRTVJ3b251SXlTWEdRN2lmMXBiZnBSREJHdm1pZXlJdE1YZm1JM3RiOGhYT2RuYjl5cFpNY1o?oc=5",
-       "publishedAt": "2026-11-26T00:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Best Black Friday noise-cancelling headphones deals 2026: 27 deals sourced by an expert",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTRhekc4RHdNNDdFQWplakRCTC1VQzVycVlCRlktbUJoZGlYQnVsTDFZc1YxNHRtRzVLUlRQRWppVlloRFBmUzk1YjNwbFJIOW5mMktXSEh4YlFtalU2Smp4WWRQLUw2Wm5GTkRlSDVzNnR5Z1pQdXV2UkxtV0daczJpLTJmSWtnb1E?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Android Authority",
-      "Android Police",
-      "Business Insider",
-      "Gizmochina",
-      "Gizmodo",
-      "Mashable",
-      "PCMag",
-      "Rolling Stone",
-      "What Hi-Fi?",
-      "samsung.com"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-26T00:37+05:30",
-     "score": 10.78,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Best Black Friday noise-cancelling headphones deals 2026: 27 deals sourced by an expert",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTRhekc4RHdNNDdFQWplakRCTC1VQzVycVlCRlktbUJoZGlYQnVsTDFZc1YxNHRtRzVLUlRQRWppVlloRFBmUzk1YjNwbFJIOW5mMktXSEh4YlFtalU2Smp4WWRQLUw2Wm5GTkRlSDVzNnR5Z1pQdXV2UkxtV0daczJpLTJmSWtnb1E?oc=5",
-       "publishedAt": "2026-11-26T00:37+05:30"
-      },
-      {
-       "source": "Gizmochina",
-       "title": "Best Samsung Black Friday 2026 Deals: Galaxy Buds, Odyssey G9 and Watch Ultra2",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kN3F4LTF2SjByVVAtMlFSLUtfSm44eHA5Q3hhRWliQXBSdmlQbGJHR2JaVTY1a21hVWNJUE9WeGN6WDNmNUVCcFZzVnc2YWRadFgyaGNjYkJ4YklZUXpXb09RdlpOdTI0SjZYb1dKQnNXS3Y1SjdoZlJR?oc=5",
-       "publishedAt": "2026-11-25T22:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "FIDE World Championship 2026 Game 2: London System Battle Ends In 20-Move Draw",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTdmZVbVlTSkt2VnA3ckNwSzZMal9ZTGlyYl9HWXBfTWZkVzNyQWhWUWJydjVYeGpqMFdDZlA2ZGQzbUtIOVNpUWM5bEFEc0ZSVGhKMVNJWmozVHV6Si1ZamFJdXFfZGpqUjNyZjJqRVdqNTQtQkNVU0hOWU5zdw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "Deccan Herald",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T01:00+05:30",
-     "score": 7.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 2: London System Battle Ends In 20-Move Draw",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTdmZVbVlTSkt2VnA3ckNwSzZMal9ZTGlyYl9HWXBfTWZkVzNyQWhWUWJydjVYeGpqMFdDZlA2ZGQzbUtIOVNpUWM5bEFEc0ZSVGhKMVNJWmozVHV6Si1ZamFJdXFfZGpqUjNyZjJqRVdqNTQtQkNVU0hOWU5zdw?oc=5",
-       "publishedAt": "2026-11-26T01:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Reuters",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T23:56+05:30",
-     "score": 7.09,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-       "publishedAt": "2026-11-25T23:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Today: Nasdaq, S&P 500 Pare Losses as AI Stocks Bounce Off Morning Lows; Nvidia Down 5%",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
-     "source": "Investopedia",
-     "sources": [
-      "BBC",
-      "Bloomberg",
-      "CNBC",
-      "Investopedia",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T01:26+05:30",
-     "score": 6.59,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Investopedia",
-       "title": "Stock Market Today: Nasdaq, S&P 500 Pare Losses as AI Stocks Bounce Off Morning Lows; Nvidia Down 5%",
        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhSdzBFWmRZeGtpYnpQT1cteVNuVG5BUzhGd282NWNydGgtZmIxZkhJbmhJVWZJVk5rd1JGTHBXN2xQY21RWkJobDVPeXdjQ20tQzRxaE5wUmQxOU9Cc0pUOUV0QzdTMFdTSmZ2SG5oaVJGZ3RFMWZSSE9ZSzdfUVNkdTZyZHg4S3JRNXRnZm1mVHM0dGVmN2NR?oc=5",
        "publishedAt": "2026-11-26T01:26+05:30"
       }
