@@ -1,6 +1,183 @@
 {
- "updated": "2026-12-05T16:24+05:30",
+ "updated": "2026-12-05T17:21+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T17:00+05:30",
+   "generatedAt": "2026-12-05T17:21+05:30",
+   "feeds": 16,
+   "headlines": 275,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 2",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaFYxM2tScEVLZzdOTmJscXBhMHJodUplMUJiYWZCMGhDWWVNTm1pc2FXQW8xaEdoRmNsTEZpc2xlZmk3eGVEaHpXcU9LTlZqQ2pVcFY1TkpReWxqUE5WV0pkTVlaTXAzOXBxUFY0SV9tTHR5bHdmMlpoSVc?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "IMDb",
+      "India Today",
+      "NDTV",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-05T15:45+05:30",
+     "score": 13.23,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaFYxM2tScEVLZzdOTmJscXBhMHJodUplMUJiYWZCMGhDWWVNTm1pc2FXQW8xaEdoRmNsTEZpc2xlZmk3eGVEaHpXcU9LTlZqQ2pVcFY1TkpReWxqUE5WV0pkTVlaTXAzOXBxUFY0SV9tTHR5bHdmMlpoSVc?oc=5",
+       "publishedAt": "2026-12-05T15:45+05:30"
+      },
+      {
+       "source": "IMDb",
+       "title": "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since 2009!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMZk0xOF9LTlBBemYtT08xQ3Y4cUR6QmFtT2xXaTVjU0JsUC1Helo0UFk1aUhYdXBKaWdEbDdYejhWU3hoWGl3ejlTODZzYk1MR1BvVk5ZSlFDUzl6M2FoakQ4Z0ptcGs?oc=5",
+       "publishedAt": "2026-12-05T12:26+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India news Live Updates, 5 December 2026: Arunachal Congress protests against BJP over delimitation exercise",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLVFYejhWenNuYV9Kd2lWTzJrTXRjTXliVGdLS19kRWUxY2J4dEpNZnF1ekpjTFFTcDRhVFZtY2h2U2UxUklQcTdkYmhxMl9uX2RzdDZucmJoVTNwNEhlcU1hd3AtdkxaRTFvUnNxQS1MRGJKNlRlSC1mbE9DUnotSXhSdVhneGdvZ0prUWlCMUFsU3RHSFFseVM5R3FNTmlaZ1lhWlhfZ2hwbFJmX0hxZ3hiZlotajNFUlZQSlhZR3JOQ1g5TTVDb0VKQkgxSXJtazU0NGJJVndIU2tXTk96QmpXLUtoUFhyZUNzQ0g1bjlzaW5MTUlabk1RYmZNYk8yTE93eFJBZjZtdDV4OXY2OU9qd01QN1VLUmfSAaACQVVfeXFMT1lzaUljWUZkSk82MWxncFVuTUttdEozMXRUZmc1eS1OajJOX01NRGs5bHEzX1NWQjFBQVEtV2ptb041eS1RN3l3bmwtREkwMUtfNUxRemU2WXhVYUdiNk00TWZGcHl0VjhRNmNVSHhseGV1OXI1SWM5MzJqb25SM1pmMUNMS3c4Mlp6em9LME91b1lxRnRFYzk4Vzc1bF9ZMlF6bkdDdTJyWEJYYVl6azdYVzFhRXl5ZExoQmk5N0x1NzAteDl0UXJ0aWNBNjJvOFJHdlVrTVZlTVpKZ2ROT2VnZ1lqdEZlQzd1WUtfQmdKcFE4Q3E1YS1YeUMwcFBtU0RpWkR3dFFaWnZlWDJuWklRRzRmaU12MmNBU1VSd2NF?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "BBC",
+      "DW.com",
+      "Futurism",
+      "Letters from an American | Heather Cox Richardson | Substack",
+      "NewsBytes",
+      "Scroll.in",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-05T16:32+05:30",
+     "score": 9.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "India news Live Updates, 5 December 2026: Arunachal Congress protests against BJP over delimitation exercise",
+       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLVFYejhWenNuYV9Kd2lWTzJrTXRjTXliVGdLS19kRWUxY2J4dEpNZnF1ekpjTFFTcDRhVFZtY2h2U2UxUklQcTdkYmhxMl9uX2RzdDZucmJoVTNwNEhlcU1hd3AtdkxaRTFvUnNxQS1MRGJKNlRlSC1mbE9DUnotSXhSdVhneGdvZ0prUWlCMUFsU3RHSFFseVM5R3FNTmlaZ1lhWlhfZ2hwbFJmX0hxZ3hiZlotajNFUlZQSlhZR3JOQ1g5TTVDb0VKQkgxSXJtazU0NGJJVndIU2tXTk96QmpXLUtoUFhyZUNzQ0g1bjlzaW5MTUlabk1RYmZNYk8yTE93eFJBZjZtdDV4OXY2OU9qd01QN1VLUmfSAaACQVVfeXFMT1lzaUljWUZkSk82MWxncFVuTUttdEozMXRUZmc1eS1OajJOX01NRGs5bHEzX1NWQjFBQVEtV2ptb041eS1RN3l3bmwtREkwMUtfNUxRemU2WXhVYUdiNk00TWZGcHl0VjhRNmNVSHhseGV1OXI1SWM5MzJqb25SM1pmMUNMS3c4Mlp6em9LME91b1lxRnRFYzk4Vzc1bF9ZMlF6bkdDdTJyWEJYYVl6azdYVzFhRXl5ZExoQmk5N0x1NzAteDl0UXJ0aWNBNjJvOFJHdlVrTVZlTVpKZ2ROT2VnZ1lqdEZlQzd1WUtfQmdKcFE4Q3E1YS1YeUMwcFBtU0RpWkR3dFFaWnZlWDJuWklRRzRmaU12MmNBU1VSd2NF?oc=5",
+       "publishedAt": "2026-12-05T16:32+05:30"
+      },
+      {
+       "source": "Letters from an American | Heather Cox Richardson | Substack",
+       "title": "December 4, 2026",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5",
+       "publishedAt": "2026-12-05T13:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "NDTV Sports",
+      "Rediff.com",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T14:18+05:30",
+     "score": 8.24,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-05T14:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+     "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Gulf News",
+      "Hindustan Times",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T15:11+05:30",
+     "score": 8.01,
+     "summary": "Sonowal, in a post on X on Saturday, confirmed that all 33 Indian crew members are safe and accounted for, with no injuries reported.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/IRAN-CRISIS-HORMUZ-0_1796463580604_lCDl_1796463592874_08qD_43917e99-637e-4e64-a7d0-53bfa02a54d0_mVSX.JPG",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+       "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+       "publishedAt": "2026-12-05T15:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah",
+       "link": "https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMzVpTm5hS2p6cFo0em84WGUwYzdKeTk0azYteXVaYVVremVVOU1NVUFkNVF4RXh0TnZlOFM3dmlDSFhPRjNZNVkyMmc3LTVrYXVTeW5VQ2pOTWRFSHZLLUlYaXFGZ2xGNkRvZzBEU3NhZFlTblkyWnVBUjBYRVB5SDJzdkp3dzJhVEFZdE5sRV90djk5WkppN2pSdXRBbk5XR3YxcTlCMmZGcXM1NUZtRTduMi0tT3BpRHUwSjZwcnhiem5mMEw4aS0zMVlRb1pkZlJMNHl1S1dBRFJOSHBJeW51aXlWVGRQT3Vkb2tNUWVPLUZvTUpkMEN3?oc=5",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
+     "link": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Live Law",
+      "National Herald",
+      "Scroll.in",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T12:56+05:30",
+     "score": 7.01,
+     "summary": "The batch of pleas has challenged the constitutional validity of the provisions of the 2023 Act, which excludes the CJI from the selection panel for appointing election commissioners and chief election commissioners",
+     "image": "https://th-i.thgim.com/public/incoming/di060j/article71780143.ece/alternates/LANDSCAPE_1200/ELECTION%20COMMISSION%20%20DELHI%202026_22_04_5.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
+       "link": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece",
+       "publishedAt": "2026-12-05T12:56+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "SC to hear pleas against CEC, EC appointment law",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/sc-constitution-bench-to-hear-pleas-against-cec-ec-appointment-law-on-december-8/articleshow/136473049.cms",
+       "publishedAt": "2026-12-05T12:15+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T16:00+05:30",
    "generatedAt": "2026-12-05T16:24+05:30",
@@ -28837,187 +29014,6 @@
        "title": "Supreme Court Sets Aside Allahabad HC Order For CBI, ED Verification Of Complaint Against Rahul Gandhi's...",
        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejZwWTM1ZE02dmp0QnB1eGRYdW9Ob0Z5YkdqRENhVUlJUlA2Ukxoa3NhdEowYzZlNU4xdE5McjJvNE1ULTRjWHl1V1ZJc3R2VDh5NHI4RW9zSmNiRWdwRWFyQkM1S0hkamVUc2JjMlYtQ2dlUGNVS2NJcVkxMEhwbHFIQzhDREhFZDlQaG9ZZFdBa2RVbGNlOUY2b3BhX3lON21MQWwyS0s4WlJkQ0owSzZWNHBSa3FBOGRnT2Izck11Zjlwck8yaWw2WTkzVEs0UTd4cVMtOWF1a3A0SnR3NnBndFFINk5PNlMwR0tMeGZxY3R6RjJ5dU15MjVhYTJBY01z0gGIAkFVX3lxTE84czlSNWY2Z2VISTdhMjEzekdNQ3BfYlVicmR5OGtKQmc0M0R4QkZvMXRrUEVYVlY1NUktdUdSWGJ1eHpTVndYUlplWFZVckJ2c3o0dlBUQWVmOEttMGVRQnhBTy1MejF3VVk5bHBUZklEbU5MOUdMekl0ajBiTnpnVHp5aTljY3Z1anNQLTRtb3JyNmxEOHRKYXotT09lUHA1NEQ4MWViUi1lOEUyWEE2YnVlU2FMeEpCMDBaTDZkd2ZXWnl6cHdtcEljRWpjTEFaeElkQ29aVmluU0NDSjZKT0M4Wm5oNEVWSHBwcHQxZXp0bVFaejZIaUNLRzdLSXc4TjRVcVZpTw?oc=5",
        "publishedAt": "2026-11-25T13:19+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T17:00+05:30",
-   "generatedAt": "2026-11-25T17:29+05:30",
-   "feeds": 16,
-   "headlines": 328,
-   "stories": [
-    {
-     "title": "Supreme Court sets aside Allahabad High Court order for CBI, ED enquiries into DA complaint against Rahul Gandhi",
-     "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "INDToday",
-      "Live Law",
-      "Scroll.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T17:09+05:30",
-     "score": 8.7,
-     "summary": "The top court directs the Congress leader to be impleaded as a party in the High Court case",
-     "image": "https://th-i.thgim.com/public/incoming/hvvlsv/article71662966.ece/alternates/LANDSCAPE_1200/20261101410L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court sets aside Allahabad High Court order for CBI, ED enquiries into DA complaint against Rahul Gandhi",
-       "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-       "publishedAt": "2026-11-25T17:09+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court sets aside Allahabad HC order directing probe into Rahul Gandhi’s assets, orders fresh hearing",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-sets-aside-allahabad-hc-order-directing-probe-into-rahul-gandhi-s-assets-orders-fresh-hearing-101795597229111.html",
-       "publishedAt": "2026-11-25T14:41+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Sets Aside Allahabad HC Order For CBI, ED Verification Of Complaint Against Rahul Gandhi's...",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejZwWTM1ZE02dmp0QnB1eGRYdW9Ob0Z5YkdqRENhVUlJUlA2Ukxoa3NhdEowYzZlNU4xdE5McjJvNE1ULTRjWHl1V1ZJc3R2VDh5NHI4RW9zSmNiRWdwRWFyQkM1S0hkamVUc2JjMlYtQ2dlUGNVS2NJcVkxMEhwbHFIQzhDREhFZDlQaG9ZZFdBa2RVbGNlOUY2b3BhX3lON21MQWwyS0s4WlJkQ0owSzZWNHBSa3FBOGRnT2Izck11Zjlwck8yaWw2WTkzVEs0UTd4cVMtOWF1a3A0SnR3NnBndFFINk5PNlMwR0tMeGZxY3R6RjJ5dU15MjVhYTJBY01z0gGIAkFVX3lxTE84czlSNWY2Z2VISTdhMjEzekdNQ3BfYlVicmR5OGtKQmc0M0R4QkZvMXRrUEVYVlY1NUktdUdSWGJ1eHpTVndYUlplWFZVckJ2c3o0dlBUQWVmOEttMGVRQnhBTy1MejF3VVk5bHBUZklEbU5MOUdMekl0ajBiTnpnVHp5aTljY3Z1anNQLTRtb3JyNmxEOHRKYXotT09lUHA1NEQ4MWViUi1lOEUyWEE2YnVlU2FMeEpCMDBaTDZkd2ZXWnl6cHdtcEljRWpjTEFaeElkQ29aVmluU0NDSjZKT0M4Wm5oNEVWSHBwcHQxZXp0bVFaejZIaUNLRzdLSXc4TjRVcVZpTw?oc=5",
-       "publishedAt": "2026-11-25T13:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Ridiculous': Sanjay Manjrekar raises concern after Vaibhav Sooryavanshi's 204",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/ridiculous-stage-white-ball-cricket-has-reached-sanjay-manjrekar-raises-concern-after-vaibhav-sooryavanshis-204/articleshow/136156614.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricinfo",
-      "ICC",
-      "Sportstar",
-      "Telegraph India",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T15:59+05:30",
-     "score": 7.5,
-     "summary": "In a groundbreaking performance, Vaibhav Sooryavanshi scored 204 runs in just 53 balls during the Rising Stars Asia Cup against the UAE, etching his name in cricket history. His innings prompted discussions on the balance of play in modern white-ball formats, with Sanjay Manjrekar expressing both admiration for Sooryavanshi's prowess and unease about the sport's trajectory. India A swiftly chased the target…",
-     "image": "https://static.toiimg.com/photo/msid-136157497,imgsize-1092304.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Ridiculous': Sanjay Manjrekar raises concern after Vaibhav Sooryavanshi's 204",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/ridiculous-stage-white-ball-cricket-has-reached-sanjay-manjrekar-raises-concern-after-vaibhav-sooryavanshis-204/articleshow/136156614.cms",
-       "publishedAt": "2026-11-25T15:59+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Vaibhav Sooryavanshi is 'rewriting history'",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN28zR0J4dEE3ZWszS3dwOFBKSHdyb0UtX3R5M3AwR1ZMT0FBT19yeW1nUjd4NDZBYVFkcDkwNFFxbmFFM3YtX3dfZXMtTi1rcWdaek15SGJnYjNtbUVkdTdfQVlSM21KODduUDNBODU1alh0YVEzRy1yZEVwMUVDNnd1M2JCTnhyV1N4dUdiY3VYUzY5cjZlSGd2eGtFaVFLcl8taGNoc3VTQ1E1b2JFVGg4X1J5MjBQLXfSAcsBQVVfeXFMTllrd3RBOGJwM0lCeDhqS2M5T0ZxNjk4QS1aekItUGR6S19XM2sxQW5ITTV5bllsWTFJNHdvTllFS1NjVzk3aEQ4LVlZakJuQzR1TWR1QnNyNkhaLUR6VU50UW0xU25FVXY2cUNBUklBUW1adE00aVFxa3ZUMUVzTWUydUx3cmZTUzRSUlNnbUdrSUtjQk5rbG5Senhhd2pOSFhLUktxbEk2NDBYZlpEbjZGQVVtZ19fSGlNWXdjMFNOM0dZamF3MFFOaXM?oc=5",
-       "publishedAt": "2026-11-25T15:05+05:30"
-      }
-     ]
-    },
-    {
-     "title": "CJP’s Saurav Das moves Delhi High Court over being stopped from flying to U.K.; hearing on November 26",
-     "link": "https://www.thehindu.com/news/national/cjps-saurav-das-moves-delhi-high-court-over-being-stopped-from-flying-to-uk-hearing-on-november-26/article71741451.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T13:39+05:30",
-     "score": 7.49,
-     "summary": "Saurav Das has alleged that he was stopped at the immigration counter at the Delhi airport before boarding his flight to London.",
-     "image": "https://th-i.thgim.com/public/incoming/8olm60/article71741479.ece/alternates/LANDSCAPE_1200/2026-11-24T114641Z_146387629_RC2AUOAHJ80P_RTRMADP_3_INDIA-POLITICS.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "CJP’s Saurav Das moves Delhi High Court over being stopped from flying to U.K.; hearing on November 26",
-       "link": "https://www.thehindu.com/news/national/cjps-saurav-das-moves-delhi-high-court-over-being-stopped-from-flying-to-uk-hearing-on-november-26/article71741451.ece",
-       "publishedAt": "2026-11-25T13:39+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "CJP's Das moves Delhi HC over UK travel ban",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/cjps-saurav-das-moves-delhi-hc-over-being-stopped-from-flying-to-uk-hearing-on-november-26/articleshow/136151253.cms",
-       "publishedAt": "2026-11-25T12:18+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Saurav Das moves Delhi HC after being allegedly stopped from flying to UK",
-       "link": "https://www.hindustantimes.com/india-news/saurav-das-moves-delhi-hc-after-being-allegedly-stopped-from-flying-to-uk-101795586862593.html",
-       "publishedAt": "2026-11-25T11:43+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "CJP's Saurav Das Moves Delhi High Court After Being Stopped From Travelling To UK, Hearing Tomorrow",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkdNV0FMNTRaVHVRT0J1RVl1LTkweEVOUEpQeWNLcUpDVEgxa00zWnJ1YTJFR1c1dGpOQVdjQWg1RlpFb1FFYk0xekRpb1lGR3hOZnBUVXV2OEpQUzdzQ2ZKUTd5aWZxS2R2aXBoQWppeGxFMGx0bnVIVnJWS2tEZkJDZzk2Q3RRWmp2blB6Q0o5S1NQLTRVUVFOQmxNY18yT2F1cmxBbnhUZmNsMjJWTVZXamxsWTJHQ1kwbTk4eGYwVzV2a0NKbDRBNkkxUVM0ZEZNeEJjWE9GS3FlcHZuSF9mdEpFZ0lta1Mw0gHwAUFVX3lxTFBON0VhdVBqcmZVcGxNWC1IdEhXVDFJSjA4WTY2bzVVRU4tZGVoMFowdjJBeE9oamQ1bUd2R0RDN3VoNExhcW1iRE96a0J1N3U2NDEteDliS2pTT2h6azBrYWQtZk5mUEZzcElNZ0pBM3JXQUJBbXRnR2tpVWVDNkFzOG5tVUstWk5PM2hvbW5wcWUwLTY3SXBadXJ6WU5nVXE2ZFFtNmRkeHhjV05EU1hWZ2s4ZEZ3dU1CdFpIWWpaaVBsRWhHTVJ4VnFBRW9HLUljRG1wckZxNU1zTThkN3VlUHdPR0JzbHlmLTYtcTd5Rg?oc=5",
-       "publishedAt": "2026-11-25T11:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Shakib, Mustafizur not among Bangladeshi players on 2027 IPL auction list",
-     "link": "https://www.aljazeera.com/sports/2026/11/25/shakib-mustafizur-not-among-bangladeshi-players-on-2027-ipl-auction-list?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Cricbuzz",
-      "IPL",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T16:32+05:30",
-     "score": 7.34,
-     "summary": "Eleven Bangladeshi players have entered their names for the auction, a year after Mustafiz's expulsion from the league.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Shakib, Mustafizur not among Bangladeshi players on 2027 IPL auction list",
-       "link": "https://www.aljazeera.com/sports/2026/11/25/shakib-mustafizur-not-among-bangladeshi-players-on-2027-ipl-auction-list?traffic_source=rss",
-       "publishedAt": "2026-11-25T16:32+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "Why Stokes can enter the IPL 2027 auction but Brook can't",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckhvMWR5dDlvT2RKUDZ1bHllaXVtR09CTjFSR3hZZ19HZDQ1a0VRVVpraUo3N2hwZFI0YUl1UUkxSWRGWnF6MFRDMFdvNzFjUXQxcWdhRVdhRzg2TnVUeHhsZVBRSjIxWnJYQWtkcVNrdGg4OHdLRkxqczdYWi0wVTJLdDQyNjVvQTVXU1prU2s2cGxKUHoxR1ZuQUlvb3h4N2lN?oc=5",
-       "publishedAt": "2026-11-25T14:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Close: Sensex surges 1,502 pts, Nifty ends at 25,819; Nifty FMCG rises 3.8%",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN1pPY2RyVVVVS3A5R0JVMkxuQVZnd0d1MUNFYUpnN0ZEZTJiY24ySmF0eU1hemNlSXgwT3dGX2pRTjdZSmZNcW90WEI5bFgyUFRrSFNkazdGZ3JidlR5WVQzMG14cDUxcDNqM2xibklMX25vYkpiRURjaGVZOXE4ODR2QkRkSXlIRVRTRVJFMHRCSno2eGRiWmluanJTQXpreDFvTGVETUlFbjJDN3k3aVBSbkxmWmN0Tkt3Y1M1MFlRODRtNExlY2ZoVGlwYzBhd3R5ZHpWTzRfY3l6RUREMU5GYlYxajB0enBwc3UzbmnSAfYBQVVfeXFMTld6aTdrVllLbEMzcFNaQXY5cFh3OXJwYU9rWFgzenhkUnJienpFcmdfWHhQaW9XMjdOX3I2S0xRdTBDNHF4bk5ycS1rSjZNcXlrdHd6YTBOSGl5VnM0dmQ0T1JhMlJ5UW9lTDEwMDJZc3kzNWsyTkZMWVM3a1lmN1poaGplRGlTZm9rUGJoRVZyQjZNN0x1NkJGVEI1MkxYcHY5OFhxQVBkNGQxV09fYUtNeVVlVndQaXNCUkhEdkxrQzJ4cUU5LVh6SGxxenlZYjVIb1FvaGoxQnItX3NPMHlJWkRTZGFidHhrX2ljaE5vMzBuMU5B?oc=5",
-     "source": "Business Standard",
-     "sources": [
-      "Business Standard",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T15:51+05:30",
-     "score": 7.23,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Business Standard",
-       "title": "Stock Market Close: Sensex surges 1,502 pts, Nifty ends at 25,819; Nifty FMCG rises 3.8%",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN1pPY2RyVVVVS3A5R0JVMkxuQVZnd0d1MUNFYUpnN0ZEZTJiY24ySmF0eU1hemNlSXgwT3dGX2pRTjdZSmZNcW90WEI5bFgyUFRrSFNkazdGZ3JidlR5WVQzMG14cDUxcDNqM2xibklMX25vYkpiRURjaGVZOXE4ODR2QkRkSXlIRVRTRVJFMHRCSno2eGRiWmluanJTQXpreDFvTGVETUlFbjJDN3k3aVBSbkxmWmN0Tkt3Y1M1MFlRODRtNExlY2ZoVGlwYzBhd3R5ZHpWTzRfY3l6RUREMU5GYlYxajB0enBwc3UzbmnSAfYBQVVfeXFMTld6aTdrVllLbEMzcFNaQXY5cFh3OXJwYU9rWFgzenhkUnJienpFcmdfWHhQaW9XMjdOX3I2S0xRdTBDNHF4bk5ycS1rSjZNcXlrdHd6YTBOSGl5VnM0dmQ0T1JhMlJ5UW9lTDEwMDJZc3kzNWsyTkZMWVM3a1lmN1poaGplRGlTZm9rUGJoRVZyQjZNN0x1NkJGVEI1MkxYcHY5OFhxQVBkNGQxV09fYUtNeVVlVndQaXNCUkhEdkxrQzJ4cUU5LVh6SGxxenlZYjVIb1FvaGoxQnItX3NPMHlJWkRTZGFidHhrX2ljaE5vMzBuMU5B?oc=5",
-       "publishedAt": "2026-11-25T15:51+05:30"
       }
      ]
     }
