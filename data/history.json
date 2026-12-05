@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-06T03:16+05:30",
+ "updated": "2026-12-06T04:15+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T04:00+05:30",
+   "generatedAt": "2026-12-06T04:15+05:30",
+   "feeds": 17,
+   "headlines": 158,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 2",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaFYxM2tScEVLZzdOTmJscXBhMHJodUplMUJiYWZCMGhDWWVNTm1pc2FXQW8xaEdoRmNsTEZpc2xlZmk3eGVEaHpXcU9LTlZqQ2pVcFY1TkpReWxqUE5WV0pkTVlaTXAzOXBxUFY0SV9tTHR5bHdmMlpoSVc?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Lensmen Reviews",
+      "MensXP",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T00:12+05:30",
+     "score": 12.45,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaFYxM2tScEVLZzdOTmJscXBhMHJodUplMUJiYWZCMGhDWWVNTm1pc2FXQW8xaEdoRmNsTEZpc2xlZmk3eGVEaHpXcU9LTlZqQ2pVcFY1TkpReWxqUE5WV0pkTVlaTXAzOXBxUFY0SV9tTHR5bHdmMlpoSVc?oc=5",
+       "publishedAt": "2026-12-06T00:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan: Militants storm mining project and take foreign hostages",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+     "source": "DW.com",
+     "sources": [
+      "ABC News & Headlines – Australian Broadcasting Corporation",
+      "DW.com",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T00:41+05:30",
+     "score": 6.91,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "DW.com",
+       "title": "Pakistan: Militants storm mining project and take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+       "publishedAt": "2026-12-06T00:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Very close': Canada upbeat about trade deal as PM Modi heads to Ottawa",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/with-us-we-were-close-to-deal-but-had-to-walk-away-with-india-energy-is-different-canadian-trade-minister-maninder-sidhu/articleshow/136488742.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Rediff MoneyWiz",
+      "The Hindu",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T00:47+05:30",
+     "score": 6.55,
+     "summary": "Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal. Both nations aim to address tariffs and facilitate trade in various sectors, including aerospace and agriculture. Collaboration on visas for skilled workers remains a discussion point within the trade…",
+     "image": "https://static.toiimg.com/photo/msid-136489147,imgsize-75380.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Very close': Canada upbeat about trade deal as PM Modi heads to Ottawa",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/with-us-we-were-close-to-deal-but-had-to-walk-away-with-india-energy-is-different-canadian-trade-minister-maninder-sidhu/articleshow/136488742.cms",
+       "publishedAt": "2026-12-06T00:47+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Very close': Canada upbeat about trade deal as PM Modi heads to Ottawa",
+       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQMnpKbDVVanNrRWlIaUpwTWR5SU5KbWN5RWNMSDZpY3BRNmtmWXFaa2tFVjZ5TTVvUWlTaFpiT0w1bFA1WEdFS2NZZnRMbkkzcURuT3U0bE56bms4RU1KZFVfUlhPcmxYSFZ1R1BHdlhvbF9ZTEQ2ZlBHY1E2XzdEWTJQeTNwWDRxU2FrWW04MHA0bUhrTFdGMWtmbU9SeU9CRnVERlFOMVNMcFdVN0tJaVBYOGh0clpsMlc0dmlaYTdTNU5mTnBDU0ZQZzdMWk4tRUk0aTVaSWxVaXZiR2JfRVd4TzNXNFFDTU9QTXlpeEFzX0ozazFkNFU3Z250cTM3ZlViRzRrbU9MejhQeXdJeFNSMFZGUEd5WXR4a0pLU1E4VGs2NmMyVVZVTGJDRHM?oc=5",
+       "publishedAt": "2026-12-06T00:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+     "source": "Times of India",
+     "sources": [
+      "ANI News",
+      "Khel Now",
+      "News18",
+      "The Times of India",
+      "Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T23:14+05:30",
+     "score": 6.46,
+     "summary": "In a video shared by the International Cricket Council (ICC) on Instagram, Rohit Sharma recalled his own experience of losing the captaincy. He said he had shifted his focus to batting and contributing to the team, keeping his goal of playing in the World Cup in mind.",
+     "image": "https://static.toiimg.com/photo/msid-136486940,imgsize-44872.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'I was captain once upon a time, and then I am not': Rohit Sharma's message for Harmanpreet Kaur",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc1d0MDdaUFphVzRqU2tGTjJ1Tkp0RzBoWFVfOXNMOV9aV0pIa1ZLTVlaa215a2hiOTN5REZvMmMtZVQ1Qy05OVR6VE5TSjg5VDJ6NHkwdjBmUExEa1NwNEtaR2plR1FOODVwdU9qaXpzVkhTT2JwLWgtYVg2N0R4Vl84X1k2X0RmaTFET01Rd0dnMU9BTFNUemljX19MaFF1M1hWY1UtdE9JQnh2dW82WnlGbmZ5aHZzRktWYlFkQWhPZFRWYy0tMEQyMjc0WGZIbXlYTy1vMTdCc2x5dG5DMVRtRWMwbXFjektaa0NVZW9GOGR3dHFzc01PQ2k0aE9sQzJr?oc=5",
+       "publishedAt": "2026-12-05T23:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakRSZjR2RWlUS0xYUzJhbXFhZ1NYazZMWjVTUGZGUllqYkNEVWhxY1QyNmdjTG0yaHMwZmN1TWJRMS0xOWIxb0V2emhEMVFXaVBXNzl5UnNVOFliREZTSGw1UTV4aFdwNDJ1Q0FzY0x5V3lDUTBoajhtb3NfdWdZVDBTcDlVMS1xMXFMTWZ1N1FIQ2JoblVXcWxnT3hWM2RuZUFEVFJ4VTJEeFVqbXVkWmxJMA?oc=5",
+     "source": "GSMArena.com",
+     "sources": [
+      "CNBC TV18",
+      "Fossbytes",
+      "GSMArena.com",
+      "NEW CAMERA",
+      "Nikon Rumors"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T02:36+05:30",
+     "score": 5.85,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "GSMArena.com",
+       "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakRSZjR2RWlUS0xYUzJhbXFhZ1NYazZMWjVTUGZGUllqYkNEVWhxY1QyNmdjTG0yaHMwZmN1TWJRMS0xOWIxb0V2emhEMVFXaVBXNzl5UnNVOFliREZTSGw1UTV4aFdwNDJ1Q0FzY0x5V3lDUTBoajhtb3NfdWdZVDBTcDlVMS1xMXFMTWZ1N1FIQ2JoblVXcWxnT3hWM2RuZUFEVFJ4VTJEeFVqbXVkWmxJMA?oc=5",
+       "publishedAt": "2026-12-06T02:36+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T03:00+05:30",
    "generatedAt": "2026-12-06T03:16+05:30",
@@ -28932,153 +29086,6 @@
        "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Nov. 26, #1986",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVItOEptOEk3UVZrY2FCTkhtbm9vdS1jZTZEbkJZdzFJaFVibUl0NFhBcjJ6YngzTUpwbDF0UzVNZ1FRMTYtazFISHBnRWplZVFsZzI4cUpCN1ZEQW1LbTltVDgxTGx6emc1TEZvbzlTZXhIRkJjYzNnc04yX0s4RXZtNA?oc=5",
        "publishedAt": "2026-11-26T02:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T05:00+05:30",
-   "generatedAt": "2026-11-26T05:18+05:30",
-   "feeds": 16,
-   "headlines": 179,
-   "stories": [
-    {
-     "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-     "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "NDTV",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T03:48+05:30",
-     "score": 8.5,
-     "summary": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d4b/live/5e57daf0-e91f-11f1-9108-c5b270b0703d.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-       "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-26T03:48+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "At least 30 killed as fuel tanker crash ignites large fire on Cairo highway",
-       "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-       "publishedAt": "2026-11-26T03:40+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "30 Killed In Fire In Cairo's Densely Populated Area",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVZJSnJTeXFqMWREUWJGNE13bHZJR1dILUZRRVNybXZ0UzVzQXM0VXJwYWNzbGkzOHlOMjQwemRSTFZvNmZ1LTA0OUxXZU14QTFlblhHTkZjbm45enNDajZSallMRUZpbUpRS1hiZV9zQThVYjhqMmRyS0llVVdTZm9EbF8yN0VtLUNFaHVadzVCZFlMOGc?oc=5",
-       "publishedAt": "2026-11-26T00:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ramayana Box Office Day 20: 2nd 1000 Crore Film Of Bollywood Fails To Grab The Fastest 4-Digit Crown From Dhurandhar 2!",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcGIzbkR4cVNNSHpqSzdkTmJGY2R5U0NXN2ktcjFwR0NjbldjaWc4VVlydkhoSlV1OFBZblpiVlFYVzBKRnJESmtDRy13TVI0UU1mRHhmcVNhWGdBRmZRN3FURQ?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "IMDb",
-      "Sacnilk",
-      "Telegraph India",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T02:00+05:30",
-     "score": 6.95,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Day 20: 2nd 1000 Crore Film Of Bollywood Fails To Grab The Fastest 4-Digit Crown From Dhurandhar 2!",
-       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcGIzbkR4cVNNSHpqSzdkTmJGY2R5U0NXN2ktcjFwR0NjbldjaWc4VVlydkhoSlV1OFBZblpiVlFYVzBKRnJESmtDRy13TVI0UU1mRHhmcVNhWGdBRmZRN3FURQ?oc=5",
-       "publishedAt": "2026-11-26T02:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "CNBC",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T23:56+05:30",
-     "score": 6.6,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-       "publishedAt": "2026-11-25T23:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Nov. 26, #1986",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVItOEptOEk3UVZrY2FCTkhtbm9vdS1jZTZEbkJZdzFJaFVibUl0NFhBcjJ6YngzTUpwbDF0UzVNZ1FRMTYtazFISHBnRWplZVFsZzI4cUpCN1ZEQW1LbTltVDgxTGx6emc1TEZvbzlTZXhIRkJjYzNnc04yX0s4RXZtNA?oc=5",
-     "source": "CNET",
-     "sources": [
-      "CNET",
-      "Forbes",
-      "PC Guide",
-      "The Eastern Herald",
-      "USA Today"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T02:30+05:30",
-     "score": 6.28,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "CNET",
-       "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Nov. 26, #1986",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVItOEptOEk3UVZrY2FCTkhtbm9vdS1jZTZEbkJZdzFJaFVibUl0NFhBcjJ6YngzTUpwbDF0UzVNZ1FRMTYtazFISHBnRWplZVFsZzI4cUpCN1ZEQW1LbTltVDgxTGx6emc1TEZvbzlTZXhIRkJjYzNnc04yX0s4RXZtNA?oc=5",
-       "publishedAt": "2026-11-26T02:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Anirudh Ravichander-Kaviya Maran's Wedding Reception: Nayanthara, Ms Dhoni And More Join Celebrations",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtQ3RXSEk0cC11V1psTWZDU0FCaVhqUF9fNC1aaDZORkNWdnF4Q2J2a0dJWHZNN09LUXJXOU9LSVFvUUxRY25iMUppQWU4T3lMT0dtR19hZ000Y2NTaEtHM0ZaVkU0UEk?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "IMDb",
-      "NDTV",
-      "Outlook Luxe",
-      "Rediff.com",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T04:15+05:30",
-     "score": 5.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Anirudh Ravichander-Kaviya Maran's Wedding Reception: Nayanthara, Ms Dhoni And More Join Celebrations",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtQ3RXSEk0cC11V1psTWZDU0FCaVhqUF9fNC1aaDZORkNWdnF4Q2J2a0dJWHZNN09LUXJXOU9LSVFvUUxRY25iMUppQWU4T3lMT0dtR19hZ000Y2NTaEtHM0ZaVkU0UEk?oc=5",
-       "publishedAt": "2026-11-26T04:15+05:30"
       }
      ]
     }
