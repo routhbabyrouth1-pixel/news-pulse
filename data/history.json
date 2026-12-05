@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-05T06:49+05:30",
+ "updated": "2026-12-05T08:27+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T08:00+05:30",
+   "generatedAt": "2026-12-05T08:27+05:30",
+   "feeds": 17,
+   "headlines": 165,
+   "stories": [
+    {
+     "title": "Assam Accord panel recommends Centre to issue shoot-at-sight orders to curb influx",
+     "link": "https://timesofindia.indiatimes.com/india/assam-accord-panel-recommends-centre-to-issue-shoot-at-sight-orders-to-curb-influx/articleshow/136468391.cms",
+     "source": "Times of India",
+     "sources": [
+      "India Today",
+      "NDTV",
+      "Scroll.in",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T06:00+05:30",
+     "score": 8.09,
+     "summary": "A sub-committee in Assam has recommended shoot-at-sight orders for infiltrators from Bangladesh. The proposals include enhancing border security through increased police presence and surveillance. Recommendations also encompass regular evictions of encroachments on government land to protect the border. Measures for riverine stretches involve floating police stations and mobile outposts to improve monitoring.…",
+     "image": "https://static.toiimg.com/photo/msid-136468400,imgsize-356646.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Assam Accord panel recommends Centre to issue shoot-at-sight orders to curb influx",
+       "link": "https://timesofindia.indiatimes.com/india/assam-accord-panel-recommends-centre-to-issue-shoot-at-sight-orders-to-curb-influx/articleshow/136468391.cms",
+       "publishedAt": "2026-12-05T06:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Assam Accord panel recommends Centre to issue shoot-at-sight orders to curb influx",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbF9VbVR5djM3eTQzalQ5dk1XMmd0ZUtUU1o2VzU4Qml6amF4ejNJWXhNWmRLM1JpVlJjUlRMSER4VGozcGdfakQ0LWs0dzRxSkwxX3Fua3ZQTGJ3eTljZC0zb1pKVTZfRnRFdW4zNFJFQmxQV1dVYVVSeDNOSGJKcHhidEEzbWdVbWFHdVNQWnVzLXl6eDNfYmRBNnFHMU9KS3V1VHBxZWdhcDJOcVFtT2dwM3ZHUld4WXhSdWU3UHFCbnVWQTVqRVhrWk1DQU90ZmRJeFU0dGduQW55XzhaX2V6S2E?oc=5",
+       "publishedAt": "2026-12-05T06:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eetha Box Office Day 1 (Early Trends): Did Shraddha Kapoor Surpass Opening Day Collection Of Stree, Opening Better Than Maatrubhumi?",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtd0JmOWtIR25tMEN5eXRRT3ZONG10Z0VpRmJITVdqNWpueWlVdDZMX2xJZ2s3U09JZVJoTDRnNXc2eHVZMXF3Z0Z1Q2JGN0RMUUR2bk5rbUZhd1U0dk5BbVhn?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "Hindustan Times",
+      "IMDb",
+      "MensXP",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "iDiva"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T03:45+05:30",
+     "score": 7.97,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Eetha Box Office Day 1 (Early Trends): Did Shraddha Kapoor Surpass Opening Day Collection Of Stree, Opening Better Than Maatrubhumi?",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtd0JmOWtIR25tMEN5eXRRT3ZONG10Z0VpRmJITVdqNWpueWlVdDZMX2xJZ2s3U09JZVJoTDRnNXc2eHVZMXF3Z0Z1Q2JGN0RMUUR2bk5rbUZhd1U0dk5BbVhn?oc=5",
+       "publishedAt": "2026-12-05T03:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "F-16 goes down over Strait of Hormuz; pilot safe: U.S. official",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHZFcS1OMU9WM2VGTlJVcnhua1huclhaR1M2VEtuUFc2akYwUklOWDhzVTJGLS1ONDNWQWhwcXZOM0JjdzFZQmNtY0g2aUN1UFpkR0F5aUFNZHlPWjBiRE1fQWRFdWNlS1VadTZ5SXhPQUtnVnE0cDh1ZTlvY0pmT3A1X1VyVENiZkotQldIQ1ZDdHZ4Q0kxMEhhYmQwcnVwc0Fzd211Z0E4SllCZVlBNWxRdXA0UDR2enNROUpFVnYxUEtPT1HSAcwBQVVfeXFMTWNNcU4yS1BaRXpJUHdfdVdCanhzVlQxQ3F4ZU9vTWMwQzlhc3dNRXQydGZKSjZFZzJFQVpYRHdyOFgtTnh1eHVEMkE3b3Y1cXk1cExrdUJUa2xiWEhJY0YtMDIxalNtNkhwMUJXcm80bG8xNjNHRGNJaHMxbG5yemFadUpjS092MjNLZDFVaWc5MEtDcWg1S0NGTlZGcG5NVnBXTk9wOEJYbXlkVkt3Ul9CcV90QWFuN3JTbm5ZWDdqR2x5eTNXaFJ1MWxW?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "NDTV",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T05:33+05:30",
+     "score": 7.02,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "F-16 goes down over Strait of Hormuz; pilot safe: U.S. official",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHZFcS1OMU9WM2VGTlJVcnhua1huclhaR1M2VEtuUFc2akYwUklOWDhzVTJGLS1ONDNWQWhwcXZOM0JjdzFZQmNtY0g2aUN1UFpkR0F5aUFNZHlPWjBiRE1fQWRFdWNlS1VadTZ5SXhPQUtnVnE0cDh1ZTlvY0pmT3A1X1VyVENiZkotQldIQ1ZDdHZ4Q0kxMEhhYmQwcnVwc0Fzd211Z0E4SllCZVlBNWxRdXA0UDR2enNROUpFVnYxUEtPT1HSAcwBQVVfeXFMTWNNcU4yS1BaRXpJUHdfdVdCanhzVlQxQ3F4ZU9vTWMwQzlhc3dNRXQydGZKSjZFZzJFQVpYRHdyOFgtTnh1eHVEMkE3b3Y1cXk1cExrdUJUa2xiWEhJY0YtMDIxalNtNkhwMUJXcm80bG8xNjNHRGNJaHMxbG5yemFadUpjS092MjNLZDFVaWc5MEtDcWg1S0NGTlZGcG5NVnBXTk9wOEJYbXlkVkt3Ul9CcV90QWFuN3JTbm5ZWDdqR2x5eTNXaFJ1MWxW?oc=5",
+       "publishedAt": "2026-12-05T05:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Dhruv Jurel fulfils father's long-cherished wish, takes parents on first trip abroad",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/god-is-kind-dhruv-jurel-fulfils-fathers-long-cherished-wish-takes-parents-on-first-trip-abroad/articleshow/136460559.cms",
+     "source": "Times of India",
+     "sources": [
+      "Gulf News",
+      "Inshorts",
+      "MensXP",
+      "Rediff.com",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T06:00+05:30",
+     "score": 6.96,
+     "summary": "Dhruv Jurel shared a video on Instagram showing his parents enjoying the beautiful surroundings in New Zealand. The video captured them going for walks, enjoying nature and spending time together during their stay. The Indian cricketer recalled how his father had expressed a desire to visit New Zealand several years ago. He said he was grateful that he could finally make it happen and take both his parents on their…",
+     "image": "https://static.toiimg.com/photo/msid-136460998,imgsize-40276.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Dhruv Jurel fulfils father's long-cherished wish, takes parents on first trip abroad",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/god-is-kind-dhruv-jurel-fulfils-fathers-long-cherished-wish-takes-parents-on-first-trip-abroad/articleshow/136460559.cms",
+       "publishedAt": "2026-12-05T06:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'God is kind': Dhruv Jurel fulfils father's long-cherished wish, takes parents on first trip abroad",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZDVhTmJGb1FqUDduTjlQVkFtRWd6MWNmOHI4cS1wR1hPRW1uN3BINmtqQmVDVFlRSzBHXzVoVE1JTnlWX2VaWVdJTWNWU1BicVIwQW9rSTA1dS1wV3h3NWpKNE53UmxDQU0zWTE1RDJWclpJXzlDcDA1aHJqNEN4Vl94Zk5FanA3Tjg3YkVqaEJEN1V6U1loajR5MTNybTIwNkx1bWxSdGFQUVNWd0V3a195bEtPS2ZRZ0ZWRjNFNHFIU3k3UGJWemFLLU5hUWVCdzNJNVcxY2pGbEJTd0RZVzVGdTBQbDZZTjh1VHotY3h5Q05ScUVZVHJ2TFFXMWhuaU96LTZRWQ?oc=5",
+       "publishedAt": "2026-12-05T06:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "China-Linked Hackers Used AI To Breach CIA, FBI Networks: Report",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEttRE9VX3BCWHRKUE9BY3RVM0I5WjBjcHlJQTFOclNUMUlHUnhEdHNGbFAwOW83ai05X0JXd2JDaHZDV0lRajk4SGR2SzhfbllJS2NZYTNfaHRIV29jendhRE1lNHRPUjhiRHh1bFlmSWhqdVVoazFjZHBvMG5LRlowa1lQZTJlZDh3VnplelZlSEZka1I3R2hmbWFzYjg4enk5b19R?oc=5",
+     "source": "NDTV",
+     "sources": [
+      "GuruFocus",
+      "NDTV",
+      "Reuters",
+      "The New York Times",
+      "TradingView"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T06:44+05:30",
+     "score": 6.46,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "China-Linked Hackers Used AI To Breach CIA, FBI Networks: Report",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEttRE9VX3BCWHRKUE9BY3RVM0I5WjBjcHlJQTFOclNUMUlHUnhEdHNGbFAwOW83ai05X0JXd2JDaHZDV0lRajk4SGR2SzhfbllJS2NZYTNfaHRIV29jendhRE1lNHRPUjhiRHh1bFlmSWhqdVVoazFjZHBvMG5LRlowa1lQZTJlZDh3VnplelZlSEZka1I3R2hmbWFzYjg4enk5b19R?oc=5",
+       "publishedAt": "2026-12-05T06:44+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T06:00+05:30",
    "generatedAt": "2026-12-05T06:49+05:30",
@@ -28775,148 +28924,6 @@
        "title": "Shenzhou 24: China launches space mission with Pakistani astronaut on historic journey",
        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waThhbmJqRWF3ZGt6anVBb3I2WUNiams4QmFhbkUzbU5KSkNxd2lyUm56RVdjb3NXMU8wQVkyTVl6NVZuN2tyVTNfcU5MLXBKWHItR1ZB?oc=5",
        "publishedAt": "2026-11-25T05:08+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T06:00+05:30",
-   "generatedAt": "2026-11-25T06:39+05:30",
-   "feeds": 16,
-   "headlines": 157,
-   "stories": [
-    {
-     "title": "ENE Repeat Box Office Collection Day 6",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0g1Vk5ObVpaMm5GcTJRUTFaRzktMGRpVUszOEppcWtId2pwd0VlVkRfT25jd0xzSlVPcHZnNzVuWmFPcmZod1laaUxuazZxTlNDa3Q4dzNIWGF3Nm1UT0MtdmNYc1Z2dkJsMnN3eFVJV3o4Mi1iNkNfOVhIakljRHJKVQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T05:07+05:30",
-     "score": 7.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 6",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0g1Vk5ObVpaMm5GcTJRUTFaRzktMGRpVUszOEppcWtId2pwd0VlVkRfT25jd0xzSlVPcHZnNzVuWmFPcmZod1laaUxuazZxTlNDa3Q4dzNIWGF3Nm1UT0MtdmNYc1Z2dkJsMnN3eFVJV3o4Mi1iNkNfOVhIakljRHJKVQ?oc=5",
-       "publishedAt": "2026-11-25T05:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "China launches Shenzhou-24 with first Pakistani astronaut to its space station",
-     "link": "https://timesofindia.indiatimes.com/world/china/china-launches-shenzhou-24-spacecraft-carrying-first-pakistani-astronaut-to-its-space-station-90-experiments-planned/articleshow/136144937.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CGTN",
-      "NDTV",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T06:20+05:30",
-     "score": 7.2,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136145015,imgsize-68350.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "China launches Shenzhou-24 with first Pakistani astronaut to its space station",
-       "link": "https://timesofindia.indiatimes.com/world/china/china-launches-shenzhou-24-spacecraft-carrying-first-pakistani-astronaut-to-its-space-station-90-experiments-planned/articleshow/136144937.cms",
-       "publishedAt": "2026-11-25T06:20+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Shenzhou 24: China launches space mission with Pakistani astronaut on historic journey",
-       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waThhbmJqRWF3ZGt6anVBb3I2WUNiams4QmFhbkUzbU5KSkNxd2lyUm56RVdjb3NXMU8wQVkyTVl6NVZuN2tyVTNfcU5MLXBKWHItR1ZB?oc=5",
-       "publishedAt": "2026-11-25T05:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel's Eisenkot clinches first coalition agreement in bid to form government",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVR5QS1fSDJ5YWoyNmRLQ0t2Vm1lZTdWdDlXaU5MakhodlR5QmJyRlhKLTc0dmZuZ2pTYVNwYllvQTIxblMwcm1FZHhPRUl5RWJfRFoxRWNjREZLWjh1MGFlSUUxeDlHdVpIeWlxQmY4dFlDZE55SHFtZkVXazhXWFZiVVZXbkZSX2xySnE1MWtOLWk5ZldQSU10eUtuUjJwM2VEOEc3TExPVDBRekZZc1FsSmhfYWFMYjNZRlVPWGdVWFE?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Al Jazeera",
-      "Daily Sabah",
-      "NDTV",
-      "Reuters",
-      "The Times of Israel"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T04:09+05:30",
-     "score": 7.08,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Israel's Eisenkot clinches first coalition agreement in bid to form government",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVR5QS1fSDJ5YWoyNmRLQ0t2Vm1lZTdWdDlXaU5MakhodlR5QmJyRlhKLTc0dmZuZ2pTYVNwYllvQTIxblMwcm1FZHhPRUl5RWJfRFoxRWNjREZLWjh1MGFlSUUxeDlHdVpIeWlxQmY4dFlDZE55SHFtZkVXazhXWFZiVVZXbkZSX2xySnE1MWtOLWk5ZldQSU10eUtuUjJwM2VEOEc3TExPVDBRekZZc1FsSmhfYWFMYjNZRlVPWGdVWFE?oc=5",
-       "publishedAt": "2026-11-25T04:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Bloomberg.com",
-      "CNBC",
-      "Financial Times",
-      "Reuters",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T02:17+05:30",
-     "score": 6.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
-       "publishedAt": "2026-11-25T02:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "Telegraph India",
-      "The New Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T02:50+05:30",
-     "score": 6.11,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-       "publishedAt": "2026-11-25T02:50+05:30"
       }
      ]
     }
