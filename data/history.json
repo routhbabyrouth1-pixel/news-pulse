@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-05T17:21+05:30",
+ "updated": "2026-12-05T18:29+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T18:00+05:30",
+   "generatedAt": "2026-12-05T18:29+05:30",
+   "feeds": 16,
+   "headlines": 286,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Cinema Express",
+      "Deccan Chronicle",
+      "Lensmen Reviews",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-05T17:52+05:30",
+     "score": 13.02,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+       "publishedAt": "2026-12-05T17:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+     "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Gulf News",
+      "Hindustan Times",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-05T15:11+05:30",
+     "score": 9.2,
+     "summary": "Sonowal, in a post on X on Saturday, confirmed that all 33 Indian crew members are safe and accounted for, with no injuries reported.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/IRAN-CRISIS-HORMUZ-0_1796463580604_lCDl_1796463592874_08qD_43917e99-637e-4e64-a7d0-53bfa02a54d0_mVSX.JPG",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+       "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+       "publishedAt": "2026-12-05T15:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah",
+       "link": "https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMzVpTm5hS2p6cFo0em84WGUwYzdKeTk0azYteXVaYVVremVVOU1NVUFkNVF4RXh0TnZlOFM3dmlDSFhPRjNZNVkyMmc3LTVrYXVTeW5VQ2pOTWRFSHZLLUlYaXFGZ2xGNkRvZzBEU3NhZFlTblkyWnVBUjBYRVB5SDJzdkp3dzJhVEFZdE5sRV90djk5WkppN2pSdXRBbk5XR3YxcTlCMmZGcXM1NUZtRTduMi0tT3BpRHUwSjZwcnhiem5mMEw4aS0zMVlRb1pkZlJMNHl1S1dBRFJOSHBJeW51aXlWVGRQT3Vkb2tNUWVPLUZvTUpkMEN3?oc=5",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tiger escapes from rescue centre at Vandalur zoo",
+     "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The News Minute"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T17:33+05:30",
+     "score": 8.35,
+     "summary": "The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris",
+     "image": "https://th-i.thgim.com/public/incoming/vqg2lo/article71780275.ece/alternates/LANDSCAPE_1200/10214_22_10_2026_11_0_40_2_IMG_20261022_WA0037.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Tiger escapes from rescue centre at Vandalur zoo",
+       "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+       "publishedAt": "2026-12-05T17:33+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Red alert sounded after ‘man-eater’ tiger escapes Chennai’s Vandalur Zoo; drones, armed cops deployed",
+       "link": "https://www.hindustantimes.com/cities/others/maneater-tiger-escapes-from-chennai-zoo-high-alert-sounded-drones-armed-cops-deployed-101796467924891.html",
+       "publishedAt": "2026-12-05T16:22+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Injured Tiger Escapes From Rescue Centre Near Chennai, Drone Search Underway",
+       "link": "https://www.ndtv.com/chennai-news/injured-tiger-escapes-from-rescue-centre-near-chennai-drone-search-underway-12421324#publisher=newsstand",
+       "publishedAt": "2026-12-05T14:51+05:30"
+      },
+      {
+       "source": "The News Minute",
+       "title": "Tiger trapped for two killings escapes Chennai's Vandalur Zoo",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ19YeGktTjNJUGVPRDlHT0lIbmFRT01Jb0JIelRMMnRYbzZaZVRvZzJWVVpkNXdqMlNoOVphU045R3ZydzFOcUxYZXVCbHlEdW40U2JTelZscXlMRmhzVDh5MjZKQkw1NkVSTFJ2LWFtcGVtMWFPQ1VhR1AwTUNTQmVMMXhpNUhxcENESkF5YmF0SGwza2swVUZucUVpV2lndWRJ?oc=5",
+       "publishedAt": "2026-12-05T14:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "CNN",
+      "News On AIR",
+      "The Guardian",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T17:58+05:30",
+     "score": 7.22,
+     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-05T17:58+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+       "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+       "publishedAt": "2026-12-05T12:54+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
+       "publishedAt": "2026-12-05T13:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T16:20+05:30",
+     "score": 7.14,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-05T16:20+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T17:00+05:30",
    "generatedAt": "2026-12-05T17:21+05:30",
@@ -28806,214 +28994,6 @@
        "title": "Why India is betting Rs 11,000 crore on construction, infrastructure equipment manufacturing - explained",
        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQLU5qUWlZNmJ2LUFDdU43bi14TVJXM2tpTWRJZzkxQnRfcFhOZkMtZHdjbmJpbjZlYTN6ZGRpS1BjaDZTc2Y0dGpkZ2dSMVBfaFZocmN0ckpsUXJjSU1UWEtWUDZGSWZWWW1zOU9aNUtVekFjSm1BaVRkUXlsVGZWZVpkLVFBME1ybVB1VzZkWjRtek9mS3Bob1lDcXpyVWFmMEdjS3ZMSVhXMUp4d3JyNkt1OUd0ci0xMFAyeDMzajhtb1JCRVI4Y3FMTnQ2NG1tbTU4U1hUc0h6YVJBeEdEbTlIdFdDMWFTYjljdTFBV2ZwbElzRlE1ZVNKZWdBMkNScUl4TVlzVmJHb0oxZ242T29Iekk?oc=5",
        "publishedAt": "2026-11-25T17:08+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T18:00+05:30",
-   "generatedAt": "2026-11-25T18:46+05:30",
-   "feeds": 16,
-   "headlines": 328,
-   "stories": [
-    {
-     "title": "Murder accused attacked outside Pune court",
-     "link": "https://www.thehindu.com/news/national/maharashtra/murder-accused-attacked-outside-pune-court/article71742295.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-25T17:34+05:30",
-     "score": 9.3,
-     "summary": "While the attackers fled, police recovered two pistols and a magazine from the spot, an official said",
-     "image": "https://th-i.thgim.com/public/incoming/okcnf4/article71742331.ece/alternates/LANDSCAPE_1200/iStock-579777946%201.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Murder accused attacked outside Pune court",
-       "link": "https://www.thehindu.com/news/national/maharashtra/murder-accused-attacked-outside-pune-court/article71742295.ece",
-       "publishedAt": "2026-11-25T17:34+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Murder Accused's Hand Chopped Off With Machete, Then Shot Outside Pune Court",
-       "link": "https://www.ndtv.com/pune-news/murder-accuseds-hand-chopped-off-with-machete-then-shot-dead-outside-pune-court-12374587#publisher=newsstand",
-       "publishedAt": "2026-11-25T15:22+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Murder accused hacked with sickles, shot outside Pune court",
-       "link": "https://www.hindustantimes.com/india-news/man-attacked-with-sickles-shot-at-outside-pune-shivajinagar-court-assailants-flee-101795595444135.html",
-       "publishedAt": "2026-11-25T14:13+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Shooting outside Pune court: Assailants chop off man's hand before fleeing on bikes",
-       "link": "https://timesofindia.indiatimes.com/city/pune/mans-hand-chopped-off-in-sickle-assault-2-injured-as-assailants-open-fire-outside-pune-court/articleshow/136153900.cms",
-       "publishedAt": "2026-11-25T14:03+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Murder accused attacked with weapons outside Pune court, critically injured",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUFNac3VSSS0wNU1IWGxwQ3JBdnVLQ1hMQ1ROTV9UTkdBOEltUlFCazVzbnpqNEMyb2lnRVR2c2RuRk03bTJ2NFduQWN4M2Q4UlJZemlyNy1kczUxdlk1bldQM2FhNXBsRHhwdzF6SlY1eVNseWY4dXgtckZMLUNWMkpBMVdQdEdVOFdiaHJaNVJWd3I5TnhPU0N4VUJnYWFxUk4tTWNn0gGsAUFVX3lxTE1ZUTQwa19iTV9jbk5hMGlRQWMyTXFsRFQ3VUNucXhhRjZsSU0tbHR1aEc4WXNLX1dzQVFpbkstWmxoc1E2NWQ4RFBGMjYzTUl2OFhUc2ZtTlFLTGpTclhFNjV2SGZSRHV2dU51bXVxTlIzZjc1QWlkMVNZX09QUVBDWjZqQktqdkpYWnpBZ0Nwd1FsUDZKOHd1S3ZFTmFRZG5nSFRXRFM0M1JfYks?oc=5",
-       "publishedAt": "2026-11-25T13:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Comedian Yash Maheshwari booked in Patna over remarks on women observing Chhath",
-     "link": "https://www.thehindu.com/todays-paper/tp-national/comedian-yash-maheshwari-booked-in-patna-over-remarks-on-women-observing-chhath/article71742426.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T17:59+05:30",
-     "score": 8.37,
-     "summary": "The FIR was filed by the Patna Police after concerns that Yash Maheshwari's comments could affect social harmony and create hostility between communities.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/25/1600x900/yash_1795600390214_dic6_1795600390313_tmgG_dde7ef0e-43d7-4974-83bd-f6ee55a058c7_KNc2.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Comedian Yash Maheshwari booked in Patna over remarks on women observing Chhath",
-       "link": "https://www.thehindu.com/todays-paper/tp-national/comedian-yash-maheshwari-booked-in-patna-over-remarks-on-women-observing-chhath/article71742426.ece",
-       "publishedAt": "2026-11-25T17:59+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "FIR filed after comedian Yash Maheshwari's ‘derogatory’ remarks on Bihar women, Chhath Puja",
-       "link": "https://www.hindustantimes.com/india-news/fir-filed-after-comedian-yash-maheshwaris-derogatory-remarks-on-bihar-women-chhath-puja-101795600154274.html",
-       "publishedAt": "2026-11-25T15:53+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "YouTuber Yash Maheshwari's remarks on married women's sindoor during Chhath spark outrage; Patna Police r",
-       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOc2hEMU5rZm1JYWJNRnlyWUdoeDd3dHcza1hYdVBOQTNYQ3o4ZDRxM21jWmttQVBqRkVUc01WMDB3NW5IVlBBV0ZjcnFYZDR6UWxhZllYeGJtUE82Y0dOYlMwU2p5Nzdua2o1eUh5ck9zZHJOc2p0dWJGeElTTFRkR3VRMnh6T3VJd1J0ZmNBQ2RlSEc0TTFJU0FCNXJ1dGpMeks5MHJidkhGb1BqSXRHRXR6Rmg1d05vbTFmSlR1LU81LTlOMElNcC1lM2FQUUpXcFVkb2ozWmdGaUtDTHQybTdocDRZZkE2Z2FxZnJiMktQbFQ3LXVuWWQtbVRCYk1kMi1USVg1T0tTY2NnanF6UDdOV3o?oc=5",
-       "publishedAt": "2026-11-25T17:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Whether Yogi ji or someone else': Maurya says BJP's CM face to be decided after polls",
-     "link": "https://timesofindia.indiatimes.com/india/whether-yogi-ji-or-someone-else-keshav-prasad-maurya-says-bjps-cm-face-will-be-decided-after-assembly-polls/articleshow/136159067.cms",
-     "source": "Times of India",
-     "sources": [
-      "ANI News",
-      "Hindustan Times",
-      "India Today",
-      "Moneycontrol.com",
-      "The Times of India",
-      "Times of India",
-      "https://www.indiagazette.com/"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T16:40+05:30",
-     "score": 7.75,
-     "summary": "Maurya explained the Bharatiya Janata Party does not generally announce a chief minister candidate in advance",
-     "image": "https://static.toiimg.com/photo/msid-136159085,imgsize-65230.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Whether Yogi ji or someone else': Maurya says BJP's CM face to be decided after polls",
-       "link": "https://timesofindia.indiatimes.com/india/whether-yogi-ji-or-someone-else-keshav-prasad-maurya-says-bjps-cm-face-will-be-decided-after-assembly-polls/articleshow/136159067.cms",
-       "publishedAt": "2026-11-25T16:40+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Could be Yogi or someone else’: Keshav Prasad Maurya says BJP will pick CM after polls",
-       "link": "https://www.hindustantimes.com/india-news/could-be-yogi-adityanath-or-someone-else-up-deputy-cm-maurya-says-bjp-will-pick-cm-after-polls-101795597791794.html",
-       "publishedAt": "2026-11-25T14:39+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Whether Yogi ji or someone else': Keshav Prasad Maurya says BJP's CM face will be decided after UP assem",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRzNtbXptc21BeHI4aGxkZ0stS3BpemdOcmw5OWg1QmY4dnZtYWVqTnFjc2dfaHlfR1RXLUtWb0JyaDFNcS03dmVGSmRiZjdDWkhHa3pPQWFNY1kxZzk3TDNOckpiSURxbmRYQ3NHXzhXWXVOTzNvUEprTmhuMEhjQm02NHdNRWZQYnNrUHdkSkQ2eVpRS2Y5b2NTOXM1NTktWnd5NGt2ajVJaEFMSHBIS19NM080WjczVElHbW9udVRTOFllSDNJc3pQaEp0ZXNrdWU0SnAxN2g5aVUybFJxWnRvZ2xWR1RycUcxaGdQaWNULWw0TTUxWUNiZFpXdnRnUWtXUmZn?oc=5",
-       "publishedAt": "2026-11-25T16:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stokes eligible, Brook banned: Why two England stars have different auction status?",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ben-stokes-eligible-harry-brook-banned-why-two-england-stars-have-different-ipl-2027-auction-status/articleshow/136158052.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "IPL",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T17:57+05:30",
-     "score": 7.61,
-     "summary": "Ben Stokes registered for the IPL 2027 mini-auction, having missed the previous mega-auction. Harry Brook, however, is banned from the IPL until 2028 following his withdrawal after being picked by Delhi Capitals. The BCCI's regulations impose stricter penalties for players who withdraw after the auction. These measures aim to protect franchises from losing contracted players unexpectedly. Other players, including…",
-     "image": "https://static.toiimg.com/photo/msid-136161234,imgsize-104442.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Stokes eligible, Brook banned: Why two England stars have different auction status?",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ben-stokes-eligible-harry-brook-banned-why-two-england-stars-have-different-ipl-2027-auction-status/articleshow/136158052.cms",
-       "publishedAt": "2026-11-25T17:57+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "Why Stokes can enter the IPL 2027 auction but Brook can't",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckhvMWR5dDlvT2RKUDZ1bHllaXVtR09CTjFSR3hZZ19HZDQ1a0VRVVpraUo3N2hwZFI0YUl1UUkxSWRGWnF6MFRDMFdvNzFjUXQxcWdhRVdhRzg2TnVUeHhsZVBRSjIxWnJYQWtkcVNrdGg4OHdLRkxqczdYWi0wVTJLdDQyNjVvQTVXU1prU2s2cGxKUHoxR1ZuQUlvb3h4N2lN?oc=5",
-       "publishedAt": "2026-11-25T14:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court sets aside Allahabad High Court order for CBI, ED enquiries into DA complaint against Rahul Gandhi",
-     "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "Scroll.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T17:09+05:30",
-     "score": 7.48,
-     "summary": "The top court directs the Congress leader to be impleaded as a party in the High Court case",
-     "image": "https://th-i.thgim.com/public/incoming/hvvlsv/article71662966.ece/alternates/LANDSCAPE_1200/20261101410L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court sets aside Allahabad High Court order for CBI, ED enquiries into DA complaint against Rahul Gandhi",
-       "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-       "publishedAt": "2026-11-25T17:09+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court sets aside Allahabad HC order directing probe into Rahul Gandhi’s assets, orders fresh hearing",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-sets-aside-allahabad-hc-order-directing-probe-into-rahul-gandhi-s-assets-orders-fresh-hearing-101795597229111.html",
-       "publishedAt": "2026-11-25T14:41+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Sets Aside Allahabad HC Order For CBI, ED Verification Of Complaint Against Rahul Gandhi's...",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejZwWTM1ZE02dmp0QnB1eGRYdW9Ob0Z5YkdqRENhVUlJUlA2Ukxoa3NhdEowYzZlNU4xdE5McjJvNE1ULTRjWHl1V1ZJc3R2VDh5NHI4RW9zSmNiRWdwRWFyQkM1S0hkamVUc2JjMlYtQ2dlUGNVS2NJcVkxMEhwbHFIQzhDREhFZDlQaG9ZZFdBa2RVbGNlOUY2b3BhX3lON21MQWwyS0s4WlJkQ0owSzZWNHBSa3FBOGRnT2Izck11Zjlwck8yaWw2WTkzVEs0UTd4cVMtOWF1a3A0SnR3NnBndFFINk5PNlMwR0tMeGZxY3R6RjJ5dU15MjVhYTJBY01z0gGIAkFVX3lxTE84czlSNWY2Z2VISTdhMjEzekdNQ3BfYlVicmR5OGtKQmc0M0R4QkZvMXRrUEVYVlY1NUktdUdSWGJ1eHpTVndYUlplWFZVckJ2c3o0dlBUQWVmOEttMGVRQnhBTy1MejF3VVk5bHBUZklEbU5MOUdMekl0ajBiTnpnVHp5aTljY3Z1anNQLTRtb3JyNmxEOHRKYXotT09lUHA1NEQ4MWViUi1lOEUyWEE2YnVlU2FMeEpCMDBaTDZkd2ZXWnl6cHdtcEljRWpjTEFaeElkQ29aVmluU0NDSjZKT0M4Wm5oNEVWSHBwcHQxZXp0bVFaejZIaUNLRzdLSXc4TjRVcVZpTw?oc=5",
-       "publishedAt": "2026-11-25T13:19+05:30"
       }
      ]
     }
