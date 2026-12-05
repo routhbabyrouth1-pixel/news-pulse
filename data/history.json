@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-05T18:29+05:30",
+ "updated": "2026-12-05T19:36+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T19:00+05:30",
+   "generatedAt": "2026-12-05T19:36+05:30",
+   "feeds": 17,
+   "headlines": 342,
+   "stories": [
+    {
+     "title": "'Maatrubhumi: May War Rest in Peace' box office collection day 2",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-day-2-live-salman-khans-film-adds-rs-1-95-crore-to-the-tally-total-inches-toward-rs-10-crore-mark/articleshow/136478248.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cinema Express",
+      "Deccan Chronicle",
+      "Rediff.com",
+      "Sacnilk",
+      "Telugu360",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "Tupaki English"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-05T17:52+05:30",
+     "score": 10.84,
+     "summary": "Salman Khan's 'Maatrubhumi: May War Rest in Peace' opened modestly on December 4, earning Rs 6.75 crore net amid controversies and legal hurdles. On Day 2, it added Rs 1.95 crore net by 3 pm, taking its India total to Rs 8.70 crore net. The High Court ordered a song removed.",
+     "image": "https://static.toiimg.com/photo/msid-136478320,imgsize-339453.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Maatrubhumi: May War Rest in Peace' box office collection day 2",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-day-2-live-salman-khans-film-adds-rs-1-95-crore-to-the-tally-total-inches-toward-rs-10-crore-mark/articleshow/136478248.cms",
+       "publishedAt": "2026-12-05T16:39+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 16",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnhsWTh6T2NaLUowX3dZME9saHlVRzFjdEw5ZTlPbnBMSHFhRnpoT1dIWWhSSDZUaHJRUVVrZ2xzUXNVTzhoTTdDWEQzV1c5UVEwUk50SE0zWmVMYXlVOHBhcWc0YUllZEs5a1hfZmVtbUFaWlNKU0FTTkI0c3BjMmFfa29QbER1WUVraGpoUQ?oc=5",
+       "publishedAt": "2026-12-05T17:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+     "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "Jagran Josh",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-05T15:39+05:30",
+     "score": 9.84,
+     "summary": "Sonowal, in a post on X on Saturday, confirmed that all 33 Indian crew members are safe and accounted for, with no injuries reported.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/IRAN-CRISIS-HORMUZ-0_1796463580604_lCDl_1796463592874_08qD_43917e99-637e-4e64-a7d0-53bfa02a54d0_mVSX.JPG",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+       "link": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+       "publishedAt": "2026-12-05T15:11+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah",
+       "link": "https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Indian-flagged oil tanker targeted in projectile attack near UAE’s Fujairah",
+       "link": "https://indianexpress.com/article/india/indian-flagged-tanker-mt-desh-viraat-targeted-at-uae-fujairah-anchorage-indian-seafarers-10992850/",
+       "publishedAt": "2026-12-05T14:18+05:30"
+      },
+      {
+       "source": "The New Indian Express",
+       "title": "Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRTBIcmpFeWlJenFLSzF5U2EzUUNlZjJYNVpOeUt1UEdPZ1YtbDMxWm0xR1AycTZiXzJqalR1VFRLdFdyVTgtOHk4Qjd2ellYNnRkQ0I3V0tZY3BJZko2WXFOZ3YxSWU5WHp1NFhESjlZMzFOSmxqSmZpZURuLXJOc3h4cWlYXzRWV0wySXkyZkJYQlRsUTc0a1JEeXNFa3huNW9pQVg4REowZjBlV3F2ZDJIeFFEMVdzWnNtemZ1R01MaTRMamd0UFBwWQ?oc=5",
+       "publishedAt": "2026-12-05T15:39+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMzVpTm5hS2p6cFo0em84WGUwYzdKeTk0azYteXVaYVVremVVOU1NVUFkNVF4RXh0TnZlOFM3dmlDSFhPRjNZNVkyMmc3LTVrYXVTeW5VQ2pOTWRFSHZLLUlYaXFGZ2xGNkRvZzBEU3NhZFlTblkyWnVBUjBYRVB5SDJzdkp3dzJhVEFZdE5sRV90djk5WkppN2pSdXRBbk5XR3YxcTlCMmZGcXM1NUZtRTduMi0tT3BpRHUwSjZwcnhiem5mMEw4aS0zMVlRb1pkZlJMNHl1S1dBRFJOSHBJeW51aXlWVGRQT3Vkb2tNUWVPLUZvTUpkMEN3?oc=5",
+       "publishedAt": "2026-12-05T14:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tiger escapes from rescue centre at Vandalur zoo",
+     "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The New Indian Express",
+      "The News Minute"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T17:33+05:30",
+     "score": 6.96,
+     "summary": "The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris",
+     "image": "https://th-i.thgim.com/public/incoming/vqg2lo/article71780275.ece/alternates/LANDSCAPE_1200/10214_22_10_2026_11_0_40_2_IMG_20261022_WA0037.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Tiger escapes from rescue centre at Vandalur zoo",
+       "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+       "publishedAt": "2026-12-05T17:33+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Red alert sounded after ‘man-eater’ tiger escapes Chennai’s Vandalur Zoo; drones, armed cops deployed",
+       "link": "https://www.hindustantimes.com/cities/others/maneater-tiger-escapes-from-chennai-zoo-high-alert-sounded-drones-armed-cops-deployed-101796467924891.html",
+       "publishedAt": "2026-12-05T16:22+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Injured Tiger Escapes From Rescue Centre Near Chennai, Drone Search Underway",
+       "link": "https://www.ndtv.com/chennai-news/injured-tiger-escapes-from-rescue-centre-near-chennai-drone-search-underway-12421324#publisher=newsstand",
+       "publishedAt": "2026-12-05T14:51+05:30"
+      },
+      {
+       "source": "The News Minute",
+       "title": "Tiger trapped for two killings escapes Chennai's Vandalur Zoo",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ19YeGktTjNJUGVPRDlHT0lIbmFRT01Jb0JIelRMMnRYbzZaZVRvZzJWVVpkNXdqMlNoOVphU045R3ZydzFOcUxYZXVCbHlEdW40U2JTelZscXlMRmhzVDh5MjZKQkw1NkVSTFJ2LWFtcGVtMWFPQ1VhR1AwTUNTQmVMMXhpNUhxcENESkF5YmF0SGwza2swVUZucUVpV2lndWRJ?oc=5",
+       "publishedAt": "2026-12-05T14:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T16:20+05:30",
+     "score": 6.95,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+       "publishedAt": "2026-12-05T16:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+     "link": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Liverpool FC",
+      "Sky Sports",
+      "The Guardian",
+      "We Ain't Got No History"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T18:27+05:30",
+     "score": 6.89,
+     "summary": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+       "link": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+       "publishedAt": "2026-12-05T18:27+05:30"
+      },
+      {
+       "source": "We Ain't Got No History",
+       "title": "Chelsea vs. Liverpool, Premier League: Confirmed lineups; how to watch",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOay0zcEJJcEJSQ2FjNERNa3ljSGlPeThFa01mSGxWY1Ztb1lqN0VwSVVvUUhiVHk4VkIycTZ4U0NscG9yWElCd19kUldLTmtOZXdfZmVCaGpEZlNnLXJxeTVzbkFCaFZ1Q3BMeXJ0Y2k4V0tsUmxnWlNZYXBHenVCZ2tBU2lSbmhuVmM0S09ockNhay0wZDVfeEtJYjNVcjIzZWg2b3VsMmwtVGctM09BM2x1ZDFMbmlxTEFYTWpVZHZNZmdURDdj?oc=5",
+       "publishedAt": "2026-12-05T16:55+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T18:00+05:30",
    "generatedAt": "2026-12-05T18:29+05:30",
@@ -28816,184 +29014,6 @@
        "title": "Why Stokes can enter the IPL 2027 auction but Brook can't",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHNFMHhfZ3NBVE5kWTZaUnNRS3V3dlQ2Ry1TbnZFQnJmM0JkQ2RJX0d1X3ZkMWgxc3d2YVAzR0F5Ukl0bEFoQkVZWlZxcVdtdFhOTFFEUXhCb0RoUHlORURVTWxCYzVBcHdRWTR2d3ktb2U2aENoYTB6NHVaclNLc3hNeFFraV9GYUM1Q1BMQTdkNUJ3RmszcE43TEJId0VXeUVyNC1kcXFSUUROR1pWN0JtVUJKd1dGNnBZRXAtNng?oc=5",
        "publishedAt": "2026-11-25T20:36+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T20:00+05:30",
-   "generatedAt": "2026-11-25T20:32+05:30",
-   "feeds": 15,
-   "headlines": 320,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 6",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZjVks1NG1lQ0J1MWp4WXgwS2h6SGwyOC03WFhjeFRaQ0p6T0ZSWU02ZjRZbjh4Q1NGMzUwN3FuVE15WEFSMUsyQVYxOUlUWHhhSnB2OGxtYlNCZnpLaTNmdVg1aTBvQktHam9DQl84NzRyZkFQS0FsSmJxbGZ6bklZd29LQzBaSF9zTlpR?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "IMDb",
-      "NDTV",
-      "Nagaland Post",
-      "Rediff.com",
-      "Sacnilk",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T18:15+05:30",
-     "score": 9.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 6",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZjVks1NG1lQ0J1MWp4WXgwS2h6SGwyOC03WFhjeFRaQ0p6T0ZSWU02ZjRZbjh4Q1NGMzUwN3FuVE15WEFSMUsyQVYxOUlUWHhhSnB2OGxtYlNCZnpLaTNmdVg1aTBvQktHam9DQl84NzRyZkFQS0FsSmJxbGZ6bklZd29LQzBaSF9zTlpR?oc=5",
-       "publishedAt": "2026-11-25T18:15+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Comedian Yash Maheshwari booked in Patna over remarks on women observing Chhath",
-     "link": "https://www.thehindu.com/todays-paper/tp-national/comedian-yash-maheshwari-booked-in-patna-over-remarks-on-women-observing-chhath/article71742426.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T19:43+05:30",
-     "score": 8.08,
-     "summary": "The FIR was filed by the Patna Police after concerns that Yash Maheshwari's comments could affect social harmony and create hostility between communities.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/25/1600x900/yash_1795600390214_dic6_1795600390313_tmgG_dde7ef0e-43d7-4974-83bd-f6ee55a058c7_KNc2.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Comedian Yash Maheshwari booked in Patna over remarks on women observing Chhath",
-       "link": "https://www.thehindu.com/todays-paper/tp-national/comedian-yash-maheshwari-booked-in-patna-over-remarks-on-women-observing-chhath/article71742426.ece",
-       "publishedAt": "2026-11-25T19:43+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "FIR filed after comedian Yash Maheshwari's ‘derogatory’ remarks on Bihar women, Chhath Puja",
-       "link": "https://www.hindustantimes.com/india-news/fir-filed-after-comedian-yash-maheshwaris-derogatory-remarks-on-bihar-women-chhath-puja-101795600154274.html",
-       "publishedAt": "2026-11-25T15:53+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "YouTuber Yash Maheshwari's remarks on married women's sindoor during Chhath spark outrage; Patna Police r",
-       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOc2hEMU5rZm1JYWJNRnlyWUdoeDd3dHcza1hYdVBOQTNYQ3o4ZDRxM21jWmttQVBqRkVUc01WMDB3NW5IVlBBV0ZjcnFYZDR6UWxhZllYeGJtUE82Y0dOYlMwU2p5Nzdua2o1eUh5ck9zZHJOc2p0dWJGeElTTFRkR3VRMnh6T3VJd1J0ZmNBQ2RlSEc0TTFJU0FCNXJ1dGpMeks5MHJidkhGb1BqSXRHRXR6Rmg1d05vbTFmSlR1LU81LTlOMElNcC1lM2FQUUpXcFVkb2ozWmdGaUtDTHQybTdocDRZZkE2Z2FxZnJiMktQbFQ3LXVuWWQtbVRCYk1kMi1USVg1T0tTY2NnanF6UDdOV3o?oc=5",
-       "publishedAt": "2026-11-25T17:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stokes eligible, Brook banned: Why two England stars have different auction status?",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ben-stokes-eligible-harry-brook-banned-why-two-england-stars-have-different-ipl-2027-auction-status/articleshow/136158052.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "IPL",
-      "The Hindu",
-      "The New Indian Express",
-      "Times of India",
-      "sports.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T17:57+05:30",
-     "score": 7.32,
-     "summary": "Ben Stokes registered for the IPL 2027 mini-auction, having missed the previous mega-auction. Harry Brook, however, is banned from the IPL until 2028 following his withdrawal after being picked by Delhi Capitals. The BCCI's regulations impose stricter penalties for players who withdraw after the auction. These measures aim to protect franchises from losing contracted players unexpectedly. Other players, including…",
-     "image": "https://static.toiimg.com/photo/msid-136161234,imgsize-104442.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Stokes eligible, Brook banned: Why two England stars have different auction status?",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ben-stokes-eligible-harry-brook-banned-why-two-england-stars-have-different-ipl-2027-auction-status/articleshow/136158052.cms",
-       "publishedAt": "2026-11-25T17:57+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "Why Stokes can enter the IPL 2027 auction but Brook can't",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHNFMHhfZ3NBVE5kWTZaUnNRS3V3dlQ2Ry1TbnZFQnJmM0JkQ2RJX0d1X3ZkMWgxc3d2YVAzR0F5Ukl0bEFoQkVZWlZxcVdtdFhOTFFEUXhCb0RoUHlORURVTWxCYzVBcHdRWTR2d3ktb2U2aENoYTB6NHVaclNLc3hNeFFraV9GYUM1Q1BMQTdkNUJ3RmszcE43TEJId0VXeUVyNC1kcXFSUUROR1pWN0JtVUJKd1dGNnBZRXAtNng?oc=5",
-       "publishedAt": "2026-11-25T14:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC sets aside Allahabad HC order on CBI, ED enquiries into disproportionate assets complaint against Rahul Gandhi",
-     "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "Scroll.in",
-      "The Hindu",
-      "The Times of India",
-      "Verdictum"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T19:57+05:30",
-     "score": 7.15,
-     "summary": "Three-judge bench led by CJI India Surya Kant directs the Opposition leader be impleaded as a party, while relegating the case back to the High Court to be heard from the very threshold in open court by a fresh Bench of judges",
-     "image": "https://th-i.thgim.com/public/incoming/hvvlsv/article71662966.ece/alternates/LANDSCAPE_1200/20261101410L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "SC sets aside Allahabad HC order on CBI, ED enquiries into disproportionate assets complaint against Rahul Gandhi",
-       "link": "https://www.thehindu.com/news/national/supreme-court-sets-aside-allahabad-high-court-order-for-cbi-ed-enquiries-into-da-complaint-against-rahul-gandhi/article71741683.ece",
-       "publishedAt": "2026-11-25T19:57+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court sets aside Allahabad HC order directing probe into Rahul Gandhi’s assets, orders fresh hearing",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-sets-aside-allahabad-hc-order-directing-probe-into-rahul-gandhi-s-assets-orders-fresh-hearing-101795597229111.html",
-       "publishedAt": "2026-11-25T14:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Cabinet approves ₹11,000-crore scheme for domestic manufacturing of construction equipment",
-     "link": "https://www.thehindu.com/news/national/cabinet-approves-11000-crore-scheme-to-boost-cie-manufacturing-ecosystem-in-india/article71742124.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "News On AIR",
-      "PM India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T20:18+05:30",
-     "score": 7.05,
-     "summary": "The scheme aims to incentivise manufacturing of technologically advanced equipment",
-     "image": "https://th-i.thgim.com/public/incoming/n7xyh2/article71743194.ece/alternates/LANDSCAPE_1200/bl24-Think2-DCiGI0GRA79S.5.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Cabinet approves ₹11,000-crore scheme for domestic manufacturing of construction equipment",
-       "link": "https://www.thehindu.com/news/national/cabinet-approves-11000-crore-scheme-to-boost-cie-manufacturing-ecosystem-in-india/article71742124.ece",
-       "publishedAt": "2026-11-25T20:18+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Cabinet Clears Rs 11,000-Crore Push For Construction Equipment Manufacturing",
-       "link": "https://www.ndtv.com/india-news/cabinet-clears-rs-11-000-crore-push-for-construction-equipment-manufacturing-12376238#publisher=newsstand",
-       "publishedAt": "2026-11-25T19:05+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Why India is betting Rs 11,000 crore on construction, infrastructure equipment manufacturing - explained",
-       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQLU5qUWlZNmJ2LUFDdU43bi14TVJXM2tpTWRJZzkxQnRfcFhOZkMtZHdjbmJpbjZlYTN6ZGRpS1BjaDZTc2Y0dGpkZ2dSMVBfaFZocmN0ckpsUXJjSU1UWEtWUDZGSWZWWW1zOU9aNUtVekFjSm1BaVRkUXlsVGZWZVpkLVFBME1ybVB1VzZkWjRtek9mS3Bob1lDcXpyVWFmMEdjS3ZMSVhXMUp4d3JyNkt1OUd0ci0xMFAyeDMzajhtb1JCRVI4Y3FMTnQ2NG1tbTU4U1hUc0h6YVJBeEdEbTlIdFdDMWFTYjljdTFBV2ZwbElzRlE1ZVNKZWdBMkNScUl4TVlzVmJHb0oxZ242T29Iekk?oc=5",
-       "publishedAt": "2026-11-25T17:08+05:30"
       }
      ]
     }
