@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-05T10:30+05:30",
+ "updated": "2026-12-05T11:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T11:00+05:30",
+   "generatedAt": "2026-12-05T11:28+05:30",
+   "feeds": 16,
+   "headlines": 195,
+   "stories": [
+    {
+     "title": "Are banks open or closed today, December 5, 2026?",
+     "link": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-december-5-2026/articleshow/136453495.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "AstroVed",
+      "ETV Bharat",
+      "Hindustan Times",
+      "News18",
+      "Susan Miller Astrology Zone",
+      "The Economic Times",
+      "The Times of India",
+      "Vogue India",
+      "Yahoo",
+      "iDiva"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-05T07:00+05:30",
+     "score": 10.36,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Are banks open or closed today, December 5, 2026?",
+       "link": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-banks-open-or-closed-today-december-5-2026/articleshow/136453495.cms",
+       "publishedAt": "2026-12-05T07:00+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Cancer Horoscope Today: December 5, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55cXlsTV95Ykh6T2x0QWtZUlQyWjdkcVdvbVhFdjRSNlpNbkQ4ZWpBeXdNeF90Q3JWNmw4VnFFOHhaLWZGdE1qX2VUQjRFY0ZOOXNMaUNNdzF0SFZBM3JaOUNwLW9ieWZHa05XbjZVSWVkMXlhVlE?oc=5",
+       "publishedAt": "2026-12-05T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
+     "link": "https://timesofindia.indiatimes.com/world/us/i-made-the-first-move-what-jensen-huang-told-lawmakers-about-affair-with-alice-huang/articleshow/136470679.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Business Insider",
+      "CNBC",
+      "CNN",
+      "NDTV",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-05T09:55+05:30",
+     "score": 10.24,
+     "summary": "During questioning about the company's advanced chips reaching China, Jensen Huang acknowledged that AI chip smuggling and diversion were taking place.",
+     "image": "https://static.toiimg.com/photo/msid-136470736,imgsize-2005571.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
+       "link": "https://timesofindia.indiatimes.com/world/us/i-made-the-first-move-what-jensen-huang-told-lawmakers-about-affair-with-alice-huang/articleshow/136470679.cms",
+       "publishedAt": "2026-12-05T09:55+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "\"I Made 1st Move On Alice\": What Jensen Huang Said At US House Testimony",
+       "link": "https://www.ndtv.com/world-news/i-made-1st-move-on-alice-what-jensen-huang-said-at-us-house-testimony-6-takeaways-from-nvidia-ceo-jensen-huangs-testimony-12420291#publisher=newsstand",
+       "publishedAt": "2026-12-05T09:15+05:30"
+      },
+      {
+       "source": "Business Insider",
+       "title": "5 New Details About Jensen Huang's Affair With Alice Huang",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWk9RUFBaMm9KMGVCZ0NhbTBiSEljcDZuNjhuY2IyajNDS0J4a1QyS2lzM3lsZG0ySEVmZzltOVJmTEphVHNJcE83d0hBaWR0N0lwc0o3X09majBINWt3SUlUNVQwXzVwOEVTUG44VEJ1STJMdjJCSHVHVF9WMUNoQ0NJLU50Q21pbkZJZnVyMDdYa0x0N3h5RA?oc=5",
+       "publishedAt": "2026-12-05T08:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+     "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CNN",
+      "DW.com",
+      "Reuters",
+      "South China Morning Post",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T08:40+05:30",
+     "score": 8.28,
+     "summary": "Spokesperson for Australia's Foreign Affairs Department says two Australians have been taken hostage.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+       "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+       "publishedAt": "2026-12-05T08:40+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Barrick's Pakistan gold mine hit by attack, many killed",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/barrick-minings-gold-and-copper-project-in-pakistan-hit-by-attack-foreign-nationals-among-those-targeted-balochistan-liberation-army-balochistan-liberation-front-bla-blf-killed/articleshow/136468846.cms",
+       "publishedAt": "2026-12-05T07:45+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+       "publishedAt": "2026-12-05T07:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Truck fire in China tunnel traps vehicles; 26 dead",
+     "link": "https://timesofindia.indiatimes.com/world/china/22-dead-after-fire-breaks-out-in-chinas-traffic-tunnel/articleshow/136468869.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "Bloomberg.com",
+      "NDTV",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-05T07:43+05:30",
+     "score": 7.88,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136468957,imgsize-873676.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Truck fire in China tunnel traps vehicles; 26 dead",
+       "link": "https://timesofindia.indiatimes.com/world/china/22-dead-after-fire-breaks-out-in-chinas-traffic-tunnel/articleshow/136468869.cms",
+       "publishedAt": "2026-12-05T07:43+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "26 dead as truck fire traps vehicles in China tunnel",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/china-tunnel-fire-kills-22-after-truck-blaze-traps-vehicles/articleshow/136468851.cms",
+       "publishedAt": "2026-12-05T07:40+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "22 Dead After Truck Catches Fire In Tunnel In China, Trapping Many People",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNXl0MEU2ZVdIYy13MHJNZGtvWXRlLVRmd1RYTXRPQWRvNGVzdzB0Ti13MFpfQ2xOaGJhRGJoVURHaEZuTlM3SUI4QU5qS210a3BORkowUzFUYVFkbnNTcmhISUFmdXpsVEFXam52cU5VTlk3MHc2OU1IUTlDQWRqb0IybmxMQjhGQXdhSEF6S29ISHpDNmh1Z255MnZ5QjlzeTJpVTliNENOQnhieU5LTTl0YkFKNzlRUXFVcEtJUmR6RUlZazEzWlgzdXl1cUxOTkN6elF6VmNHeVk5ZE1hTw?oc=5",
+       "publishedAt": "2026-12-05T07:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump picks Mike Waltz as next White House press secretary",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+     "source": "The Guardian",
+     "sources": [
+      "CNN",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The New York Times",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-05T11:14+05:30",
+     "score": 7.71,
+     "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will…",
+     "image": "https://i.guim.co.uk/img/media/80b8029e336a5e1a5beebb2432acdce634ba142b/912_470_4052_3242/master/4052.jpg?width=140&quality=85&auto=format&fit=max&s=24f60fba4d8920a4ecd92734167b3e40",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Trump picks Mike Waltz as next White House press secretary",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+       "publishedAt": "2026-12-05T11:14+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Trump Names UN Ambassador Michael Waltz As New White House Press Secretary",
+       "link": "https://www.ndtv.com/world-news/trump-names-michael-waltz-as-white-house-press-secretary-weeks-after-katie-zacharias-5-day-stint-12420385#publisher=newsstand",
+       "publishedAt": "2026-12-05T10:23+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Mike Waltz to replace Karoline Leavitt as White House press secy, Trump announces",
+       "link": "https://timesofindia.indiatimes.com/world/us/mike-waltz-to-replace-karoline-leavitt-as-white-house-press-secretary-trump-announces/articleshow/136470823.cms",
+       "publishedAt": "2026-12-05T10:03+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T10:00+05:30",
    "generatedAt": "2026-12-05T10:30+05:30",
@@ -28771,199 +28971,6 @@
        "title": "Shenzhou 24: Pakistan's first astronaut goes to space aboard Chinese rocket",
        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waThhbmJqRWF3ZGt6anVBb3I2WUNiams4QmFhbkUzbU5KSkNxd2lyUm56RVdjb3NXMU8wQVkyTVl6NVZuN2tyVTNfcU5MLXBKWHItR1ZB?oc=5",
        "publishedAt": "2026-11-25T09:16+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T10:00+05:30",
-   "generatedAt": "2026-11-25T10:36+05:30",
-   "feeds": 16,
-   "headlines": 231,
-   "stories": [
-    {
-     "title": "After Ensuring His Nvidia Comeback, Trump Says He May Pardon Jensen Huang",
-     "link": "https://www.ndtv.com/world-news/after-ensuring-his-nvidia-comeback-trump-says-he-may-pardon-jensen-huang-12373243#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "CNBC",
-      "CNN",
-      "Mint",
-      "NDTV",
-      "The Economic Times",
-      "The Economist",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T08:44+05:30",
-     "score": 11.19,
-     "summary": "Trump also said he has thought about having the US government take a stake in Nvidia, saying, \"It's probably not too late.\"",
-     "image": "https://c.ndtvimg.com/2026-11/56qsvsvs_trump-jensen-huang_625x300_25_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "After Ensuring His Nvidia Comeback, Trump Says He May Pardon Jensen Huang",
-       "link": "https://www.ndtv.com/world-news/after-ensuring-his-nvidia-comeback-trump-says-he-may-pardon-jensen-huang-12373243#publisher=newsstand",
-       "publishedAt": "2026-11-25T08:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Trump says Huang pardon is ‘always an option’",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-jensen-huang-pardon-is-always-an-option-floats-us-stake-in-nvidia/articleshow/136145963.cms",
-       "publishedAt": "2026-11-25T07:54+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Trump says pardon to Nvidia CEO Jensen Huang ‘an option’ but wants him to ‘tell the truth’ to Congress",
-       "link": "https://www.livemint.com/news/us-news/trump-willing-to-pardon-jensen-huang-if-necessary-says-i-want-him-to-just-tell-the-truth-before-congress-next-week-11795569164841.html",
-       "publishedAt": "2026-11-25T06:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "‘Always an option’: Trump open to pardoning Nvidia CEO Jensen Huang",
-       "link": "https://timesofindia.indiatimes.com/world/us/its-always-an-option-trump-open-to-pardoning-nvidia-ceo-jensen-huang-urges-him-not-to-plead-fifth-before-congress/articleshow/136144738.cms",
-       "publishedAt": "2026-11-25T05:57+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Nvidia's Jensen Huang says he is in therapy as comeback rally fades",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUVDaGNpcDdfWkJ0ZEpvTXRkSmNxVm5Ha1hZbjZSRnRvOWRRaFB6cWNxNU5odTl5dl9lT19LenRFaVA2ZUFpR1RsZjBqdTVjcTJOTFp0ck9HU3BVb3loUVVmczhLN253WkhNRUlfUjdxelJYNnk5dW1QQTFndkJhem1hb2VJb1JFSGstVUxXLVNodlVfUEZtWnlYa1FaZVE5YzFMZHlfazl2MGNSZGdMcHFtUGNXbG1BYWs3UTBiMnhmakJodURoRzN30gHQAUFVX3lxTE5TbUMtbUZlTVp4QVhVS2ttVl9WdzMwY21lRGY2Q2N1aWtwS3RJSTJUQTJJQ1EzcmF1U0M1RlV0akdxVUw2c1JCblhoTHAxVi0xbEh4VWpOLUx1QmJwWWpkZ1BWOHE5RER3MWlqQ2lUb1dLd2NNUUx0VEVFNFpwT0JDRmtGTnhQaDdPYkh6N3ljcm1DQk9jMW1VVEx2bG1IRDg5dGRwQy0zVjJuUFlqblJhZThTVDBHMVJDRFBXbWFKR1BNLTRrOUVMZDh3YTNHeDE?oc=5",
-       "publishedAt": "2026-11-25T07:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aries Horoscope Today: November 25, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tYmRYY3MwcERjalMwVm5LLXdRaWRpQlgzS0ppQjBWM0xBNDVNc2xzSnU4QWg4enJzaG9fOXF3NVVORTQ5LU1FVjh6MkgzMW1pSDIzTU50Mm81V2dINUVhekh0UWhNSy1tbHRFVmlfdmNsdlF0c3c?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "ETV Bharat",
-      "India Today",
-      "News18",
-      "Odisha TV",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "Yahoo",
-      "YourTango"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-25T05:50+05:30",
-     "score": 9.3,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: November 25, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tYmRYY3MwcERjalMwVm5LLXdRaWRpQlgzS0ppQjBWM0xBNDVNc2xzSnU4QWg4enJzaG9fOXF3NVVORTQ5LU1FVjh6MkgzMW1pSDIzTU50Mm81V2dINUVhekh0UWhNSy1tbHRFVmlfdmNsdlF0c3c?oc=5",
-       "publishedAt": "2026-11-25T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "China launches Shenzhou-24 carrying first Pakistani astronaut to space station",
-     "link": "https://timesofindia.indiatimes.com/world/china/china-launches-shenzhou-24-spacecraft-carrying-first-pakistani-astronaut-to-its-space-station-90-experiments-planned/articleshow/136144937.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T06:47+05:30",
-     "score": 7.86,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136146938,imgsize-99197.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "China launches Shenzhou-24 carrying first Pakistani astronaut to space station",
-       "link": "https://timesofindia.indiatimes.com/world/china/china-launches-shenzhou-24-spacecraft-carrying-first-pakistani-astronaut-to-its-space-station-90-experiments-planned/articleshow/136144937.cms",
-       "publishedAt": "2026-11-25T06:20+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "China’s Shenzhou-24 space flight takes off with Pakistani national as first foreign astronaut",
-       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeVZocTdxaWY0XzhlRkltTlZ6ZV83TlFNZkpqOEd5NmlVc2dBOE00Q01Sdy1KQzd0Uy0xYjRFSndKQ2hScVNZVWRXTHU2WFFPaTI4V3ViZHZiSzlrdFdtZUM2ekR3WURiZkt6TWpLdEYwRkphT2xyZ2h4dERtcVFGU2pMdUpnNlZPX2VyOXVBSHd1QTBTMVpUU0Z3bWx5Q0NaQ1VnUW9JcjlUeTJOSG9BemVTcWZoeXdMaGJtekpxNHo3SGhUMUp0MUlTSS1uZVZEMFY2MDNwUnl1bVRfbF9fZFhQeFlyejVHdVHSAfABQVVfeXFMTkFabUtBTUQzdTlXN0VlM0VnVVlxQVh6R0Q3MEZ6bkFaQ1g2RjVmT3dmVmdoamJvcU9BWldPUHlKMTRkYXlLdTRZTVpwa0ZaeVRveFlhVFRNaUpOc1k3MElROW8xZTZQTWQ4S0lCdEhMcnY4LTM5T3FKVGxqU0VNZTJfTWhkUVU5YmVrbnlxVjBGX0p2M0x6dTA3bnN5dUR5WmV3YzEwQUpmTEY4TU96cjhPeHpzUDVWbnhyUjRKT0ZOazFkOGdyektpOVkwbk50a2VERTlad1NnQUZJODBPVEtHUGRSTnFkZlVfNDY3ajAx?oc=5",
-       "publishedAt": "2026-11-25T06:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "6 missing after Cessna plane crashes off Mississippi coast in US",
-     "link": "https://timesofindia.indiatimes.com/world/us/2-children-among-6-feared-missing-after-aircraft-crashes-into-waters-off-mississippi/articleshow/136146338.cms",
-     "source": "Times of India",
-     "sources": [
-      "CNN",
-      "Corsicana Daily Sun",
-      "KTBS 3",
-      "The Guardian",
-      "The Times of India",
-      "Times of India",
-      "WLOX"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-25T08:26+05:30",
-     "score": 7.7,
-     "summary": "A search operation is under way off Mississippi’s coast after a Cessna aircraft carrying six people, including two children, crashed near Horn Island on Tuesday. The US Coast Guard has deployed rescue teams and recovered aircraft debris, a life raft and three life jackets. However, no passengers had been located as of the latest update. The NTSB will lead the investigation.",
-     "image": "https://static.toiimg.com/photo/msid-136146498,imgsize-1707039.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "6 missing after Cessna plane crashes off Mississippi coast in US",
-       "link": "https://timesofindia.indiatimes.com/world/us/2-children-among-6-feared-missing-after-aircraft-crashes-into-waters-off-mississippi/articleshow/136146338.cms",
-       "publishedAt": "2026-11-25T08:26+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Rescue crews search for six people after plane crash off Mississippi coast",
-       "link": "https://www.theguardian.com/us-news/2026/nov/24/mississippi-plane-crash",
-       "publishedAt": "2026-11-25T07:47+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "2 children among 6 feared missing after aircraft crashes into waters off Mississippi",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPekltMjFvdFYwdzVSTm9LYll5V1kxSlAzMVRBck1CTzAxajVIZ21KT1A2RjQ3aXk5WkpVR1NYUjlLd3lhb1NXN0xwazM2dDduMUJwVjgyNjRRQ1YwellLQU16cDA2WmdnVHg2R1kwcWxSd1N3aU4ydl85aGI2M3dIVllidWRaVmRQOHVhYXF3ZVQxQ2pCM2ZMV2lYaUh6ejhnRHFETE5EVnBXbGNWQjZiemxDLVlDU1hvN1Q0T054VHJoLUp1Z2gzdUxjTjIwT1JSbXg2MGdqOGVueEthcHBNLWJ2N1lsenMwMGZB?oc=5",
-       "publishedAt": "2026-11-25T08:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gadi Eisenkot Clinches 1st Coalition Partner In Race To Become Israel's PM",
-     "link": "https://www.ndtv.com/world-news/gadi-eisenkot-clinches-1st-coalition-partner-in-race-to-become-israels-pm-12373393#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "Daily Sabah",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The Times of Israel"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T10:22+05:30",
-     "score": 7.46,
-     "summary": "Eisenkot's centre-right Yashar party and patchwork coalition partners hold just 48 seats. But they have potential allies in the parties representing Israel's Arab minority, which hold 19 seats and are aligned with Eisenkot in their vehement opposition to Netanyahu.",
-     "image": "https://c.ndtvimg.com/2026-11/l2vpavn_middle-east_625x300_25_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Gadi Eisenkot Clinches 1st Coalition Partner In Race To Become Israel's PM",
-       "link": "https://www.ndtv.com/world-news/gadi-eisenkot-clinches-1st-coalition-partner-in-race-to-become-israels-pm-12373393#publisher=newsstand",
-       "publishedAt": "2026-11-25T10:22+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-       "link": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss",
-       "publishedAt": "2026-11-25T07:00+05:30"
       }
      ]
     }
