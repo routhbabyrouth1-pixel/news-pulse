@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-05T05:24+05:30",
+ "updated": "2026-12-05T06:49+05:30",
  "hours": [
+  {
+   "hour": "2026-12-05T06:00+05:30",
+   "generatedAt": "2026-12-05T06:49+05:30",
+   "feeds": 16,
+   "headlines": 120,
+   "stories": [
+    {
+     "title": "US F-16 Goes Down Near Strait Of Hormuz, Trump Says Pilot \"In Great Shape\"",
+     "link": "https://www.ndtv.com/world-news/us-f-16-goes-down-near-strait-of-hormuz-pilot-rescued-report-12419938#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "AP News",
+      "CNN",
+      "NDTV",
+      "The Times of India",
+      "The Times of Israel"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T05:50+05:30",
+     "score": 7.33,
+     "summary": "An F-16 jet fighter went down near the Strait of Hormuz on Friday and the pilot was rescued by an American drone boat, the Wall Street Journal reported citing people familiar with the matter.",
+     "image": "https://c.ndtvimg.com/2025-08/hndr1po8_f-16_650x400_13_August_25.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US F-16 Goes Down Near Strait Of Hormuz, Trump Says Pilot \"In Great Shape\"",
+       "link": "https://www.ndtv.com/world-news/us-f-16-goes-down-near-strait-of-hormuz-pilot-rescued-report-12419938#publisher=newsstand",
+       "publishedAt": "2026-12-05T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Militants Attack Pakistan Mining Camp, Take Foreigners Hostage",
+     "link": "https://www.ndtv.com/world-news/militants-attack-pakistans-reko-diq-mining-camp-take-foreigners-hostage-12419976#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "CNN",
+      "Geomechanics.io",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T05:46+05:30",
+     "score": 6.57,
+     "summary": "The provincial government said militants had \"taken certain hostages including foreign nationals\" in the attack on the Reko Diq mining project in Chagai district.",
+     "image": "https://c.ndtvimg.com/2026-12/o59dd7prr_pakista-militant-attack_625x300_05_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Militants Attack Pakistan Mining Camp, Take Foreigners Hostage",
+       "link": "https://www.ndtv.com/world-news/militants-attack-pakistans-reko-diq-mining-camp-take-foreigners-hostage-12419976#publisher=newsstand",
+       "publishedAt": "2026-12-05T05:46+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Militants attack Barrick Mining's Reko Diq project in Pakistan's Balochistan, take foreign nationals host",
+       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVVJJSDdnMmtKQlJXQnAwZzBwbWJIY1J5THM1RHJmaEVXUkgwdi1LZnYySmFROHFGQnhGUGZPYjNtamRKaGFPaEdaUTdZWFNxeGRqMmNGcDl4N016cUpVekNlckZjRWRrOW1obE9FVXktWGhkT0xWYmNQdUh2dE52WWVNRmo0OTBlSVZHNlVsVHJhUW5KODZRZ1llT01CZEQ2Q1drRFdzdHFwMW1XX1pSLXI5VC1OTl9ueVBvRUpFZWYyNmQ3TDIyTkt6N1FoWW50emt3aWYyOFJMbl9kSFQ2X1NtWW5jdFZMQnRMY0hqdmpieHN6UXZ5V185a3k2UWxYd2FVUU13MzRmdFk3dnpZ?oc=5",
+       "publishedAt": "2026-12-05T04:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eetha Box Office Day 1 (Early Trends): Did Shraddha Kapoor Surpass Opening Day Collection Of Stree, Opening Better Than Maatrubhumi?",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtd0JmOWtIR25tMEN5eXRRT3ZONG10Z0VpRmJITVdqNWpueWlVdDZMX2xJZ2s3U09JZVJoTDRnNXc2eHVZMXF3Z0Z1Q2JGN0RMUUR2bk5rbUZhd1U0dk5BbVhn?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "IMDb",
+      "MissMalini",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T03:45+05:30",
+     "score": 6.24,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Eetha Box Office Day 1 (Early Trends): Did Shraddha Kapoor Surpass Opening Day Collection Of Stree, Opening Better Than Maatrubhumi?",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtd0JmOWtIR25tMEN5eXRRT3ZONG10Z0VpRmJITVdqNWpueWlVdDZMX2xJZ2s3U09JZVJoTDRnNXc2eHVZMXF3Z0Z1Q2JGN0RMUUR2bk5rbUZhd1U0dk5BbVhn?oc=5",
+       "publishedAt": "2026-12-05T03:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "BBC",
+      "Barron's",
+      "CNBC",
+      "CNN",
+      "Reuters"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T04:43+05:30",
+     "score": 6.15,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+       "publishedAt": "2026-12-05T04:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive?",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5",
+     "source": "European AIDS Treatment Group",
+     "sources": [
+      "Al Jazeera",
+      "European AIDS Treatment Group",
+      "European Centre for Disease Prevention and Control (ECDC)",
+      "Gates Foundation",
+      "The Assam Tribune"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-05T05:20+05:30",
+     "score": 5.79,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "European AIDS Treatment Group",
+       "title": "JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive?",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5",
+       "publishedAt": "2026-12-05T05:20+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-05T05:00+05:30",
    "generatedAt": "2026-12-05T05:24+05:30",
@@ -28778,152 +28917,6 @@
        "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
        "publishedAt": "2026-11-25T02:50+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-25T05:00+05:30",
-   "generatedAt": "2026-11-25T05:19+05:30",
-   "feeds": 16,
-   "headlines": 189,
-   "stories": [
-    {
-     "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-     "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-     "source": "The Guardian",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-25T02:50+05:30",
-     "score": 7.34,
-     "summary": "Sindarov and Gukesh play to 38-move draw in Game 1 Explainer: all your pre-match questions, answered Sindarov interview: ‘I can’t play games just for fun’ Play through 22 famous world championship games The players have shaken hands and we’re off! We have a Berlin defense of the Ruy Lopez ( 1 e4 e5 2 Nf3 Nc6 3 Bb5 Nf6 ), one of the most thoroughly analyzed openings in modern chess. The Berlin famously helped…",
-     "image": "https://i.guim.co.uk/img/media/ff74655d2b2693af717a530bd7a81126acee9c9d/514_0_6633_5307/master/6633.jpg?width=140&quality=85&auto=format&fit=max&s=7f4b9a09b4ff8b14dd673ecb2af4a689",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-       "link": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-       "publishedAt": "2026-11-25T01:34+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNFZPLTctTkQ4Qk1abDI4UHR6QlNuT1hnR3pmWDRINGx1UTkxRjRvb2lNcHg3RTA4SUFrODdhRnJ0Z0VyWEY3LVpiNldaQ3p2bkxrYnlzb3VlU05OQ0IzelFHRzhLQWoxUi1mUEM2ZF9JRmx2LV9aaVZEOWs4Zw?oc=5",
-       "publishedAt": "2026-11-25T02:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Black Friday Streaming Deals Offered By Disney+, HBO Max, Paramount+, Peacock & More",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWcyUjFNNndhcWF0ZzF4VzBkMnkyc05aOEZNdHlORWFZVXFkVURCakJ3dWx2UF9SaVh6WmFvRVlfa1dZMFpKdkd4Yk8zUmdob1RIZDBNTlJmdnNISEV2WlU0aUhGSDhEaHNUN2NwN2dNTTBqb1FzMUI2UzBaUk52N2RpU2w3NUhPSlNVaTJ1U3RYdVRJN2pQQzU2RnBoYTRGd1BnYg?oc=5",
-     "source": "Deadline",
-     "sources": [
-      "Deadline",
-      "Louder",
-      "Mashable",
-      "The Verge",
-      "Yahoo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T03:19+05:30",
-     "score": 7.17,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Deadline",
-       "title": "Black Friday Streaming Deals Offered By Disney+, HBO Max, Paramount+, Peacock & More",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWcyUjFNNndhcWF0ZzF4VzBkMnkyc05aOEZNdHlORWFZVXFkVURCakJ3dWx2UF9SaVh6WmFvRVlfa1dZMFpKdkd4Yk8zUmdob1RIZDBNTlJmdnNISEV2WlU0aUhGSDhEaHNUN2NwN2dNTTBqb1FzMUI2UzBaUk52N2RpU2w3NUhPSlNVaTJ1U3RYdVRJN2pQQzU2RnBoYTRGd1BnYg?oc=5",
-       "publishedAt": "2026-11-25T03:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sooryavanshi, 15, blasts 204 off 53 balls for India A",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZyYkNiWlh4RzFIOW9BRkFJaHdTSzhxcERlbmlkZS1NSzdqS3R6WmwxWEJzd21adkE4MEJKMTA5aG0zUVZUT1NxNmdXX2NqR2p4SHV1emRMYXdyaHI5ekYyTFlWelZyb1B4M2hGQkZtUUh5VGVJRWRrU1pCRnRjYTNiM213MTAzQVhWeVFhNERSZnQtc0dEUVNMTGg?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Reuters",
-      "Telegraph India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-11-25T04:41+05:30",
-     "score": 6.4,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Sooryavanshi, 15, blasts 204 off 53 balls for India A",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZyYkNiWlh4RzFIOW9BRkFJaHdTSzhxcERlbmlkZS1NSzdqS3R6WmwxWEJzd21adkE4MEJKMTA5aG0zUVZUT1NxNmdXX2NqR2p4SHV1emRMYXdyaHI5ekYyTFlWelZyb1B4M2hGQkZtUUh5VGVJRWRrU1pCRnRjYTNiM213MTAzQVhWeVFhNERSZnQtc0dEUVNMTGg?oc=5",
-       "publishedAt": "2026-11-25T04:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-24T23:37+05:30",
-     "score": 6.35,
-     "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e165/live/ec246c40-e825-11f1-93d4-6d580946ad80.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-       "link": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Saurav Das CJP: Indian government has 'lost the plot' says 'cockroach' party leader after being barred from UK flight",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VNUtERkNONUJCS0FzdTgzcW1QQlJzX0lLQ0tqaEpOLTZ0WnRUaEl6TE9zQ2JKLWdjc2VtRjBnUWJtOG9QdmsyZ3hJcXRYMnNETVphVE9JWFB0bEk?oc=5",
-       "publishedAt": "2026-11-24T23:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia's Huang said he violated code of conduct, source says",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREIyb09ET2cwa3ZHekpYQnpBWFo5YlBseEduVVpKTUJsM3UzWXhCVHk2SFlNempwczc3NFpjWWtsLTBuQzkwX01DSWowcUFhaVVxOVZrNEh1YXJLcHJwenRhc3VyQWVkSW1zRll3NXRKTWhlTnhwZ1Y3RXhaNl9wakY0OGNid0x4RkdjNThHSGZMdVVVYTgxV2xZZDR5NVZzNXk3RXczTU1RUThya1JrRFV5Wnp3a3V3bzVDaWljbnlWN20t?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "CNBC",
-      "NVIDIA Newsroom",
-      "Reuters",
-      "The Guardian",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-25T03:48+05:30",
-     "score": 6.0,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Nvidia's Huang said he violated code of conduct, source says",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREIyb09ET2cwa3ZHekpYQnpBWFo5YlBseEduVVpKTUJsM3UzWXhCVHk2SFlNempwczc3NFpjWWtsLTBuQzkwX01DSWowcUFhaVVxOVZrNEh1YXJLcHJwenRhc3VyQWVkSW1zRll3NXRKTWhlTnhwZ1Y3RXhaNl9wakY0OGNid0x4RkdjNThHSGZMdVVVYTgxV2xZZDR5NVZzNXk3RXczTU1RUThya1JrRFV5Wnp3a3V3bzVDaWljbnlWN20t?oc=5",
-       "publishedAt": "2026-11-25T03:48+05:30"
       }
      ]
     }
