@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-06T23:15+05:30",
+ "updated": "2026-12-07T00:19+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T00:00+05:30",
+   "generatedAt": "2026-12-07T00:19+05:30",
+   "feeds": 16,
+   "headlines": 258,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 3",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Gulte",
+      "India News Network",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T23:41+05:30",
+     "score": 13.01,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 3",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+       "publishedAt": "2026-12-06T23:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Congress wins big in Ladakh hill council and municipal committee polls",
+     "link": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T22:11+05:30",
+     "score": 10.14,
+     "summary": "Party secures 50 of 100 seats in Ladakh Autonomous Hill Development Council elections, BJP gets 20; Congress also wins control of Leh Municipal Committee",
+     "image": "https://th-i.thgim.com/public/incoming/4lq157/article71783221.ece/alternates/LANDSCAPE_1200/TH04-Peerzada-IG2NGSUP8L.3.jpg.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Congress wins big in Ladakh hill council and municipal committee polls",
+       "link": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+       "publishedAt": "2026-12-06T22:11+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Congress wins 50 of 97 seats in Ladakh polls",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-sweeps-ladakh-hill-council-polls-wins-50-of-97-seats-bjp-gets-20/articleshow/136504572.cms",
+       "publishedAt": "2026-12-06T21:56+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Congress Sweeps Ladakh Council Polls, BJP Wins Fewer Seats Than Independents",
+       "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+       "publishedAt": "2026-12-06T19:04+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "HT Evening News Brief December 6: Congress wins Ladakh council polls, INDIA bloc rift widens and more",
+       "link": "https://www.hindustantimes.com/india-news/ht-evening-brief-december-6-congress-wins-ladakh-hill-council-polls-india-bloc-rjd-ncp-sp-kirti-azad-eetha-top-news-101796559805139.html",
+       "publishedAt": "2026-12-06T18:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+     "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Arabiya English",
+      "Al Jazeera",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T23:05+05:30",
+     "score": 8.29,
+     "summary": "Sunday's attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "image": "https://c.ndtvimg.com/2025-11/mshe53gs_riyadh-generic_625x300_09_November_25.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+       "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+       "publishedAt": "2026-12-06T23:05+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Immediate Reaction: Athletic Bilbao 1-1 Real Madrid",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkxxU0ZRLTZQWjB4QXZYOV9XMU5FaTFvTFN0dnh1WUNxWHZNX3pDZVdkV184OUNSVmIwS0xKVms5YW04bnh5anlyQmtpdkNzQk5weDFnX3RLNE4wM2VkbWtKTUZ3d2Jwdm1iWGFPaVZxYlkyWDVQRjBaSjhFZXlkODM1SDhISXFnb2h0ZVhvVExUZ0NGVmZ4OFpuQnVPTzJTMTVJMVJtQmRObGw4ckJfdw?oc=5",
+     "source": "Managing Madrid",
+     "sources": [
+      "Barca Blaugranes",
+      "Goal.com",
+      "MARCA",
+      "Managing Madrid",
+      "Mashable",
+      "Sports Illustrated",
+      "The Guardian"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T22:44+05:30",
+     "score": 7.78,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Managing Madrid",
+       "title": "Immediate Reaction: Athletic Bilbao 1-1 Real Madrid",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkxxU0ZRLTZQWjB4QXZYOV9XMU5FaTFvTFN0dnh1WUNxWHZNX3pDZVdkV184OUNSVmIwS0xKVms5YW04bnh5anlyQmtpdkNzQk5weDFnX3RLNE4wM2VkbWtKTUZ3d2Jwdm1iWGFPaVZxYlkyWDVQRjBaSjhFZXlkODM1SDhISXFnb2h0ZVhvVExUZ0NGVmZ4OFpuQnVPTzJTMTVJMVJtQmRObGw4ckJfdw?oc=5",
+       "publishedAt": "2026-12-06T22:44+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpxZW5CdTFZOURhMWphLVZidkhZSXdxMExrMnYwX0tnM1FXSVQ1XzFqSVZzblJyZFVjSmhtLXJYQ2ZKVXlpUUl1Qi1xTkY3Y294LWZuZEJDZzdnMmlnWE9FdWpURGZqQWtQS2JMckZMMnpDcHg4cmM4UEZlU1doRW0zM1FOWW9nenUtLW9wLXIwMnMwVEVZR0V6VXRnZTlGdTRuck1pNFdqekNnYUtyV2hJQVZReEEzbWpiZE9uekZxSC1ocEh6TjJqTGZOYTZ0dzdUNHQ5V1NQUlVX0gHiAUFVX3lxTE5LRHVudTRWeTdDTnRNd2JEVWxjZFlXV05jQ3ZkTFFtZkdFNHlkMENnZGhJUURhU2lYVnpCMzdmWWxGMm1tSnFOTDNkLVpsMF8zTjI5R0tiY1Y0RE9wWGo0RjNLSWhiRTFpRzA0WnN6NnpHbFJsWl83a0hKajNZUkVFRWFxMmJ6MTQ1dEdPakRvM2dGanNWN2ZtNkwtYTJzcG9QeV96Um5jOExMNUZDZ0h0bjdSSEprTTZPeWlQd3l1eWFhcEtaTC1BUXUzdkNDQU9WM1BPcWRYSU8wTktFQmhFeGc?oc=5",
+     "source": "Business Standard",
+     "sources": [
+      "Business Standard",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Economic Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T23:10+05:30",
+     "score": 7.31,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Business Standard",
+       "title": "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpxZW5CdTFZOURhMWphLVZidkhZSXdxMExrMnYwX0tnM1FXSVQ1XzFqSVZzblJyZFVjSmhtLXJYQ2ZKVXlpUUl1Qi1xTkY3Y294LWZuZEJDZzdnMmlnWE9FdWpURGZqQWtQS2JMckZMMnpDcHg4cmM4UEZlU1doRW0zM1FOWW9nenUtLW9wLXIwMnMwVEVZR0V6VXRnZTlGdTRuck1pNFdqekNnYUtyV2hJQVZReEEzbWpiZE9uekZxSC1ocEh6TjJqTGZOYTZ0dzdUNHQ5V1NQUlVX0gHiAUFVX3lxTE5LRHVudTRWeTdDTnRNd2JEVWxjZFlXV05jQ3ZkTFFtZkdFNHlkMENnZGhJUURhU2lYVnpCMzdmWWxGMm1tSnFOTDNkLVpsMF8zTjI5R0tiY1Y0RE9wWGo0RjNLSWhiRTFpRzA0WnN6NnpHbFJsWl83a0hKajNZUkVFRWFxMmJ6MTQ1dEdPakRvM2dGanNWN2ZtNkwtYTJzcG9QeV96Um5jOExMNUZDZ0h0bjdSSEprTTZPeWlQd3l1eWFhcEtaTC1BUXUzdkNDQU9WM1BPcWRYSU8wTktFQmhFeGc?oc=5",
+       "publishedAt": "2026-12-06T23:10+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T23:00+05:30",
    "generatedAt": "2026-12-06T23:15+05:30",
@@ -29043,154 +29213,6 @@
        "title": "Hamas weighs response after Israel kills 10 people in Gaza",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzFiM29KUVhvZHZUYTV1SWtlLXNYbXg3ZzRodFVmanZkNzJsczZ4UldfRkNkSW1fVDhMaTFYOW9ETUxXaXFKcktCTThoYnBYS21mVjQxYkNWM19MR1h0WHNSdjlGenRTNkExU2RKU0ZKNUhCRWR0OVU2VmFqTUJHeE5QMVNybDE4Qk1WTmp5VGgyWDV0NjhaM3h4Ulp1bWZDUThnSlI0TFMwMnQzNk5KQnZXVTRCUUxvc2FLbmlDYVREeHpwOUpV?oc=5",
        "publishedAt": "2026-11-27T02:26+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T03:00+05:30",
-   "generatedAt": "2026-11-27T03:23+05:30",
-   "feeds": 17,
-   "headlines": 253,
-   "stories": [
-    {
-     "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "News On AIR",
-      "The Guardian",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T01:22+05:30",
-     "score": 8.16,
-     "summary": "In a gripping clash at the World Chess Championship, D Gukesh showcased impressive strategy with black pieces, managing a hard-fought draw against Javokhir Sindarov. After 60 intense moves, both competitors stood at 1.5 points. Gukesh's adept use of the Berlin Defence successfully thwarted Sindarov's aggressive tactics. Following a well-deserved rest day, the players gear up for Game 4, where Gukesh will shift to…",
-     "image": "https://static.toiimg.com/photo/msid-136202777,imgsize-114764.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-       "publishedAt": "2026-11-27T01:22+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Gukesh-Sindarov FIDE World Championship 2026 Game 3 Ends In Thrilling Draw",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CYWlrSVVVa2J0T182ZWUyRkRldnBwcWlrdF92d3lKX3FUQnlWc2I5d0lOVHB6NXJ4bDJ0aGx4Sk5sRUpLOXlzS0pGS0xSZXpBMVQ2RVVhZnZvUUdFWWhONUd4VXBiWU5jcUV0SE1faEpROEN5a3Vzd2d4dWdKQQ?oc=5",
-       "publishedAt": "2026-11-27T01:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Lensmen Reviews",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T00:44+05:30",
-     "score": 7.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-       "publishedAt": "2026-11-27T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hamas weighs response after Israel kills 10 people in Gaza",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzFiM29KUVhvZHZUYTV1SWtlLXNYbXg3ZzRodFVmanZkNzJsczZ4UldfRkNkSW1fVDhMaTFYOW9ETUxXaXFKcktCTThoYnBYS21mVjQxYkNWM19MR1h0WHNSdjlGenRTNkExU2RKU0ZKNUhCRWR0OVU2VmFqTUJHeE5QMVNybDE4Qk1WTmp5VGgyWDV0NjhaM3h4Ulp1bWZDUThnSlI0TFMwMnQzNk5KQnZXVTRCUUxvc2FLbmlDYVREeHpwOUpV?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "AP News",
-      "CNN",
-      "Reuters",
-      "The Hindu",
-      "The Times of Israel"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:26+05:30",
-     "score": 7.34,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Hamas weighs response after Israel kills 10 people in Gaza",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzFiM29KUVhvZHZUYTV1SWtlLXNYbXg3ZzRodFVmanZkNzJsczZ4UldfRkNkSW1fVDhMaTFYOW9ETUxXaXFKcktCTThoYnBYS21mVjQxYkNWM19MR1h0WHNSdjlGenRTNkExU2RKU0ZKNUhCRWR0OVU2VmFqTUJHeE5QMVNybDE4Qk1WTmp5VGgyWDV0NjhaM3h4Ulp1bWZDUThnSlI0TFMwMnQzNk5KQnZXVTRCUUxvc2FLbmlDYVREeHpwOUpV?oc=5",
-       "publishedAt": "2026-11-27T02:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-     "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Reuters"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:47+05:30",
-     "score": 6.11,
-     "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cbd/live/babaff60-e9ac-11f1-a094-5fdc692f3e33.png",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-       "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-27T02:47+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-       "publishedAt": "2026-11-26T22:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
-     "source": "News On AIR",
-     "sources": [
-      "News On AIR",
-      "PM India",
-      "Reuters",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:36+05:30",
-     "score": 5.97,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "News On AIR",
-       "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
-       "publishedAt": "2026-11-27T02:36+05:30"
       }
      ]
     }
