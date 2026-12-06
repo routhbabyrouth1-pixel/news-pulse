@@ -1,6 +1,200 @@
 {
- "updated": "2026-12-07T01:24+05:30",
+ "updated": "2026-12-07T02:18+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T02:00+05:30",
+   "generatedAt": "2026-12-07T02:18+05:30",
+   "feeds": 16,
+   "headlines": 230,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 17",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1VBbnVVb0ppTmd4Vnc5aXA3VXRhV2VzUUJodVBKZ1NEYWFHUmJTeU15bzJDMnpDMkxzQWlseDFvbjlUOWFOSHp1Smd4dkdHNk1wSEpnd09UdzBnM1lNNlJfX2FqTFBzV0xNekl0UXZUTjIxQnBXV2ZkZ2o2QnlsOTVkdnhVY0psNVJySE1rUQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Asian Movie Pulse",
+      "Baradwaj Rangan",
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "Gulte",
+      "India News Network",
+      "IndulgExpress",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK"
+     ],
+     "sourceCount": 14,
+     "publishedAt": "2026-12-07T00:34+05:30",
+     "score": 14.9,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 17",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1VBbnVVb0ppTmd4Vnc5aXA3VXRhV2VzUUJodVBKZ1NEYWFHUmJTeU15bzJDMnpDMkxzQWlseDFvbjlUOWFOSHp1Smd4dkdHNk1wSEpnd09UdzBnM1lNNlJfX2FqTFBzV0xNekl0UXZUTjIxQnBXV2ZkZ2o2QnlsOTVkdnhVY0psNVJySE1rUQ?oc=5",
+       "publishedAt": "2026-12-07T00:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+     "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+     "source": "The Guardian",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "Reuters",
+      "The Guardian",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T01:53+05:30",
+     "score": 8.43,
+     "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Benjamin Netanyahu ’s party claimed on Sunday that rival Gadi Eisenkot , who announced he will form a minority government, is relying on “enemies” through the backing of the country’s Arab minority. “Eisenkot consciously chooses a minority government dominated by his partners who support…",
+     "image": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=140&quality=85&auto=format&fit=max&s=71877c0914e6f6f17cb0366062be8965",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+       "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+       "publishedAt": "2026-12-07T01:53+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Gadi Eisenkot announces government formation, sets stage for Netanyahu's exit",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms",
+       "publishedAt": "2026-12-07T01:31+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+       "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+       "publishedAt": "2026-12-07T00:58+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+       "publishedAt": "2026-12-07T01:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+     "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "Arab News",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T23:05+05:30",
+     "score": 7.96,
+     "summary": "Sunday's attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "image": "https://c.ndtvimg.com/2025-11/mshe53gs_riyadh-generic_625x300_09_November_25.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+       "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+       "publishedAt": "2026-12-06T23:05+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT3VRTFBFMUlPYmxCeFVCVFpSeVlsN29fOC11bXFZVzA0ZUY2Z3doLVdPX2FoTDNwcGNlVndOem8tSWNZSjlXVngyaUgxZ2kwN1hYemc4ZXctb0VFWFZhcXB3V1pfRElaOFdSOXpYdV9KRzYzMG1ZYXpzRG1JaVZFTk1xZ2dKWUxwYWw0bVY2QkhuVTBVU1QtTWJ1TldKTld4WW40YXVCazRWUktRY3ZaUDNWcmp0ZG9aYVgtVk54NHc4ZXlXUjFuaC10VWdnaXQ5Z1lWbTV2dFE0NXp1NndZT015aDJSdVZBNWw2eGo4NDkzMk1KN1pvNQ?oc=5",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Lalu Yadav Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
+     "link": "https://www.ndtv.com/india-news/lalu-yadav-writes-to-lok-sabha-speaker-over-voting-by-mps-on-delimitation-12426514#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T23:42+05:30",
+     "score": 7.82,
+     "summary": "The party has been under fire from its allies after three of its MPs, including Prasad's daughter Misha Bharti, voted in favour of the bill in the Lok Sabha.",
+     "image": "https://c.ndtvimg.com/2026-12/gcwxtznyo_lalu-yadav-misa-bharti_625x300_04_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Lalu Yadav Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
+       "link": "https://www.ndtv.com/india-news/lalu-yadav-writes-to-lok-sabha-speaker-over-voting-by-mps-on-delimitation-12426514#publisher=newsstand",
+       "publishedAt": "2026-12-06T23:42+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Delimitation cross-voting row: Lalu writes to Om Birla, seeks MPs' voting list",
+       "link": "https://timesofindia.indiatimes.com/india/delimitation-cross-voting-row-lalu-writes-to-om-birla-seeks-mps-voting-list/articleshow/136503000.cms",
+       "publishedAt": "2026-12-06T20:40+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Lalu writes to LS Speaker on RJD's vote on bills",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/lalu-prasad-writes-to-lok-sabha-speaker-seeking-clarification-on-rjd-mps-vote-on-womens-quota-bills/articleshow/136503097.cms",
+       "publishedAt": "2026-12-06T20:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support",
+     "link": "https://www.ndtv.com/india-news/despite-ideological-differences-pm-modi-thanks-dmk-for-delimitation-support-12426601#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Deccan Chronicle",
+      "NDTV",
+      "NarendraModi.in",
+      "The Hindu",
+      "The New Indian Express",
+      "TheWire.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T01:21+05:30",
+     "score": 7.14,
+     "summary": "PM Modi, referring to the Delimitation and Women's Reservation Bills passed by Parliament earlier this week, said that despite ideological differences between BJP and DMK, the latter supported the bill considering national interests.",
+     "image": "https://c.ndtvimg.com/2023-01/ap1bgm1o_pm-modi-ndtv-650_650x400_23_January_23.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support",
+       "link": "https://www.ndtv.com/india-news/despite-ideological-differences-pm-modi-thanks-dmk-for-delimitation-support-12426601#publisher=newsstand",
+       "publishedAt": "2026-12-07T00:27+05:30"
+      },
+      {
+       "source": "Deccan Chronicle",
+       "title": "Modi Faults Congress Over Delimitation",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamN5SXhCNzFoYUJsWnE4Sks2R0I3OWctNGNpSmVici1jRjQ5QzhxZmJwSEh2N0V1WFlzOEFjaXRGeWVqdkVjSElwSnlnbzZheHg2c1A4N0xRQ2l6VXNOSmh6NjRoQ2Q5aU1FQW5yOGxmc0Y4dThVdTZXRFhJeERsMkQ5QjRmMEdzeTRrdWdZYmw1Vm1WOGNfbGEyamVILUZiNEFPbk45aHdneDI0c0xhcjdFcnlRYVoySkZv?oc=5",
+       "publishedAt": "2026-12-07T01:21+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T01:00+05:30",
    "generatedAt": "2026-12-07T01:24+05:30",
@@ -29053,166 +29247,6 @@
        "title": "From The Oval to the outside: Siraj's Test career at a crossroads",
        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNGcxS0RYNnBGWEdRQ0c4X19pdk5BNXJkQmpzMGtDYlFodFFZTmM4LUtUME5UWlhPbFBwMXFLVmdpZzZmd2VZMTNZU3BkQy10VFJTUVJEbkktSWpEY2F4Q01RWmNpOEc3Sm9tbmRJOUU4ek5zZmpNMHo0ZThtNnJSVmpMM1VBRDVpdTBvNXNMZ2k5TEJJRl9iMlc2eUR4UDZpb195QXVkNmZXVnF6U3IyNDc5YUVma2xsaFlSQmZrZkdBQ3Z4SGpkbGVlUU8xZlRKZlVSQnl4aU9UV2luUUNkVGNKLXNILVFXbDVz?oc=5",
        "publishedAt": "2026-11-27T05:43+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T05:00+05:30",
-   "generatedAt": "2026-11-27T05:25+05:30",
-   "feeds": 16,
-   "headlines": 153,
-   "stories": [
-    {
-     "title": "2 Italians Killed In Drone Strike In Kuwait, Iran Denies Responsibility",
-     "link": "https://www.ndtv.com/world-news/2-italians-killed-in-drone-strike-in-kuwait-iran-denies-responsibility-12382629#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Mint",
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T04:03+05:30",
-     "score": 9.27,
-     "summary": "Iran has in the last week ratcheted up attacks on Kuwait and Gulf neighbour Bahrain while it continues to fight the United States for control of the contested Strait of Hormuz.",
-     "image": "https://c.ndtvimg.com/2026-07/f654ucus_kuwait_625x300_17_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "2 Italians Killed In Drone Strike In Kuwait, Iran Denies Responsibility",
-       "link": "https://www.ndtv.com/world-news/2-italians-killed-in-drone-strike-in-kuwait-iran-denies-responsibility-12382629#publisher=newsstand",
-       "publishedAt": "2026-11-27T04:03+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-       "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-27T02:47+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Kuwait Says Iranian Drone Strike Killed Two Italian Workers",
-       "link": "https://www.livemint.com/news/kuwait-says-iranian-drone-strike-killed-two-italian-workers-11795725187362.html",
-       "publishedAt": "2026-11-27T02:03+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
-       "publishedAt": "2026-11-27T02:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "News On AIR",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T04:32+05:30",
-     "score": 8.35,
-     "summary": "In a gripping clash at the World Chess Championship, D Gukesh showcased impressive strategy with black pieces, managing a hard-fought draw against Javokhir Sindarov. After 60 intense moves, both competitors stood at 1.5 points. Gukesh's adept use of the Berlin Defence successfully thwarted Sindarov's aggressive tactics. Following a well-deserved rest day, the players gear up for Game 4, where Gukesh will shift to…",
-     "image": "https://static.toiimg.com/photo/msid-136202777,imgsize-114764.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-       "publishedAt": "2026-11-27T01:22+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Gukesh, Sindarov Both Push For Win As Game 3 Ends In Thrilling Draw",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CYWlrSVVVa2J0T182ZWUyRkRldnBwcWlrdF92d3lKX3FUQnlWc2I5d0lOVHB6NXJ4bDJ0aGx4Sk5sRUpLOXlzS0pGS0xSZXpBMVQ2RVVhZnZvUUdFWWhONUd4VXBiWU5jcUV0SE1faEpROEN5a3Vzd2d4dWdKQQ?oc=5",
-       "publishedAt": "2026-11-27T04:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWEE2ZWdQYjFhZDR5a1ljN3lfY2V1Z0FWM28tTGRPbW0zUDhTNWNuWW5rNUpjb3lVd21DT1haaXE2bmt6eHNTT1pIMmh5U2FGcDJNV2tKYUxENDgxTGxTVDFPREVkZVduU2JuY2FvQ2ZhdFd5UExBcXdGZE43Qk92Wl9CaWhSU00wYkE?oc=5",
-     "source": "IGN",
-     "sources": [
-      "IGN",
-      "Mashable",
-      "PC Gamer",
-      "Press Start Australia",
-      "TechRadar"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T00:45+05:30",
-     "score": 6.72,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IGN",
-       "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWEE2ZWdQYjFhZDR5a1ljN3lfY2V1Z0FWM28tTGRPbW0zUDhTNWNuWW5rNUpjb3lVd21DT1haaXE2bmt6eHNTT1pIMmh5U2FGcDJNV2tKYUxENDgxTGxTVDFPREVkZVduU2JuY2FvQ2ZhdFd5UExBcXdGZE43Qk92Wl9CaWhSU00wYkE?oc=5",
-       "publishedAt": "2026-11-27T00:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Bollywood Hungama",
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "theopenpress.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:33+05:30",
-     "score": 6.02,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-       "publishedAt": "2026-11-27T02:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Black Friday deals on Sony headphones: Shop our pick for under $50 and the Sony XM6",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNTVCUVNOZl9JOXprbE50NnlyMGU0ekZqODdIWHhFSU1lRlNIcFJfUzF6UFF4elhDeTh1eUQ1Njd4YTg1cno4MnctZmdvYmhuSzI4UGNsOHVWMEc4Rk9PUnNpR1Bpb2pJaF81aExLeWNNT2IxOFRTREh3?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Android Authority",
-      "Gizmodo",
-      "Mashable",
-      "SoundGuys",
-      "What Hi-Fi?"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T04:30+05:30",
-     "score": 5.94,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Black Friday deals on Sony headphones: Shop our pick for under $50 and the Sony XM6",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNTVCUVNOZl9JOXprbE50NnlyMGU0ekZqODdIWHhFSU1lRlNIcFJfUzF6UFF4elhDeTh1eUQ1Njd4YTg1cno4MnctZmdvYmhuSzI4UGNsOHVWMEc4Rk9PUnNpR1Bpb2pJaF81aExLeWNNT2IxOFRTREh3?oc=5",
-       "publishedAt": "2026-11-27T04:30+05:30"
       }
      ]
     }
