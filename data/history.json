@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-07T00:19+05:30",
+ "updated": "2026-12-07T01:24+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T01:00+05:30",
+   "generatedAt": "2026-12-07T01:24+05:30",
+   "feeds": 16,
+   "headlines": 253,
+   "stories": [
+    {
+     "title": "Aakasamlo Oka Tara Box Office Collection Day 17",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1VBbnVVb0ppTmd4Vnc5aXA3VXRhV2VzUUJodVBKZ1NEYWFHUmJTeU15bzJDMnpDMkxzQWlseDFvbjlUOWFOSHp1Smd4dkdHNk1wSEpnd09UdzBnM1lNNlJfX2FqTFBzV0xNekl0UXZUTjIxQnBXV2ZkZ2o2QnlsOTVkdnhVY0psNVJySE1rUQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Asian Movie Pulse",
+      "Baradwaj Rangan",
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "Gulte",
+      "India News Network",
+      "IndulgExpress",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK"
+     ],
+     "sourceCount": 15,
+     "publishedAt": "2026-12-07T00:34+05:30",
+     "score": 16.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Aakasamlo Oka Tara Box Office Collection Day 17",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1VBbnVVb0ppTmd4Vnc5aXA3VXRhV2VzUUJodVBKZ1NEYWFHUmJTeU15bzJDMnpDMkxzQWlseDFvbjlUOWFOSHp1Smd4dkdHNk1wSEpnd09UdzBnM1lNNlJfX2FqTFBzV0xNekl0UXZUTjIxQnBXV2ZkZ2o2QnlsOTVkdnhVY0psNVJySE1rUQ?oc=5",
+       "publishedAt": "2026-12-07T00:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+     "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Arabiya English",
+      "Al Jazeera",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T23:05+05:30",
+     "score": 8.36,
+     "summary": "Sunday's attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "image": "https://c.ndtvimg.com/2025-11/mshe53gs_riyadh-generic_625x300_09_November_25.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+       "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+       "publishedAt": "2026-12-06T23:05+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT3VRTFBFMUlPYmxCeFVCVFpSeVlsN29fOC11bXFZVzA0ZUY2Z3doLVdPX2FoTDNwcGNlVndOem8tSWNZSjlXVngyaUgxZ2kwN1hYemc4ZXctb0VFWFZhcXB3V1pfRElaOFdSOXpYdV9KRzYzMG1ZYXpzRG1JaVZFTk1xZ2dKWUxwYWw0bVY2QkhuVTBVU1QtTWJ1TldKTld4WW40YXVCazRWUktRY3ZaUDNWcmp0ZG9aYVgtVk54NHc4ZXlXUjFuaC10VWdnaXQ5Z1lWbTV2dFE0NXp1NndZT015aDJSdVZBNWw2eGo4NDkzMk1KN1pvNQ?oc=5",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpxZW5CdTFZOURhMWphLVZidkhZSXdxMExrMnYwX0tnM1FXSVQ1XzFqSVZzblJyZFVjSmhtLXJYQ2ZKVXlpUUl1Qi1xTkY3Y294LWZuZEJDZzdnMmlnWE9FdWpURGZqQWtQS2JMckZMMnpDcHg4cmM4UEZlU1doRW0zM1FOWW9nenUtLW9wLXIwMnMwVEVZR0V6VXRnZTlGdTRuck1pNFdqekNnYUtyV2hJQVZReEEzbWpiZE9uekZxSC1ocEh6TjJqTGZOYTZ0dzdUNHQ5V1NQUlVX0gHiAUFVX3lxTE5LRHVudTRWeTdDTnRNd2JEVWxjZFlXV05jQ3ZkTFFtZkdFNHlkMENnZGhJUURhU2lYVnpCMzdmWWxGMm1tSnFOTDNkLVpsMF8zTjI5R0tiY1Y0RE9wWGo0RjNLSWhiRTFpRzA0WnN6NnpHbFJsWl83a0hKajNZUkVFRWFxMmJ6MTQ1dEdPakRvM2dGanNWN2ZtNkwtYTJzcG9QeV96Um5jOExMNUZDZ0h0bjdSSEprTTZPeWlQd3l1eWFhcEtaTC1BUXUzdkNDQU9WM1BPcWRYSU8wTktFQmhFeGc?oc=5",
+     "source": "Business Standard",
+     "sources": [
+      "Business Standard",
+      "ET Infra",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T23:10+05:30",
+     "score": 7.13,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Business Standard",
+       "title": "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWpxZW5CdTFZOURhMWphLVZidkhZSXdxMExrMnYwX0tnM1FXSVQ1XzFqSVZzblJyZFVjSmhtLXJYQ2ZKVXlpUUl1Qi1xTkY3Y294LWZuZEJDZzdnMmlnWE9FdWpURGZqQWtQS2JMckZMMnpDcHg4cmM4UEZlU1doRW0zM1FOWW9nenUtLW9wLXIwMnMwVEVZR0V6VXRnZTlGdTRuck1pNFdqekNnYUtyV2hJQVZReEEzbWpiZE9uekZxSC1ocEh6TjJqTGZOYTZ0dzdUNHQ5V1NQUlVX0gHiAUFVX3lxTE5LRHVudTRWeTdDTnRNd2JEVWxjZFlXV05jQ3ZkTFFtZkdFNHlkMENnZGhJUURhU2lYVnpCMzdmWWxGMm1tSnFOTDNkLVpsMF8zTjI5R0tiY1Y0RE9wWGo0RjNLSWhiRTFpRzA0WnN6NnpHbFJsWl83a0hKajNZUkVFRWFxMmJ6MTQ1dEdPakRvM2dGanNWN2ZtNkwtYTJzcG9QeV96Um5jOExMNUZDZ0h0bjdSSEprTTZPeWlQd3l1eWFhcEtaTC1BUXUzdkNDQU9WM1BPcWRYSU8wTktFQmhFeGc?oc=5",
+       "publishedAt": "2026-12-06T23:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bigg Boss Bangla Season 3 Winner LIVE Updates: Rajveer Dey gets winner’s crown, takes home Rs 25 lakh and a car",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcmdieFNSUlI3SFBNSlh4Ri1qaVVKRGxLU19BRDZCZ1d4ZHpEQmxyeV9xYkZvZDZwb1hGSVhFcTlONFBaTVVWVG85Z0dMejIyS1IzZVYzektXTWtpZFk3SnBuRFBtR2dGVm9JNUl2UDgyRmVDT0lFZzVoZzNRZHVBXzcydlZ1Sm5NVTd2cWwycFpoWnZaNU9uQ3VVdUljMjZ0TGhtWXEyRmVsbkRFSHUxT3EwSGdRdURLaVJFN1A0Qkd2NjNNZ0x0dXhNZkNVaDNBZGtUNXhXTDN4NzZ5Zk1USmsxblNyek1wRmlLRlFRWTI0R095bnFSVnRSQ2JMY3B3bjFkSkUzR0p1YXowSnfSAZQCQVVfeXFMTkVDQzFhbGpGSzh6dGZNOVB2MldNaUhRYTlzcHJWeEJvN0YzekRuY3FpZ0dWRkk1WVFaZDNPYmUzTGJMQ3MxRHIxd3c5a29pMjh6YkR6MzVYbDc1UUhiU2ZXSm0yWTFfY0JNc1VrOVFNX0xlRFp2Uy1IR01sUnhpbTlfZmNLMjRxc2NrVEVELXJnX2hLdjBsbk5vdXN5SnBDak1laDI4WjN0aDV3bkp2ZnYzYWJlS194SVBNR2Uweko0cERoellueTN4QUpydngwMXBUZENYZ1NnbHZaVi1nVE9uNk85WWdrckFndjZRTVZJcXJRbUJYaWFtUUJaZDh5R0RaZmR5S0Q1alo4LUhUd1BWUUVs?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "IWMBuzz",
+      "Mathrubhumi English",
+      "Telegraph India",
+      "The Economic Times",
+      "The Indian Express",
+      "t2ONLINE"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T23:34+05:30",
+     "score": 7.07,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Bigg Boss Bangla Season 3 Winner LIVE Updates: Rajveer Dey gets winner’s crown, takes home Rs 25 lakh and a car",
+       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcmdieFNSUlI3SFBNSlh4Ri1qaVVKRGxLU19BRDZCZ1d4ZHpEQmxyeV9xYkZvZDZwb1hGSVhFcTlONFBaTVVWVG85Z0dMejIyS1IzZVYzektXTWtpZFk3SnBuRFBtR2dGVm9JNUl2UDgyRmVDT0lFZzVoZzNRZHVBXzcydlZ1Sm5NVTd2cWwycFpoWnZaNU9uQ3VVdUljMjZ0TGhtWXEyRmVsbkRFSHUxT3EwSGdRdURLaVJFN1A0Qkd2NjNNZ0x0dXhNZkNVaDNBZGtUNXhXTDN4NzZ5Zk1USmsxblNyek1wRmlLRlFRWTI0R095bnFSVnRSQ2JMY3B3bjFkSkUzR0p1YXowSnfSAZQCQVVfeXFMTkVDQzFhbGpGSzh6dGZNOVB2MldNaUhRYTlzcHJWeEJvN0YzekRuY3FpZ0dWRkk1WVFaZDNPYmUzTGJMQ3MxRHIxd3c5a29pMjh6YkR6MzVYbDc1UUhiU2ZXSm0yWTFfY0JNc1VrOVFNX0xlRFp2Uy1IR01sUnhpbTlfZmNLMjRxc2NrVEVELXJnX2hLdjBsbk5vdXN5SnBDak1laDI4WjN0aDV3bkp2ZnYzYWJlS194SVBNR2Uweko0cERoellueTN4QUpydngwMXBUZENYZ1NnbHZaVi1nVE9uNk85WWdrckFndjZRTVZJcXJRbUJYaWFtUUJaZDh5R0RaZmR5S0Q1alo4LUhUd1BWUUVs?oc=5",
+       "publishedAt": "2026-12-06T23:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'We are coming for you': IYC accuses 'BJP ka beta' Meta of removing Rahul's post",
+     "link": "https://timesofindia.indiatimes.com/india/we-are-coming-for-you-youth-congress-accuses-bjp-ka-beta-meta-of-removing-rahul-gandhis-post/articleshow/136503745.cms",
+     "source": "Times of India",
+     "sources": [
+      "ANI News",
+      "Hindustan Times",
+      "Rediff.com",
+      "Tech Policy Press",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T21:04+05:30",
+     "score": 6.78,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136503774,imgsize-30432.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'We are coming for you': IYC accuses 'BJP ka beta' Meta of removing Rahul's post",
+       "link": "https://timesofindia.indiatimes.com/india/we-are-coming-for-you-youth-congress-accuses-bjp-ka-beta-meta-of-removing-rahul-gandhis-post/articleshow/136503745.cms",
+       "publishedAt": "2026-12-06T21:04+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'We are coming for you': Youth Congress accuses 'BJP ka beta' Meta of removing Rahul Gandhi's post",
+       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMElxSVFSTDNWZWZVZ2pHNHNmajRpNDZyS2xjNjY1bGJ3QUZIZkI3U2hjbUdCSm5CM1g4WGZSWnhFV1NKQUZNZVF2UkhKR0VXaDNhUkpILTdHMnNVMlhrRFVmVmdlbEdDNkR6QWNXby1pTFlYdllRbzlWOEpqTWlMTDVDWWhCM3JIQl9RQ2FyY3JiVWVsMk51RE9mTmVoS1dYVU92N251NHFEMFNOMlkybTVDTHhWVnNWVGIxQ2lZUUJRYjR1eEl0a1h4STVLZFBIaExBUU5PNFhRRzYzd24wMmhiWjY3bkdFVWdtUEVLWTZQdw?oc=5",
+       "publishedAt": "2026-12-06T21:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T00:00+05:30",
    "generatedAt": "2026-12-07T00:19+05:30",
@@ -29051,168 +29213,6 @@
        "title": "Black Friday deals on Sony headphones: Shop our pick for under $50 and the Sony XM6",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNTVCUVNOZl9JOXprbE50NnlyMGU0ekZqODdIWHhFSU1lRlNIcFJfUzF6UFF4elhDeTh1eUQ1Njd4YTg1cno4MnctZmdvYmhuSzI4UGNsOHVWMEc4Rk9PUnNpR1Bpb2pJaF81aExLeWNNT2IxOFRTREh3?oc=5",
        "publishedAt": "2026-11-27T04:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T04:00+05:30",
-   "generatedAt": "2026-11-27T04:25+05:30",
-   "feeds": 16,
-   "headlines": 203,
-   "stories": [
-    {
-     "title": "2 Italians Killed In Drone Strike In Kuwait, Iran Denies Responsibility",
-     "link": "https://www.ndtv.com/world-news/2-italians-killed-in-drone-strike-in-kuwait-iran-denies-responsibility-12382629#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Mint",
-      "NDTV",
-      "Reuters"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T04:03+05:30",
-     "score": 8.24,
-     "summary": "Iran has in the last week ratcheted up attacks on Kuwait and Gulf neighbour Bahrain while it continues to fight the United States for control of the contested Strait of Hormuz.",
-     "image": "https://c.ndtvimg.com/2026-07/f654ucus_kuwait_625x300_17_July_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "2 Italians Killed In Drone Strike In Kuwait, Iran Denies Responsibility",
-       "link": "https://www.ndtv.com/world-news/2-italians-killed-in-drone-strike-in-kuwait-iran-denies-responsibility-12382629#publisher=newsstand",
-       "publishedAt": "2026-11-27T04:03+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-       "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-27T02:47+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Kuwait Says Iranian Drone Strike Killed Two Italian Workers",
-       "link": "https://www.livemint.com/news/kuwait-says-iranian-drone-strike-killed-two-italian-workers-11795725187362.html",
-       "publishedAt": "2026-11-27T02:03+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
-       "publishedAt": "2026-11-27T02:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "News On AIR",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T01:22+05:30",
-     "score": 7.99,
-     "summary": "In a gripping clash at the World Chess Championship, D Gukesh showcased impressive strategy with black pieces, managing a hard-fought draw against Javokhir Sindarov. After 60 intense moves, both competitors stood at 1.5 points. Gukesh's adept use of the Berlin Defence successfully thwarted Sindarov's aggressive tactics. Following a well-deserved rest day, the players gear up for Game 4, where Gukesh will shift to…",
-     "image": "https://static.toiimg.com/photo/msid-136202777,imgsize-114764.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-       "publishedAt": "2026-11-27T01:22+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Gukesh, Sindarov Both Push For Win As Game 3 Ends In Thrilling Draw",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CYWlrSVVVa2J0T182ZWUyRkRldnBwcWlrdF92d3lKX3FUQnlWc2I5d0lOVHB6NXJ4bDJ0aGx4Sk5sRUpLOXlzS0pGS0xSZXpBMVQ2RVVhZnZvUUdFWWhONUd4VXBiWU5jcUV0SE1faEpROEN5a3Vzd2d4dWdKQQ?oc=5",
-       "publishedAt": "2026-11-27T01:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Lensmen Reviews",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T00:44+05:30",
-     "score": 7.49,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-       "publishedAt": "2026-11-27T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
-     "source": "News On AIR",
-     "sources": [
-      "News On AIR",
-      "PM India",
-      "Reuters",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:36+05:30",
-     "score": 5.81,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "News On AIR",
-       "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
-       "publishedAt": "2026-11-27T02:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hamas weighs response after Israel kills 10 people in Gaza",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzFiM29KUVhvZHZUYTV1SWtlLXNYbXg3ZzRodFVmanZkNzJsczZ4UldfRkNkSW1fVDhMaTFYOW9ETUxXaXFKcktCTThoYnBYS21mVjQxYkNWM19MR1h0WHNSdjlGenRTNkExU2RKU0ZKNUhCRWR0OVU2VmFqTUJHeE5QMVNybDE4Qk1WTmp5VGgyWDV0NjhaM3h4Ulp1bWZDUThnSlI0TFMwMnQzNk5KQnZXVTRCUUxvc2FLbmlDYVREeHpwOUpV?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "AP News",
-      "CNN",
-      "Reuters",
-      "The Hindu",
-      "The Times of Israel"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:26+05:30",
-     "score": 5.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Hamas weighs response after Israel kills 10 people in Gaza",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzFiM29KUVhvZHZUYTV1SWtlLXNYbXg3ZzRodFVmanZkNzJsczZ4UldfRkNkSW1fVDhMaTFYOW9ETUxXaXFKcktCTThoYnBYS21mVjQxYkNWM19MR1h0WHNSdjlGenRTNkExU2RKU0ZKNUhCRWR0OVU2VmFqTUJHeE5QMVNybDE4Qk1WTmp5VGgyWDV0NjhaM3h4Ulp1bWZDUThnSlI0TFMwMnQzNk5KQnZXVTRCUUxvc2FLbmlDYVREeHpwOUpV?oc=5",
-       "publishedAt": "2026-11-27T02:26+05:30"
       }
      ]
     }
