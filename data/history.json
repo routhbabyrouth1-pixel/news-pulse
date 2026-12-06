@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-06T21:15+05:30",
+ "updated": "2026-12-06T22:17+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T22:00+05:30",
+   "generatedAt": "2026-12-06T22:17+05:30",
+   "feeds": 17,
+   "headlines": 310,
+   "stories": [
+    {
+     "title": "Yeh Prem Mol Liya Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE9ZeFIwSV9lVTFEMjg5d29idnBaVEl0U1NGZU9GVEhfYUZCOFlYZ1cxQkQwaGh0dm1mTDltYXlmM0lpcUZiTDZIbFhMUU5uZm9kWkJYUVJCeXFjcmVyTDcxZTc2SHdKNEh4T1JMMXlxWDdfNndURmVKVEQweGNIWXkwa2RabnI1dGVyTmR3?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Gulte",
+      "India News Network",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T20:58+05:30",
+     "score": 12.84,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Yeh Prem Mol Liya Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE9ZeFIwSV9lVTFEMjg5d29idnBaVEl0U1NGZU9GVEhfYUZCOFlYZ1cxQkQwaGh0dm1mTDltYXlmM0lpcUZiTDZIbFhMUU5uZm9kWkJYUVJCeXFjcmVyTDcxZTc2SHdKNEh4T1JMMXlxWDdfNndURmVKVEQweGNIWXkwa2RabnI1dGVyTmR3?oc=5",
+       "publishedAt": "2026-12-06T20:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "RCB’s Rasikh Salam delivers third SMAT title for Baroda",
+     "link": "https://indianexpress.com/article/sports/cricket/rasikh-salam-overlooked-ipl-auction-third-syed-mushtaq-ali-baroda-10994240/",
+     "source": "The Indian Express",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Cricinfo",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T21:00+05:30",
+     "score": 8.29,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/Rasikh.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "RCB’s Rasikh Salam delivers third SMAT title for Baroda",
+       "link": "https://indianexpress.com/article/sports/cricket/rasikh-salam-overlooked-ipl-auction-third-syed-mushtaq-ali-baroda-10994240/",
+       "publishedAt": "2026-12-06T21:00+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Safvan, Rasikh power Baroda to third Syed Mushtaq Ali Trophy title",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTdhM0swQy1OTDRsTUJnMkNyWlp2c2lNeF9QcHE2Q3lKUlBwdHR3NVRpZTJiQlBnTEI4VmFVcDFsb0NGZXRleDI1UEhVRXp6RU5iOENHRVhNVkJnbXJreUt4ZmV3UEpJbjRNZnFmYjBSZGpHMTVXOFhHS2dYSTdILUxCNUJOYmZoUGlnNnRILU9SY2RoRkRzc1l0TXh3c2lLemJrMG40MDdMYXFjb1h4cHg3SE5MQQ?oc=5",
+       "publishedAt": "2026-12-06T20:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Hamas military chief killed in overnight Gaza strike",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T20:37+05:30",
+     "score": 7.47,
+     "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Hamas military chief killed in overnight Gaza strike",
+       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-06T17:47+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+       "publishedAt": "2026-12-06T20:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/former-bofa-india-ceo-kaku-nakhate-dies-at-60-sitharaman-pays-tribute/articleshow/136502461.cms",
+     "source": "Times of India",
+     "sources": [
+      "Business Standard",
+      "Fortune India",
+      "Moneycontrol.com",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T20:14+05:30",
+     "score": 7.41,
+     "summary": "Kaku Nakhate, a 60-year-old banking icon, passed away in Mumbai, leaving behind a remarkable legacy. Over her 15-year tenure as CEO of Bank of America India, her strategic vision shaped the bank's success. Prior to her role at BofA, she excelled at DSP Merrill Lynch and JP Morgan. Finance Minister Nirmala Sitharaman shared heartfelt condolences, acknowledging Nakhate's unwavering dedication to her profession and her…",
+     "image": "https://static.toiimg.com/photo/msid-136502504,imgsize-45224.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/former-bofa-india-ceo-kaku-nakhate-dies-at-60-sitharaman-pays-tribute/articleshow/136502461.cms",
+       "publishedAt": "2026-12-06T20:14+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Kaku Nakhate, former Bank of America India chief, dies; Kiran Mazumdar-Shaw expresses grief",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYUtsLVZqZVNEcWhkQnA5SmYtaFlJZklKelphV01rakJQc2Y3Q3JhLUxNb0MxWDlMVWpRb1hFdVp1S1RBcjE2QzRvYWd3ajhuQll6QVJpWnRab0luMjU3bTR1VjgxcFJ2Wk9uZnE0MzBKOTF1VktZTHNNOWFGWEhkUklVcGF0ZDR3UkhRcVNLUmxyY1dlejBWYTZ5ZGpLS1kwckJ1dktQX2Z0VFBjNjl3NTdpSi1CVjB4MGRzZ0M2ZC1WeG1ISzJKZDhuTXc4bllrYlVJSzA5Z3pseVFZMWdjT2NiT0ZWOHVZbUxz?oc=5",
+       "publishedAt": "2026-12-06T18:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh vs Sindarov live, World Chess Championship 2026 Game 10: Sindarov thinks for 28 mins for 18th move",
+     "link": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-10-live-score-updates-world-chess-championship-2026-10994134/",
+     "source": "The Indian Express",
+     "sources": [
+      "ESPN India",
+      "NDTV Sports",
+      "Sportstar",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T19:05+05:30",
+     "score": 7.22,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/gukesh-vs-sindarov-liveblog-2.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Gukesh vs Sindarov live, World Chess Championship 2026 Game 10: Sindarov thinks for 28 mins for 18th move",
+       "link": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-10-live-score-updates-world-chess-championship-2026-10994134/",
+       "publishedAt": "2026-12-06T19:05+05:30"
+      },
+      {
+       "source": "ESPN India",
+       "title": "Gukesh vs Sindarov LIVE: Latest updates from Game 10 of World Chess Championship",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1JxdzJiNExDZDhXeTk5eWVUNmh0N2FlNlBuLUhiUFdwZHQ5T1h2TlRwOFBpbzZkdFcwQnZDQkRlZWtnX0xmbnFYU3JNTXVOUy11WUJUWHFjbXlrb2p3QnhDcVpNWVhGaGppaW9hd252ZlB6T3VKOU9kNUpSY09tR3ltMnlmOFAtOGNRaGNOVkxLT3Y5TThqVHN2bDJzZzN1c2xfSUdYVUZDX0wyUVlpeXg2MzRuVlpyaGxRMEhyQ0xLUQ?oc=5",
+       "publishedAt": "2026-12-06T16:31+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T21:00+05:30",
    "generatedAt": "2026-12-06T21:15+05:30",
@@ -28990,176 +29158,6 @@
        "title": "Nvidia Jensen Huang News Live Updates: Vance rules out pardon as China chip scrutiny grows",
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEhBX0lVWUVDeERWSUl3RW1pVTlGM3BubXJ3ZzhYU0RLUEZ0NEdLb0ZuQWExZ1ZNZ2lPdHVMMFgtNGdvazY4LUxwWkNoMXhST0VXaDMtaVlsenRrbnpabGN1a0JMdnFGZjZiaXp2d1BTMUxuV0NwcWk1cjZrX2JUamxuWDJkSy1ITG5oUldmakdhajNyeG5vVWJJaktKMmVsc1BWQjMyTEV0dVlMNjF5Sk44YmhUd3FKTHRDYktlYm9vaXNUX0hhc3pYU1lpd9IB1AFBVV95cUxPdkpRdV9oNTZScjdwYW1RZ2JOR2UyWWtmYTlMZmQ4MjVXVVlhb3NiWlpsNEZZRVl2cjRlejR0cVpvMGs2ZUpSWU1tTEZxbDZ5Q184RWs0Q2RsSU1lcG9xc0M0ODlKeFprLWFhTFEtZXJmLTg3dUxzUjZNSmpYWGpwZDk1QnVWNlUzelNSZTlfdURQdGt0ODVFSzl5MU5FeDlEYlUzaHQtNDJoSnVrdnJOUFUzdTV6RnBONmRoTlFTcG90R1dHYXQzNUNqdzB5cGU2YmFvUQ?oc=5",
        "publishedAt": "2026-11-26T22:28+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T01:00+05:30",
-   "generatedAt": "2026-11-27T01:33+05:30",
-   "feeds": 16,
-   "headlines": 264,
-   "stories": [
-    {
-     "title": "Amended Delimitation Bill likely to be tabled in special Parliament sitting from November 30",
-     "link": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Mint",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T00:44+05:30",
-     "score": 8.37,
-     "summary": "The Union Cabinet will meet on November 27 to clear the amended legislation",
-     "image": "https://th-i.thgim.com/public/incoming/zarshs/article71747086.ece/alternates/LANDSCAPE_1200/Uncertainty-oveGDHGRKK49.4.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Amended Delimitation Bill likely to be tabled in special Parliament sitting from November 30",
-       "link": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
-       "publishedAt": "2026-11-27T00:44+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Parliament Reconvenes From November 30 For Centre's Big Delimitation Move",
-       "link": "https://www.ndtv.com/india-news/amid-delimitation-womens-quota-bill-buzz-centre-seeks-to-reconvene-parliament-from-november-30-12381318#publisher=newsstand",
-       "publishedAt": "2026-11-26T23:18+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Centre seeks three-day special sitting of Parliament from 30 November",
-       "link": "https://www.livemint.com/news/centre-seeks-three-day-special-sitting-of-parliament-from-30-november-11795704288485.html",
-       "publishedAt": "2026-11-26T21:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "NDTV",
-      "Nagaland Post",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T00:44+05:30",
-     "score": 7.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-       "publishedAt": "2026-11-27T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Diesel tanker capsizes near Ibiza, killing crew member",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Crude Oil Prices Today | OilPrice.com",
-      "Diplomacy and Law",
-      "Telegraph India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T21:26+05:30",
-     "score": 7.41,
-     "summary": "Aerial footage shows the capsized Maltese-flagged Med Emre chemical tanker off the Spanish island of Ibiza.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e73/live/33d0e9f0-e99e-11f1-b880-15b494ba858d.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Diesel tanker capsizes near Ibiza, killing crew member",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
-       "publishedAt": "2026-11-26T21:26+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-       "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-26T20:47+05:30"
-      },
-      {
-       "source": "Crude Oil Prices Today | OilPrice.com",
-       "title": "One Crew Member Dies as Diesel Tanker Sinks off Ibiza",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVRYSzE0d0diSXFSd3RQNWxKZ09JNDJ6dHNyMlM2V25HUWFSVHdGMUlmbktZakFxb0I1eFg4M21VRUVVRnJQVUNEQXFTT2FHX0VlRE15RktYYk1hZFRpX1QzRzZ6aTFqNzdzMmEwd1VyS0NRZDhzWHg5Q1dOcjV4eEJXbllYZmtnQl9jblFQT25xcDV2d193bXd0WXliYkdjbGlMWmRuMXUweTF4T2fSAbMBQVVfeXFMTlVTakl6ZjFENlpVQVpBalk3NzRDTHVucndhbi01Q0hsWmgzSXZydEtXeTU3WFp4VlFTc3YtaHVESEE0ZDIyNlJ6SFUtVWR2QTN5RDJnd2RFUzZxZUhGMlhhUm9helNMU2JObk5PYWpjNGF2ZnFFeDlYQ1EzRDdzTWlzN2htZHJIcTlDRS1MdjFPWWJBX3J3UUhCazBQN0c3Slg4VHg3Tk5wQ2dVN3I2WW9oWEU?oc=5",
-       "publishedAt": "2026-11-26T20:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia Jensen Huang News Live Updates: Vance rules out pardon as China chip scrutiny grows",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEhBX0lVWUVDeERWSUl3RW1pVTlGM3BubXJ3ZzhYU0RLUEZ0NEdLb0ZuQWExZ1ZNZ2lPdHVMMFgtNGdvazY4LUxwWkNoMXhST0VXaDMtaVlsenRrbnpabGN1a0JMdnFGZjZiaXp2d1BTMUxuV0NwcWk1cjZrX2JUamxuWDJkSy1ITG5oUldmakdhajNyeG5vVWJJaktKMmVsc1BWQjMyTEV0dVlMNjF5Sk44YmhUd3FKTHRDYktlYm9vaXNUX0hhc3pYU1lpd9IB1AFBVV95cUxPdkpRdV9oNTZScjdwYW1RZ2JOR2UyWWtmYTlMZmQ4MjVXVVlhb3NiWlpsNEZZRVl2cjRlejR0cVpvMGs2ZUpSWU1tTEZxbDZ5Q184RWs0Q2RsSU1lcG9xc0M0ODlKeFprLWFhTFEtZXJmLTg3dUxzUjZNSmpYWGpwZDk1QnVWNlUzelNSZTlfdURQdGt0ODVFSzl5MU5FeDlEYlUzaHQtNDJoSnVrdnJOUFUzdTV6RnBONmRoTlFTcG90R1dHYXQzNUNqdzB5cGU2YmFvUQ?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Al Jazeera",
-      "The Economist",
-      "The Hindu",
-      "The Indian Express",
-      "The New York Times",
-      "The Washington Post"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T22:28+05:30",
-     "score": 6.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Nvidia Jensen Huang News Live Updates: Vance rules out pardon as China chip scrutiny grows",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEhBX0lVWUVDeERWSUl3RW1pVTlGM3BubXJ3ZzhYU0RLUEZ0NEdLb0ZuQWExZ1ZNZ2lPdHVMMFgtNGdvazY4LUxwWkNoMXhST0VXaDMtaVlsenRrbnpabGN1a0JMdnFGZjZiaXp2d1BTMUxuV0NwcWk1cjZrX2JUamxuWDJkSy1ITG5oUldmakdhajNyeG5vVWJJaktKMmVsc1BWQjMyTEV0dVlMNjF5Sk44YmhUd3FKTHRDYktlYm9vaXNUX0hhc3pYU1lpd9IB1AFBVV95cUxPdkpRdV9oNTZScjdwYW1RZ2JOR2UyWWtmYTlMZmQ4MjVXVVlhb3NiWlpsNEZZRVl2cjRlejR0cVpvMGs2ZUpSWU1tTEZxbDZ5Q184RWs0Q2RsSU1lcG9xc0M0ODlKeFprLWFhTFEtZXJmLTg3dUxzUjZNSmpYWGpwZDk1QnVWNlUzelNSZTlfdURQdGt0ODVFSzl5MU5FeDlEYlUzaHQtNDJoSnVrdnJOUFUzdTV6RnBONmRoTlFTcG90R1dHYXQzNUNqdzB5cGU2YmFvUQ?oc=5",
-       "publishedAt": "2026-11-26T22:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Wish Akhilesh spent 6 months in jail': Azam Khan quips; gets witty reply from SP chief",
-     "link": "https://timesofindia.indiatimes.com/india/wish-akhilesh-spent-6-months-in-jail-azam-khan-quips-gets-witty-reply-from-sp-chief/articleshow/136197847.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T21:54+05:30",
-     "score": 6.89,
-     "summary": "Azam Khan openly wished that Akhilesh Yadav would spend time in prison to truly grasp its harsh realities. During the launch of the SP manifesto for the upcoming elections, Khan shared his emotional turmoil over being distanced from his son and the sleepless nights spent worrying about his son's fate amid transfers.",
-     "image": "https://static.toiimg.com/photo/msid-136197906,imgsize-99946.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Wish Akhilesh spent 6 months in jail': Azam Khan quips; gets witty reply from SP chief",
-       "link": "https://timesofindia.indiatimes.com/india/wish-akhilesh-spent-6-months-in-jail-azam-khan-quips-gets-witty-reply-from-sp-chief/articleshow/136197847.cms",
-       "publishedAt": "2026-11-26T21:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Akhilesh Yadav On Stage, Azam Khan Says 'Wish He Spent 6 Months In Jail'",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2lBc1N0eFZON0I3cEE1V1F3N1ZBSjYwUkRuMFNhc3lfQzE5QUdxdGFKVTFuVnVvZUQzaThlNWFXVEVjQW9ESEl1cmFSTl9QNy1sbVBvOTJHOXd1VG9YOEh3aEw3SFBKa01UQ0tuVTF2OGNOejlSYjVLRUFXOVg3RkZXRXFSVVV1NTA4LXZSZzl4bTl0bW1POUpFTE1ZS1VnWUlDOVo3WUZEbFVBQTlQZC1XRQ?oc=5",
-       "publishedAt": "2026-11-26T20:54+05:30"
       }
      ]
     }
