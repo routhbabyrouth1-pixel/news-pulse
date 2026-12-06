@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-06T22:17+05:30",
+ "updated": "2026-12-06T23:15+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T23:00+05:30",
+   "generatedAt": "2026-12-06T23:15+05:30",
+   "feeds": 16,
+   "headlines": 265,
+   "stories": [
+    {
+     "title": "Yeh Prem Mol Liya Box Office Collection Day 10",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE9ZeFIwSV9lVTFEMjg5d29idnBaVEl0U1NGZU9GVEhfYUZCOFlYZ1cxQkQwaGh0dm1mTDltYXlmM0lpcUZiTDZIbFhMUU5uZm9kWkJYUVJCeXFjcmVyTDcxZTc2SHdKNEh4T1JMMXlxWDdfNndURmVKVEQweGNIWXkwa2RabnI1dGVyTmR3?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "India News Network",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-06T20:58+05:30",
+     "score": 11.72,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Yeh Prem Mol Liya Box Office Collection Day 10",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE9ZeFIwSV9lVTFEMjg5d29idnBaVEl0U1NGZU9GVEhfYUZCOFlYZ1cxQkQwaGh0dm1mTDltYXlmM0lpcUZiTDZIbFhMUU5uZm9kWkJYUVJCeXFjcmVyTDcxZTc2SHdKNEh4T1JMMXlxWDdfNndURmVKVEQweGNIWXkwa2RabnI1dGVyTmR3?oc=5",
+       "publishedAt": "2026-12-06T20:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Congress wins big in Ladakh hill council and municipal committee polls",
+     "link": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-06T22:11+05:30",
+     "score": 10.57,
+     "summary": "Party secures 50 of 100 seats in Ladakh Autonomous Hill Development Council elections, BJP gets 20; Congress also wins control of Leh Municipal Committee",
+     "image": "https://th-i.thgim.com/public/incoming/4lq157/article71783221.ece/alternates/LANDSCAPE_1200/TH04-Peerzada-IG2NGSUP8L.3.jpg.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Congress wins big in Ladakh hill council and municipal committee polls",
+       "link": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+       "publishedAt": "2026-12-06T22:11+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Congress wins 50 of 97 seats in Ladakh polls",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-sweeps-ladakh-hill-council-polls-wins-50-of-97-seats-bjp-gets-20/articleshow/136504572.cms",
+       "publishedAt": "2026-12-06T21:56+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "‘Ladakh has spoken’: Rahul credits Congress workers for Hill Council poll victory",
+       "link": "https://timesofindia.indiatimes.com/india/ladakh-has-spoken-rahul-hails-hill-council-elections-win-credits-victory-to-congress-workers/articleshow/136501568.cms",
+       "publishedAt": "2026-12-06T19:13+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Congress Sweeps Ladakh Council Polls, BJP Wins Fewer Seats Than Independents",
+       "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+       "publishedAt": "2026-12-06T19:04+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "HT Evening News Brief December 6: Congress wins Ladakh council polls, INDIA bloc rift widens and more",
+       "link": "https://www.hindustantimes.com/india-news/ht-evening-brief-december-6-congress-wins-ladakh-hill-council-polls-india-bloc-rjd-ncp-sp-kirti-azad-eetha-top-news-101796559805139.html",
+       "publishedAt": "2026-12-06T18:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+     "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "Arab News",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T21:34+05:30",
+     "score": 7.47,
+     "summary": "Sunday's attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+     "image": "https://c.ndtvimg.com/2025-11/mshe53gs_riyadh-generic_625x300_09_November_25.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
+       "link": "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+       "publishedAt": "2026-12-06T21:34+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Riyadh's iconic Al Faisaliah Tower struck by drone after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
+       "publishedAt": "2026-12-06T21:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Safvan, Rasikh power Baroda to third Syed Mushtaq Ali Trophy title",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTdhM0swQy1OTDRsTUJnMkNyWlp2c2lNeF9QcHE2Q3lKUlBwdHR3NVRpZTJiQlBnTEI4VmFVcDFsb0NGZXRleDI1UEhVRXp6RU5iOENHRVhNVkJnbXJreUt4ZmV3UEpJbjRNZnFmYjBSZGpHMTVXOFhHS2dYSTdILUxCNUJOYmZoUGlnNnRILU9SY2RoRkRzc1l0TXh3c2lLemJrMG40MDdMYXFjb1h4cHg3SE5MQQ?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Cricinfo",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T20:53+05:30",
+     "score": 7.11,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "Safvan, Rasikh power Baroda to third Syed Mushtaq Ali Trophy title",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTdhM0swQy1OTDRsTUJnMkNyWlp2c2lNeF9QcHE2Q3lKUlBwdHR3NVRpZTJiQlBnTEI4VmFVcDFsb0NGZXRleDI1UEhVRXp6RU5iOENHRVhNVkJnbXJreUt4ZmV3UEpJbjRNZnFmYjBSZGpHMTVXOFhHS2dYSTdILUxCNUJOYmZoUGlnNnRILU9SY2RoRkRzc1l0TXh3c2lLemJrMG40MDdMYXFjb1h4cHg3SE5MQQ?oc=5",
+       "publishedAt": "2026-12-06T20:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/former-bofa-india-ceo-kaku-nakhate-dies-at-60-sitharaman-pays-tribute/articleshow/136502461.cms",
+     "source": "Times of India",
+     "sources": [
+      "Business Standard",
+      "Fortune India",
+      "Moneycontrol.com",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T20:14+05:30",
+     "score": 7.0,
+     "summary": "Kaku Nakhate, a 60-year-old banking icon, passed away in Mumbai, leaving behind a remarkable legacy. Over her 15-year tenure as CEO of Bank of America India, her strategic vision shaped the bank's success. Prior to her role at BofA, she excelled at DSP Merrill Lynch and JP Morgan. Finance Minister Nirmala Sitharaman shared heartfelt condolences, acknowledging Nakhate's unwavering dedication to her profession and her…",
+     "image": "https://static.toiimg.com/photo/msid-136502504,imgsize-45224.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/former-bofa-india-ceo-kaku-nakhate-dies-at-60-sitharaman-pays-tribute/articleshow/136502461.cms",
+       "publishedAt": "2026-12-06T20:14+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Kaku Nakhate, former Bank of America India chief, dies; Kiran Mazumdar-Shaw expresses grief",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYUtsLVZqZVNEcWhkQnA5SmYtaFlJZklKelphV01rakJQc2Y3Q3JhLUxNb0MxWDlMVWpRb1hFdVp1S1RBcjE2QzRvYWd3ajhuQll6QVJpWnRab0luMjU3bTR1VjgxcFJ2Wk9uZnE0MzBKOTF1VktZTHNNOWFGWEhkUklVcGF0ZDR3UkhRcVNLUmxyY1dlejBWYTZ5ZGpLS1kwckJ1dktQX2Z0VFBjNjl3NTdpSi1CVjB4MGRzZ0M2ZC1WeG1ISzJKZDhuTXc4bllrYlVJSzA5Z3pseVFZMWdjT2NiT0ZWOHVZbUxz?oc=5",
+       "publishedAt": "2026-12-06T18:48+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T22:00+05:30",
    "generatedAt": "2026-12-06T22:17+05:30",
@@ -29010,154 +29191,6 @@
        "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
        "publishedAt": "2026-11-27T02:36+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T02:00+05:30",
-   "generatedAt": "2026-11-27T02:25+05:30",
-   "feeds": 16,
-   "headlines": 248,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T00:44+05:30",
-     "score": 7.83,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-       "publishedAt": "2026-11-27T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh-Sindarov FIDE World Championship 2026 Game 3 Ends In Thrilling Draw",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CYWlrSVVVa2J0T182ZWUyRkRldnBwcWlrdF92d3lKX3FUQnlWc2I5d0lOVHB6NXJ4bDJ0aGx4Sk5sRUpLOXlzS0pGS0xSZXpBMVQ2RVVhZnZvUUdFWWhONUd4VXBiWU5jcUV0SE1faEpROEN5a3Vzd2d4dWdKQQ?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "News On AIR",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T01:17+05:30",
-     "score": 7.31,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "Gukesh-Sindarov FIDE World Championship 2026 Game 3 Ends In Thrilling Draw",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CYWlrSVVVa2J0T182ZWUyRkRldnBwcWlrdF92d3lKX3FUQnlWc2I5d0lOVHB6NXJ4bDJ0aGx4Sk5sRUpLOXlzS0pGS0xSZXpBMVQ2RVVhZnZvUUdFWWhONUd4VXBiWU5jcUV0SE1faEpROEN5a3Vzd2d4dWdKQQ?oc=5",
-       "publishedAt": "2026-11-27T01:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Britain calls up military reservists for first time since Cold War amid Russia threat",
-     "link": "https://timesofindia.indiatimes.com/world/uk/britain-calls-up-military-reservists-for-first-time-since-cold-war-amid-russia-threat/articleshow/136197090.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "Facebook",
-      "Sky News",
-      "The Telegraph",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T21:14+05:30",
-     "score": 6.21,
-     "summary": "In an effort to bolster national security, Britain is contacting 100,000 military reservists. The Ministry of Defence is keen to define their roles and evaluate the skills of former servicemen and women. This initiative is largely a response to the shifting security landscape in Europe due to Russia's aggression in Ukraine.",
-     "image": "https://static.toiimg.com/photo/msid-136197141,imgsize-112581.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Britain calls up military reservists for first time since Cold War amid Russia threat",
-       "link": "https://timesofindia.indiatimes.com/world/uk/britain-calls-up-military-reservists-for-first-time-since-cold-war-amid-russia-threat/articleshow/136197090.cms",
-       "publishedAt": "2026-11-26T21:14+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Britain calls up military reservists for first time since Cold War amid Russia threat",
-       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYWNWZWNicmpiaC1QZWtXdExudmJ2NkVFY01XNHBRWnJhc0E3ai1ydTNUY05neEZweG1YWnFCaTZEWTl0dHZVWXFIc3R4czBHMmxlOE5JbTlzRGsyT3dOTFkwRDZKUXpLYVhkTFhMc21pOExIRFRTVW4ySW1Dc2ZIMnQ3ckZ3NjEycE93U3VHSEdVRTR3ck9tTTZObzlpQmFNbUwzRDRFQXcwNVc1eHhDS1h6Y3J1ZWdrd0NkRFlJOVBoZU5wNkVCOWVDdjNKQ1pfcVc3SlhZRFdJMUQ2SXhYOEVKZTF3VEhTWVQwcg?oc=5",
-       "publishedAt": "2026-11-26T21:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-     "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "CNN",
-      "Reuters"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T02:05+05:30",
-     "score": 6.13,
-     "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cbd/live/babaff60-e9ac-11f1-a094-5fdc692f3e33.png",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-       "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-27T02:05+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-       "publishedAt": "2026-11-26T22:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia Jensen Huang News Live Updates: Vance rules out pardon as China chip scrutiny grows",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEhBX0lVWUVDeERWSUl3RW1pVTlGM3BubXJ3ZzhYU0RLUEZ0NEdLb0ZuQWExZ1ZNZ2lPdHVMMFgtNGdvazY4LUxwWkNoMXhST0VXaDMtaVlsenRrbnpabGN1a0JMdnFGZjZiaXp2d1BTMUxuV0NwcWk1cjZrX2JUamxuWDJkSy1ITG5oUldmakdhajNyeG5vVWJJaktKMmVsc1BWQjMyTEV0dVlMNjF5Sk44YmhUd3FKTHRDYktlYm9vaXNUX0hhc3pYU1lpd9IB1AFBVV95cUxPdkpRdV9oNTZScjdwYW1RZ2JOR2UyWWtmYTlMZmQ4MjVXVVlhb3NiWlpsNEZZRVl2cjRlejR0cVpvMGs2ZUpSWU1tTEZxbDZ5Q184RWs0Q2RsSU1lcG9xc0M0ODlKeFprLWFhTFEtZXJmLTg3dUxzUjZNSmpYWGpwZDk1QnVWNlUzelNSZTlfdURQdGt0ODVFSzl5MU5FeDlEYlUzaHQtNDJoSnVrdnJOUFUzdTV6RnBONmRoTlFTcG90R1dHYXQzNUNqdzB5cGU2YmFvUQ?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "NVIDIA Newsroom",
-      "The Economist",
-      "The Guardian",
-      "The Indian Express",
-      "The Washington Post"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T22:28+05:30",
-     "score": 6.09,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Nvidia Jensen Huang News Live Updates: Vance rules out pardon as China chip scrutiny grows",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEhBX0lVWUVDeERWSUl3RW1pVTlGM3BubXJ3ZzhYU0RLUEZ0NEdLb0ZuQWExZ1ZNZ2lPdHVMMFgtNGdvazY4LUxwWkNoMXhST0VXaDMtaVlsenRrbnpabGN1a0JMdnFGZjZiaXp2d1BTMUxuV0NwcWk1cjZrX2JUamxuWDJkSy1ITG5oUldmakdhajNyeG5vVWJJaktKMmVsc1BWQjMyTEV0dVlMNjF5Sk44YmhUd3FKTHRDYktlYm9vaXNUX0hhc3pYU1lpd9IB1AFBVV95cUxPdkpRdV9oNTZScjdwYW1RZ2JOR2UyWWtmYTlMZmQ4MjVXVVlhb3NiWlpsNEZZRVl2cjRlejR0cVpvMGs2ZUpSWU1tTEZxbDZ5Q184RWs0Q2RsSU1lcG9xc0M0ODlKeFprLWFhTFEtZXJmLTg3dUxzUjZNSmpYWGpwZDk1QnVWNlUzelNSZTlfdURQdGt0ODVFSzl5MU5FeDlEYlUzaHQtNDJoSnVrdnJOUFUzdTV6RnBONmRoTlFTcG90R1dHYXQzNUNqdzB5cGU2YmFvUQ?oc=5",
-       "publishedAt": "2026-11-26T22:28+05:30"
       }
      ]
     }
