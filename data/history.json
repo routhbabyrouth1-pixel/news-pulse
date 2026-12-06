@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-06T05:13+05:30",
+ "updated": "2026-12-06T06:34+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T06:00+05:30",
+   "generatedAt": "2026-12-06T06:34+05:30",
+   "feeds": 16,
+   "headlines": 78,
+   "stories": [
+    {
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNN",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "WUSA9"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-06T03:18+05:30",
+     "score": 10.21,
+     "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "US military executes Fort Hood attacker by firing squad",
+       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-06T03:18+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "US executes Fort Hood shooter by military firing squad",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+       "publishedAt": "2026-12-06T02:33+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+       "publishedAt": "2026-12-06T02:04+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
+       "link": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-executed-by-firing-squad-at-fort-hood-first-us-military-execution-since-1961/articleshow/136489071.cms",
+       "publishedAt": "2026-12-06T01:17+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Nidal Hasan executed by firing squad at Fort Hood, first US military execution since 1961",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUlRT1dfSFlheVBNZlpOTGhweFY2aThIeUFPMmpaWFpYVlRjRm82VjVUVFRydHMtOGdxVXhFTC1GSkpEckljSjFUd2VJZ2w2amxia1Q4d0JsVEtBaXFQcXE1OVhDRnJGcVpGekswSVh1d1ZwMGp6RlotLVNWb0lqdVctYjNFcTR6ZllLWGF6ZklWMThVUGZBNHd3SUNMSjB0OWZYMS0ySmJOSjNNVzVZM00taU1JU29NX2lmZ3NpeWhWcVBCOGIxTlFkNFc1MTBWSUkwbXVfU0daSmlwV2RWQ3dmcEZVVW9DZFhwSG5neGU?oc=5",
+       "publishedAt": "2026-12-06T01:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan: Militants storm mining project and take foreign hostages",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+     "source": "DW.com",
+     "sources": [
+      "DW.com",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T00:41+05:30",
+     "score": 6.52,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "DW.com",
+       "title": "Pakistan: Militants storm mining project and take foreign hostages",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+       "publishedAt": "2026-12-06T00:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "States scramble to be first to ratify delimitation-women quota bill",
+     "link": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Herald",
+      "News On AIR",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T01:00+05:30",
+     "score": 6.22,
+     "summary": "At least seven Indian states are scheduled to ratify the Constitution (132nd Amendment) Bill, 2026. This bill relates to delimitation and the women's quota, and it has been cleared by Lok Sabha and Rajya Sabha. The ratification requires approval from at least 14 out of 28 state legislatures before going to the President of India. Important states like Bihar, Assam, and Madhya Pradesh will have sessions to ratify the…",
+     "image": "https://static.toiimg.com/photo/msid-136489012,imgsize-230822.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "States scramble to be first to ratify delimitation-women quota bill",
+       "link": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
+       "publishedAt": "2026-12-06T01:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "States scramble to be first to ratify delimitation-women quota bill",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMWxySGc5WElySXFsamQtbmxHb0R4aDNGMml3WFloTEYzaU1aMHE1amhPcDR3bmdDQXhMMnpybVZrelg5X3hfYU9kRFZqV09Gbnhia09jelNyVmZMc0w2WGQ0TnNVbHU5bnRtMmFxbURaRlVtWmpZeWFyTTluQ2pSN2pzVGRlVlhNWHdqc3kzbDZPU0VZdzJKckN5YUlMdjkycWNGemxnb0lISW5BczVKMWx4ZzRUX2JlSkRoUmZOZTlTOU1mejNjMkJpSm56YVNo?oc=5",
+       "publishedAt": "2026-12-06T01:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "After Farooq said Owaisi ‘not a Muslim’, son Omar says ‘he will have to explain to people’",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVE1fX2c3UTVSVE1uaUNfbXZST05MbWFxdEJNNU4xVmh0MnNzOE9xUFlqamhNZmxlQjc1UTZkTzc0ZExaeldxcGozc3hJa0ppVGhWRGtaTk1ndTh5NmlPdDJMTTItWDhyQlg4QmZyMjkzRmVoa29saU9VcEFrYlR2V29CNk9aR002cXRfTVJjS2lydjZoUlVMandITDRHT2phcVZ3U09pWTVfNmp4eW1jbDJHUUNyblJLbVBzUFVCVlM?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "Daily Excelsior",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T05:52+05:30",
+     "score": 5.91,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "After Farooq said Owaisi ‘not a Muslim’, son Omar says ‘he will have to explain to people’",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVE1fX2c3UTVSVE1uaUNfbXZST05MbWFxdEJNNU4xVmh0MnNzOE9xUFlqamhNZmxlQjc1UTZkTzc0ZExaeldxcGozc3hJa0ppVGhWRGtaTk1ndTh5NmlPdDJMTTItWDhyQlg4QmZyMjkzRmVoa29saU9VcEFrYlR2V29CNk9aR002cXRfTVJjS2lydjZoUlVMandITDRHT2phcVZ3U09pWTVfNmp4eW1jbDJHUUNyblJLbVBzUFVCVlM?oc=5",
+       "publishedAt": "2026-12-06T05:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5",
+     "source": "BBC",
+     "sources": [
+      "Abb Takk News",
+      "BBC",
+      "Business Standard",
+      "Dawn",
+      "The Indian Awaaz"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T04:32+05:30",
+     "score": 5.69,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BBC",
+       "title": "Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5",
+       "publishedAt": "2026-12-06T04:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T05:00+05:30",
    "generatedAt": "2026-12-06T05:13+05:30",
@@ -28985,153 +29153,6 @@
        "title": "Stock market outlook today,26 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYmNwMTNDSm1icWFya1loeFM5eXZLZ0t3V2FyWEkxRzBEc0xPbGdjZ1VxR3UyMjkxUUxtX3NvR05OU0ZNc205VXNGZ2ozOHA0X2RCUkh5QndRRVhFRVNVdHRHaEpGQ3NYbWU0emNScDFWOUlwem1Wd0FvbUhhU0wwOFU4QjNyTGxMXzRwLUVVNlJGenA3akhxT2dkZ1UtMU16RFhYMUVqaEhtM3oyS2NkV2NKMGJYc1FJUVREWTNpOVo0aUhPYUdNOXN3TTlqZXBHVUtITFh2Q3dndVROcFRNSGhKNnE1bC01bTFMYXpTMFNEaHpHWWRwcTRmaGl3emlzalc5UkM1bjZJbUnSAZACQVVfeXFMUG53Z2JheTNrY05QWUZYY2Y5bEdoN2hWcjJ3ZFNHX09GYmRfZE1ma09QYmhNdTdzaHdXcUMwU0IzNHNtLVNaYTBKX1R3djFsamxFUUhiVzY5S3dtV1RrdDMtb2ZUcV9KYWQtbmVIMmwtbjJwT3F6WDVBTVc5d2Z2UTJ4T1lVSnVzakRQbFBpeEJwT1NoQUNreXI0RzI4dktjRDdmUlZUaFZoSTdDOU5ac25zSXlSOGtvVVFnZWx5ZjMzS0xGaW9iZDBJZ0R6djNudG5wWlNJbUl3c3kwWVc3WVhMTHFzZ1BNSmdxeGthUjlXNklKWGxObk5WV3VuWk44X0szeXkwUDN4NF9lUTJ1bmg?oc=5",
        "publishedAt": "2026-11-26T06:38+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T08:00+05:30",
-   "generatedAt": "2026-11-26T08:23+05:30",
-   "feeds": 16,
-   "headlines": 164,
-   "stories": [
-    {
-     "title": "Watch: Cars engulfed in flames after fuel tanker crash kills 31 in Egypt's Cairo",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/watch-cars-engulfed-in-flames-after-fuel-tanker-crash-on-egypts-cairo-ring-road-31-dead-21-injured/articleshow/136175884.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T07:01+05:30",
-     "score": 7.52,
-     "summary": "A tragic accident involving a fuel tanker and multiple vehicles occurred on the Ring Road in Egypt. The fire, which spread quickly, resulted in at least 31 fatalities and numerous injuries among victims. Rescue teams worked tirelessly to retrieve bodies and assist the injured near the chaotic scene. Eyewitness accounts describe the incident as shocking, with vehicles completely engulfed in flames.",
-     "image": "https://static.toiimg.com/photo/msid-136175961,imgsize-13135931.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Cars engulfed in flames after fuel tanker crash kills 31 in Egypt's Cairo",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/watch-cars-engulfed-in-flames-after-fuel-tanker-crash-on-egypts-cairo-ring-road-31-dead-21-injured/articleshow/136175884.cms",
-       "publishedAt": "2026-11-26T07:01+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Watch: Cars engulfed in flames after fuel tanker crash on Egypt's Cairo Ring Road; 31 dead, 21 injured",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVnF4T3lpeS00VG5mOEJBYzVlajlMc2NxVEdzQUtMSmtJU3p1bnZoUEt4blN4RGZ0YWZ4Q3IxS05mTFlDU3U0TkRwdXBMVWNwSTBGNW1pWmVHM2VBazF5UG9QQkxXWWs4ampJUDU4eG1DSXU4Z29Ld21lSkdta2JsQVZROXJqWUkwel8yZ3ZIbzVLa3R6bVhMdjlJYWJoWUMzd1EtZHZqNFBEZTl6SzhIbkcxN1pUcFFuZGlHTjJzd3FQZ2FDQi1tSG9UTVJKRnJ2XzNCVHZFR0RPMlE1RWoyR0k0aEdVaDNzeWt6d3haNzZBY0s2UmFua1lqUUQwRVlMM19CbW52UXdPQQ?oc=5",
-       "publishedAt": "2026-11-26T07:01+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Play with the ball you've got': Latham pushes back on Gill's ball-quality concerns",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/play-with-the-ball-that-youve-got-tom-latham-pushes-back-on-shubman-gills-concerns-over-ball-quality/articleshow/136175629.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T06:34+05:30",
-     "score": 6.75,
-     "summary": "Latham's comments came after India captain Shubman Gill raised concerns over the quality of cricket balls following the drawn first Test in Wellington. Gill had said that both Dukes and Kookaburra balls tend to become soft after the first 25-30 overs, affecting their effectiveness.",
-     "image": "https://static.toiimg.com/photo/msid-136175680,imgsize-107072.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Play with the ball you've got': Latham pushes back on Gill's ball-quality concerns",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/play-with-the-ball-that-youve-got-tom-latham-pushes-back-on-shubman-gills-concerns-over-ball-quality/articleshow/136175629.cms",
-       "publishedAt": "2026-11-26T06:34+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Play with the ball that you've got': Tom Latham pushes back on Shubman Gill's concerns over ball quality",
-       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZldkaXBTUjNNRlRuajhFdVctSjJRWFV1aDNOTF9HOE00RHQtdHEtTEFrSUZhZDZDVWxPWXNqVEpFb1d0UU9aYS1qNndwSV84ZmhoU0J5R3M3ZG0tT0VtR2oxdkNsZFBfdXVDMkpaNnRSSUNlbmhCMTVybEhuTlc2UTVtM3pQX2U3c0hTZ0l6b2kwRzdwR05iOTc2ei1HeUxlQmZkT1Fud1lJTDdQMlZiRlFDa2xjc2xkMXUtQUFGeGRsU09jLTdWT1k2REJyTEktcWtGVWZrS3dIZV9UWFBfaEYwWHREWGVYR1h0Qm9hdWU0Z3Vkb2hfVmlnTmZ3b0h5WlMwUV9leExpRE9NVzBqcjI2aXY1Y2EtZ3NQYmstNDRzLTlE?oc=5",
-       "publishedAt": "2026-11-26T06:34+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Half of adults in long COVID study report difficulty breathing 4 years later",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yNUowcUlLc0lfMGNpVEJETEs1RzZYT1RmRUJoOEkwUWR5VlBJVnJSMk0wZGdSZWNRaVpSbEg4eVcya2JRNldnUDQxazgtdHZuN0h5UDczQkJIUU1DbVJNbzFpTk5rZXN6N1VxU2gtdVNjWFpEVGFnaUhUZWxiQQ?oc=5",
-     "source": "Medical Xpress",
-     "sources": [
-      "CIDRAP",
-      "Demokratis.co.id",
-      "EMJ",
-      "Medical Xpress",
-      "Respiratory Therapy"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T06:30+05:30",
-     "score": 5.73,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Medical Xpress",
-       "title": "Half of adults in long COVID study report difficulty breathing 4 years later",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yNUowcUlLc0lfMGNpVEJETEs1RzZYT1RmRUJoOEkwUWR5VlBJVnJSMk0wZGdSZWNRaVpSbEg4eVcya2JRNldnUDQxazgtdHZuN0h5UDczQkJIUU1DbVJNbzFpTk5rZXN6N1VxU2gtdVNjWFpEVGFnaUhUZWxiQQ?oc=5",
-       "publishedAt": "2026-11-26T06:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Black Friday Deal Wave Hits Apple and Google Flagships as Memory Costs Reshape Laptop Pricing",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aS2tNVS1EUk9yVVdSOEQwSEtpYjRFTnQ1aHVpVnVGTy1UalgzNTlDNjVfMlBTUWNXaXRVcW9SUklUbDg0MTR6NVhsN2V3dlJic3JLOGNGNzY4bU5sZFRONlpoU0xVdUtpcWw2WEhidmljOXp6dGc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "MacRumors",
-      "Mashable",
-      "Notebookcheck",
-      "Tom's Guide"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T05:35+05:30",
-     "score": 5.61,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Black Friday Deal Wave Hits Apple and Google Flagships as Memory Costs Reshape Laptop Pricing",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aS2tNVS1EUk9yVVdSOEQwSEtpYjRFTnQ1aHVpVnVGTy1UalgzNTlDNjVfMlBTUWNXaXRVcW9SUklUbDg0MTR6NVhsN2V3dlJic3JLOGNGNzY4bU5sZFRONlpoU0xVdUtpcWw2WEhidmljOXp6dGc?oc=5",
-       "publishedAt": "2026-11-26T05:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "31 killed, 21 injured in deadly blaze on Cairo ring road after fuel vehicle overturns",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYmVpUUlkem5lbTNxekN3WEtvbVVpN0lHZXJjWjAxdmduSm9uS1NzRDNZcm04c1JJYl9lV3FaUDB2R3A4Z1Zaal9LdTJlRlFLZUdrc2U2Vm9SSFZISGFsblAzY1VYaFNiaFJ6QWwwbU5EbmQ4OVdYVDg1RWFKZWtNNzNBYUVkZ05JOUgtS3poYjFSZ3dFb0loZ2NzaExhTXIyTXVSWUJBZmpGLWQtakdQa1dnR0Y4a0NqMnVIWkFNSHlYV3VaeGNSRmxBQUc5NW5GWjJSZm5DM1BGMy1td3hLVWdnTTctT1pEeWZmQV9vMjU0bm5abnFKWlBB?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T05:07+05:30",
-     "score": 5.6,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "31 killed, 21 injured in deadly blaze on Cairo ring road after fuel vehicle overturns",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYmVpUUlkem5lbTNxekN3WEtvbVVpN0lHZXJjWjAxdmduSm9uS1NzRDNZcm04c1JJYl9lV3FaUDB2R3A4Z1Zaal9LdTJlRlFLZUdrc2U2Vm9SSFZISGFsblAzY1VYaFNiaFJ6QWwwbU5EbmQ4OVdYVDg1RWFKZWtNNzNBYUVkZ05JOUgtS3poYjFSZ3dFb0loZ2NzaExhTXIyTXVSWUJBZmpGLWQtakdQa1dnR0Y4a0NqMnVIWkFNSHlYV3VaeGNSRmxBQUc5NW5GWjJSZm5DM1BGMy1td3hLVWdnTTctT1pEeWZmQV9vMjU0bm5abnFKWlBB?oc=5",
-       "publishedAt": "2026-11-26T05:07+05:30"
       }
      ]
     }
