@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-06T15:22+05:30",
+ "updated": "2026-12-06T16:23+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T16:00+05:30",
+   "generatedAt": "2026-12-06T16:23+05:30",
+   "feeds": 16,
+   "headlines": 278,
+   "stories": [
+    {
+     "title": "In Setback To BJP, Congress Wins Big In Ladakh's 1st Council Polls",
+     "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "News On AIR",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T15:34+05:30",
+     "score": 10.36,
+     "summary": "The performance of Independent candidates, especially in Kargil and Nubra, also highlights the fragmented nature of the electoral contest in certain pockets.",
+     "image": "https://c.ndtvimg.com/2026-12/pyythpphg_ladakh-hill-council_625x300_06_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "In Setback To BJP, Congress Wins Big In Ladakh's 1st Council Polls",
+       "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+       "publishedAt": "2026-12-06T15:07+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Congress wins 20 of 22 seats in LAHDC Leh",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/leh-congress-wins-20-of-22-seats-in-lahdc-leh-as-counting-concludes/articleshow/136496632.cms",
+       "publishedAt": "2026-12-06T14:35+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Congress dominates Ladakh hill council polls, wins 50 seats; BJP gets 20",
+       "link": "https://timesofindia.indiatimes.com/city/srinagar/ladakh-autonomous-hill-development-council-election-results-2026-live-updates-congress-bjp/articleshow/136496220.cms",
+       "publishedAt": "2026-12-06T14:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Ladakh Polls Live Updates: Congress wins 33 seats in 1st ever elections to eight hill council, BJP 10, NC",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZF8xUEIyMFF3Y1BKUnhLd3NDUVlGRnp1RlFUcDRVUTZBNkZOM1AtRXpNYnI2VmJxMkRYVkQtQUhvRXVVaS1GYVFHWlNkZllkcmJxR1hVZFFWSFBBZnR2UTBxdDFkZGotZ2l6V3VOMDV5WGpiWVBOckFqVkRfLWtfY1RQVmNGaVVKS0hfLVJVNks0OEZfcVBvdE03c0czRkNNZlRfQUx3QUlOdmJCZXJBMDIzN2haVGE1akJjSU9HT0dTdkFCRGg3eFhTNUpxQTNVb2NybVJXeXN6NTNUcmdkZUYzQnJDZGd3S002ZkhZUWZzMXc2SFAwM3FB?oc=5",
+       "publishedAt": "2026-12-06T15:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Alias Rukmini Box Office Collection Day 3",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Inshorts",
+      "Sacnilk",
+      "Telegraph India",
+      "Telugu Cinema",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T14:33+05:30",
+     "score": 9.2,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 3",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+       "publishedAt": "2026-12-06T14:33+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Eetha' box office collection day 3 (LIVE): Shraddha Kapoor's film continues to lead over Salman Khan's '",
+       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQa1VGUkpBU3dFaTdqYl93YlZyd1pNRTlzUUFIWjRwajhQaV9yOUdRWmc1R1pfelhMeFh6WU0xUVl3Sy1SNDZBQjZWbHFJUGgzbXNTblFtX2M5SWlKZ0NxNjNHZzdWVDg4Uy0wRl9PeXZteF8zUVRlb3c2RVF4dmw3UDh6T1VLNlAzVDdzT0plQXlUN3hmQ3BiNVBMejZkVTNXMFl1Y21Wek50dldkdUFsVUVQVXdFRFRXSndLR3diQlRCVGFGZGZVT2FBX2pRcDN1Mkp4Nlljd3Fqa2kwQzh4M2ZPZXZBZWRpSjRsY3k4OE93VU8xT2FTVVVTZWZFRXZ0bFJST0cwd3JqX0U2MC01WW5veW15VU5VelJzVnRkeFI1Wk5zTU40VlZEUVpYNUtiV0Z5VmJfMV9feTRuOWhjUnVRZGRTZ2lvemFMSEJDckVUSkFtd0pkdC12U25RV1pyZnhON3NB?oc=5",
+       "publishedAt": "2026-12-06T13:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms",
+     "source": "Times of India",
+     "sources": [
+      "ETCFO.com",
+      "ICICI Direct",
+      "Moneycontrol.com",
+      "The Economic Times",
+      "Times of India",
+      "Value Research"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T16:10+05:30",
+     "score": 8.46,
+     "summary": "The National Stock Exchange is making significant modifications to its trading schedules, set to take effect on December 7, 2026. The closing auction session will now be reduced to just 10 minutes instead of 20. Additionally, trading for expiring index derivatives will conclude earlier at 3:30 pm, while other derivatives will continue until 3:45 pm. This initiative is designed to improve trading efficiency and offer…",
+     "image": "https://static.toiimg.com/photo/msid-136497968,imgsize-160960.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "NSE trading rules change: What stock market investors and F&O traders need to know",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms",
+       "publishedAt": "2026-12-06T16:10+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Stock market trading hours change from Monday: What equity and F&O traders need to know",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVFadHc5dnpybEhCcHZ2eEdLcWVZdnhzeVd5X05OUFlpR0ZGeTI0Rk53Qy10UExMS0hqX0VTQ2NfeE9OemlKY3hVOG9mdHFEVE5hQjM3bF9SM09MWXpVQ1dOYi13dFNGNHMyanBTWEhNR1R4RDF1NzhfQkJKazdGb1FYMTBtZHBmMzJJR3VLQ3pvZjFHYXFBUFJrcUNEYkZKRllXQ0Q0eFNscGZ0TnI4SkVkTFdTTFdqTXFCZDlRMkxhelFsRm95a216YzZRWjUzV01xV2I3TFdCLVFnRHk2ckZ5T0lpZw?oc=5",
+       "publishedAt": "2026-12-06T14:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+     "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "NarendraModi.in",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T15:52+05:30",
+     "score": 8.13,
+     "summary": "The slides describe India's favourite ‘genre’ as growth, highlight a 7.9% GDP expansion, and list the India-EU trade agreement.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/MixCollage-06-Dec-2026-03-52-PM-9545_1796553015147_GPfc_1796553031317_PuKd_5841ba80-d1ff-42b5-b6e6-7b09571aa8d5_BUfS.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+       "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+       "publishedAt": "2026-12-06T15:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
+       "link": "https://timesofindia.indiatimes.com/india/india-first-pm-modi-joins-2026-yearend-wrapped-trend-highlights-2026-milestones-from-gdp-growth-to-womens-reservation/articleshow/136495883.cms",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'India First': PM Modi joins 2026 yearend Wrapped trend, highlights 2026 milestones from GDP growth to wo",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMjBmNFpCbG80N1dOblJ4a2hZZDlJV2NPSkxGcWR6SU1wZEsxQW1XVlF2WlJnbWlYU2VFZWlTZC1lSVRFUDVHNGdWcjZ4VE8wQnJYNEJMUmw2cjV4Wm1GLVF2ZmNwUXBLZHViU1Eta2RCeVpIUTRnY2V2YVZzRXBPakYyZ0VibENPRW9XT3k2N3dLMUpIenh5M0x4emtEQlg3dzVnb2NZbk1vTVhOQWNLcWlaYnZGOHJOYndPRmNfZUxUeDFGWTZvUU1IOU1vdTdiaUd2SmZLUVRLYzhFVkNITWU3c0trZnFZTzFWQ1hHV3k4UEpqM1UzTENzZDhrN3VHS2NjS3M4NGNRTVVBUU00aEVyWQ?oc=5",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Arabiya English",
+      "BBC News",
+      "CGTN",
+      "NDTV",
+      "The Indian Express",
+      "The National",
+      "The Times of Israel"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T16:14+05:30",
+     "score": 8.01,
+     "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-06T14:38+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+       "link": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507#publisher=newsstand",
+       "publishedAt": "2026-12-06T13:54+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "US-Iran War Live Updates: Israel says head of Hamas’ military killed in Gaza airstrike",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcExKYUFvWXcxaWYtYXZhWmVlMzhqbmZUVWV1Snl4TnFxb2F3NFNGaXczSmZ3LW5DNmZyNG5Jc1BaVFdvM21hOWI1OEFPbXNld1k0NDJ2WDNEaXQ4cXpfV3p1X25sbmxwc1BERGJ3cTlPelFaWTYtcDFKMDVkRktCSF90aDcyU01ZQm10ZU5rNk1lQ3hoX3o5RnRvN0xHUHZJQWFpeGdfR2hWS19ZVjVDOVh2OFV1WmlDM21zeVhlMVRzbEl6bm1SNVVWcXJsdzQ1UE41a2Y1ZTk5bXhjQXRNendYd0RwZF9ydUVGNC1PcmtIU1R4MWJTY2pyaXFaTWRk0gGHAkFVX3lxTFAwcnZVWE1tNmJEXzMyYkx6S3Z2UTBJR21lLVp1b21tMHNQaTNJbk1sT0dsZmhUa0h3aklPaVhxNDF2SmJtNkxNV2FMYk5kdFF0ckpRRkhhQnRCRVZGVXpYQkdWbTBIVVExdGxPVGt3QVBqSkVmejB4QU5LRWM0YW80SWtRTWlCa0IzdFJPRkpMSldzV096LWhvZzV3a0VRN0NRODdXWUoxcGd0N0c3VEY2V0ZSZDRyR1piZ3pwYlhETklYUWFRdWE3Z2d5eklvZnlLMm00WEhYejQzeXh4dzdMRnhlWTItem9aMmRlNjcwMTZVU1BLd1ltYmNHWDFnWWJlODdQWHZR?oc=5",
+       "publishedAt": "2026-12-06T16:14+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T15:00+05:30",
    "generatedAt": "2026-12-06T15:22+05:30",
@@ -28848,186 +29046,6 @@
        "title": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZFByTVdLdWx5cnJhWHlIS1k1cGt1VU5pd2JVMm1LRkYxblg5OVlwMmxKVm1yeWYwVXJsajJJdmhHOXlUNV9zbWJkSDhjOXBmZm1wbFZRUW1OSWdsbkprejN5VDhCVnZEdENEVzEyNThYUURQUGZ5ekp3aTZvM3k4OF8xNTNISTVPeF9FU0tkQjN6LTNfWHhJRmVtaFBKTTE1ZmhZbnVRX21TSmh2VjJYZDlET3VNcF9QRFhOc2t1Qkg0aThHYkU2bTFITW1iNlpfN1B0OXR3WEFJNnJjWVRxVmFlbnAycExUM3pvNm9n0gH0AUFVX3lxTE5hdUhBQXdPYzFYeEFaVEpPYWVGUFlJbmhHZE9NbTZOcUh3OW80bllYenlBcVFrLVZzREs3T0J6eVB0ZmcySm12dUFpZ3FCOUdGQmM1STNBbXBpbkEyZXk0ZnQ1Y2JibnhnUlI0ZUdveG5WenZXZ19NRno0eXhKeFJKZHUyLWJwX19Yay1NX1pSSGQzYUlreloyNFJRZW44S1h2NmV2eW5iOVptS1J1SE5YdlBjdWhSa0tPOFNCclA0S0EwTjhENTBpNkh3cXRvV0FULTZBS0pLTTBwYnNyb3BIdmVoeVFGck92QVBsN2tXTnVwNE0?oc=5",
        "publishedAt": "2026-11-26T16:06+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T18:00+05:30",
-   "generatedAt": "2026-11-26T18:45+05:30",
-   "feeds": 16,
-   "headlines": 333,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjEzeDdkX2RKYWc2TTNNVTMxQUstX1ZETlVaN0pVZ0RDQ0l6UWstTUt2b3c0bFNIRkNGaTVvMi1ycHQ3ZW81bWJ0U1drX25kSHVqV0s3VEVqZWItS2c5U2xsNVB1V1JEa2NrRm9IWTFWTU8xaktWS1hvZW9lLXhOcTNKQVZlcU8xV21QaFVKVjA?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Bollywood Hungama",
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "Nagaland Post",
-      "Sacnilk",
-      "The Indian Express",
-      "The Times of India",
-      "theopenpress.in"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-26T17:13+05:30",
-     "score": 9.82,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjEzeDdkX2RKYWc2TTNNVTMxQUstX1ZETlVaN0pVZ0RDQ0l6UWstTUt2b3c0bFNIRkNGaTVvMi1ycHQ3ZW81bWJ0U1drX25kSHVqV0s3VEVqZWItS2c5U2xsNVB1V1JEa2NrRm9IWTFWTU8xaktWS1hvZW9lLXhOcTNKQVZlcU8xV21QaFVKVjA?oc=5",
-       "publishedAt": "2026-11-26T17:13+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-       "publishedAt": "2026-11-26T14:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Seven injured, four critically, after Bangkok oil refinery explosion",
-     "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-26T16:51+05:30",
-     "score": 9.43,
-     "summary": "Black smoke could be seen across Bangkok's skyline after the blast, while officials urged residents to leave the area.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/579b/live/12356f50-e985-11f1-bb43-d1b6102e3b60.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Seven injured, four critically, after Bangkok oil refinery explosion",
-       "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-26T16:51+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Seven hurt in Bangkok oil facility explosion",
-       "link": "https://economictimes.indiatimes.com/nri/latest-updates/bangkok-oil-depot-explosion-injures-seven-four-critical-nearby-schools-evacuated-as-fire-breaks-out/articleshow/136186497.cms",
-       "publishedAt": "2026-11-26T15:36+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Explosion rocks Bangkok oil depot",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss",
-       "publishedAt": "2026-11-26T15:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs0gHvAUFVX3lxTE5jX1NDak5TS0ZENXlPUUlEM3B5VzFyUUF2bnRTT3dZSjd5eXBNRnZSejMycG9sZzhhMG9vVmR0V1h6bXFXVkNnUWNMOW1yZGxzVkdiRVlNeHd3WGlFQ1F5S01xLWQzUXNzakw4WnhFUHBBZ1FBelBWSV9lUU03TERqd25hMGlFMkRCSElrSDFHNE9adW5wY0lnQVFiM1FranVXcmI1cFNTemFPd2lkVUIxYXFiRkJ2SnFPZmxERlRvbDhyeUFtM2tmU3VPMGQ1V3FwcE00Skc1RnBQeWRZdTZkOV9JMmtfQkdSQzlreXBZ?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "Adda247",
-      "Dainik Bhaskar",
-      "Inshorts",
-      "Jagran Josh",
-      "News18 Hindi",
-      "PW",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T18:36+05:30",
-     "score": 8.05,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs0gHvAUFVX3lxTE5jX1NDak5TS0ZENXlPUUlEM3B5VzFyUUF2bnRTT3dZSjd5eXBNRnZSejMycG9sZzhhMG9vVmR0V1h6bXFXVkNnUWNMOW1yZGxzVkdiRVlNeHd3WGlFQ1F5S01xLWQzUXNzakw4WnhFUHBBZ1FBelBWSV9lUU03TERqd25hMGlFMkRCSElrSDFHNE9adW5wY0lnQVFiM1FranVXcmI1cFNTemFPd2lkVUIxYXFiRkJ2SnFPZmxERlRvbDhyeUFtM2tmU3VPMGQ1V3FwcE00Skc1RnBQeWRZdTZkOV9JMmtfQkdSQzlreXBZ?oc=5",
-       "publishedAt": "2026-11-26T18:36+05:30"
-      },
-      {
-       "source": "Adda247",
-       "title": "RSSB CET 12th Level Admit Card 2026 Out Today at recruitment.rajasthan.gov.in, Download Hall Ticket PDF",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xanVCUU9aMlRNRFFDb2dxeDlsM21oT0xwaWVfV2liOHhzMWR5QjRhWm13SDFSY1VqeDRHRGF1bkxVNFRaVXdoSkkyV0JnQU96WTBKYU9HMFVNWDVQTG9pUUNZazhjelc2Y2pxWEpqRlN2UGc?oc=5",
-       "publishedAt": "2026-11-26T13:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Accredited vs self-proclaimed: SC to examine protection for journalists",
-     "link": "https://timesofindia.indiatimes.com/india/accredited-vs-self-proclaimed-sc-to-examine-protection-for-journalists/articleshow/136188251.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "Scroll.in",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T17:20+05:30",
-     "score": 7.82,
-     "summary": "The Supreme Court is set to review protection levels for accredited journalists compared to self-proclaimed reporters. It has referred the cases involving journalist assaults during protests in Delhi to a high-powered committee. The committee will investigate claims that journalists were unlawfully detained and faced excessive force from police. The Delhi Police has classified established journalists separately from…",
-     "image": "https://static.toiimg.com/photo/msid-136190670,imgsize-87866.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Accredited vs self-proclaimed: SC to examine protection for journalists",
-       "link": "https://timesofindia.indiatimes.com/india/accredited-vs-self-proclaimed-sc-to-examine-protection-for-journalists/articleshow/136188251.cms",
-       "publishedAt": "2026-11-26T17:20+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Self-proclaimed journalists may not get same protection as accredited ones’: SC on anti-CEC protest pleas",
-       "link": "https://www.hindustantimes.com/india-news/self-proclaimed-journalists-may-not-get-same-protection-as-accredited-ones-sc-on-anti-cec-protest-pleas-101795685265505.html",
-       "publishedAt": "2026-11-26T16:11+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Self Proclaimed Journalists May Not Enjoy Same Protection As Accredited Journalists: Justice Joymalya...",
-       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONzI0c1FiVnk2SHhFTEthMWppYnJHQy1RRXBGZTlzdzVKZ2VPVVVwblllVnE4N1huZmltNmI4VXJ1ZnFvZS13eWUxc3V3Y19NQ2tVaUt1TWtXNzlPTEF3bGlrdmFCeUVvRjk4cHV6RDRNb29mYmliZmZCQ0RyaU9NQzd0MnVmUmhja2hRRlZ1M005ZjJRUWNDSnhHVG5vRFNoM0N1WUt6YVNtdW1rUnBibmo1RVdiQTlicmVlRjg1MktRRFZ1QkdCUG9CaGQySkpLVnFlOGVYWW5ERjhwZFhpanRRSGRWTm9rdnNMLW5hb3hQRFhYOEQwZkNQQzJWeFdtVGFmZ3EyYWTSAY4CQVVfeXFMTVR2d3hPZDhINEJ0SXBHM0c4dzNWQ3M5bm9QY0dmTV9CUGhmak51b1FyNVdvb2VET3ljNjRCbTd4dWgwRTBjNWwwaFRGSHdCNjN5dzdfWVVnRkJsLUVvUXdFMGFoYjZJMmxQekdybmxPeXprZEQ3TVFpRF9ObmxBUVoxYTNuVUZRUzEzSmNxX2ViWDJFU1ZJVHVpMUZxaEQ5UWpUUUpSeGh2VTRmT0hJMkdfd0J3ZU5GakVjQmhibkZWRFZ3dXRVVWhLS0lNbTlHOG8tXzB2N1JRcWpIQjF5UDNBS1czalR6N2tGNkZKTTNLb25WbmZNNVkxNVBHYnBJZ0RQWVBKWXJiclpZUml3?oc=5",
-       "publishedAt": "2026-11-26T14:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court to hear contempt pleas in Thirupparankundram ‘deepathoon’ lamp-lighting row on November 27",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-to-hear-contempt-pleas-in-thirupparankundram-deepathoon-lamp-lighting-row-on-november-27-2026/article71745742.ece",
-     "source": "The Hindu",
-     "sources": [
-      "LawBeat",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T17:29+05:30",
-     "score": 7.29,
-     "summary": "The application said the four Sthanikars had denied giving any opinion to light the lamp at the Deepa Mandapam nor were they consulted",
-     "image": "https://th-i.thgim.com/public/incoming/3rc79i/article71746386.ece/alternates/LANDSCAPE_1200/9871_16_5_2021_16_42_33_4_TIRUPPARANKUNDRAM_01.JPEG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court to hear contempt pleas in Thirupparankundram ‘deepathoon’ lamp-lighting row on November 27",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-to-hear-contempt-pleas-in-thirupparankundram-deepathoon-lamp-lighting-row-on-november-27-2026/article71745742.ece",
-       "publishedAt": "2026-11-26T17:29+05:30"
       }
      ]
     }
