@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-06T11:27+05:30",
+ "updated": "2026-12-06T12:37+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T12:00+05:30",
+   "generatedAt": "2026-12-06T12:37+05:30",
+   "feeds": 16,
+   "headlines": 219,
+   "stories": [
+    {
+     "title": "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+     "link": "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece",
+     "source": "The Hindu",
+     "sources": [
+      "DinaMani",
+      "Hindu Tamil Thisai",
+      "Hindustan Times",
+      "Nakkheeran",
+      "Thanthi TV",
+      "The Hindu",
+      "Vikatan"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T11:44+05:30",
+     "score": 8.6,
+     "summary": "The Tamil Nadu Forest Department, along with the police and wildlife experts, launched a massive search operation in and around the Vandalur area",
+     "image": "https://th-i.thgim.com/public/incoming/7miub4/article71783098.ece/alternates/LANDSCAPE_1200/Tigers3.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+       "link": "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece",
+       "publishedAt": "2026-12-06T11:44+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Man-eater tiger that escaped zoo near Chennai spotted inside rescue centre campus: Forest minister",
+       "link": "https://www.hindustantimes.com/india-news/tiger-missing-tamil-nadu-chennai-arignar-anna-zoological-park-wildlife-animal-rescue-and-rehabilitation-centre-101796528853656.html",
+       "publishedAt": "2026-12-06T09:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/apologise-or-resign-javed-akhtars-blunt-message-to-gautam-gambhir-over-sunil-gavaskar-row/articleshow/136493364.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV Sports",
+      "News18",
+      "Telegraph India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T11:11+05:30",
+     "score": 8.26,
+     "summary": "Javed Akhtar has taken a strong stance in favor of Sunil Gavaskar during the ongoing debate triggered by Gautam Gambhir's remarks about past cricketers. Akhtar praised Gavaskar's impact and leadership in cricket history. With backlash mounting against Gambhir's views, particularly from ex-players who have chosen to remain quiet, Akhtar insists Gambhir must either apologize or step down from his position of authority.",
+     "image": "https://static.toiimg.com/photo/msid-136493393,imgsize-61404.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/apologise-or-resign-javed-akhtars-blunt-message-to-gautam-gambhir-over-sunil-gavaskar-row/articleshow/136493364.cms",
+       "publishedAt": "2026-12-06T10:19+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Javed Akhtar asks Gautam Gambhir to ‘apologise or resign’ over remarks on Sunil Gavaskar, compares insult to national flag disrespect | Bollywood",
+       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYUJHX0FGMWQ0cFBXUEVzZDN4SWZxdW52aDd6TW5SOG9jVHZGaUVUdTh4eGx4bWlCS1dyRG16aTJleng0VnJPdnVFTlpoTHlOcVBnWlNQUEVSRFROUE1fMVFZNklWSlRTalpxLTNhWUdvN2Y5TmJmSUdIZnRDN2FIWjFUQi1NaHpsR1BNeHFORnBPMFNtSE5pdW9mQVhrSTlFamluTldIaU5nQ0hzNFFXbXpYXzM4THNSTFkyY29pN21HRGVJRW5jSDgySHlTUzd0Zmg5cXpURjlpZExVajhNQWRJQXpHNXVNWkh5SmVGZ3dHamdMWnM3cGtaOEtVMEFXMmx6MVNkNllFbzYyUTRtalRfLThyajhLUnBUMHNLUVg0X3hzelhacHczUdIBsAJBVV95cUxNd2lOalkxYkNidEVHVDJhNGxhZEo0bTJuZ0I0Vm9TTEQtaUpzZmRSaVlqbTJXempqQlZ5TFFMZjNKUk9ZRU5Fa2U0bWdSZnBvMTlMRkNmTzVYMElacFBPOHdvTTM4RU8zcnBOZDBUNDFlZnVCVVVIdm1uWFQzUE5JbHRlbDd1LVJQdS1helJ2bFJWZkRXcXFodG5adk1VX0pXdzBfdHUzYVRRZS1lM1FzcW5pZkNteFM1bVplajQwTnB2R3BUMmtXeGk1VHdzTzR4bGxKcDFSZk9QTFhkRTZpQTJzUTBFczlBSVd0Vjd3QkpZS0dfb3RRMjlDS2JNdHRiZFlxTWhTaXRNLVdkWnpsWEx3cEFJd1BQTmhRd0t1MEhMYzVuRW1VTWVLeEdOdFNM?oc=5",
+       "publishedAt": "2026-12-06T11:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delimitation bill's next step: 14 states must ratify it before it reaches President",
+     "link": "https://timesofindia.indiatimes.com/india/delimitation-bills-next-hurdle-14-states-must-ratify-it-before-it-reaches-president/articleshow/136491904.cms",
+     "source": "Times of India",
+     "sources": [
+      "Scroll.in",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-06T08:28+05:30",
+     "score": 7.81,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136492386,imgsize-256626.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Delimitation bill's next step: 14 states must ratify it before it reaches President",
+       "link": "https://timesofindia.indiatimes.com/india/delimitation-bills-next-hurdle-14-states-must-ratify-it-before-it-reaches-president/articleshow/136491904.cms",
+       "publishedAt": "2026-12-06T08:28+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Delimitation bill's next hurdle: 14 states must ratify it before it reaches President",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd2RQaGM2S2JqbkhfaEVHRURKelE1ZDlNaE5Jd00yelNBYnVwSHJmYzNHdFNPTTVCbXd6cnBUdDFTcDhhN2QzaC1ZYWNxSm5sYmU0S0lJUmdxUFpEbkd0WlMzU2ZJTFIwckdPTElsMU8xTG9LdlVHTTFCd3p3Z0VLc3F4R3d2VzN1T0dGb0VBMW1vRXlOUDkzMS1iNGd3UGhCV3poNFhxamkyUjlRbjRBclB5VExtNmFGVXBnOUNfUE5HQU1weXY5U3o2NnJfMmtLQ25ULVlRZU8yUDNnc01pS0pXc1NiZw?oc=5",
+       "publishedAt": "2026-12-06T08:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Opposition targets govt over length of winter session beginning December 21 | India News",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQzR5cTdtM3M3VGdRU3RBOFZvTFprUEloZEVyc0ZGWXBhX0VrVkFDZWhhOGJ4a2pnVjE2QlZPZVpQYUl2NTA1eUYxT1ZkMzdtRFdNZ2RhRkFfTTY1WlBNazJrYi16Ym5UVWpVM1kteXNHcnJmeDZCSGRPTWd4QjFhRWV2RnlVUk5SNmFsX2FfODdyWDJDcEtiNEV2QTdUZWVNQm5JMUViSV84OFFsS0NjRm9MdkdIT2g2WVc0M0J5X3FnQ1ZOaVFubVRsOFRLcFBSZ0RRSDZTSW1lekNkZEY4S2swQdIB6AFBVV95cUxOcEh1NDhrN0tkR3l4VndCT204ajRRSlN0NGswVFZjTXdiSmpVQkxlQ0E5YkRqSG8xSVVxWnZnckdyZnNSWmNPVVJ1WUZjSEwwc1NVZUpSYUVaOWI4QXdsQm9oblpPVVY3RDdfem1VUmZ4NjB3UzloT2twTVNUeHk1b0hnbmVaUEM0NGJmbEZuWVNUYWZ2czNNMTVpNno0a2s5T0U4S1JkZ2JhZGZvZVNhTnp3aXdLNDI1Qjc0LW45dEY3RmVyMEwwLWxYaVpqRGxpVlQ5Z1lJdlM0ZGIwT29jQUlOU0MxWkNG?oc=5",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "News On AIR",
+      "Rediff.com",
+      "Scroll.in",
+      "Telegraph India",
+      "The Economic Times",
+      "The Shillong Times"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T06:41+05:30",
+     "score": 7.26,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Opposition targets govt over length of winter session beginning December 21 | India News",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQzR5cTdtM3M3VGdRU3RBOFZvTFprUEloZEVyc0ZGWXBhX0VrVkFDZWhhOGJ4a2pnVjE2QlZPZVpQYUl2NTA1eUYxT1ZkMzdtRFdNZ2RhRkFfTTY1WlBNazJrYi16Ym5UVWpVM1kteXNHcnJmeDZCSGRPTWd4QjFhRWV2RnlVUk5SNmFsX2FfODdyWDJDcEtiNEV2QTdUZWVNQm5JMUViSV84OFFsS0NjRm9MdkdIT2g2WVc0M0J5X3FnQ1ZOaVFubVRsOFRLcFBSZ0RRSDZTSW1lekNkZEY4S2swQdIB6AFBVV95cUxOcEh1NDhrN0tkR3l4VndCT204ajRRSlN0NGswVFZjTXdiSmpVQkxlQ0E5YkRqSG8xSVVxWnZnckdyZnNSWmNPVVJ1WUZjSEwwc1NVZUpSYUVaOWI4QXdsQm9oblpPVVY3RDdfem1VUmZ4NjB3UzloT2twTVNUeHk1b0hnbmVaUEM0NGJmbEZuWVNUYWZ2czNNMTVpNno0a2s5T0U4S1JkZ2JhZGZvZVNhTnp3aXdLNDI1Qjc0LW45dEY3RmVyMEwwLWxYaVpqRGxpVlQ5Z1lJdlM0ZGIwT29jQUlOU0MxWkNG?oc=5",
+       "publishedAt": "2026-12-06T06:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Wordle today: The answer and hints for December 6, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zU0tSbHEwZkhDSWljQWF1UWhRV2VBWnUxdUg4T2tlNXA5OUFhLVN6SGxSQjNWUUpFLTk0dEdfNXFlNUtMaF9ndEozWmxRdEdmaDJid2RaZ19mSGx0aGgxOUJzNThnSEhxN21IeGVISmpialRkeGdvdGNR?oc=5",
+     "source": "Mashable",
+     "sources": [
+      "Forbes",
+      "Mashable",
+      "Parade Magazine",
+      "The Economic Times",
+      "Yahoo Tech"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T10:43+05:30",
+     "score": 7.18,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Mashable",
+       "title": "Wordle today: The answer and hints for December 6, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zU0tSbHEwZkhDSWljQWF1UWhRV2VBWnUxdUg4T2tlNXA5OUFhLVN6SGxSQjNWUUpFLTk0dEdfNXFlNUtMaF9ndEozWmxRdEdmaDJid2RaZ19mSGx0aGgxOUJzNThnSEhxN21IeGVISmpialRkeGdvdGNR?oc=5",
+       "publishedAt": "2026-12-06T10:43+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T11:00+05:30",
    "generatedAt": "2026-12-06T11:27+05:30",
@@ -28922,207 +29079,6 @@
        "title": "India News Live Updates, 26 November 2026: Tamil Nadu announces 15 days of paternity leave for male staff",
        "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOYkJ1MzJ1bE1UMldvZHJBVTlEbkNtd1BPZVFpeF9ReHNHZjNrUDBoWXFLelp4Y1dQc2ZZYXFkQWcyNlhpd1kzaWpWcU0yRTJYcUl6aXJ5UDhYNkdaRGtackh6NHZrblZ5S1BOLUota0tNNk5KbzZxU0cyd3lOcmM3ODJHdXNwZmV2NkdObURDVGJydEJ1RExOWHdKLWJLV3ZGYm5UYnpvVnZ6SThtNE9uUVhIZjJRZ3BHLTRqS3B2NjVkYjlkY25DUkY3ZHZMSV8xNEliY1kwVVIwZ1EtVUQtMm0yeTR5TmpnRkN6SVFRSlh4Yl96YzNwVjJSYk9hd2w2Q3VDdURVNzdORVVDVkFEZnFmZHZNMWhLcVB3WUNyVTJmS0JicGhQWl9SSHpzT056ZS1MTFAwRC1admQ1d0YwVGxpRjlOREhLd2Vn0gHSAkFVX3lxTE1qMXNVYmdPM19hS0FKcDVueldIcXgxNEhqaktLNDRoYjVER25WREVOU1k3cDV3eTBMOERqY1c4ZlE3VTN0OXZ0RGhObk1PMFRSdlpHSVNjTGwzVEI0cFV3YU5jX1hXSWtMLTlsOFp4ZktRRllyenp1WVpvR3A2dG04d1V4SjBqdjlLSVV2ZWNVdG1jS0NSWGdPbTBBMjd6NFFSMjcxdUJ2Y0ZzUDF4RlRadmo1Vk5jZG5vaDJUYWstak5ERHhVX0RqMDRNVVdaTXJHQ3MwUTRzZVdMajJieHVnLTUzRFpMeUxLQVAzakdwQUl1NWx2SXVVLVJqZWFLbGJwZ3B3VjJ3NzVLWnpCcGsyS0dFb18wS3FTZEJDVmYtek9yN3hSSHNMUU40cXE5Z3FVd29UUHh6QkQ2Ykd1S3R1MjJEblF3MWxzcG8yaWZsZmJn?oc=5",
        "publishedAt": "2026-11-26T15:32+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T14:00+05:30",
-   "generatedAt": "2026-11-26T14:32+05:30",
-   "feeds": 14,
-   "headlines": 307,
-   "stories": [
-    {
-     "title": "Mumbai Police issued Look Out Circular against CJP's Saurav Das: Centre tells Delhi HC",
-     "link": "https://www.thehindu.com/news/national/mumbai-police-issued-look-out-circular-against-cjps-saurav-das-centre-tells-delhi-hc/article71745604.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T13:19+05:30",
-     "score": 9.3,
-     "summary": "The CJP leader’s counsel submitted that he was not made aware of any LOC issued on November 23, the reason for its issuance and its purpose",
-     "image": "https://th-i.thgim.com/public/incoming/dyn4le/article71745634.ece/alternates/LANDSCAPE_1200/CJP%20PC%20SAURAV%20DAS%2017.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Mumbai Police issued Look Out Circular against CJP's Saurav Das: Centre tells Delhi HC",
-       "link": "https://www.thehindu.com/news/national/mumbai-police-issued-look-out-circular-against-cjps-saurav-das-centre-tells-delhi-hc/article71745604.ece",
-       "publishedAt": "2026-11-26T13:19+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "'Look Out Circular Issued Against CJP's Saurav Das': Centre To Delhi High Court",
-       "link": "https://www.ndtv.com/india-news/look-out-circular-issued-against-cjps-saurav-das-centre-to-delhi-high-court-12379133#publisher=newsstand",
-       "publishedAt": "2026-11-26T12:16+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Saurav Das was stopped at airport over Mumbai Police lookout notice, Centre tells HC",
-       "link": "https://timesofindia.indiatimes.com/india/delhi-hc-seeks-centres-response-on-cjp-leader-saurav-dass-plea-over-london-travel/articleshow/136181118.cms",
-       "publishedAt": "2026-11-26T11:57+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Look Out Circular issued against CJP’s Saurav Das at Maharashtra Police’s request: Centre to HC",
-       "link": "https://www.hindustantimes.com/india-news/look-out-circular-issued-against-cjp-s-saurav-das-at-maharashtra-police-s-request-centre-to-hc-101795672099321.html",
-       "publishedAt": "2026-11-26T11:39+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Look Out Circular Issued Against Saurav Das; Passport Discrepancies May Have Bearing On His Citizenship:...",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmJNNUFZbThZSUZKVmZ2YXdpUVlOMXUxTEZxZHpzUUNHR3RkcXBEX1dzLVNJMEVyb09sdGowSzVuSzM4UXhrcEFzVXd4LUhGNHMxakJxTHdBdzNBdFR4aDRUdnBROHk4aVhLTjZKdmdMRFlTeHpwN1E3MGVEY1ludVpOMTAyXzI4NmhoU2ZJQTlwV2hIZkN5dnRJVi1pTnFON1ZUUWNYU0xURFnSAbABQVVfeXFMT2JVNGh3bDU4azdDdnM1TXMyLXE5cmZzdU9zMndISHBvRXllb2dpSElOZzRLVzAzWkp4U0prZUtob19rTFlYY1JnbE1OUE8yMld3a3IyWGxxZ0NGUjFkNHg5RGJQVkVidUdUUHdqbFB1cGZZSWtUZFBfU0VUOURtTS1VSVVzUDVYVElDS3Q0QzFVZmp1d1lZUFh2T2RUVTM4WjV1cEduUWNzUENwUG1BNW4?oc=5",
-       "publishedAt": "2026-11-26T11:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RSSB CET 12th Level Admit Card 2026 LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "Adda247",
-      "Amar Ujala",
-      "Dainik Bhaskar",
-      "EdexLive",
-      "Jagran Josh",
-      "News18 Hindi",
-      "PW",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-26T14:26+05:30",
-     "score": 9.11,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "RSSB CET 12th Level Admit Card 2026 LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs?oc=5",
-       "publishedAt": "2026-11-26T14:26+05:30"
-      },
-      {
-       "source": "Adda247",
-       "title": "RSSB CET 12th Level Admit Card 2026 Out at recruitment.rajasthan.gov.in Today, Download CET Call Letter PDF",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xanVCUU9aMlRNRFFDb2dxeDlsM21oT0xwaWVfV2liOHhzMWR5QjRhWm13SDFSY1VqeDRHRGF1bkxVNFRaVXdoSkkyV0JnQU96WTBKYU9HMFVNWDVQTG9pUUNZazhjelc2Y2pxWEpqRlN2UGc?oc=5",
-       "publishedAt": "2026-11-26T12:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bihar Ex-MP's Early Release In IAS Officer Murder Case Cancelled By Top Court",
-     "link": "https://www.ndtv.com/india-news/indefensible-supreme-court-cancels-bihar-ex-mp-anand-mohans-early-release-12379270#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "Verdictum"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T13:27+05:30",
-     "score": 8.12,
-     "summary": "A bench of Justices Dipankar Datta and Sheel Nagu directed the former lawmaker to surrender within one month to the authorities.",
-     "image": "https://c.ndtvimg.com/2023-04/kspkgsgg_anand-mohan-ndtv-650-_650x400_25_April_23.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Bihar Ex-MP's Early Release In IAS Officer Murder Case Cancelled By Top Court",
-       "link": "https://www.ndtv.com/india-news/indefensible-supreme-court-cancels-bihar-ex-mp-anand-mohans-early-release-12379270#publisher=newsstand",
-       "publishedAt": "2026-11-26T12:34+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court quashes premature release of former MP Anand Mohan in murder case",
-       "link": "https://www.thehindu.com/news/national/supreme-court-quashes-premature-release-of-former-mp-anand-mohan-in-murder-case/article71745450.ece",
-       "publishedAt": "2026-11-26T12:05+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "SC overturns Bihar govt's decision to free Anand Mohan in IAS officer murder case",
-       "link": "https://timesofindia.indiatimes.com/india/sc-overturns-bihar-govts-decision-to-free-anand-mohan-in-ias-officer-murder-case/articleshow/136180063.cms",
-       "publishedAt": "2026-11-26T11:19+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court quashes Bihar govt's remission for ex-MP Anand Mohan in IAS officer lynching case",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-anand-mohan-bihar-murder-case-remission-verdict-news-g-krishnaiah-101795671092861.html",
-       "publishedAt": "2026-11-26T11:14+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Quashes Bihar Govt's Remission Granted To Ex-MP Anand Mohan In IAS Officer's Murder Case",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRjZieEUtak9jQVRGZkJhMGtZUmNXQlhoWUpfREVucDF4YkpGQlA5TzRRZ2lxVEFiVVJaMk1KQ3dZNjRPMGVLUmwxVGZqV2VBNlJPMl9FOU5WWG5qejlFdkFJUXpfVUhLTHMwY2NhS0JlWnR1YWtuZG15WVhmZGt3X25neUNjNlYwak0temZOc0RTaFJqQlhYeW5QWE9ONWJNa21qOGpxN1duZV82Zk1QN3F5dU1ZQkNfQnlqeG4xeGNUak1fUERTeDZ5b1hXeUZ5UC1wQkRRa0dRQdIB3wFBVV95cUxQR2tjZ1JIeS1uc3pCd3BSbUQ2ZV9sbTAyVjl6dV9VWUNjWXNGMWdKTW1KV0JjTTBWNW1RUFp3eFBjVmszN2hpZEw1ZHhoRVVuRzR6T1p6SGJ3d1Q0aFdvc1NsZkotNUdMcGpyT1J1Rnpfc0psQWZFS090MmgwcHBLdldGa3ZuTnhpcDAzWGItcUhkeElqeUEtQzltRnBqSTM3NGNYYXZndnA3eG1Ed2otNHpMN1V4SVJCU2thZzB1bDFvTy1Kb2xKcDdaelI2MEFJdXVaNTlzNTh4b0RoVzhF?oc=5",
-       "publishedAt": "2026-11-26T13:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Apple to open new retail store in Hyderabad on Dec 10",
-     "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/apple-to-expand-india-retail-footprint-with-first-hyderabad-store-on-december-10/articleshow/136181037.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Bloomberg.com",
-      "ETV Bharat",
-      "MacRumors",
-      "National Herald",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T11:57+05:30",
-     "score": 8.07,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Apple to open new retail store in Hyderabad on Dec 10",
-       "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/apple-to-expand-india-retail-footprint-with-first-hyderabad-store-on-december-10/articleshow/136181037.cms",
-       "publishedAt": "2026-11-26T11:57+05:30"
-      },
-      {
-       "source": "ETV Bharat",
-       "title": "Apple To Open First Retail Store In Hyderabad On December 10",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdi01cFlOb0JmM2xnRGprTFZnWTNWamZfMGltbG5JSVAtSGVHam1OQVVWQzBWZXM2ZF9vbzZJTG90UkJ2MEl0bHRkN0k1ZTBPWk1mZmc3OXhTNjZGWm44UnpzSGZWVlhkQk9iTkRaSHYzRjlweDNOaFFQeExaSHNRLU11UkZrWFR4Sm5ELUpUTWVvMnJvNXVJcXNjZkFDV0xMbUtlX3d5dnJqdklpWkt1NUE4cnZkQdIBuwFBVV95cUxOTzNSVnk3Q1k1dV9UVEQtSkYwaXJZR1hVY2czVzQwc2N1cVJHbVpFRWcwVVNELTVYYUNPTlpQMjFNZDgyQjdiV01TeHlmZmM5YjZCbE00SHZ3ZmxLVl9kSnJXcW9LNWpuR1ZwdkVydXl3S3g2NnNEdkN3THlHWm9yVVNwNjVrN1N6TVVFbE5pdnB1eE1JQmVjRldBaUhKNmFkUFlkOElTeHR6UTNDbnBCZnZxeEpuTnRQMlow?oc=5",
-       "publishedAt": "2026-11-26T11:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Constitution Day LIVE updates: Priceless heritage of Indian democracy, says PM Modi",
-     "link": "https://www.thehindu.com/news/national/constitution-day-indian-democracy-pm-modi-congress-samvidhan-raksha-march-november-26-2026-live-updates/article71745137.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Hindu",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T12:27+05:30",
-     "score": 7.15,
-     "summary": "“India’s Constitution is not just a book; it is the soul of the nation. It is a shield for every citizen’s dignity, the strength of every voice, a guardian of justice, liberty, equality and fraternity,” Rahul Gandhi said, further calling it “our greatest weapon against injustice”",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Constitution Day LIVE updates: Priceless heritage of Indian democracy, says PM Modi",
-       "link": "https://www.thehindu.com/news/national/constitution-day-indian-democracy-pm-modi-congress-samvidhan-raksha-march-november-26-2026-live-updates/article71745137.ece",
-       "publishedAt": "2026-11-26T12:27+05:30"
       }
      ]
     }
