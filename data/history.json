@@ -1,6 +1,208 @@
 {
- "updated": "2026-12-06T16:23+05:30",
+ "updated": "2026-12-06T17:18+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T17:00+05:30",
+   "generatedAt": "2026-12-06T17:18+05:30",
+   "feeds": 16,
+   "headlines": 287,
+   "stories": [
+    {
+     "title": "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since 2009!",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMZk0xOF9LTlBBemYtT08xQ3Y4cUR6QmFtT2xXaTVjU0JsUC1Helo0UFk1aUhYdXBKaWdEbDdYejhWU3hoWGl3ejlTODZzYk1MR1BvVk5ZSlFDUzl6M2FoakQ4Z0ptcGs?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "IMDb",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "Sacnilk",
+      "Telegraph India",
+      "The Hindu",
+      "The PrimeTime News",
+      "The Times of India"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T16:32+05:30",
+     "score": 13.25,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since 2009!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMZk0xOF9LTlBBemYtT08xQ3Y4cUR6QmFtT2xXaTVjU0JsUC1Helo0UFk1aUhYdXBKaWdEbDdYejhWU3hoWGl3ejlTODZzYk1MR1BvVk5ZSlFDUzl6M2FoakQ4Z0ptcGs?oc=5",
+       "publishedAt": "2026-12-06T16:32+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 3",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+       "publishedAt": "2026-12-06T16:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Arabiya English",
+      "BBC News",
+      "CGTN",
+      "NDTV",
+      "The Indian Express",
+      "The National",
+      "The Times of Israel"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T17:11+05:30",
+     "score": 8.02,
+     "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-06T14:38+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+       "link": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507#publisher=newsstand",
+       "publishedAt": "2026-12-06T13:54+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "US-Iran War Live Updates: Israel says head of Hamas’ military killed in Gaza airstrike",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcExKYUFvWXcxaWYtYXZhWmVlMzhqbmZUVWV1Snl4TnFxb2F3NFNGaXczSmZ3LW5DNmZyNG5Jc1BaVFdvM21hOWI1OEFPbXNld1k0NDJ2WDNEaXQ4cXpfV3p1X25sbmxwc1BERGJ3cTlPelFaWTYtcDFKMDVkRktCSF90aDcyU01ZQm10ZU5rNk1lQ3hoX3o5RnRvN0xHUHZJQWFpeGdfR2hWS19ZVjVDOVh2OFV1WmlDM21zeVhlMVRzbEl6bm1SNVVWcXJsdzQ1UE41a2Y1ZTk5bXhjQXRNendYd0RwZF9ydUVGNC1PcmtIU1R4MWJTY2pyaXFaTWRk0gGHAkFVX3lxTFAwcnZVWE1tNmJEXzMyYkx6S3Z2UTBJR21lLVp1b21tMHNQaTNJbk1sT0dsZmhUa0h3aklPaVhxNDF2SmJtNkxNV2FMYk5kdFF0ckpRRkhhQnRCRVZGVXpYQkdWbTBIVVExdGxPVGt3QVBqSkVmejB4QU5LRWM0YW80SWtRTWlCa0IzdFJPRkpMSldzV096LWhvZzV3a0VRN0NRODdXWUoxcGd0N0c3VEY2V0ZSZDRyR1piZ3pwYlhETklYUWFRdWE3Z2d5eklvZnlLMm00WEhYejQzeXh4dzdMRnhlWTItem9aMmRlNjcwMTZVU1BLd1ltYmNHWDFnWWJlODdQWHZR?oc=5",
+       "publishedAt": "2026-12-06T17:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
+     "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
+     "source": "The Hindu",
+     "sources": [
+      "HW News English",
+      "Hindustan Times",
+      "NDTV",
+      "THE WEEK",
+      "The Economic Times",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T16:17+05:30",
+     "score": 7.97,
+     "summary": "The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament",
+     "image": "https://th-i.thgim.com/public/incoming/2lvbsp/article71783245.ece/alternates/LANDSCAPE_1200/11908_16_5_2025_19_24_55_2_DSC_4701.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
+       "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
+       "publishedAt": "2026-12-06T16:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Maharashtra CM Devendra Fadnavis, BJP leader Nishikant Dubey visit Sharad Pawar at Mumbai hospital",
+       "link": "https://www.hindustantimes.com/india-news/maharashtra-cm-devendra-fadnavis-bjp-leader-nishikant-dubey-visit-sharad-pawar-at-mumbai-hospital-video-101796550599689.html",
+       "publishedAt": "2026-12-06T15:20+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Devendra Fadnavis Meets Sharad Pawar At Hospital. Supriya Sule Also Present",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjBWcUZPY1d5WHU4cjN3NmhwcjBpbWx5QUxPWWdNRmZHTzNiZHdpbzJEYTFLclVFb0FtaVotaENCRmc4ZVRrVWkwaXhwVjhGQUlzV3l3Zzdlak54MDkxYnE4ZTRsRkM5Mk5MdFlTWE1kZDVmWm9obkJ3WVZzT3BubTNYcXd3aHZMSkxqellFVGlhdTFucFFtRG5aVGhxTFg2OXBmZjQ4dkQzV0FsTWxjZ3RBQjFZVGRQbEQzUGpqdlJVeXZoWDZBVmkweVVZYVotaVBlOFlEZFBjMEnSAeMBQVVfeXFMTUJLTTRzaUREZlNFTi03OVpnTXBid05uVUtmNWstMENIWkVuQjVURElsbVN4ZnRKRUFkNEYtcXlxNi1KTGpTZTd5RkNKQTloZ2pWaE9Za1VreXdLR21lc1V5VEtLUG1TWUQ2T3NKckk0N1JydjBTYmpaMUlRX0pncXJPLWpFZUdBcU9nQjk3SE5uLTh2NFd1WnZWb2stMjVQSzR2bXBRam1haXdLSFM2THJGTkVTWDlneUZHdktsUDRmNEF3QWVFTWtXNVBNVVJZdUhHcW5jODZlRHNOa0Z5XzJ0dmM?oc=5",
+       "publishedAt": "2026-12-06T12:02+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+     "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "NarendraModi.in",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T15:52+05:30",
+     "score": 7.89,
+     "summary": "The slides describe India's favourite ‘genre’ as growth, highlight a 7.9% GDP expansion, and list the India-EU trade agreement.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/MixCollage-06-Dec-2026-03-52-PM-9545_1796553015147_GPfc_1796553031317_PuKd_5841ba80-d1ff-42b5-b6e6-7b09571aa8d5_BUfS.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+       "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+       "publishedAt": "2026-12-06T15:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
+       "link": "https://timesofindia.indiatimes.com/india/india-first-pm-modi-joins-2026-yearend-wrapped-trend-highlights-2026-milestones-from-gdp-growth-to-womens-reservation/articleshow/136495883.cms",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'India First': PM Modi joins 2026 yearend Wrapped trend, highlights 2026 milestones from GDP growth to wo",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMjBmNFpCbG80N1dOblJ4a2hZZDlJV2NPSkxGcWR6SU1wZEsxQW1XVlF2WlJnbWlYU2VFZWlTZC1lSVRFUDVHNGdWcjZ4VE8wQnJYNEJMUmw2cjV4Wm1GLVF2ZmNwUXBLZHViU1Eta2RCeVpIUTRnY2V2YVZzRXBPakYyZ0VibENPRW9XT3k2N3dLMUpIenh5M0x4emtEQlg3dzVnb2NZbk1vTVhOQWNLcWlaYnZGOHJOYndPRmNfZUxUeDFGWTZvUU1IOU1vdTdiaUd2SmZLUVRLYzhFVkNITWU3c0trZnFZTzFWQ1hHV3k4UEpqM1UzTENzZDhrN3VHS2NjS3M4NGNRTVVBUU00aEVyWQ?oc=5",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian woman found buried in London months after arriving from Gujarat; murder probe underway",
+     "link": "https://www.hindustantimes.com/india-news/indian-woman-found-buried-in-london-months-after-arriving-from-gujarat-murder-probe-underway-101796537879186.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "News18",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T13:21+05:30",
+     "score": 7.4,
+     "summary": "A dog walker discovered her body at Newton Farm Ecology Park in Rayners Lane on November 5. Detectives believe she died sometime in September.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/MixCollage-06-Dec-2026-12-00-PM-3282_1796538708035_uHFY_1796538715904_L11s_2344c10d-0607-480b-81a1-40bb31792546_nxMh.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Indian woman found buried in London months after arriving from Gujarat; murder probe underway",
+       "link": "https://www.hindustantimes.com/india-news/indian-woman-found-buried-in-london-months-after-arriving-from-gujarat-murder-probe-underway-101796537879186.html",
+       "publishedAt": "2026-12-06T13:21+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Indian woman who travelled to UK on tourist visa found buried in London park",
+       "link": "https://timesofindia.indiatimes.com/world/uk/indian-woman-found-buried-in-london-park-after-arriving-on-6-month-tourist-visa-family-seeks-help-to-bring-body-home/articleshow/136495048.cms",
+       "publishedAt": "2026-12-06T12:41+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Indian woman who travelled to UK on tourist visa found buried in London park",
+       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTTRnR1BTdTB0MmRHbHBxZUNjeHkwMTd2MDVva3BTU3MzNS03UllfS3ZSVnhiQW1EZ29nVDVCb081MzY5bVhIR243LTZ1SEUtbF9PSmFDMWhoVlRMUHh5NUdjazZvYlNDdVFtaEpBQWtGdV9zWElhRUdKa0xyYXdTVzZHUVpfYlV2TEZaYmx6RHBOaFNZWG4waHU5bUpNOEpid2hWY2hIWVVrOXlUMjdmV2ZSSzgxV0NvN2cwU1FqYzJkNXhxNEJUWnRGR3ptcHJpZEV1Y3VaZGp4NFdBQTNjYWszYkFVaVZSUTZwazlROWQ3cXdmYUk4cm5ORnFZN1NiS09hSjJRMnNHVFFlS2ZoREFMckEzdw?oc=5",
+       "publishedAt": "2026-12-06T12:41+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T16:00+05:30",
    "generatedAt": "2026-12-06T16:23+05:30",
@@ -28878,174 +29080,6 @@
        "title": "Ramayana Box Office Collection Day 21: Less Than 16 Crore Away From Entering India’s Top 3 Grossers!",
        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rckdKVUdwOUJfVUZUamN0OUljUmQwT3J6WEJuWUhiV0V3RDI2UFMzOWU5Y1JBRG9GWmJVa0FkSUFMMlhBVHZjeFRnV1o5U1dwZlNmekJkd2VlakhKckc1YVFB?oc=5",
        "publishedAt": "2026-11-26T18:42+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T20:00+05:30",
-   "generatedAt": "2026-11-26T20:28+05:30",
-   "feeds": 16,
-   "headlines": 305,
-   "stories": [
-    {
-     "title": "Ramayana Box Office Collection Day 21: Less Than 16 Crore Away From Entering India’s Top 3 Grossers!",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rckdKVUdwOUJfVUZUamN0OUljUmQwT3J6WEJuWUhiV0V3RDI2UFMzOWU5Y1JBRG9GWmJVa0FkSUFMMlhBVHZjeFRnV1o5U1dwZlNmekJkd2VlakhKckc1YVFB?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Baradwaj Rangan",
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "Nagaland Post",
-      "Rediff.com",
-      "Sacnilk",
-      "Telegraph India",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-26T18:42+05:30",
-     "score": 11.45,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Collection Day 21: Less Than 16 Crore Away From Entering India’s Top 3 Grossers!",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rckdKVUdwOUJfVUZUamN0OUljUmQwT3J6WEJuWUhiV0V3RDI2UFMzOWU5Y1JBRG9GWmJVa0FkSUFMMlhBVHZjeFRnV1o5U1dwZlNmekJkd2VlakhKckc1YVFB?oc=5",
-       "publishedAt": "2026-11-26T18:42+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk4zN3FOMFpQOHJuamY5NHVlSWtjRXVDSkU5Z3dRZ1F0bUNWZF9LOEhOYXR3SlRHMndXWWJvZ29TWVo0bnVNVDFZOTk1SWVOdTJyT0pRRUpOWTFHVEJuVUhoMGJFcjVKNDRiTkNDeHhRQzhsNG5EM3JvVDh4UEVjV0lTeEk4dFQwRmFGVXVB?oc=5",
-       "publishedAt": "2026-11-26T18:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Close: Sensex ends volatile session 390 pts up, Nifty at 25,885; realty, IT shine",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY3U5SkU5Zzl4TG5SeXVlbUZuS1NBZWhxd1o4ZDZNOTNybHo3SzBmRUoycVc1c2xOVVFtamE5R0xVd2V0SjRINTVHVWRaTy1NZFFnUXRvRjJkT1JqQ2lhWDBjMjRzMG92QjBmLWFxa1M2VkkxY1Z3SzNXOGJodEtUSkFtSEhHR3RqbERnUjg5WFJGVE1OWmNJdldaZzduT0FxTjlVUlNseDF4YnZUMFhsUUNpa29Ta2gyck5JdGU1QUhtRVNFRk9iNzBqb0lpQU9MWWhzM1h1cldmeFljMzh0VVdaeF9pcFJPd3VTU1dxRjN3Z0FYR2fSAfsBQVVfeXFMT2I0TUFlSUo2UmFrMGMwSDBSTndSbEZJSktPbW5XWnRjVXVoRTNDaFhOSlZJUTcwcE9LZ3RhWDViWXBETlplTmgwVzhMUHA2VVZ3RWxOd3VoczlLSkwtbFUyeEkxdGFJOFY0TXFQdkJNOFIzUHZsQ3FaUm9mUVZqTzk0N0I5bjd5bkJuTk5qaGZPQmF0dlRweXNTOS01UFAtUV9vSGphWUx3cV9TZkxTQUJIT20tRnVWV0VmZFZNOWxObm1ZME5GZW52a2hEcnM0QWtBcEo4c2hfb2d4UlRsRU5VSXdUeUNheXR5NEhUOWlCYU5MSU9mVXhPcEU?oc=5",
-     "source": "Business Standard",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "TradingView",
-      "bfsi.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T15:53+05:30",
-     "score": 8.74,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Business Standard",
-       "title": "Stock Market Close: Sensex ends volatile session 390 pts up, Nifty at 25,885; realty, IT shine",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY3U5SkU5Zzl4TG5SeXVlbUZuS1NBZWhxd1o4ZDZNOTNybHo3SzBmRUoycVc1c2xOVVFtamE5R0xVd2V0SjRINTVHVWRaTy1NZFFnUXRvRjJkT1JqQ2lhWDBjMjRzMG92QjBmLWFxa1M2VkkxY1Z3SzNXOGJodEtUSkFtSEhHR3RqbERnUjg5WFJGVE1OWmNJdldaZzduT0FxTjlVUlNseDF4YnZUMFhsUUNpa29Ta2gyck5JdGU1QUhtRVNFRk9iNzBqb0lpQU9MWWhzM1h1cldmeFljMzh0VVdaeF9pcFJPd3VTU1dxRjN3Z0FYR2fSAfsBQVVfeXFMT2I0TUFlSUo2UmFrMGMwSDBSTndSbEZJSktPbW5XWnRjVXVoRTNDaFhOSlZJUTcwcE9LZ3RhWDViWXBETlplTmgwVzhMUHA2VVZ3RWxOd3VoczlLSkwtbFUyeEkxdGFJOFY0TXFQdkJNOFIzUHZsQ3FaUm9mUVZqTzk0N0I5bjd5bkJuTk5qaGZPQmF0dlRweXNTOS01UFAtUV9vSGphWUx3cV9TZkxTQUJIT20tRnVWV0VmZFZNOWxObm1ZME5GZW52a2hEcnM0QWtBcEo4c2hfb2d4UlRsRU5VSXdUeUNheXR5NEhUOWlCYU5MSU9mVXhPcEU?oc=5",
-       "publishedAt": "2026-11-26T15:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Seven injured, four critically, after Bangkok oil refinery explosion",
-     "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Reuters",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T16:51+05:30",
-     "score": 8.15,
-     "summary": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/579b/live/12356f50-e985-11f1-bb43-d1b6102e3b60.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Seven injured, four critically, after Bangkok oil refinery explosion",
-       "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-26T16:51+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Seven hurt in Bangkok oil facility explosion",
-       "link": "https://economictimes.indiatimes.com/nri/latest-updates/bangkok-oil-depot-explosion-injures-seven-four-critical-nearby-schools-evacuated-as-fire-breaks-out/articleshow/136186497.cms",
-       "publishedAt": "2026-11-26T15:36+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Explosion rocks Bangkok oil depot",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/explosion-rocks-bangkok-oil-depot?traffic_source=rss",
-       "publishedAt": "2026-11-26T15:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs0gHvAUFVX3lxTE5jX1NDak5TS0ZENXlPUUlEM3B5VzFyUUF2bnRTT3dZSjd5eXBNRnZSejMycG9sZzhhMG9vVmR0V1h6bXFXVkNnUWNMOW1yZGxzVkdiRVlNeHd3WGlFQ1F5S01xLWQzUXNzakw4WnhFUHBBZ1FBelBWSV9lUU03TERqd25hMGlFMkRCSElrSDFHNE9adW5wY0lnQVFiM1FranVXcmI1cFNTemFPd2lkVUIxYXFiRkJ2SnFPZmxERlRvbDhyeUFtM2tmU3VPMGQ1V3FwcE00Skc1RnBQeWRZdTZkOV9JMmtfQkdSQzlreXBZ?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "Adda247",
-      "Dainik Bhaskar",
-      "Inshorts",
-      "Jagran Josh",
-      "News18 Hindi",
-      "PW",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T19:53+05:30",
-     "score": 7.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs0gHvAUFVX3lxTE5jX1NDak5TS0ZENXlPUUlEM3B5VzFyUUF2bnRTT3dZSjd5eXBNRnZSejMycG9sZzhhMG9vVmR0V1h6bXFXVkNnUWNMOW1yZGxzVkdiRVlNeHd3WGlFQ1F5S01xLWQzUXNzakw4WnhFUHBBZ1FBelBWSV9lUU03TERqd25hMGlFMkRCSElrSDFHNE9adW5wY0lnQVFiM1FranVXcmI1cFNTemFPd2lkVUIxYXFiRkJ2SnFPZmxERlRvbDhyeUFtM2tmU3VPMGQ1V3FwcE00Skc1RnBQeWRZdTZkOV9JMmtfQkdSQzlreXBZ?oc=5",
-       "publishedAt": "2026-11-26T19:53+05:30"
-      },
-      {
-       "source": "Adda247",
-       "title": "RSSB CET 12th Level Admit Card 2026 Out Today at recruitment.rajasthan.gov.in, Download Hall Ticket PDF",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xanVCUU9aMlRNRFFDb2dxeDlsM21oT0xwaWVfV2liOHhzMWR5QjRhWm13SDFSY1VqeDRHRGF1bkxVNFRaVXdoSkkyV0JnQU96WTBKYU9HMFVNWDVQTG9pUUNZazhjelc2Y2pxWEpqRlN2UGc?oc=5",
-       "publishedAt": "2026-11-26T17:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZFByTVdLdWx5cnJhWHlIS1k1cGt1VU5pd2JVMm1LRkYxblg5OVlwMmxKVm1yeWYwVXJsajJJdmhHOXlUNV9zbWJkSDhjOXBmZm1wbFZRUW1OSWdsbkprejN5VDhCVnZEdENEVzEyNThYUURQUGZ5ekp3aTZvM3k4OF8xNTNISTVPeF9FU0tkQjN6LTNfWHhJRmVtaFBKTTE1ZmhZbnVRX21TSmh2VjJYZDlET3VNcF9QRFhOc2t1Qkg0aThHYkU2bTFITW1iNlpfN1B0OXR3WEFJNnJjWVRxVmFlbnAycExUM3pvNm9n0gH0AUFVX3lxTE5hdUhBQXdPYzFYeEFaVEpPYWVGUFlJbmhHZE9NbTZOcUh3OW80bllYenlBcVFrLVZzREs3T0J6eVB0ZmcySm12dUFpZ3FCOUdGQmM1STNBbXBpbkEyZXk0ZnQ1Y2JibnhnUlI0ZUdveG5WenZXZ19NRno0eXhKeFJKZHUyLWJwX19Yay1NX1pSSGQzYUlreloyNFJRZW44S1h2NmV2eW5iOVptS1J1SE5YdlBjdWhSa0tPOFNCclA0S0EwTjhENTBpNkh3cXRvV0FULTZBS0pLTTBwYnNyb3BIdmVoeVFGck92QVBsN2tXTnVwNE0?oc=5",
-     "source": "The Hindu",
-     "sources": [
-      "CNBC",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T16:06+05:30",
-     "score": 6.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZFByTVdLdWx5cnJhWHlIS1k1cGt1VU5pd2JVMm1LRkYxblg5OVlwMmxKVm1yeWYwVXJsajJJdmhHOXlUNV9zbWJkSDhjOXBmZm1wbFZRUW1OSWdsbkprejN5VDhCVnZEdENEVzEyNThYUURQUGZ5ekp3aTZvM3k4OF8xNTNISTVPeF9FU0tkQjN6LTNfWHhJRmVtaFBKTTE1ZmhZbnVRX21TSmh2VjJYZDlET3VNcF9QRFhOc2t1Qkg0aThHYkU2bTFITW1iNlpfN1B0OXR3WEFJNnJjWVRxVmFlbnAycExUM3pvNm9n0gH0AUFVX3lxTE5hdUhBQXdPYzFYeEFaVEpPYWVGUFlJbmhHZE9NbTZOcUh3OW80bllYenlBcVFrLVZzREs3T0J6eVB0ZmcySm12dUFpZ3FCOUdGQmM1STNBbXBpbkEyZXk0ZnQ1Y2JibnhnUlI0ZUdveG5WenZXZ19NRno0eXhKeFJKZHUyLWJwX19Yay1NX1pSSGQzYUlreloyNFJRZW44S1h2NmV2eW5iOVptS1J1SE5YdlBjdWhSa0tPOFNCclA0S0EwTjhENTBpNkh3cXRvV0FULTZBS0pLTTBwYnNyb3BIdmVoeVFGck92QVBsN2tXTnVwNE0?oc=5",
-       "publishedAt": "2026-11-26T16:06+05:30"
       }
      ]
     }
