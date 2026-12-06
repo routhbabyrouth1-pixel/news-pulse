@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-06T19:30+05:30",
+ "updated": "2026-12-06T20:19+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T20:00+05:30",
+   "generatedAt": "2026-12-06T20:19+05:30",
+   "feeds": 16,
+   "headlines": 285,
+   "stories": [
+    {
+     "title": "Mayan - Beyond The Shadows Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalRtSDZyTlltOEluVnFoUHJMLXhzakZKd3QtaFZJdVJYaW1nYUdaZ1VLcEF1d25IUmVhOC1jNUhYZEE3WUdRcmxQTmdmeHpaWldtY0g4bkp4akNwa2FFTUF1ZUNHeXJFUHFtMnJKellvc1YwVGRVVm4xalkyeVhjdTBJMDJUWkhmUnBxaE9TNmxxbEdxUjFF?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "India TV News",
+      "NDTV",
+      "NDTV Profit",
+      "NewsBytes",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T19:56+05:30",
+     "score": 13.0,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Mayan - Beyond The Shadows Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalRtSDZyTlltOEluVnFoUHJMLXhzakZKd3QtaFZJdVJYaW1nYUdaZ1VLcEF1d25IUmVhOC1jNUhYZEE3WUdRcmxQTmdmeHpaWldtY0g4bkp4akNwa2FFTUF1ZUNHeXJFUHFtMnJKellvc1YwVGRVVm4xalkyeVhjdTBJMDJUWkhmUnBxaE9TNmxxbEdxUjFF?oc=5",
+       "publishedAt": "2026-12-06T19:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Minor French girl raped by hotel worker in Goa; zero FIR registered in Mangaluru",
+     "link": "https://www.thehindu.com/news/national/goa/french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir-registered-in-mangaluru/article71783367.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ETV Bharat",
+      "Hindustan Times",
+      "Mangalore Today",
+      "NDTV",
+      "The Avenue Mail",
+      "The Hindu",
+      "The Siasat Daily",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T19:45+05:30",
+     "score": 9.4,
+     "summary": "On November 30, while the family was staying at a hotel near Palolem beach, a kitchen worker who introduced himself as Rajeev Kumar allegedly approached the girl and obtained her social media details",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Goa-police-arrested-three-Mumbai-residents-in-conn_1796560549465_nwzj_1796560549734_cuku_ec17cc71-7270-4691-81b4-e2a9f67a03fd_Ft3P.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Minor French girl raped by hotel worker in Goa; zero FIR registered in Mangaluru",
+       "link": "https://www.thehindu.com/news/national/goa/french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir-registered-in-mangaluru/article71783367.ece",
+       "publishedAt": "2026-12-06T19:45+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "French teen allegedly raped by Goa hotel staffer; zero FIR filed in Mangaluru",
+       "link": "https://www.hindustantimes.com/india-news/french-teen-allegedly-raped-by-goa-hotel-staffer-zero-fir-filed-in-mangaluru-101796560486554.html",
+       "publishedAt": "2026-12-06T19:19+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "14-year-old French girl raped twice by Goa hotel worker; FIR registered",
+       "link": "https://timesofindia.indiatimes.com/city/mangaluru/14-year-old-french-girl-raped-twice-by-goa-hotel-worker-fir-registered-in-mangaluru/articleshow/136499788.cms",
+       "publishedAt": "2026-12-06T17:40+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "14-Year-Old French Girl Raped By Hotel Staff In Goa, Case Registered",
+       "link": "https://www.ndtv.com/india-news/14-year-old-french-girl-raped-by-hotel-staff-in-goa-case-registered-12425175#publisher=newsstand",
+       "publishedAt": "2026-12-06T16:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Decisive rejection of BJP': Congress celebrates victory in Ladakh polls",
+     "link": "https://timesofindia.indiatimes.com/india/decisive-rejection-of-bjp-congress-celebrates-victory-in-ladakh-polls/articleshow/136501744.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T19:41+05:30",
+     "score": 8.27,
+     "summary": "The performance of Independent candidates, especially in Kargil and Nubra, also highlights the fragmented nature of the electoral contest in certain pockets.",
+     "image": "https://static.toiimg.com/photo/msid-47529300.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Decisive rejection of BJP': Congress celebrates victory in Ladakh polls",
+       "link": "https://timesofindia.indiatimes.com/india/decisive-rejection-of-bjp-congress-celebrates-victory-in-ladakh-polls/articleshow/136501744.cms",
+       "publishedAt": "2026-12-06T19:41+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Congress Sweeps Ladakh Council Polls, BJP Wins Fewer Seats Than Independents",
+       "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+       "publishedAt": "2026-12-06T19:04+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Congress wins big in Ladakh’s first council polls as Union Territory; BJP suffers major setback",
+       "link": "https://www.hindustantimes.com/india-news/congress-wins-big-in-ladakh-s-first-hill-council-polls-lahdc-as-union-territory-bjp-suffers-major-setback-101796556012765.html",
+       "publishedAt": "2026-12-06T17:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Year-End Flagship Rush: iQOO 16, OnePlus Turbo 7, And Vivo S70 Lead December Launches",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDA2bURWOGwtbUZKZExtV2Y1SG5Gd1dVZnZqcVNWZ1JwUnd2cXBXR2hWS0V3NTh1RlVxWDRTVTA4NkJ4OTR6Vmo0eGVVemV5ck1Z?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "sources": [
+      "91Mobiles",
+      "Beebom Gadgets",
+      "GSMArena.com",
+      "Hindustan Times",
+      "شبكة تواصل الإخبارية"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T18:42+05:30",
+     "score": 7.23,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "شبكة تواصل الإخبارية",
+       "title": "Year-End Flagship Rush: iQOO 16, OnePlus Turbo 7, And Vivo S70 Lead December Launches",
+       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRDA2bURWOGwtbUZKZExtV2Y1SG5Gd1dVZnZqcVNWZ1JwUnd2cXBXR2hWS0V3NTh1RlVxWDRTVTA4NkJ4OTR6Vmo0eGVVemV5ck1Z?oc=5",
+       "publishedAt": "2026-12-06T18:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRG41am8wN0hiTjhYSl8ySDZJNnNTeGkzQW9qX3BOalNuNVpTUWZ3Tl9iSFdoZUQ1NVF3SG1PMVY2Vl9YNHplTUFvZ0x6ZXp1bjV4aUtmaV9meVhDSWNNU015NnlpLVp5aHZ3cUp1cE9kZE1FeVJjbmoybFQtc0d1am1LaG9EZzZHTjdySGZMSE9UekpRdzdCUkJn?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "The Hindu",
+      "The New Indian Express",
+      "The Shillong Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-06T17:52+05:30",
+     "score": 7.09,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRG41am8wN0hiTjhYSl8ySDZJNnNTeGkzQW9qX3BOalNuNVpTUWZ3Tl9iSFdoZUQ1NVF3SG1PMVY2Vl9YNHplTUFvZ0x6ZXp1bjV4aUtmaV9meVhDSWNNU015NnlpLVp5aHZ3cUp1cE9kZE1FeVJjbmoybFQtc0d1am1LaG9EZzZHTjdySGZMSE9UekpRdzdCUkJn?oc=5",
+       "publishedAt": "2026-12-06T17:52+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T19:00+05:30",
    "generatedAt": "2026-12-06T19:30+05:30",
@@ -28988,186 +29163,6 @@
        "title": "One Crew Member Dies as Diesel Tanker Sinks off Ibiza",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVRYSzE0d0diSXFSd3RQNWxKZ09JNDJ6dHNyMlM2V25HUWFSVHdGMUlmbktZakFxb0I1eFg4M21VRUVVRnJQVUNEQXFTT2FHX0VlRE15RktYYk1hZFRpX1QzRzZ6aTFqNzdzMmEwd1VyS0NRZDhzWHg5Q1dOcjV4eEJXbllYZmtnQl9jblFQT25xcDV2d193bXd0WXliYkdjbGlMWmRuMXUweTF4T2fSAbMBQVVfeXFMTlVTakl6ZjFENlpVQVpBalk3NzRDTHVucndhbi01Q0hsWmgzSXZydEtXeTU3WFp4VlFTc3YtaHVESEE0ZDIyNlJ6SFUtVWR2QTN5RDJnd2RFUzZxZUhGMlhhUm9helNMU2JObk5PYWpjNGF2ZnFFeDlYQ1EzRDdzTWlzN2htZHJIcTlDRS1MdjFPWWJBX3J3UUhCazBQN0c3Slg4VHg3Tk5wQ2dVN3I2WW9oWEU?oc=5",
        "publishedAt": "2026-11-26T20:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T23:00+05:30",
-   "generatedAt": "2026-11-26T23:27+05:30",
-   "feeds": 16,
-   "headlines": 281,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjEzeDdkX2RKYWc2TTNNVTMxQUstX1ZETlVaN0pVZ0RDQ0l6UWstTUt2b3c0bFNIRkNGaTVvMi1ycHQ3ZW81bWJ0U1drX25kSHVqV0s3VEVqZWItS2c5U2xsNVB1V1JEa2NrRm9IWTFWTU8xaktWS1hvZW9lLXhOcTNKQVZlcU8xV21QaFVKVjA?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Bollywood Hungama",
-      "IMDb",
-      "India TV News",
-      "India Today",
-      "Lensmen Reviews",
-      "NDTV",
-      "Nagaland Post",
-      "Sacnilk",
-      "Telegraph India",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-26T21:18+05:30",
-     "score": 13.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjEzeDdkX2RKYWc2TTNNVTMxQUstX1ZETlVaN0pVZ0RDQ0l6UWstTUt2b3c0bFNIRkNGaTVvMi1ycHQ3ZW81bWJ0U1drX25kSHVqV0s3VEVqZWItS2c5U2xsNVB1V1JEa2NrRm9IWTFWTU8xaktWS1hvZW9lLXhOcTNKQVZlcU8xV21QaFVKVjA?oc=5",
-       "publishedAt": "2026-11-26T21:18+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-       "publishedAt": "2026-11-26T20:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Diesel tanker capsizes near Ibiza, killing crew member",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "Crude Oil Prices Today | OilPrice.com",
-      "Reuters",
-      "Telegraph India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T21:26+05:30",
-     "score": 7.75,
-     "summary": "Aerial footage shows the capsized Maltese-flagged Med Emre chemical tanker off the Spanish island of Ibiza.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e73/live/33d0e9f0-e99e-11f1-b880-15b494ba858d.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Diesel tanker capsizes near Ibiza, killing crew member",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
-       "publishedAt": "2026-11-26T21:26+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-       "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-26T20:47+05:30"
-      },
-      {
-       "source": "Crude Oil Prices Today | OilPrice.com",
-       "title": "One Crew Member Dies as Diesel Tanker Sinks off Ibiza",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVRYSzE0d0diSXFSd3RQNWxKZ09JNDJ6dHNyMlM2V25HUWFSVHdGMUlmbktZakFxb0I1eFg4M21VRUVVRnJQVUNEQXFTT2FHX0VlRE15RktYYk1hZFRpX1QzRzZ6aTFqNzdzMmEwd1VyS0NRZDhzWHg5Q1dOcjV4eEJXbllYZmtnQl9jblFQT25xcDV2d193bXd0WXliYkdjbGlMWmRuMXUweTF4T2fSAbMBQVVfeXFMTlVTakl6ZjFENlpVQVpBalk3NzRDTHVucndhbi01Q0hsWmgzSXZydEtXeTU3WFp4VlFTc3YtaHVESEE0ZDIyNlJ6SFUtVWR2QTN5RDJnd2RFUzZxZUhGMlhhUm9helNMU2JObk5PYWpjNGF2ZnFFeDlYQ1EzRDdzTWlzN2htZHJIcTlDRS1MdjFPWWJBX3J3UUhCazBQN0c3Slg4VHg3Tk5wQ2dVN3I2WW9oWEU?oc=5",
-       "publishedAt": "2026-11-26T20:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Amended Delimitation Bill likely to be tabled in special Parliament sitting from November 30",
-     "link": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Mint",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T22:39+05:30",
-     "score": 7.62,
-     "summary": "The Union Cabinet will meet on November 27 to clear the amended legislation",
-     "image": "https://th-i.thgim.com/public/incoming/zarshs/article71747086.ece/alternates/LANDSCAPE_1200/Uncertainty-oveGDHGRKK49.4.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Amended Delimitation Bill likely to be tabled in special Parliament sitting from November 30",
-       "link": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
-       "publishedAt": "2026-11-26T22:39+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Centre seeks three-day special sitting of Parliament from 30 November",
-       "link": "https://www.livemint.com/news/centre-seeks-three-day-special-sitting-of-parliament-from-30-november-11795704288485.html",
-       "publishedAt": "2026-11-26T21:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot Signs Second Coalition Deal, With Left-Leaning Democrats",
-     "link": "https://www.ndtv.com/world-news/israels-eisenkot-and-left-wing-party-agree-coalition-deal-12381831#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The New York Times",
-      "The Times of Israel"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T22:24+05:30",
-     "score": 7.33,
-     "summary": "The Democrats have been pushing Eisenkot for an alliance with two Arab-majority lists that achieved an unprecedented seat haul in the vote, in a bid to unseat Netanyahu.",
-     "image": "https://c.ndtvimg.com/2026-11/73mbc7do_gadi-eisenkot_625x300_08_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Eisenkot Signs Second Coalition Deal, With Left-Leaning Democrats",
-       "link": "https://www.ndtv.com/world-news/israels-eisenkot-and-left-wing-party-agree-coalition-deal-12381831#publisher=newsstand",
-       "publishedAt": "2026-11-26T22:24+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ?oc=5",
-       "publishedAt": "2026-11-26T21:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India presents 2036 Olympic vision to IOC Future Host Commission in virtual meeting",
-     "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/india-presents-2036-olympic-vision-to-ioc-future-host-commission-in-virtual-meeting/articleshow/136193442.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "Japan Today",
-      "PM India",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T20:43+05:30",
-     "score": 7.04,
-     "summary": "India presented its vision and roadmap for hosting the 2036 Olympic and Paralympic Games to the IOC Future Host Commission, with Ahmedabad at the centre of its plans. The presentation highlighted infrastructure readiness, the 2030 Commonwealth Games, government support and India’s hosting experience, as the process moves towards strategic dialogue in March 2027.",
-     "image": "https://static.toiimg.com/photo/msid-136193559,imgsize-152486.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "India presents 2036 Olympic vision to IOC Future Host Commission in virtual meeting",
-       "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/india-presents-2036-olympic-vision-to-ioc-future-host-commission-in-virtual-meeting/articleshow/136193442.cms",
-       "publishedAt": "2026-11-26T18:51+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "India presents 2036 Olympic vision to IOC Future Host Commission in virtual meeting",
-       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObDJBZV8yYTdRRW5TQkNBTkswUFFWZHk5cDk1ZDF4c1gySnJLM29BZzNoaFlYaEwzRWdHZWxjZ3c2dGZfMmViZHpUb1ZFVjRWUF9WX0tjcFJlY1c2S2tLOUk2eUlPdDF5N1BkY21YLWJySXpreXFSMVlxN1MzYmZoblY1MDU0S2RoNWhYYzhnZjkwS2dQNnlTUE8xNlNHUHhyeGoxVFpncW1fWXhUNXlWNnpVSEc5aXVZNU03a0ZxNHNuc01Vc3JhVmVTZUhFcXRTdDRuOFRTamlBZkoyNGFPbTF5N2t1VGhadEZiOUwtcTFEdWFscnNVTzM2a1ExN1ZJ?oc=5",
-       "publishedAt": "2026-11-26T20:43+05:30"
       }
      ]
     }
