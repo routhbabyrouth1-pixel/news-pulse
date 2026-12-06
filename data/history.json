@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-06T17:18+05:30",
+ "updated": "2026-12-06T18:26+05:30",
  "hours": [
+  {
+   "hour": "2026-12-06T18:00+05:30",
+   "generatedAt": "2026-12-06T18:26+05:30",
+   "feeds": 17,
+   "headlines": 344,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 3",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Bollywood Hungama",
+      "Deccan Chronicle",
+      "FlipItMoney",
+      "Gulte",
+      "IMDb",
+      "NDTV",
+      "Sacnilk",
+      "Telegraph India",
+      "The Hindu",
+      "The Shillong Times",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-06T17:41+05:30",
+     "score": 13.25,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 3",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFYtWEtSRVFZeV81Wm5JS2tqMEdPdGplbHdVUE1lc3J4Y1o1TjMxWkFNQWVoU3Zua01vVWhLaGJzdzNYVVBuWmo5Y1VCbDNOLU1GUFE4S0ZGOFZqVE5OQ095LThVaFdXalZpS3gzS1BlVlVCcU9WZGJkdGU0anVZLUh3YVlXOWs?oc=5",
+       "publishedAt": "2026-12-06T17:41+05:30"
+      },
+      {
+       "source": "IMDb",
+       "title": "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since 2009!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMZk0xOF9LTlBBemYtT08xQ3Y4cUR6QmFtT2xXaTVjU0JsUC1Helo0UFk1aUhYdXBKaWdEbDdYejhWU3hoWGl3ejlTODZzYk1MR1BvVk5ZSlFDUzl6M2FoakQ4Z0ptcGs?oc=5",
+       "publishedAt": "2026-12-06T16:32+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Eetha' box office collection day 3 (LIVE): Shraddha Kapoor's film continues to lead over Salman Khan's '",
+       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQa1VGUkpBU3dFaTdqYl93YlZyd1pNRTlzUUFIWjRwajhQaV9yOUdRWmc1R1pfelhMeFh6WU0xUVl3Sy1SNDZBQjZWbHFJUGgzbXNTblFtX2M5SWlKZ0NxNjNHZzdWVDg4Uy0wRl9PeXZteF8zUVRlb3c2RVF4dmw3UDh6T1VLNlAzVDdzT0plQXlUN3hmQ3BiNVBMejZkVTNXMFl1Y21Wek50dldkdUFsVUVQVXdFRFRXSndLR3diQlRCVGFGZGZVT2FBX2pRcDN1Mkp4Nlljd3Fqa2kwQzh4M2ZPZXZBZWRpSjRsY3k4OE93VU8xT2FTVVVTZWZFRXZ0bFJST0cwd3JqX0U2MC01WW5veW15VU5VelJzVnRkeFI1Wk5zTU40VlZEUVpYNUtiV0Z5VmJfMV9feTRuOWhjUnVRZGRTZ2lvemFMSEJDckVUSkFtd0pkdC12U25RV1pyZnhON3NB?oc=5",
+       "publishedAt": "2026-12-06T13:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Congress wins big in Ladakh’s first council polls as Union Territory; BJP suffers major setback",
+     "link": "https://www.hindustantimes.com/india-news/congress-wins-big-in-ladakh-s-first-hill-council-polls-lahdc-as-union-territory-bjp-suffers-major-setback-101796556012765.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-06T17:32+05:30",
+     "score": 10.6,
+     "summary": "The Congress has won the Leh, Nubra, Changthang, Sham and Drass hill councils. The BJP has secured Zanskar.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/ANI-20261204539-0_1796557100312_TxMy_1796557191321_6HFL_8e193d1f-6773-428a-ba27-35132a3b4395_YF6C.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Congress wins big in Ladakh’s first council polls as Union Territory; BJP suffers major setback",
+       "link": "https://www.hindustantimes.com/india-news/congress-wins-big-in-ladakh-s-first-hill-council-polls-lahdc-as-union-territory-bjp-suffers-major-setback-101796556012765.html",
+       "publishedAt": "2026-12-06T17:32+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Congress Sweeps Ladakh Council Polls, BJP Wins Fewer Seats Than Independents",
+       "link": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+       "publishedAt": "2026-12-06T16:33+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Congress dominates Ladakh hill council polls, wins 50 seats; BJP gets 20",
+       "link": "https://timesofindia.indiatimes.com/city/srinagar/ladakh-autonomous-hill-development-council-election-results-2026-live-updates-congress-bjp/articleshow/136496220.cms",
+       "publishedAt": "2026-12-06T14:08+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "With wins on 50 seats, Congress sweeps Ladakh polls; BJP scores 20",
+       "link": "https://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/",
+       "publishedAt": "2026-12-06T12:31+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Ladakh Polls Live Updates: Congress wins 50 seats, BJP 20, Independents 21 in first elections to eight hi",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZF8xUEIyMFF3Y1BKUnhLd3NDUVlGRnp1RlFUcDRVUTZBNkZOM1AtRXpNYnI2VmJxMkRYVkQtQUhvRXVVaS1GYVFHWlNkZllkcmJxR1hVZFFWSFBBZnR2UTBxdDFkZGotZ2l6V3VOMDV5WGpiWVBOckFqVkRfLWtfY1RQVmNGaVVKS0hfLVJVNks0OEZfcVBvdE03c0czRkNNZlRfQUx3QUlOdmJCZXJBMDIzN2haVGE1akJjSU9HT0dTdkFCRGg3eFhTNUpxQTNVb2NybVJXeXN6NTNUcmdkZUYzQnJDZGd3S002ZkhZUWZzMXc2SFAwM3FB?oc=5",
+       "publishedAt": "2026-12-06T14:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "AP 97/5 (13.2) (SDNV Prasad 1(4) Ashwin Hebbar 10(12)) | Baroda vs Andhra, Final, Syed Mushtaq Ali Trophy Elite 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkdOdGxhd19wZXZfc3ItRS15cmszYWxEX2dabVFkNzdiVDNMbk1VaWFJNl9SSl9JQTJ0Qkl2a2xCazA3eVRySFU2ZXY5Snh4RXFyZHBwR285WkVZLVV5S21zejVMQVU3S2JpNndENnI0VzZvZnFSSDk5RTVKU2Y4eTl2TWdQRmRjSlBHMlF4UmdNWXdyZWJsMXZLVnZkeU93bHI1Vg?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Cricbuzz",
+      "Cricket World",
+      "Robinhood",
+      "Telangana Today",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Tripura Chronicle"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T17:40+05:30",
+     "score": 9.62,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "AP 97/5 (13.2) (SDNV Prasad 1(4) Ashwin Hebbar 10(12)) | Baroda vs Andhra, Final, Syed Mushtaq Ali Trophy Elite 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkdOdGxhd19wZXZfc3ItRS15cmszYWxEX2dabVFkNzdiVDNMbk1VaWFJNl9SSl9JQTJ0Qkl2a2xCazA3eVRySFU2ZXY5Snh4RXFyZHBwR285WkVZLVV5S21zejVMQVU3S2JpNndENnI0VzZvZnFSSDk5RTVKU2Y4eTl2TWdQRmRjSlBHMlF4UmdNWXdyZWJsMXZLVnZkeU93bHI1Vg?oc=5",
+       "publishedAt": "2026-12-06T17:40+05:30"
+      },
+      {
+       "source": "Cricket World",
+       "title": "Latest cricket news, live scores and video",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVc5ekkyQlZ4cTA5REQ1eEg3b1lBS1NRbkFqeVVlY29kOHRhVjdxUEotdV91dGlpQTlfYUoxQWhDaGpTeEhOdkt0NURVVTJnX2N0TzBILTFOZTRFaWdvTHVLcS13NTZoZHp5aDE1UktRNGh6QmF6N2lCTzdLaEdzLXpDMTJXX2V6bjI5U2l3Sld6QQ?oc=5",
+       "publishedAt": "2026-12-06T15:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mahua Moitra hits back at Kirti Azad over defamation suit, says 'reputation belongs to those who stand straight'",
+     "link": "https://www.hindustantimes.com/india-news/mahua-moitra-hits-back-at-kirti-azad-over-defamation-suit-says-reputation-belongs-to-those-who-stand-straight-101796558951672.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Bar and Bench",
+      "Hindustan Times",
+      "Live Law",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Quint",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-06T17:39+05:30",
+     "score": 9.37,
+     "summary": "Azad had approached the courts with a criminal defamation plea and a civil suit seeking damages and an injunction over alleged traitor remarks made by Moitra.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/mahua_1796559471085_HPnh_1796559471288_T9TM_c7db59cf-a891-496a-af5b-97d2f80c8d9d_whA0.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Mahua Moitra hits back at Kirti Azad over defamation suit, says 'reputation belongs to those who stand straight'",
+       "link": "https://www.hindustantimes.com/india-news/mahua-moitra-hits-back-at-kirti-azad-over-defamation-suit-says-reputation-belongs-to-those-who-stand-straight-101796558951672.html",
+       "publishedAt": "2026-12-06T17:39+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Reputation belongs to those who stand straight': Mahua on Kirti Azad defamation suit",
+       "link": "https://timesofindia.indiatimes.com/india/reputation-belongs-to-those-who-stand-straight-mahua-moitra-slams-kirti-azad-after-defamation-suit/articleshow/136497312.cms",
+       "publishedAt": "2026-12-06T15:29+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Kirti Azad files defamation cases against Moitra",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-showdown-tmc-mp-kirti-azad-files-defamation-cases-against-mahua-moitra-over-traitor-remark/articleshow/136495586.cms",
+       "publishedAt": "2026-12-06T13:19+05:30"
+      },
+      {
+       "source": "Bar and Bench",
+       "title": "Kirti Azad files defamation case against Mahua Moitra for calling him \"traitor\"",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWFGMDBYRW1GQ3VBWElMNDctdFpzTzI2elMxLWI5aHFqaXphWkRJUG0zN1FTaURGX0NTemRva3NqeU9BcklfQnVZejVILXdhMHJPcWcyUWM4SDVNeU9DQTktRDBjNmd2QnJCaHQzeTl1ZFR2bTk5bU9KWElHVlBfZnFraHZ4eXdDOUYyRWxiTVhhb0dsU3VqVUYwdE91ZWhGaEtPZVYyZEVBVWZYc2o40gG8AUFVX3lxTFA4NTdxNDczZ3VfQ193SjFOYVJRYW90MkJxQnZVMHpRcWk5bjZPZmV4WC1NcGpsckdXS1BqajlfRHhib0ItWXBOZFlfSGpYNmVsNUZlQnBtOXA2U1JmTk9YMG1ZbWJuMDNncEYyVlR5ZEY1bTlCYUIyeDFWX0I2OXhfRU1CTlVLMXE3aWxtSkVNeTl5ZVJYSVEtWUdtZ3FRaVFuT0pDd1c4YjhJVTZ4Z0hKbDBUZF9aeVVZeVZ0?oc=5",
+       "publishedAt": "2026-12-06T12:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+     "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "News On AIR",
+      "PM India",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-06T15:52+05:30",
+     "score": 7.76,
+     "summary": "The slides describe India's favourite ‘genre’ as growth, highlight a 7.9% GDP expansion, and list the India-EU trade agreement.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/MixCollage-06-Dec-2026-03-52-PM-9545_1796553015147_GPfc_1796553031317_PuKd_5841ba80-d1ff-42b5-b6e6-7b09571aa8d5_BUfS.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi’s ‘2026 Wrapped’ features 7.9% GDP growth, women empowerment, clean energy",
+       "link": "https://www.hindustantimes.com/india-news/pm-modis-2026-wrapped-features-7-9-gdp-growth-women-empowerment-clean-energy-101796551140772.html",
+       "publishedAt": "2026-12-06T15:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
+       "link": "https://timesofindia.indiatimes.com/india/india-first-pm-modi-joins-2026-yearend-wrapped-trend-highlights-2026-milestones-from-gdp-growth-to-womens-reservation/articleshow/136495883.cms",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'India First': PM Modi joins 2026 yearend Wrapped trend, highlights 2026 milestones from GDP growth to wo",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMjBmNFpCbG80N1dOblJ4a2hZZDlJV2NPSkxGcWR6SU1wZEsxQW1XVlF2WlJnbWlYU2VFZWlTZC1lSVRFUDVHNGdWcjZ4VE8wQnJYNEJMUmw2cjV4Wm1GLVF2ZmNwUXBLZHViU1Eta2RCeVpIUTRnY2V2YVZzRXBPakYyZ0VibENPRW9XT3k2N3dLMUpIenh5M0x4emtEQlg3dzVnb2NZbk1vTVhOQWNLcWlaYnZGOHJOYndPRmNfZUxUeDFGWTZvUU1IOU1vdTdiaUd2SmZLUVRLYzhFVkNITWU3c0trZnFZTzFWQ1hHV3k4UEpqM1UzTENzZDhrN3VHS2NjS3M4NGNRTVVBUU00aEVyWQ?oc=5",
+       "publishedAt": "2026-12-06T13:37+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-06T17:00+05:30",
    "generatedAt": "2026-12-06T17:18+05:30",
@@ -28922,164 +29146,6 @@
        "title": "Gukesh vs Sindarov LIVE: Latest updates from game 3 of World Chess Championship 2026",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3JORUVCZmhwSVNrOERfUnk2NWNWNExaak5scDM4bDQxbVFpMW1XeEdPMjJSV3JtN014S2FjVE5Ob21TTS1PcWJjNXhvN0wzX1M1bWNsWnlQa1Q5QWJ6ZGpzV0IxQWEtV1dzTjBJUFA3SVF2VTh3bzZZLVk0aTZ3eXVBbVhMUU51ZlozaXdrLV81WXBhY0lXNFpaeEJIbjMzRVdtdHphWjRTQUhSRWlCZnFONkxZbzl5enNQZEZDWUI?oc=5",
        "publishedAt": "2026-11-26T17:07+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-26T21:00+05:30",
-   "generatedAt": "2026-11-26T21:30+05:30",
-   "feeds": 16,
-   "headlines": 301,
-   "stories": [
-    {
-     "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Bollywood Hungama",
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "Nagaland Post",
-      "Sacnilk",
-      "The Times of India",
-      "theopenpress.in",
-      "www.theweek.in"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-26T20:37+05:30",
-     "score": 10.02,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hU1htNkotMEFldVFxUDVqUmRyRVNwdHdrY0ZrNTVVcFg4dFNhTzBEdFV3N0tzUkstYndzTDhCWGFPdGk4LUpydFA1Wkp3Mi1wZzZJVWl4Y2VmUjFXQmxSUXVR?oc=5",
-       "publishedAt": "2026-11-26T20:37+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjEzeDdkX2RKYWc2TTNNVTMxQUstX1ZETlVaN0pVZ0RDQ0l6UWstTUt2b3c0bFNIRkNGaTVvMi1ycHQ3ZW81bWJ0U1drX25kSHVqV0s3VEVqZWItS2c5U2xsNVB1V1JEa2NrRm9IWTFWTU8xaktWS1hvZW9lLXhOcTNKQVZlcU8xV21QaFVKVjA?oc=5",
-       "publishedAt": "2026-11-26T17:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "Adda247",
-      "Dainik Bhaskar",
-      "Inshorts",
-      "Jagran Josh",
-      "News18 Hindi",
-      "PW",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-26T19:53+05:30",
-     "score": 7.8,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "RSSB CET 12th Level Admit Card 2026 (OUT) LIVE: Download Rajasthan CET Exam Hall Ticket PDF at rssb.rajasthan.gov.in",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRThsaFctUjFJaEtrR3dCbFRIeTIyOGZEOUJ5WXpfQ0lMRXVaeThBTTJmWEdVR2NUR1Uta0NKN1FOcWpwNHlHWk1WVWZoTU9JZnlTS1M4LWpLaHFOQ0tDTWU4YmVYZEo0bTUzRHBYWWlrRUlUZUFFX3JqdGw0RE1kOTd2UzRUVmVReUN1Nlo5NXpFSFdFVzE0MzAteFpfMDVDXzlfZjVzSExBTDRVaENfeWZGaU1ZSFpLXzZfUHRHM1M2ZHlZcUlaVFp0b1lIQ2F1cXFiNzNRRDRyTVdfTUpQTWxUa0U4eVhs?oc=5",
-       "publishedAt": "2026-11-26T19:53+05:30"
-      },
-      {
-       "source": "Adda247",
-       "title": "RSSB CET 12th Level Admit Card 2026 Out at recruitment.rajasthan.gov.in, Download Hall Ticket PDF",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xanVCUU9aMlRNRFFDb2dxeDlsM21oT0xwaWVfV2liOHhzMWR5QjRhWm13SDFSY1VqeDRHRGF1bkxVNFRaVXdoSkkyV0JnQU96WTBKYU9HMFVNWDVQTG9pUUNZazhjelc2Y2pxWEpqRlN2UGc?oc=5",
-       "publishedAt": "2026-11-26T17:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-     "link": "https://www.thehindu.com/business/Economy/experts-say-new-us-tariffs-do-not-pose-substantial-threat-india-should-not-rush-into-trade-deal/article71746007.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Deccan Herald",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T21:13+05:30",
-     "score": 7.45,
-     "summary": "The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations",
-     "image": "https://th-i.thgim.com/public/incoming/mgpwma/article71747681.ece/alternates/LANDSCAPE_1200/iStock-1089423548%201.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-       "link": "https://www.thehindu.com/business/Economy/experts-say-new-us-tariffs-do-not-pose-substantial-threat-india-should-not-rush-into-trade-deal/article71746007.ece",
-       "publishedAt": "2026-11-26T21:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Politician hosts 400,000 guests at daughter’s wedding in India’s poorest state",
-     "link": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
-     "source": "The Guardian",
-     "sources": [
-      "BBC",
-      "Deccan Chronicle",
-      "India Today",
-      "NDTV",
-      "Telegraph India",
-      "The Guardian"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-26T21:11+05:30",
-     "score": 7.04,
-     "summary": "Six helipads built and feast prepared by 500 cooks for wedding hosted by Anant Singh, an MP charged with murder It takes a brave soul to try to match the mythic opulence of the wedding arranged by the Indian billionaire Mukesh Ambani for his son Anant in 2024. Estimates of the cost for the months-long celebration ran to at least $600m, with world leaders and celebrities among those on the guest list. Smaller fry…",
-     "image": "https://i.guim.co.uk/img/media/146f27955d71d926be0d5814ed341c2e68dcde32/596_0_2787_2231/master/2787.jpg?width=140&quality=85&auto=format&fit=max&s=361cf1d5684eccc5924cb68ef1e1ffcd",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Politician hosts 400,000 guests at daughter’s wedding in India’s poorest state",
-       "link": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
-       "publishedAt": "2026-11-26T21:11+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "The big fat wedding of politician's daughter making headlines in India",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wOGZleXJEVEFucjdiOFNFd2VraTZzT1duMnVHc056TDYyakpRWEp2UDA3Rk1JOWZnUXFXQml0NUdIbUxlbEQ5eFBpM0pwYXF0UkFVTmhmZ2I5N0U?oc=5",
-       "publishedAt": "2026-11-26T16:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ramayana Box Office Collection Day 21: Less Than 16 Crore Away From Entering India’s Top 3 Grossers!",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rckdKVUdwOUJfVUZUamN0OUljUmQwT3J6WEJuWUhiV0V3RDI2UFMzOWU5Y1JBRG9GWmJVa0FkSUFMMlhBVHZjeFRnV1o5U1dwZlNmekJkd2VlakhKckc1YVFB?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "Telegraph India",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-26T18:42+05:30",
-     "score": 7.03,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Collection Day 21: Less Than 16 Crore Away From Entering India’s Top 3 Grossers!",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rckdKVUdwOUJfVUZUamN0OUljUmQwT3J6WEJuWUhiV0V3RDI2UFMzOWU5Y1JBRG9GWmJVa0FkSUFMMlhBVHZjeFRnV1o5U1dwZlNmekJkd2VlakhKckc1YVFB?oc=5",
-       "publishedAt": "2026-11-26T18:42+05:30"
       }
      ]
     }
