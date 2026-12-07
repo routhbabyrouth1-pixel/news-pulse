@@ -1,6 +1,197 @@
 {
- "updated": "2026-12-07T06:37+05:30",
+ "updated": "2026-12-07T07:53+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T07:00+05:30",
+   "generatedAt": "2026-12-07T07:53+05:30",
+   "feeds": 16,
+   "headlines": 106,
+   "stories": [
+    {
+     "title": "Who is Gadi Eisenkot? Meet former IDF chief of staff who is set to form the government, oust Netanyahu",
+     "link": "https://www.livemint.com/news/world/who-is-gadi-eisenkot-meet-former-idf-chief-of-staff-who-is-set-to-form-the-government-oust-netanyahu-11796606488813.html",
+     "source": "Mint",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Mint",
+      "NDTV",
+      "The Economist",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-07T07:05+05:30",
+     "score": 12.37,
+     "summary": "Benjamin Netanyahu's rival and former Israeli military chief, Gadi Eisenkot, has announced the formation of a government to replace Netanyahu. His rise comes amid growing public anger over the October 7 attacks, the Gaza war and criticism of Netanyahu’s leadership",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/ISRAEL-POLITICS--1_1796607015097_1uIS_1796607034565_StAp_01f36257-9ecc-446a-961f-ee10addbe611_f3pG.JPG",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Who is Gadi Eisenkot? Meet former IDF chief of staff who is set to form the government, oust Netanyahu",
+       "link": "https://www.livemint.com/news/world/who-is-gadi-eisenkot-meet-former-idf-chief-of-staff-who-is-set-to-form-the-government-oust-netanyahu-11796606488813.html",
+       "publishedAt": "2026-12-07T07:05+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Eisenkot says he's ready to form Israeli government",
+       "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T07:02+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Eisenkot wants to be different from Netanyahu",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+       "publishedAt": "2026-12-07T06:54+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Israel's Gadi Eisenkot Ready To Form Government, Oust Benjamin Netanyahu",
+       "link": "https://www.ndtv.com/world-news/israels-gadi-eisenkot-ready-to-form-government-oust-benjamin-netanyahu-12426974#publisher=newsstand",
+       "publishedAt": "2026-12-07T06:43+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+       "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+       "publishedAt": "2026-12-07T04:34+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUlCb08zdjJKb05TV0wzRlRybnFHeHJZc3F2Wkl5UlpDWlJ0NlViZHVqblFHSzBpbUlVM2hPVk8zYUVqWVo2SjRsRFhNZExLT0xVRzY2UTcyMjJGRkNBRUQyT1hfOXd1NlMxZjd2cmVRN09DNnVPaE9KS3l2LVZzQWZxX2dYN2tGUm1PMkpaSWY4Y3hGWEJBclI3SGJLVTM5azZpellHMDlWT3RBbGxRZ1E4T3pGM3hh0gG_AUFVX3lxTE9lcEhaQnZqd2pJWExGSW9sZVFub3gwdzBsZmotYlM4YmhJVTdBbnRLVW9tS2tUVXpSRG53ZzNOTUNDRmFrVkFNanQ5dm9iU0E0QUszQ2tBWnF5aFlZaEtXb1VXa0Z1SXBGUl9ncFBMek1kb3FsbUF1Y3RBZzA0UlJ1TXMyczZfaDUtZ0lFZXJjbjlpdXFuU04zUzluV0JlaURQTVVRT0Q2dGNYOWVmNlI2X1RiWUExanhQZExXemFR?oc=5",
+       "publishedAt": "2026-12-07T04:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Maatrubhumi: May War Rest in Peace’ Box Office Collection Day 3: Salman Khan's war drama crosses Rs 20 c",
+     "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNaVo4bU5tVW9nTkxCQzhrdDAyZGp3azFuSXR2Q1BuQzN1STNwUEdHcUMzNWJOTXp5RG50MUpWeTF3UnhZN1lVVGZwMEttcURhLVllNkpybzBWbDJhUjBYdk1adGtfUUlmZDRLX2M4c0tiNkpLeVUtekRfRXNLSDVrVnYxV2c1SEdYZHhEWng1T2RjR21iUU5EcVJLaWpsb2hkdGQ1N2tfQ2NKOW9JVkdVM19McHRlc1Rqb3FhSVY2QkhZaGdvUi1KR3ZGUzRtLXNKbWZVR1dLZWJSOHMzZTZVMVBNLTFwTnlSVUhlek1lcnhtTEZkOVZzaVJWRVNMM2w0cVNVWXJjTjFLQm54Z2VMWVhOeXJYTnJ3YnFyRV9NSHppWGZrTC1WeDVJbXpjMEJMa3A2UXAxMlF0S2xQ?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "Hindustan Times",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T06:09+05:30",
+     "score": 7.77,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "‘Maatrubhumi: May War Rest in Peace’ Box Office Collection Day 3: Salman Khan's war drama crosses Rs 20 c",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNaVo4bU5tVW9nTkxCQzhrdDAyZGp3azFuSXR2Q1BuQzN1STNwUEdHcUMzNWJOTXp5RG50MUpWeTF3UnhZN1lVVGZwMEttcURhLVllNkpybzBWbDJhUjBYdk1adGtfUUlmZDRLX2M4c0tiNkpLeVUtekRfRXNLSDVrVnYxV2c1SEdYZHhEWng1T2RjR21iUU5EcVJLaWpsb2hkdGQ1N2tfQ2NKOW9JVkdVM19McHRlc1Rqb3FhSVY2QkhZaGdvUi1KR3ZGUzRtLXNKbWZVR1dLZWJSOHMzZTZVMVBNLTFwTnlSVUhlek1lcnhtTEZkOVZzaVJWRVNMM2w0cVNVWXJjTjFLQm54Z2VMWVhOeXJYTnJ3YnFyRV9NSHppWGZrTC1WeDVJbXpjMEJMa3A2UXAxMlF0S2xQ?oc=5",
+       "publishedAt": "2026-12-07T06:09+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Mayan - Beyond The Shadows Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalRtSDZyTlltOEluVnFoUHJMLXhzakZKd3QtaFZJdVJYaW1nYUdaZ1VLcEF1d25IUmVhOC1jNUhYZEE3WUdRcmxQTmdmeHpaWldtY0g4bkp4akNwa2FFTUF1ZUNHeXJFUHFtMnJKellvc1YwVGRVVm4xalkyeVhjdTBJMDJUWkhmUnBxaE9TNmxxbEdxUjFF?oc=5",
+       "publishedAt": "2026-12-07T04:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
+     "link": "https://www.ndtv.com/world-news/us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-incident-12427042#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "The Hindu",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T07:10+05:30",
+     "score": 7.63,
+     "summary": "Iran gave conflicting accounts of the incident, with its armed forces saying the American jet had been mistakenly shot down by another US F-16, while the semi-official Mehr news agency said the aircraft was downed by the Khordad air defence system.",
+     "image": "https://c.ndtvimg.com/2026-03/gqk4icns_ukraine-f16-fighter-jets_625x300_05_March_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
+       "link": "https://www.ndtv.com/world-news/us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-incident-12427042#publisher=newsstand",
+       "publishedAt": "2026-12-07T07:10+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+       "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T06:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US stocks step toward era of endless trade",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "CNBC",
+      "NPR",
+      "Reuters",
+      "The Guardian",
+      "WSJ",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T06:28+05:30",
+     "score": 7.51,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "US stocks step toward era of endless trade",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+       "publishedAt": "2026-12-07T06:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Watch: US disables Iran-linked tanker, kills two in separate Caribbean operation",
+     "link": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Arabiya English",
+      "Breakingthenews.net",
+      "The Times of India",
+      "Times of India",
+      "Yahoo",
+      "marketscreener.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T02:25+05:30",
+     "score": 6.12,
+     "summary": "On December 6, the US military disabled the M/T Fogas for defying the naval blockade against Iran. The Pentagon reported that the tanker, after leaving an Iranian port, ignored multiple warnings while evading US forces. Since the blockade began, US forces have redirected numerous vessels and disabled several others for non-compliance. In addition, Iran claimed two oil tankers caught fire due to naval mines in the…",
+     "image": "https://static.toiimg.com/photo/msid-136509201,imgsize-14574154.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Watch: US disables Iran-linked tanker, kills two in separate Caribbean operation",
+       "link": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
+       "publishedAt": "2026-12-07T02:25+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operatio",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUU9NUWdCV0N6S3lNMjlrQU8xbGwxckUwd19MNlBLZVZRT1BpeFo0OWpoUzFMVjZvNXZEZHpYQkZicGdiU0lhMng2b1BCYk42ZE1USjVULXplQkRDZXQ1OW1mY2tFZ0p3MFZ6UU1Sa3NlS1FJWWZXRXR2YkdXRHRTdzRUNU1GcWpiZy1kSGNvMWQydHlGakZUbFF4MHpPUDFEa2p4M1N0QmFIdXZ5anUyUkxmYUlQSHR1YXFTdU5SWlVVbmN3a0N0N1A4VFQxenFyRVpMQzgzZjE4WE5oelJ6bmZTazNPd3R5bUNZRjNWejBIeVd0c05USkR1eG9jQzE5bFpz?oc=5",
+       "publishedAt": "2026-12-07T02:25+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T06:00+05:30",
    "generatedAt": "2026-12-07T06:37+05:30",
@@ -29068,174 +29259,6 @@
        "title": "Wordle today: The answer and hints for November 27, 2026",
        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYVHB3Z2dZYVBBakxZS1ZHZndjYjk2b3RXQ09IcVkxUmFhZVNCZXpFdzByZjNtUU5ha0lkTjJaLUZFSU1XT1RySmlvUDRwUUxMakc1dEpvYXFDUl9aWUhTOFFyRW81QllBN0pzeDdqM0VsZGxMZG93YmNSRQ?oc=5",
        "publishedAt": "2026-11-27T10:52+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T11:00+05:30",
-   "generatedAt": "2026-11-27T11:35+05:30",
-   "feeds": 16,
-   "headlines": 262,
-   "stories": [
-    {
-     "title": "APOD: 2026 November 27 – The Moon Watchers",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN056cUpPd090WUlCSHQ3bGk1bWpiZW0wZjNZSVYycWFVZ3Q4QzVvdXNIOEwycDFySnhSVzBPaUJNVTFwX1R0aWNnWENqcDFqaS1EdGtTR0pZZ0dGNHRSdU44Z1BwWWZ1RGthd0JMZHJvRXZTRUhURXBycUdCakdEZlcxLU1zQQ?oc=5",
-     "source": "NASA Science (.gov)",
-     "sources": [
-      "China Daily",
-      "Dainik Jagran MP CG",
-      "Deccan Herald",
-      "ETV Bharat",
-      "Hindustan Times",
-      "India Today",
-      "NASA Science (.gov)",
-      "News18",
-      "Odisha TV",
-      "OrissaPOST",
-      "Space",
-      "The Economic Times"
-     ],
-     "sourceCount": 16,
-     "publishedAt": "2026-11-27T10:35+05:30",
-     "score": 16.98,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NASA Science (.gov)",
-       "title": "APOD: 2026 November 27 – The Moon Watchers",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN056cUpPd090WUlCSHQ3bGk1bWpiZW0wZjNZSVYycWFVZ3Q4QzVvdXNIOEwycDFySnhSVzBPaUJNVTFwX1R0aWNnWENqcDFqaS1EdGtTR0pZZ0dGNHRSdU44Z1BwWWZ1RGthd0JMZHJvRXZTRUhURXBycUdCakdEZlcxLU1zQQ?oc=5",
-       "publishedAt": "2026-11-27T10:35+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Horoscope Today: November 27, 2026",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlb0hZa0JtRlFTX3ltN2RZX0JQMzdXaXREX2pKMV9BTmEwbDZET0xWWHY5UzB1UzlyZTlRbTJYM2cySVhFSkJDQjluZktpblBUYnNDQUpNZnZLd1FBaXY0ZW9yWWxJYk5PQWphajlR?oc=5",
-       "publishedAt": "2026-11-27T06:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thanksgiving celebrations turn sour in US as storm batters East Coast; 900,000 homes without power, flights cancelled",
-     "link": "https://www.livemint.com/news/us-news/thanksgiving-celebrations-turn-sour-in-us-as-storm-batters-east-coast-900-000-homes-without-power-flights-cancelled-11795745674616.html",
-     "source": "Mint",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "FOX Weather",
-      "Mint",
-      "The Economic Times",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T07:55+05:30",
-     "score": 8.89,
-     "summary": "A powerful Nor'easter battered the US on Thanksgiving, leaving nearly a million utility customers without electricity, disrupting flights and holiday travel, triggering coastal flood warnings and forcing the postponement of Macy's Thanksgiving Day Parade.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/27/1600x900/logo/US-Storm_thanksgiving_1795745897887_A2tN_1795745898068_xmDv_06c6e8a9-f2b9-4d64-b04c-6e0b85679ebd_qNNT.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Thanksgiving celebrations turn sour in US as storm batters East Coast; 900,000 homes without power, flights cancelled",
-       "link": "https://www.livemint.com/news/us-news/thanksgiving-celebrations-turn-sour-in-us-as-storm-batters-east-coast-900-000-homes-without-power-flights-cancelled-11795745674616.html",
-       "publishedAt": "2026-11-27T07:55+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "US Thanksgiving storm: Over 900,000 lose power",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/us-thanksgiving-weather-havoc-over-900000-without-electricity-400-flights-cancelled-macys-parade-postponed/articleshow/136206824.cms",
-       "publishedAt": "2026-11-27T07:35+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Thanksgiving storm batters eastern US, leaves over 900,000 without power as floods disrupt travel",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWVQwTGdxNkprb1lhOWUxVlpnY0lvY2ZFTVRibzd2eUs2WXFZQWc2X1J5Rnh0YmI0TXk4N2picG1aUmk5N0JrTy1LbVZub2hCTWRIYVBjbUtQczkxeWFuRHI4RVY0RExzNmFXa0lpR2ZaMF9tU2NVLUFicUg1a0Eyclo4UTQ0dzhCM0pQSFE5MGlKa0RucENraFVPNlI2XzJ6Yk1WUk1ZYXJZby01WTRSNTlhZTQtSWpqS1B1WUpwNGYySDMwM2l6bGRhR2ZtekVRMjNTUTA5SEppdDJwY2wtc3JZSmc5U3YzT2gtSFlYTkZYQzQzVFdqck5R?oc=5",
-       "publishedAt": "2026-11-27T06:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
-     "link": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T11:10+05:30",
-     "score": 8.43,
-     "summary": "Jo Bachay Hain Sang Samait Lo has drawn a warning from the government that Pakistani-origin content cannot be shown on Indian streaming platforms.",
-     "image": "https://th-i.thgim.com/public/incoming/jck5db/article71749248.ece/alternates/LANDSCAPE_1200/2026-10-20T195323Z_1416703275_RC27C6A64HLE_RTRMADP_3_NETFLIX-RESULTS.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "On what legal basis has government blocked a Pakistani series on Netflix? | Explained",
-       "link": "https://www.thehindu.com/news/national/on-what-legal-basis-has-government-blocked-a-pakistani-series-on-netflix-explained/article71749245.ece",
-       "publishedAt": "2026-11-27T11:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Rs 11-Lakh Chandelier, 2-Lakh Recliner: Inside Arvind Kejriwal's \"Sheesh Mahal\"",
-     "link": "https://www.ndtv.com/india-news/arvind-kejriwals-sheesh-mahal-media-tour-begins-rs-11-lakh-chandelier-2-lakh-recliner-seen-12383158#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "ANI News",
-      "Inshorts",
-      "NDTV",
-      "The Times of India",
-      "The Tribune",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T10:17+05:30",
-     "score": 7.53,
-     "summary": "Delhi Minister Parvesh Verma told NDTV that former chief minister Arvind Kejriwal spent Rs 56 crore on the government bungalow, dubbed 'Sheesh Mahal' by the BJP.",
-     "image": "https://c.ndtvimg.com/2026-11/l8ejrtg8_sheesh-mahal_625x300_27_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Rs 11-Lakh Chandelier, 2-Lakh Recliner: Inside Arvind Kejriwal's \"Sheesh Mahal\"",
-       "link": "https://www.ndtv.com/india-news/arvind-kejriwals-sheesh-mahal-media-tour-begins-rs-11-lakh-chandelier-2-lakh-recliner-seen-12383158#publisher=newsstand",
-       "publishedAt": "2026-11-27T10:17+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Rs 11L chandelier, Rs 5.5L sofa': Delhi govt opens doors of 'Kejriwal's Sheesh Mahal'",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-opens-arvind-kejriwals-sheesh-mahal-to-media-plans-public-tours-with-rs-20-entry-fee/articleshow/136208848.cms",
-       "publishedAt": "2026-11-27T09:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 300 Points Lower Amid Mixed Global Cues",
-     "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-27-november-us-iran-war-oil-price-12382856#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BusinessLine",
-      "Investing.com India",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T11:33+05:30",
-     "score": 7.49,
-     "summary": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent Near $97 After Middle East Attacks, But 20% Monthly Slump Tells Another Story.",
-     "image": "https://c.ndtvimg.com/2026-11/an234fmk_stock-markets_625x300_15_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 300 Points Lower Amid Mixed Global Cues",
-       "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-27-november-us-iran-war-oil-price-12382856#publisher=newsstand",
-       "publishedAt": "2026-11-27T09:16+05:30"
       }
      ]
     }
