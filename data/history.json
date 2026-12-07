@@ -1,6 +1,228 @@
 {
- "updated": "2026-12-07T18:45+05:30",
+ "updated": "2026-12-07T20:33+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T20:00+05:30",
+   "generatedAt": "2026-12-07T20:33+05:30",
+   "feeds": 16,
+   "headlines": 345,
+   "stories": [
+    {
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC News",
+      "Bloomberg.com",
+      "CNBC",
+      "NDTV",
+      "TechCrunch",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-07T20:20+05:30",
+     "score": 10.26,
+     "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T20:20+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+       "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+       "publishedAt": "2026-12-07T19:14+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "No Agreement On Valuation, Tesla And SpaceX Call Off Merger",
+       "link": "https://www.ndtv.com/world-news/no-agreement-on-valuation-tesla-and-spacex-call-off-merger-12429831#publisher=newsstand",
+       "publishedAt": "2026-12-07T18:19+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Tesla, SpaceX call off merger talks after deadlock",
+       "link": "https://economictimes.indiatimes.com/news/international/business/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529025.cms",
+       "publishedAt": "2026-12-07T17:54+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "SpaceX, Tesla end merger talks in major setback for Elon Musk",
+       "link": "https://timesofindia.indiatimes.com/business/international-business/no-deal-on-terms-valuation-spacex-tesla-end-merger-talks-in-major-setback-for-elon-musk/articleshow/136528332.cms",
+       "publishedAt": "2026-12-07T17:29+05:30"
+      },
+      {
+       "source": "Bloomberg.com",
+       "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+       "publishedAt": "2026-12-07T18:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "No severance for ex-Accenture CEO-Americas Walsh",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/john-walsh-spent-40-years-at-accenture-now-he-is-leaving-without-severance-or-equity-over-undisclosed-relationship-with-employee/articleshow/136532566.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Bloomberg.com",
+      "Business Insider",
+      "India Today",
+      "NDTV",
+      "Reuters",
+      "The Economic Times",
+      "Times of India",
+      "WSJ"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-07T19:52+05:30",
+     "score": 9.1,
+     "summary": "Accenture has fired its Americas CEO John Walsh after an independent review found policy violations. The termination resulted from his undisclosed personal relationship with an employee, as stated by the company. Following his dismissal, Manish Sharma has been appointed as the new CEO for the Americas region. Sharma will also continue his role as Chief Strategy and Reinvention Services Officer within the company.",
+     "image": "https://static.toiimg.com/photo/msid-136531335,imgsize-282574.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "No severance for ex-Accenture CEO-Americas Walsh",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/john-walsh-spent-40-years-at-accenture-now-he-is-leaving-without-severance-or-equity-over-undisclosed-relationship-with-employee/articleshow/136532566.cms",
+       "publishedAt": "2026-12-07T19:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Accenture fires Americas CEO; read company's full statement",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-americas-ceo-john-walsh-fired-for-relationship-with-employee-read-companys-full-statement/articleshow/136531268.cms",
+       "publishedAt": "2026-12-07T19:02+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Accenture's Americas CEO Sacked Over Undisclosed Relationship With Employee",
+       "link": "https://www.ndtv.com/world-news/accentures-americas-ceo-sacked-over-undisclosed-relationship-with-employee-12429704#publisher=newsstand",
+       "publishedAt": "2026-12-07T17:59+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Accenture fires Americas CEO over undisclosed employee relationship",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2tfMDhRZ290T21NWmdHbHFMOUU0UGw1QmpJWEtBX1VNQTFTT3RHX3JUZk14TF9GX0lxQUNROFg4MWZXdm9iZ242VG5IQlppTDBmVWdUTC1uR2x4bVdfZnZKc0Q0SEZXLVNzMG5jTkk2djZDLW5CNE4yWGI0UzdYOFBIcHJtZW84RFRoX0FMZ0dIYzZnc29ORGkxQnFRc3R5SU5WS1prbmk0cmc1OTJGUWo5WTdkTWdVWWVfaEowUmg?oc=5",
+       "publishedAt": "2026-12-07T19:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "MK Stalin Criticises PM Modi's Deepam Comments, Calls Vijay 'Silent Ascetic'",
+     "link": "https://www.ndtv.com/india-news/mk-stalin-criticises-pm-modis-deepam-comments-calls-vijay-silent-ascetic-12429810#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "India Today",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The News Minute",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T18:15+05:30",
+     "score": 7.66,
+     "summary": "Stalin's comments today is seen by many as an attempt to prove its claims that backing delimitation was not the same as joining the NDA.",
+     "image": "https://c.ndtvimg.com/2026-12/1l5bxkjz2_narendra-modi-mk-stalin_625x300_07_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "MK Stalin Criticises PM Modi's Deepam Comments, Calls Vijay 'Silent Ascetic'",
+       "link": "https://www.ndtv.com/india-news/mk-stalin-criticises-pm-modis-deepam-comments-calls-vijay-silent-ascetic-12429810#publisher=newsstand",
+       "publishedAt": "2026-12-07T18:15+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Stalin flays PM Modi for speaking too much on deepam, Vijay for being ‘silent monk’",
+       "link": "https://timesofindia.indiatimes.com/city/chennai/stalin-flays-pm-modi-for-speaking-too-much-about-thiruparankundram-deepam-vijay-for-remaining-a-silent-monk-on-the-issue/articleshow/136528806.cms",
+       "publishedAt": "2026-12-07T17:47+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Inappropriate for PM Modi to speak on Deepam when matter in SC, says Stalin",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMHlURk96VWhkZXg0T1JhQjA1YzhmZWI5X3FLeUdtT0NBc2JoX2hIczlQR2p3U0toNGtkdnJfeG15LTV0czBrSV94Y0lWTmpkNVFsdTRab3BXWmo4QjBNUHZIQW5HS1ZxRGxkcjNUSTlHdUpnemlXVUdqbTdCTDVfUW1aVXFFdGdaa2lIcTJYQUtmTER0Szg4WmpJVkRmRXk0bmpFUG1zUE95N1MtTHZKT290eElSY0QtOHJ5X29aUDZNemRaZnJISnlNRUJSQndKOU5ENWFkdkNoU3djZTVlalJ1dWhVWTQ?oc=5",
+       "publishedAt": "2026-12-07T15:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "News On AIR",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T20:21+05:30",
+     "score": 7.47,
+     "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign…",
+     "image": "https://i.guim.co.uk/img/media/e9053d6d7fd57f293dfecaac792331d8c46f818b/108_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=afdea4121ae13a5771136d17378287b2",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+       "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+       "publishedAt": "2026-12-07T20:21+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Why has Israel’s Eisenkot not named members of his government?",
+       "link": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
+       "publishedAt": "2026-12-07T19:36+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Imran Khan apologises in ‘Leave India’ case; Bombay HC hearing after Christmas",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imran-khan-apologies-before-bombay-high-court-in-leave-india-notice-case-next-hearing-after-christmas-reports/articleshow/136526430.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bar and Bench",
+      "Hindustan Times",
+      "NDTV",
+      "The Indian Express",
+      "The Quint",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T16:35+05:30",
+     "score": 7.44,
+     "summary": "Imran Khan has issued an apology to the Bombay High Court in light of a 'Leave India' order tied to his involvement in a Mumbai protest demanding the Chief Election Commissioner's resignation. The court has provided him two weeks to reply to the government's affidavit while an interim stay on the notice is still in effect.",
+     "image": "https://static.toiimg.com/photo/msid-136526592,imgsize-92688.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Imran Khan apologises in ‘Leave India’ case; Bombay HC hearing after Christmas",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imran-khan-apologies-before-bombay-high-court-in-leave-india-notice-case-next-hearing-after-christmas-reports/articleshow/136526430.cms",
+       "publishedAt": "2026-12-07T16:35+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Actor Imran Khan apologises to Bombay HC over SIR protest, gets relief till Jan 4 from ‘Leave India’ notice",
+       "link": "https://www.hindustantimes.com/india-news/bombay-hc-to-hear-actor-imran-khan-plea-against-leave-india-notice-on-jan-4-lawyer-files-apology-101796639793857.html",
+       "publishedAt": "2026-12-07T16:11+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Imran Khan APOLOGIES before Bombay High Court in ‘Leave India’ notice case; next hearing after Christmas",
+       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPaFVsS1ZfYzVMNUhxYk5qQVRGb1dtWFRCdGtrblRLcnRRU0V5VUx5X2pySDRwYkFIbF8zcl8yWTFIWXhWd3JhZ3dYQmg3RC1Yd0RFY2ZEOU5MbFJuMm12MldqVFhYRU5vbjlNWWd2VVlrWFNHdUFsMm5XaERDSmcycUozZ0hVeTB6SXpUWEozaTE0YU8zNm9KME9HLWY2TGczdE5rTzhqSFl3X21qNDQyTWRZYnZKYVU5ZXcyeEtTSi1XeUJVQWVmN21FVi1xbkZyUlVRVTBjSlV3Tko3Ylp1WGVZMzFxVVRSdjlpTWNqVDF3ZUxyOTZUUHE1ZUEwNElyVnFCUlp0NUprbTBvSk82NzloWWp2ZTNEY1V6cnF1WUhlZFhJYjE3eHgwZ3RpYjg?oc=5",
+       "publishedAt": "2026-12-07T16:35+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T18:00+05:30",
    "generatedAt": "2026-12-07T18:45+05:30",
@@ -29003,164 +29225,6 @@
        "title": "RBI lowers minimum daily CRR maintenance requirement from 99% to 90%",
        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOTZXOEVETUFWNVl0aGNFODJXYXpyVENHZFNOMkdnTjEtcXZEcFdEYS1YN283YkhnVFRPR3JZeGhwa1lTRXY0akw4c3pDVjFPMEk5empBbVN1Tml0ZGFVbUFoWl94Rkxoa3p0WHVldy1JM3c1Mm8xSFNpSXRrcC1obFpDNENnNjJEZDFBVTBpMWd4dG5ZTW5sbU1IMk5Hd0NYUm9kOWt2V05NU2NjVnFpUUwxNldPd0IxVXlnLUZwUnNtWDM3SjRqOS05U1B6bFRCUWdDZnZ6OWpJSlV2RnoxbFJaMm1KeU0?oc=5",
        "publishedAt": "2026-11-27T18:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T20:00+05:30",
-   "generatedAt": "2026-11-27T20:23+05:30",
-   "feeds": 16,
-   "headlines": 298,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Bollywood Hungama",
-      "Deccan Chronicle",
-      "IMDb",
-      "Livemint",
-      "NDTV",
-      "Sacnilk",
-      "Scroll.in",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-27T20:07+05:30",
-     "score": 13.45,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-       "publishedAt": "2026-11-27T20:07+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Yeh Prem Mol Liya Opens to Encouraging Reviews as Sooraj Barjatya's Family Drama Eyes a Decent Opening Day at the Box Office",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54bVpsWWpaOHdxSkNXLWZLVER1N0N0MG5lN2hiODVxOVJNRXNfMEpFTVJfa1JsNzdZckpYNEFaend1U0lTWkM0R1ZHTUhfdXZ5Vl9uRGxLcEM1UDZMbTVCUUFB?oc=5",
-       "publishedAt": "2026-11-27T14:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram row LIVE updates: Supreme Court orders deepam to be lit on 'deepathoon' on November 28",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-27-2026/article71749336.ece",
-     "source": "The Hindu",
-     "sources": [
-      "LawBeat",
-      "Live Law",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T19:56+05:30",
-     "score": 7.42,
-     "summary": "The apex court declared that authorities 'wilfully disobeyed' court orders and issued show cause notices on contempt against the Tamil Nadu Chief Secretary, DGP, HR&CE Commissioner, Board of Trustees Chairperson and Trustees",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram row LIVE updates: Supreme Court orders deepam to be lit on 'deepathoon' on November 28",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-27-2026/article71749336.ece",
-       "publishedAt": "2026-11-27T19:56+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Thiruparankundram Row | Supreme Court Orders Lamp Lighting At Deepathoon Tomorrow; Issues Contempt Notice ...",
-       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWU8xV2FaYlp2MHBXRzFGYUdwU1VYQkRMX0lWUENjb2lxVTI1U2JETGg5Y2FVQWN1ZzRMSEhFemRPbHcyWWZSVE5TZ1JUSjA4MHEzX1hJdWxKTG9oaHpJdGpDVHcyblVjbHZaa0tWdGlWaTNJQ1kxcXJBSW0wVUpQaDlzRGJycGQxUzJBSk1rMmgwT3F0VEZxaGMyQWtpVTFWd0ZwRmF5bFNfR3N6ZzI5ajZmZjRQRzBtUDFJZ3pKeDU2MlR5dXpuci1QWmpRSEVFZXlweWlTbkFIWnlmaEczamgzZHoycDFESEllLU04c0RpN1dN0gH6AUFVX3lxTE1tVU9rUzktTE5WdjVPdTI0QWhPZ1M2VDJ0OHFlMEI4YzVpV0RZR21TSlVDT2pSUnFiMVhkbk5WUW03eV9nel9EODNCSzN4cE1oT1NPQncwMUViWm4tbUN0UEs3a25VcnBmenNXdVZ6bG12b0YtakpfREIxX01iZm5Ea3hwbU5RRlR5RTE5S2dwZGdjT0ZVWm40eXRFX1R4S28tUWpaVVRRbXowN1htWk96TkxwMzVSWHloMWlTdU5MSXRfN2RnN0gwVVluR1RKYVowanlpODZUTHVHaDBCSEZtU3F3dDJaSlp1X01zN2htWmFHd25rWWg4T3c?oc=5",
-       "publishedAt": "2026-11-27T15:18+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Union Cabinet Meeting Live: NCP to support NDA's delimitation bill, MLA Jitendra Ahwad says after meeting Sharad Pawar",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdm1KUUQ1bDd5XzdBRnpaaGdEdVpuZnNTUFNubGF2S0FORzFFZFRZNVpkQzdRX2x4RlAzRUNFcG9iZkxNUHJhZDFMc2xOMmV3d0NMSVp0RGctTWVLdFQ3TG9NZGJfNHdTOFpzQ0NRNHlQZ2FKNzJhaFhLUFVFNGdqMzlxcVJZNTlGNHNhVktkTENPbUpJNXBiNkY4LV9EVElUWU0ySzRZNlB4aEhGQ3M4NTcyanVLc0xsUUZVVHRSRzRzS01NVkRnX0lTZjBiS3dkUGNmamE0TTdSZm1EWFZaeGpQajczUdIB6wFBVV95cUxNQ1ZRMGU4WWV4alBOVWVIdGVLQWQxZmxFYTYzV1lWVE5pRkJXVGpNaDc2OGdVRVY1LWE2aU1YaUt3SmZIdDFWU1k3b0o4S0FNanYtaFFMWXAzTkRCUGJSY2NvRGwwR1VmQjRoMWxfTUFUMW5KWWlLVC1FcFdGdDdyT09Dci1Vcl8tREt2RXFsa2lINFJKOWhPZENndjhRY0RHTEZNLTdNNzBtT1hvcFNQQ0hHb3BIdkU3THBCbVJhR2dveEx3TTI5YVFOZzNZWWRCUDN3dXl4bzhwcFBnQWNES19MZUVxdzdnVzZ3?oc=5",
-     "source": "India Today",
-     "sources": [
-      "ET Government",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T18:19+05:30",
-     "score": 7.16,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "India Today",
-       "title": "Union Cabinet Meeting Live: NCP to support NDA's delimitation bill, MLA Jitendra Ahwad says after meeting Sharad Pawar",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdm1KUUQ1bDd5XzdBRnpaaGdEdVpuZnNTUFNubGF2S0FORzFFZFRZNVpkQzdRX2x4RlAzRUNFcG9iZkxNUHJhZDFMc2xOMmV3d0NMSVp0RGctTWVLdFQ3TG9NZGJfNHdTOFpzQ0NRNHlQZ2FKNzJhaFhLUFVFNGdqMzlxcVJZNTlGNHNhVktkTENPbUpJNXBiNkY4LV9EVElUWU0ySzRZNlB4aEhGQ3M4NTcyanVLc0xsUUZVVHRSRzRzS01NVkRnX0lTZjBiS3dkUGNmamE0TTdSZm1EWFZaeGpQajczUdIB6wFBVV95cUxNQ1ZRMGU4WWV4alBOVWVIdGVLQWQxZmxFYTYzV1lWVE5pRkJXVGpNaDc2OGdVRVY1LWE2aU1YaUt3SmZIdDFWU1k3b0o4S0FNanYtaFFMWXAzTkRCUGJSY2NvRGwwR1VmQjRoMWxfTUFUMW5KWWlLVC1FcFdGdDdyT09Dci1Vcl8tREt2RXFsa2lINFJKOWhPZENndjhRY0RHTEZNLTdNNzBtT1hvcFNQQ0hHb3BIdkU3THBCbVJhR2dveEx3TTI5YVFOZzNZWWRCUDN3dXl4bzhwcFBnQWNES19MZUVxdzdnVzZ3?oc=5",
-       "publishedAt": "2026-11-27T18:19+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Union Cabinet clears delimitation bill",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmdfYjFZSHU5ZHhWZUEwU0VsbjI3ZnYxOFp4ZEY3V2djcE5aUVRzcENfaGtheGYyUndCR215WWVwUTEwdVNmLVJTTFUycDdqRlZVRGltZC1EVEhuTjNDeWJOc3Q3LUZPbDc0enhVZ042eE5Ock9ueXlndmh5eUNITTAyMkh1UV9hRHRCNVVMWExFOWtIeUtQQ1BGenp5QQ?oc=5",
-       "publishedAt": "2026-11-27T15:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-     "link": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNBC",
-      "CNN",
-      "Macau Business",
-      "NBC News"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T17:25+05:30",
-     "score": 7.0,
-     "summary": "Iran has openly claimed its strikes on Gulf states throughout the war. So why is it denying an attack on Kuwait?",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-       "link": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-       "publishedAt": "2026-11-27T17:21+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Black Friday TV Buying: What The 'Sale Price' Hides",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2IyZ2JXMld6WWphYzNDWjdiVDlrbE1QakpCWGtoQi0tOC02UG1QczJGTEpoWjRBWm5ha2xrb1d1QkotbUMzaTZMRmxxUGEyZUVmc2JhMEJNVUQ3UERUTFBhYXVjQV9HT2hTcHp0d0Y2TTlrREdzelk2dmYtMjNmS19DZkV2QkVWQnVUbkpvcThxNUZBc2dZ0gGcAUFVX3lxTE5jREliNnhBbzhWQlpLT28xYmNwVHo0N0phSDVqTk1XSk03Z1VoZ3FodDdRSHNVdENRbzd2cXFManY5cDhweDVVaWdwWEZrQnVhTmRvY0YzLVNfS0xHeUZLcFMydFNtal9qdTZsc0p4Z2ZlVnZXcVR4QTZkcG0xcGVndzFucWgyNERIU1BtSGVrbUhmUEo5eDBrSzhkOQ?oc=5",
-     "source": "News18",
-     "sources": [
-      "How-To Geek",
-      "Mashable",
-      "News18",
-      "The Verge",
-      "What Hi-Fi?"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T17:00+05:30",
-     "score": 6.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "News18",
-       "title": "Black Friday TV Buying: What The 'Sale Price' Hides",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2IyZ2JXMld6WWphYzNDWjdiVDlrbE1QakpCWGtoQi0tOC02UG1QczJGTEpoWjRBWm5ha2xrb1d1QkotbUMzaTZMRmxxUGEyZUVmc2JhMEJNVUQ3UERUTFBhYXVjQV9HT2hTcHp0d0Y2TTlrREdzelk2dmYtMjNmS19DZkV2QkVWQnVUbkpvcThxNUZBc2dZ0gGcAUFVX3lxTE5jREliNnhBbzhWQlpLT28xYmNwVHo0N0phSDVqTk1XSk03Z1VoZ3FodDdRSHNVdENRbzd2cXFManY5cDhweDVVaWdwWEZrQnVhTmRvY0YzLVNfS0xHeUZLcFMydFNtal9qdTZsc0p4Z2ZlVnZXcVR4QTZkcG0xcGVndzFucWgyNERIU1BtSGVrbUhmUEo5eDBrSzhkOQ?oc=5",
-       "publishedAt": "2026-11-27T17:00+05:30"
       }
      ]
     }
