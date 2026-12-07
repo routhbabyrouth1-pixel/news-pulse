@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-08T04:31+05:30",
+ "updated": "2026-12-08T05:26+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T05:00+05:30",
+   "generatedAt": "2026-12-08T05:26+05:30",
+   "feeds": 16,
+   "headlines": 159,
+   "stories": [
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "News On AIR",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T00:53+05:30",
+     "score": 6.74,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T00:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU9kb2ttTFkxN3A1TFZMb1lBNjl1NkZaaTgxNG5fQm0zeTFSQWRiemtkUlN2RXY4VWtGbG1xRWZFZC1meHQ2SkEtOHkzb3M2VU5LVG5SeFY3ME92S09OY2tRaFJGVmIteGZJLTVWZG9RMG5kRVFCZnc2REQ0S29JODEwWl9wQXFNNnRn?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "AajTak Bangla",
+      "Cricbuzz",
+      "Cricinfo",
+      "Cricket World",
+      "Sportstar"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T04:22+05:30",
+     "score": 6.57,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU9kb2ttTFkxN3A1TFZMb1lBNjl1NkZaaTgxNG5fQm0zeTFSQWRiemtkUlN2RXY4VWtGbG1xRWZFZC1meHQ2SkEtOHkzb3M2VU5LVG5SeFY3ME92S09OY2tRaFJGVmIteGZJLTVWZG9RMG5kRVFCZnc2REQ0S29JODEwWl9wQXFNNnRn?oc=5",
+       "publishedAt": "2026-12-08T04:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bangladesh unhappy with India’s reply on Ganga treaty",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-unhappy-with-indias-reply-on-ganga-treaty/articleshow/136541683.cms",
+     "source": "Times of India",
+     "sources": [
+      "Dawn",
+      "The Daily Star",
+      "The Hindu",
+      "The New Indian Express",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T02:32+05:30",
+     "score": 6.57,
+     "summary": "Bangladesh has expressed dissatisfaction with India's response concerning the Ganga Water Sharing Treaty negotiations. The treaty is set to expire on December 12, prompting urgency in discussions. India insists that all trans-boundary river issues will be managed through the Joint Rivers Commission established in 1972. Bangladesh officials hope for a technical committee to assist in future negotiations.",
+     "image": "https://static.toiimg.com/photo/msid-136541697,imgsize-123642.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Bangladesh unhappy with India’s reply on Ganga treaty",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-unhappy-with-indias-reply-on-ganga-treaty/articleshow/136541683.cms",
+       "publishedAt": "2026-12-08T02:32+05:30"
+      },
+      {
+       "source": "The Daily Star",
+       "title": "India responds to Bangladesh's call for early Ganges treaty talks",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbHdvVHNBaU9qRDdPeTFNNnB6OVk0NGNyUDkxZVJnUnVvSC0wZFdzZ0tLNnh1UmJUVmVUcnBuZ3VhZktvb0pQWnJKS3Q4NVVhN3g1SDI3bW5uZS04d096SXlOUlExcG1ERHo0SDBORFE5YWNaeEdXRGd0X1ZDYkFRbXB0MmtYc2VqSHllS2FURDlCYUlYVlZMNlVyd21mbVlNS0VzUXRwVUxQNTlyNUVsSndYcS1IN0tlYnVrQkE0cTJtcFE?oc=5",
+       "publishedAt": "2026-12-07T23:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Only two Galaxy S27 models are now rumored to get a price hike - GSMArena.com news",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTFFZ2YzV1M2VEJPbGU1LUFGc29nN0dSUHV0dURnaU5hU2x4aEZ2eGw4LWRKd2xONUpIMWJyTHAtOTlNVWt4akpnV3NDaFJNU0szdVlkYW9uZlF2bktWRUtfNlZ5VkpYYnZaVjJjZm9jeUVxSVhkcmFjLXFtNmFYUFJGYngxeVFvSE5BM3JENjZmV2tfTzEyUndBSTZleTVRUl9mMtIBoAFBVV95cUxNcHZTV3JuZVBaOGRHd005VDJUTF9vY19kMXpabGpaaUJsQjdNa0xXM2llaVh5S21iT055NlNwTWJMdmRJM1k3a2tCNmFma2NrdDYwSkE0NFFVSTYyajZ4d3hTTThPVHE3YUJ4S05GQ01FNHZlWXg1VjM4RU9wR1hSR0RxUk5iVXlTUElJWXBsejJRcDB4c2V3R0Z5WWx2U0Mx?oc=5",
+     "source": "GSMArena.com",
+     "sources": [
+      "9to5Google",
+      "Forbes",
+      "GSMArena.com",
+      "Herzindagi",
+      "India Today"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T23:32+05:30",
+     "score": 6.52,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "GSMArena.com",
+       "title": "Only two Galaxy S27 models are now rumored to get a price hike - GSMArena.com news",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTFFZ2YzV1M2VEJPbGU1LUFGc29nN0dSUHV0dURnaU5hU2x4aEZ2eGw4LWRKd2xONUpIMWJyTHAtOTlNVWt4akpnV3NDaFJNU0szdVlkYW9uZlF2bktWRUtfNlZ5VkpYYnZaVjJjZm9jeUVxSVhkcmFjLXFtNmFYUFJGYngxeVFvSE5BM3JENjZmV2tfTzEyUndBSTZleTVRUl9mMtIBoAFBVV95cUxNcHZTV3JuZVBaOGRHd005VDJUTF9vY19kMXpabGpaaUJsQjdNa0xXM2llaVh5S21iT055NlNwTWJMdmRJM1k3a2tCNmFma2NrdDYwSkE0NFFVSTYyajZ4d3hTTThPVHE3YUJ4S05GQ01FNHZlWXg1VjM4RU9wR1hSR0RxUk5iVXlTUElJWXBsejJRcDB4c2V3R0Z5WWx2U0Mx?oc=5",
+       "publishedAt": "2026-12-07T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market Today: Major Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+     "source": "Investopedia",
+     "sources": [
+      "CNBC",
+      "Investopedia",
+      "The New Indian Express",
+      "Yahoo Finance",
+      "marketscreener.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T02:43+05:30",
+     "score": 6.3,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investopedia",
+       "title": "Stock Market Today: Major Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+       "publishedAt": "2026-12-08T02:43+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T04:00+05:30",
    "generatedAt": "2026-12-08T04:31+05:30",
@@ -29145,153 +29285,6 @@
      "sourceCount": 5,
      "publishedAt": "2026-11-27T23:00+05:30",
      "score": 5.59,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Crude Oil Prices Today | OilPrice.com",
-       "title": "OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSU9hekxJRTJMT0h2SWFYdW5VNXhsOXY3c2I2R251YnJ4akhzMFNQWldkM3ZrV2pqOXNmOUV3eXN4SkJvMG52dVphdkhodGRUWmdMUXJIeUhzRzlOTXZzbmNUS2w0ZWlXckZ3S1JTVVJldXdlTVZBMmxILVE3THUzZnN0LVVyMURza0RieEpqMkZUN1pTb1dDSmhzNmYycHM1cVZWSnJyZXVBRm9razdMTUhxRUJGd9IBuwFBVV95cUxNb0QxM1BfUlBfWVVkeUxZZTUtZ1BUR1lobVBoV0Z0VGR5LVNxV2k4MURwdmZ3RlM0M09xdERpWV9CUkFadkR2LUp0QmtzeGo4R0V2OWZFXzVjVU13MWlmTXBtRTJCVHUwYUgwSmx0OUpRcW1xdGNaVGhfUVVyZ25zUlpraGJYcE51MFZnLXgxN2xOTDFFSGhBTHAyeVhveUxKN3NGclZqZUlNc1FhZ0RNVUxKVXNVNWpOZ3d3?oc=5",
-       "publishedAt": "2026-11-27T23:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T03:00+05:30",
-   "generatedAt": "2026-11-28T03:24+05:30",
-   "feeds": 16,
-   "headlines": 194,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "The Hans India",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-28T02:07+05:30",
-     "score": 9.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-       "publishedAt": "2026-11-28T02:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Black Friday gaming deals 2026: PS5, Nintendo Switch, and lots more deals live now",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldnhKX3A0dEZFZTlCVm9oZVZEdnoxT0NBbzhVX3ZzbkJvZ2xncUNZLU4yOTRMNl85elpnT0ZXXzZlRGp4M1hFbU5CaEpQSWJlWDQyNVhVcUFXMDZpU3lWb09VdVpoVHp0RjhxbDZ3?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Gizmodo",
-      "Harper's BAZAAR",
-      "IGN",
-      "Mashable",
-      "NewsOne",
-      "PC Guide",
-      "Stuff",
-      "Tom's Hardware",
-      "WIRED"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-27T23:08+05:30",
-     "score": 9.36,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Black Friday gaming deals 2026: PS5, Nintendo Switch, and lots more deals live now",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldnhKX3A0dEZFZTlCVm9oZVZEdnoxT0NBbzhVX3ZzbkJvZ2xncUNZLU4yOTRMNl85elpnT0ZXXzZlRGp4M1hFbU5CaEpQSWJlWDQyNVhVcUFXMDZpU3lWb09VdVpoVHp0RjhxbDZ3?oc=5",
-       "publishedAt": "2026-11-27T23:08+05:30"
-      },
-      {
-       "source": "WIRED",
-       "title": "The Best Apple Black Friday Deals, All in One Place",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tTWFkZGtKWUJKLU9Vb2E1YnVHWEozRndhS1FRbG0wdzNsZFF0MXA1Rlcyekd3TjV6QlZyVnFqOEdpVE1YbU4wRVVsSU1XbllzX0FLUXczeW9lQllRWDhwOG11Y05PUjlHWlNpYzkwV2RyZw?oc=5",
-       "publishedAt": "2026-11-27T21:54+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0MtIB2wFBVV95cUxPSkRPcDIydmdZZWJ3OEs3THZnSUwtWkZqaEpyWnY0TGJXTy1Ib0VOcDF5RHQxTlluQ2s5MkVZUU9OeUNuRDBMRkpjdmw3Y0Y0a3Zidkc0MzN6S3lzdGRhd21xS0dfNTVwWURiNENicnowWllCME9CRXlleDJQUHVqZGU4Uy11Y0c1ajJFOUtaeFljMmFsSEZibUdJLVItUC1NWHk0M0hXNWxlTnpaQ3dWQ3BmQm5XQnVHT3VEdEJNSW83Y2l1WnVmVE05QWNGZVBwVnR4WFo3QmpCcXc?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "BBC",
-      "NDTV",
-      "Reuters",
-      "The Indian Express",
-      "Yahoo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T21:40+05:30",
-     "score": 6.54,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0MtIB2wFBVV95cUxPSkRPcDIydmdZZWJ3OEs3THZnSUwtWkZqaEpyWnY0TGJXTy1Ib0VOcDF5RHQxTlluQ2s5MkVZUU9OeUNuRDBMRkpjdmw3Y0Y0a3Zidkc0MzN6S3lzdGRhd21xS0dfNTVwWURiNENicnowWllCME9CRXlleDJQUHVqZGU4Uy11Y0c1ajJFOUtaeFljMmFsSEZibUdJLVItUC1NWHk0M0hXNWxlTnpaQ3dWQ3BmQm5XQnVHT3VEdEJNSW83Y2l1WnVmVE05QWNGZVBwVnR4WFo3QmpCcXc?oc=5",
-       "publishedAt": "2026-11-27T21:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-     "source": "The Hindu",
-     "sources": [
-      "DinaMani",
-      "Nakkheeran",
-      "Polimer News",
-      "Thanthi TV",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T01:56+05:30",
-     "score": 6.26,
-     "summary": "The TVK MLA was subsequently brought to the Circuit House in Kallakurichi on the Salem-Ulundurpet highway for questioning, where a large posse of police personnel has been deployed",
-     "image": "https://th-i.thgim.com/public/incoming/4jgn4y/article71751190.ece/alternates/LANDSCAPE_1200/Arul%20vignesh%20arrest%201.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-       "publishedAt": "2026-11-28T01:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSU9hekxJRTJMT0h2SWFYdW5VNXhsOXY3c2I2R251YnJ4akhzMFNQWldkM3ZrV2pqOXNmOUV3eXN4SkJvMG52dVphdkhodGRUWmdMUXJIeUhzRzlOTXZzbmNUS2w0ZWlXckZ3S1JTVVJldXdlTVZBMmxILVE3THUzZnN0LVVyMURza0RieEpqMkZUN1pTb1dDSmhzNmYycHM1cVZWSnJyZXVBRm9razdMTUhxRUJGd9IBuwFBVV95cUxNb0QxM1BfUlBfWVVkeUxZZTUtZ1BUR1lobVBoV0Z0VGR5LVNxV2k4MURwdmZ3RlM0M09xdERpWV9CUkFadkR2LUp0QmtzeGo4R0V2OWZFXzVjVU13MWlmTXBtRTJCVHUwYUgwSmx0OUpRcW1xdGNaVGhfUVVyZ25zUlpraGJYcE51MFZnLXgxN2xOTDFFSGhBTHAyeVhveUxKN3NGclZqZUlNc1FhZ0RNVUxKVXNVNWpOZ3d3?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "sources": [
-      "Crude Oil Prices Today | OilPrice.com",
-      "FXEmpire",
-      "Reuters",
-      "TradeWinds News",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T23:00+05:30",
-     "score": 5.76,
      "summary": "",
      "image": null,
      "articles": [
