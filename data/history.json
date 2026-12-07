@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-08T03:28+05:30",
+ "updated": "2026-12-08T04:31+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T04:00+05:30",
+   "generatedAt": "2026-12-08T04:31+05:30",
+   "feeds": 14,
+   "headlines": 198,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Koimoi",
+      "NewsBytes",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India",
+      "Tupaki English",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-08T01:27+05:30",
+     "score": 11.55,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+       "publishedAt": "2026-12-08T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "News On AIR",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T00:53+05:30",
+     "score": 6.89,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T00:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+     "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "The Economist",
+      "The Hindu",
+      "The Times of Israel"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T23:36+05:30",
+     "score": 6.68,
+     "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+       "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+       "publishedAt": "2026-12-07T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU9kb2ttTFkxN3A1TFZMb1lBNjl1NkZaaTgxNG5fQm0zeTFSQWRiemtkUlN2RXY4VWtGbG1xRWZFZC1meHQ2SkEtOHkzb3M2VU5LVG5SeFY3ME92S09OY2tRaFJGVmIteGZJLTVWZG9RMG5kRVFCZnc2REQ0S29JODEwWl9wQXFNNnRn?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Cricket World",
+      "ESPN",
+      "Sportstar"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T04:22+05:30",
+     "score": 6.48,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU9kb2ttTFkxN3A1TFZMb1lBNjl1NkZaaTgxNG5fQm0zeTFSQWRiemtkUlN2RXY4VWtGbG1xRWZFZC1meHQ2SkEtOHkzb3M2VU5LVG5SeFY3ME92S09OY2tRaFJGVmIteGZJLTVWZG9RMG5kRVFCZnc2REQ0S29JODEwWl9wQXFNNnRn?oc=5",
+       "publishedAt": "2026-12-08T04:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+     "source": "Investopedia",
+     "sources": [
+      "Barron's",
+      "CNBC",
+      "Investopedia",
+      "Yahoo Finance",
+      "marketscreener.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T03:42+05:30",
+     "score": 5.95,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investopedia",
+       "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+       "publishedAt": "2026-12-08T03:42+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T03:00+05:30",
    "generatedAt": "2026-12-08T03:28+05:30",
@@ -29161,148 +29300,6 @@
        "title": "OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota",
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSU9hekxJRTJMT0h2SWFYdW5VNXhsOXY3c2I2R251YnJ4akhzMFNQWldkM3ZrV2pqOXNmOUV3eXN4SkJvMG52dVphdkhodGRUWmdMUXJIeUhzRzlOTXZzbmNUS2w0ZWlXckZ3S1JTVVJldXdlTVZBMmxILVE3THUzZnN0LVVyMURza0RieEpqMkZUN1pTb1dDSmhzNmYycHM1cVZWSnJyZXVBRm9razdMTUhxRUJGd9IBuwFBVV95cUxNb0QxM1BfUlBfWVVkeUxZZTUtZ1BUR1lobVBoV0Z0VGR5LVNxV2k4MURwdmZ3RlM0M09xdERpWV9CUkFadkR2LUp0QmtzeGo4R0V2OWZFXzVjVU13MWlmTXBtRTJCVHUwYUgwSmx0OUpRcW1xdGNaVGhfUVVyZ25zUlpraGJYcE51MFZnLXgxN2xOTDFFSGhBTHAyeVhveUxKN3NGclZqZUlNc1FhZ0RNVUxKVXNVNWpOZ3d3?oc=5",
        "publishedAt": "2026-11-27T23:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T02:00+05:30",
-   "generatedAt": "2026-11-28T02:24+05:30",
-   "feeds": 16,
-   "headlines": 215,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-28T02:07+05:30",
-     "score": 9.1,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-       "publishedAt": "2026-11-28T02:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'He will win games single-handedly': Ex-cricketer backs Sooryavanshi for ODI World Cup",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/he-will-win-games-single-handedly-ex-cricketer-backs-vaibhav-sooryavanshi-for-2027-odi-world-cup/articleshow/136226740.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricinfo",
-      "NDTV",
-      "Rediff.com",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T20:58+05:30",
-     "score": 6.14,
-     "summary": "Kris Srikkanth emphasized the potential of teenage cricketer Vaibhav Sooryavanshi for international formats. He urged the Indian team management to include Sooryavanshi in upcoming ODI series against Sri Lanka. Srikkanth believes that Sooryavanshi should be part of the 2027 ODI World Cup squad. He praised the young player's batting technique, comparing him to legends Sachin Tendulkar and Virat Kohli.",
-     "image": "https://static.toiimg.com/photo/msid-136227088,imgsize-84388.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'He will win games single-handedly': Ex-cricketer backs Sooryavanshi for ODI World Cup",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/he-will-win-games-single-handedly-ex-cricketer-backs-vaibhav-sooryavanshi-for-2027-odi-world-cup/articleshow/136226740.cms",
-       "publishedAt": "2026-11-27T20:58+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'He will win games single-handedly': Ex-cricketer backs Vaibhav Sooryavanshi for 2027 ODI World Cup",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVTZvanpIbFBkdG1HZU5JTE5sbkFGeGIwelBmRUUwaE0tdUV6WG1ydEk4R0NvMFZYSGVabWNJZC1MU2F0MU5HUG15MW53OHFzdmx5NXVaRmZRNUpXTzhfcGZDMnl1UFpPZVdyVks0azRiRXlEeFR1a01rQnNJSFJmb0stTmFhdmNNU3U5MkdzV3BLZXlIOGpjRnMtUnBLSkNJNTdQZ0VfVWdoSEtTeDhqVkNwb3hHcmRwWENvMTdpd3loYU00ekpYTFBQUXp1SGc5OXZGS0MxVHNTZWROMTd3RmI0aXZWSnJHLU8tcmR0aV8zXzVtRnA0bTMydDhMdFV4UjdYUU94bTJodw?oc=5",
-       "publishedAt": "2026-11-27T20:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-11-28T00:06+05:30",
-     "score": 6.11,
-     "summary": "Bench directs Tamil Nadu Chief Secretary, DGP, Madurai District Collector, temple authorities to be present for next hearing on Dec. 15; court sees ‘pre-meditated conspiracy' between State and temple trustees",
-     "image": "https://th-i.thgim.com/public/incoming/csedj0/article71752073.ece/alternates/LANDSCAPE_1200/TH26-KDR-SupremGORGRROLC.3.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
-       "publishedAt": "2026-11-28T00:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "King song Daddy Cool: Shah Rukh Khan and Kareena Kapoor reunite for a peppy dance track, share sizzling chemistry | Bollywood",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUJnaWxjcmdUYzFkazFaU0swNzhpczI3TnBOT3VrNGVwcVh1ZFNBRXNCTEpqcWJlNm9uZHJtcjk2ZE1SU25fRDB6Z0dxS3pIRjZYMmR4VXNlM3A5Mi1DbUdsS3d5VTBLMFAzd0ZNY0M3VXl1Y2ZZQnlENDFsWHpoUEdqM0lFZm9BLVItdW1NYTRFTnFHSHhydHRvWVVSRFk1WFRhMUpac0NXRmpVb1NweFNoMmpmWUg4dTFSNnVzTjU3OHFYamwyQkVad0VaM21yeS16QjZibEs3dFhRdHM4U3FRNjhDODRDenY3UVY2cWtaUzduYVdmR3dOOE5lVEFqVkR1dUxBRVNuYm0tc1FfRERwTDZ1UdIBmwJBVV95cUxQcXJtcEFTLWlISk1zUDFLOHdHN1BGbHc5WGtzQlQzWDljLXFaUkRHNVJ5cjU4NHFnX3ZHU2VkZmFoVzZ4dVVPUm8wc1YxNzA2NFhRVTB0ZGlPR1B6WVB4RE96akRPZzVwdFI2dXR1bnJZU0dKQ1JHQ0dXcTd0Y1BOazRUcVJFRXRJRXR5Mi1PSGlUX2trSFRCbGxMN2p2bHlOSTg4Uk1ha2o1cU1DYXFDMmwySFFfY012Rm9LaFVoVG43bzBONm9LNkdVNEVfenlzYnJqYllpNnl0RV9oUEllRXZvUUtDTmN6SENnV3pDaEZZVHBLU2dTaEhkTVQyUDhtVWNxcjdtbU1GRFJOTktzb29YSG53QllwOEhJ?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "Dadasaheb Phalke International Film Festival | DPIFF",
-      "Hindustan Times",
-      "The Indian Express",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T20:29+05:30",
-     "score": 5.76,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "King song Daddy Cool: Shah Rukh Khan and Kareena Kapoor reunite for a peppy dance track, share sizzling chemistry | Bollywood",
-       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUJnaWxjcmdUYzFkazFaU0swNzhpczI3TnBOT3VrNGVwcVh1ZFNBRXNCTEpqcWJlNm9uZHJtcjk2ZE1SU25fRDB6Z0dxS3pIRjZYMmR4VXNlM3A5Mi1DbUdsS3d5VTBLMFAzd0ZNY0M3VXl1Y2ZZQnlENDFsWHpoUEdqM0lFZm9BLVItdW1NYTRFTnFHSHhydHRvWVVSRFk1WFRhMUpac0NXRmpVb1NweFNoMmpmWUg4dTFSNnVzTjU3OHFYamwyQkVad0VaM21yeS16QjZibEs3dFhRdHM4U3FRNjhDODRDenY3UVY2cWtaUzduYVdmR3dOOE5lVEFqVkR1dUxBRVNuYm0tc1FfRERwTDZ1UdIBmwJBVV95cUxQcXJtcEFTLWlISk1zUDFLOHdHN1BGbHc5WGtzQlQzWDljLXFaUkRHNVJ5cjU4NHFnX3ZHU2VkZmFoVzZ4dVVPUm8wc1YxNzA2NFhRVTB0ZGlPR1B6WVB4RE96akRPZzVwdFI2dXR1bnJZU0dKQ1JHQ0dXcTd0Y1BOazRUcVJFRXRJRXR5Mi1PSGlUX2trSFRCbGxMN2p2bHlOSTg4Uk1ha2o1cU1DYXFDMmwySFFfY012Rm9LaFVoVG43bzBONm9LNkdVNEVfenlzYnJqYllpNnl0RV9oUEllRXZvUUtDTmN6SENnV3pDaEZZVHBLU2dTaEhkTVQyUDhtVWNxcjdtbU1GRFJOTktzb29YSG53QllwOEhJ?oc=5",
-       "publishedAt": "2026-11-27T20:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Claude Artifacts desktop apps: how the beta works",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2IzZGtwNkFWSXlBSTNXUl94dmcycGlwekdIV3E2RVhKVDREa1A3RWIyRjREek5DR2RIX1g0Z2Y5M21GbXdMaUFRbkFoTjNTNm5mZVd6dExsTzAtNHNhdk5mYndhMzdiUmpHX0ZfMi1tZ19qNGVFR3Y1Uk1URGVQcDFGcw?oc=5",
-     "source": "NeoTeo",
-     "sources": [
-      "Firstpost",
-      "NeoTeo",
-      "The Indian Panorama",
-      "The Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T23:20+05:30",
-     "score": 5.53,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NeoTeo",
-       "title": "Claude Artifacts desktop apps: how the beta works",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2IzZGtwNkFWSXlBSTNXUl94dmcycGlwekdIV3E2RVhKVDREa1A3RWIyRjREek5DR2RIX1g0Z2Y5M21GbXdMaUFRbkFoTjNTNm5mZVd6dExsTzAtNHNhdk5mYndhMzdiUmpHX0ZfMi1tZ19qNGVFR3Y1Uk1URGVQcDFGcw?oc=5",
-       "publishedAt": "2026-11-27T23:20+05:30"
       }
      ]
     }
