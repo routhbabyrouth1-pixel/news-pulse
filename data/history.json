@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-08T02:24+05:30",
+ "updated": "2026-12-08T03:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T03:00+05:30",
+   "generatedAt": "2026-12-08T03:28+05:30",
+   "feeds": 16,
+   "headlines": 230,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Koimoi",
+      "NewsBytes",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India",
+      "Tupaki English",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-08T01:27+05:30",
+     "score": 11.73,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+       "publishedAt": "2026-12-08T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026",
+     "link": "https://www.ndtv.com/india-news/ndtv-indian-of-the-year-2026-flydubai-hero-captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-12429502#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ETV Bharat",
+      "INDIA New England News",
+      "Indian Broadcasting World",
+      "NDTV",
+      "NDTV Profit",
+      "indica News",
+      "شبكة تواصل الإخبارية"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T23:51+05:30",
+     "score": 7.55,
+     "summary": "Smit Machchhar has been working as a commercial pilot for more than 13 years.",
+     "image": "https://c.ndtvimg.com/2026-12/aupes9f3m_smit-machchhar-indian-of-the-year_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026",
+       "link": "https://www.ndtv.com/india-news/ndtv-indian-of-the-year-2026-flydubai-hero-captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-12429502#publisher=newsstand",
+       "publishedAt": "2026-12-07T23:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T00:53+05:30",
+     "score": 7.07,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T00:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+     "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "The Economist",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T23:36+05:30",
+     "score": 6.86,
+     "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+       "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+       "publishedAt": "2026-12-07T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+     "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Business Standard",
+      "Hindustan Times",
+      "Kashmir News Observer",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T23:29+05:30",
+     "score": 6.46,
+     "summary": "Commissioned into the IAF’s helicopter stream in June 2007, she has logged over 4,200 flying hours",
+     "image": "https://th-i.thgim.com/public/news/national/4rror9/article71788438.ece/alternates/LANDSCAPE_1200/767933.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+       "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+       "publishedAt": "2026-12-07T23:29+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Wing Commander Khushboo Gupta becomes first woman in IAF's history to lead operational flying unit",
+       "link": "https://www.hindustantimes.com/india-news/wing-commander-khushboo-gupta-becomes-first-woman-in-iafs-history-to-lead-operational-flying-unit-101796660867001.html",
+       "publishedAt": "2026-12-07T22:14+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Meet Wing Commander Khushboo Gupta, First Woman Officer To Lead Indian Air Force Flying Unit",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjdmOFVldzZiR0xsT2FrUGJLZlhwR0JzMndNM0Y2NEFwLVhPZzZNbmxUZmZvUmZYclpsM0ZsRkhaWnFLSlVrQnVBdzdCTmJTeUFyOG41cnhjWUltRF9xcnFaODNNUjhYaE5Dc2swTXJETVpMVktQS2dsdE4yeGhzbGIycUczRUE5c2Z1VFpxc2V3N3BSS1dHb1ZZX3V2T1NKcjdSZURXanpUMXVYbl9LdTNCbDE1enNoYXVGYmdTM3FNRDhaVXJ0aExqU3jSAdQBQVVfeXFMTXZPSzRGRktsMWFtalZXSHdVZi16TXg3NFFlZ3lYa1FUdGdud1pFaDl1MnhyVXpjVWRVQWxSWldBYTN2S0VCSmtjUnNOR2NVQXNHeDNneTFsRDRseTl1aGE1b093dUNhekkwSzItdk9wbmRuMDg2anRlVlpIU1BDSFkzc1F3SjdmNUlZcVhScHNYMHJqSm9lVWRmTC1WUEpNTlJQZlVMUmFadUR3ZUZkanhFYWpWdDA4YWpMMzhPR2RaNllERWZuSmdFS3ZWUm5HSF82TlQ?oc=5",
+       "publishedAt": "2026-12-07T21:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T02:00+05:30",
    "generatedAt": "2026-12-08T02:24+05:30",
@@ -29149,162 +29303,6 @@
        "title": "Claude Artifacts desktop apps: how the beta works",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2IzZGtwNkFWSXlBSTNXUl94dmcycGlwekdIV3E2RVhKVDREa1A3RWIyRjREek5DR2RIX1g0Z2Y5M21GbXdMaUFRbkFoTjNTNm5mZVd6dExsTzAtNHNhdk5mYndhMzdiUmpHX0ZfMi1tZ19qNGVFR3Y1Uk1URGVQcDFGcw?oc=5",
        "publishedAt": "2026-11-27T23:20+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T01:00+05:30",
-   "generatedAt": "2026-11-28T01:27+05:30",
-   "feeds": 16,
-   "headlines": 219,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 8",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWMyd2ZYRmN5OVlKYktuWG5xYktxUTlyd3dzM0RqdmJta3l3SHF3bmtMZlpWU3dhVTJ5ZEMxVEs4NnZFWnBRaG1CWFg3RzhOWVJ0WlZnRk1pV2lyQTh4MlF5N081NG5ZTUFackNCdkI5MERoUmxlR25Kai1MemRNZ1pLSkF5d0lJZDc1VnNB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "IMDb",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Hans India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-28T00:10+05:30",
-     "score": 12.16,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 8",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWMyd2ZYRmN5OVlKYktuWG5xYktxUTlyd3dzM0RqdmJta3l3SHF3bmtMZlpWU3dhVTJ5ZEMxVEs4NnZFWnBRaG1CWFg3RzhOWVJ0WlZnRk1pV2lyQTh4MlF5N081NG5ZTUFackNCdkI5MERoUmxlR25Kai1MemRNZ1pLSkF5d0lJZDc1VnNB?oc=5",
-       "publishedAt": "2026-11-28T00:10+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Collection Day 22: Registers 4th-Biggest Third Week Of All Time In India!",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRjVjVU4zTExKSmplSldNejZGNUpBendXNkE5dEY3ejNzRmZWRlVpNDhXVE5KRC1iNVdYaXVSTGxrM21BSm1fMk5JOTNLR29SckoybGN6ZVNFeEFkZUNZVDZfa2Mxdw?oc=5",
-       "publishedAt": "2026-11-27T19:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-     "link": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Moneycontrol.com",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T00:57+05:30",
-     "score": 7.1,
-     "summary": "Between November 1 and 18, brands diverted about $254 million worth ⁠of orders from Bangladesh, with most moving to neighbouring India, the owners said",
-     "image": "https://th-i.thgim.com/public/incoming/qr9ool/article71752375.ece/alternates/LANDSCAPE_1200/2026-11-27T082726Z_1510170076_RC2GVOA5SOX6_RTRMADP_3_BANGLADESH-GARMENTS-INDIA.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-       "link": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
-       "publishedAt": "2026-11-28T00:57+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to Indian units",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-labour-unrest-zara-hm-among-brands-shifting-orders-to-india-other-asian-hubs/articleshow/136225135.cms",
-       "publishedAt": "2026-11-27T19:49+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to India, other Asian hubs",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcl9Sa1RnUmllOHM5RTZEMVJMYlBGaE1CNmdENDAyRVVFNFB4OVRMZVZRSDNvejlVU3NxYnFqMm9SUWdGSVNSQmpWc0NTR2xJalNiSTZFdE9ibFVXYmpOQmZ5WVBMdk00aVp5VlNaWncwNkJIdmIzYzUwU3k0d25qbWhPbmJKcjYxOVRyWnR2WG9oa3pzaVlMcUNrUzEwOTBtblAzUDZyZTFtbFlacGs4dkM4UDBaV281eFgwQ0l5ZkxUcXAtWVRtYXRDclFzWFRab21NMjg2Nmx2YWZOYmxmYnQ0a2JwTnBqMEFPWVY5MDZTUFI0VnhQaGhB?oc=5",
-       "publishedAt": "2026-11-27T19:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Live Law",
-      "Supreme Court Observer",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-11-28T00:06+05:30",
-     "score": 6.27,
-     "summary": "Bench directs Tamil Nadu Chief Secretary, DGP, Madurai District Collector, temple authorities to be present for next hearing on Dec. 15; court sees ‘pre-meditated conspiracy' between State and temple trustees",
-     "image": "https://th-i.thgim.com/public/incoming/csedj0/article71752073.ece/alternates/LANDSCAPE_1200/TH26-KDR-SupremGORGRROLC.3.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
-       "publishedAt": "2026-11-28T00:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "NCP-SP announces support to delimitation, Congress calls it ‘unfortunate’",
-     "link": "https://www.thehindu.com/news/national/ncpsp-decides-to-back-delimitation-says-jitendra-awhad/article71751118.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-11-27T23:08+05:30",
-     "score": 6.11,
-     "summary": "NCP-SP leader Jitendra Awhad said that while the party decided to support the Centre’s move, which has been opposed by the INDIA bloc, it would attend the bloc’s meeting on November 28",
-     "image": "https://th-i.thgim.com/public/incoming/imxt4o/article71752096.ece/alternates/LANDSCAPE_1200/11908_18_7_2025_18_21_27_1_DSC_4459.JPEG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "NCP-SP announces support to delimitation, Congress calls it ‘unfortunate’",
-       "link": "https://www.thehindu.com/news/national/ncpsp-decides-to-back-delimitation-says-jitendra-awhad/article71751118.ece",
-       "publishedAt": "2026-11-27T23:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "King song Daddy Cool: Shah Rukh Khan and Kareena Kapoor reunite for a peppy dance track, share sizzling chemistry | Bollywood",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUJnaWxjcmdUYzFkazFaU0swNzhpczI3TnBOT3VrNGVwcVh1ZFNBRXNCTEpqcWJlNm9uZHJtcjk2ZE1SU25fRDB6Z0dxS3pIRjZYMmR4VXNlM3A5Mi1DbUdsS3d5VTBLMFAzd0ZNY0M3VXl1Y2ZZQnlENDFsWHpoUEdqM0lFZm9BLVItdW1NYTRFTnFHSHhydHRvWVVSRFk1WFRhMUpac0NXRmpVb1NweFNoMmpmWUg4dTFSNnVzTjU3OHFYamwyQkVad0VaM21yeS16QjZibEs3dFhRdHM4U3FRNjhDODRDenY3UVY2cWtaUzduYVdmR3dOOE5lVEFqVkR1dUxBRVNuYm0tc1FfRERwTDZ1UdIBmwJBVV95cUxQcXJtcEFTLWlISk1zUDFLOHdHN1BGbHc5WGtzQlQzWDljLXFaUkRHNVJ5cjU4NHFnX3ZHU2VkZmFoVzZ4dVVPUm8wc1YxNzA2NFhRVTB0ZGlPR1B6WVB4RE96akRPZzVwdFI2dXR1bnJZU0dKQ1JHQ0dXcTd0Y1BOazRUcVJFRXRJRXR5Mi1PSGlUX2trSFRCbGxMN2p2bHlOSTg4Uk1ha2o1cU1DYXFDMmwySFFfY012Rm9LaFVoVG43bzBONm9LNkdVNEVfenlzYnJqYllpNnl0RV9oUEllRXZvUUtDTmN6SENnV3pDaEZZVHBLU2dTaEhkTVQyUDhtVWNxcjdtbU1GRFJOTktzb29YSG53QllwOEhJ?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "Dadasaheb Phalke International Film Festival | DPIFF",
-      "Hindustan Times",
-      "The Indian Express",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T20:29+05:30",
-     "score": 5.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "King song Daddy Cool: Shah Rukh Khan and Kareena Kapoor reunite for a peppy dance track, share sizzling chemistry | Bollywood",
-       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUJnaWxjcmdUYzFkazFaU0swNzhpczI3TnBOT3VrNGVwcVh1ZFNBRXNCTEpqcWJlNm9uZHJtcjk2ZE1SU25fRDB6Z0dxS3pIRjZYMmR4VXNlM3A5Mi1DbUdsS3d5VTBLMFAzd0ZNY0M3VXl1Y2ZZQnlENDFsWHpoUEdqM0lFZm9BLVItdW1NYTRFTnFHSHhydHRvWVVSRFk1WFRhMUpac0NXRmpVb1NweFNoMmpmWUg4dTFSNnVzTjU3OHFYamwyQkVad0VaM21yeS16QjZibEs3dFhRdHM4U3FRNjhDODRDenY3UVY2cWtaUzduYVdmR3dOOE5lVEFqVkR1dUxBRVNuYm0tc1FfRERwTDZ1UdIBmwJBVV95cUxQcXJtcEFTLWlISk1zUDFLOHdHN1BGbHc5WGtzQlQzWDljLXFaUkRHNVJ5cjU4NHFnX3ZHU2VkZmFoVzZ4dVVPUm8wc1YxNzA2NFhRVTB0ZGlPR1B6WVB4RE96akRPZzVwdFI2dXR1bnJZU0dKQ1JHQ0dXcTd0Y1BOazRUcVJFRXRJRXR5Mi1PSGlUX2trSFRCbGxMN2p2bHlOSTg4Uk1ha2o1cU1DYXFDMmwySFFfY012Rm9LaFVoVG43bzBONm9LNkdVNEVfenlzYnJqYllpNnl0RV9oUEllRXZvUUtDTmN6SENnV3pDaEZZVHBLU2dTaEhkTVQyUDhtVWNxcjdtbU1GRFJOTktzb29YSG53QllwOEhJ?oc=5",
-       "publishedAt": "2026-11-27T20:29+05:30"
       }
      ]
     }
