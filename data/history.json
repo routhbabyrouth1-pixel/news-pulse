@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-07T11:42+05:30",
+ "updated": "2026-12-07T14:14+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T14:00+05:30",
+   "generatedAt": "2026-12-07T14:14+05:30",
+   "feeds": 16,
+   "headlines": 328,
+   "stories": [
+    {
+     "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+     "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "TRT World",
+      "The Hindu",
+      "The Times of India",
+      "Xinhua"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T13:09+05:30",
+     "score": 8.32,
+     "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+       "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T13:09+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+       "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+       "publishedAt": "2026-12-07T08:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "BJP MLA Walks To Madhya Pradesh Assembly After His Scooty Gets Stolen",
+     "link": "https://www.ndtv.com/india-news/bjp-mla-pritam-lodhi-walks-to-madhya-pradesh-assembly-after-his-scooty-gets-stolen-12428223#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Moneycontrol.com",
+      "NDTV",
+      "The Statesman",
+      "The Times of India",
+      "Times of India",
+      "globalgovernancenews.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T13:25+05:30",
+     "score": 7.61,
+     "summary": "Pritam Lodhi, the BJP MLA from Shivpuri district's Pichhore Assembly constituency, arrived at the state Assembly on foot today after his scooty was stolen from his government bungalow in Bhopal.",
+     "image": "https://c.ndtvimg.com/2026-12/t2l4d7csd_bjp-mla_625x300_07_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "BJP MLA Walks To Madhya Pradesh Assembly After His Scooty Gets Stolen",
+       "link": "https://www.ndtv.com/india-news/bjp-mla-pritam-lodhi-walks-to-madhya-pradesh-assembly-after-his-scooty-gets-stolen-12428223#publisher=newsstand",
+       "publishedAt": "2026-12-07T13:25+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Taunted for taking cab to MP assembly, BJP MLA buys scooty on EMI; gets stolen",
+       "link": "https://timesofindia.indiatimes.com/india/taunted-for-taking-cab-to-mp-assembly-bjp-mla-buys-scooty-on-emi-gets-stolen/articleshow/136516786.cms",
+       "publishedAt": "2026-12-07T11:51+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Taunted for taking cab to MP assembly, BJP MLA buys scooty on EMI; gets stolen",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUFlJamJpVDVJbWM1bXlWZlNKRHFtTnpTNjZDUGhrcVpyODRwZkxxX2VVekVZdG16YnZyQVBNNE52ZzZFLWwxdXkyN0ZKOE9ibV9uQnVQSVpaVnY2eWZ1TEpzWUFKQVBVOEJrX21VQThlWFYybmNKeU1MczFfdTRMdWdkWWVqaGcxZjBWdUp1ZEQwMWZEYmhGOUU5ZmtZMk1JREJhRU14SW5DQThZRHlTaTdnQXZOYUlVMDdUZndwV1FQRW9aY0RHS2xLN1RfT0hDamtRSTVjaFkzNTdI?oc=5",
+       "publishedAt": "2026-12-07T11:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sensex Today | Stock Market Live: Sensex gains 120 pts, Nifty at 25,740; IT index surges 4.5%",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "ETCFO.com",
+      "Moneycontrol.com",
+      "NDTV",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T14:06+05:30",
+     "score": 7.48,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "Sensex Today | Stock Market Live: Sensex gains 120 pts, Nifty at 25,740; IT index surges 4.5%",
+       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
+       "publishedAt": "2026-12-07T14:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
+     "link": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Live Law",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T13:18+05:30",
+     "score": 7.35,
+     "summary": "Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records",
+     "image": "https://th-i.thgim.com/public/incoming/mlyi73/article71785977.ece/alternates/LANDSCAPE_1200/bilkis_banoo_03.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
+       "link": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece",
+       "publishedAt": "2026-12-07T13:18+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Supreme Court To Hear Bilkis Bano In Bail Appeal Of 2 Men Convicted Of Raping Her",
+       "link": "https://www.ndtv.com/india-news/supreme-court-makes-bilkis-bano-party-in-appeals-filed-by-2-men-convicted-of-raping-her-12427999#publisher=newsstand",
+       "publishedAt": "2026-12-07T12:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'They will forget Samson too early': Ex-cricketer's blunt warning after India snub",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/they-will-forget-sanju-samson-too-early-ex-cricketers-blunt-warning-after-india-snub/articleshow/136516458.cms",
+     "source": "Times of India",
+     "sources": [
+      "BCCI",
+      "ESPN India",
+      "Telegraph India",
+      "The Shillong Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T11:27+05:30",
+     "score": 7.04,
+     "summary": "Sanju Samson has found himself left out of India's T20I squad for the upcoming series against Sri Lanka, as his recent performances in both the Syed Mushtaq Ali Trophy and the New Zealand T20I series have not met expectations. Aakash Chopra, a former player, has voiced concerns about the future of Samson in international cricket. In his place, Prabhsimran Singh will serve as a reserve wicketkeeper.",
+     "image": "https://static.toiimg.com/photo/msid-136516499,imgsize-95244.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'They will forget Samson too early': Ex-cricketer's blunt warning after India snub",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/they-will-forget-sanju-samson-too-early-ex-cricketers-blunt-warning-after-india-snub/articleshow/136516458.cms",
+       "publishedAt": "2026-12-07T11:27+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'They will forget Sanju Samson too early': Ex-cricketer's blunt warning after India snub",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRk1qcDU2Q1lncW0zNXdRN0IxZzdmTzkyT3ByZ0ZTRVc0MEhGVklZcjhDeXVDZEM0UlZ6LUxUUlBkYWlFbkpRWWdVT2pGLTdadkk1ZktyQVpHa3YtSV9KVnlYRTVyY1ZHT19WVm83WU0tY0J6dmtWZm51aVByTDRrdEVyX1lRelhKWFktM09LTFZ2UWlnakMxdnU1UE9Ha2FEVEc4M3JNLUIyNWNjekJteFpaNWFEUGRYZWdCdEE2Ry1xTmlYNk9pOG50UDVUZXZGRFl6dE1faDM2azR6QUQ5R1hHUHF5cFFKNVZNV3Z1d0tzSGVyenpKSXVB?oc=5",
+       "publishedAt": "2026-12-07T11:27+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T11:00+05:30",
    "generatedAt": "2026-12-07T11:42+05:30",
@@ -29036,182 +29203,6 @@
        "title": "Trinamool Rebel Ritabrata Banerjee Loses Leader Of Opposition Post In West Bengal Assembly",
        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkQwWGQ0eU55VGtUejA3ZHVXa3NOTjNhcXF6NEJBRHl6MVhhVHJwQnBXVENTT25LSDludmhENHYxR1hNVmZNd09Gc0FodG9ua1pMUGtvUlVKVVVjVlEwR0xtV3VZYWtCTC10QWotZkNTTnZjYzNRaWJzSkI4ZUR6YnBzM0lMN0RJekVIQ0FDbzBDZkdCQTN3ZUk3YTBxWnlzckNDR3BreU9WV1dZRVp4R2JDTXl5VzlBd1BnMkJBVmJVa0Nu?oc=5",
        "publishedAt": "2026-11-27T15:31+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T15:00+05:30",
-   "generatedAt": "2026-11-27T15:35+05:30",
-   "feeds": 16,
-   "headlines": 343,
-   "stories": [
-    {
-     "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: राजस्थान सीईटी 12वीं लेवल एडमिट कार्ड recruitment.rajasthan.gov.in पर जारी, ये रहा हॉल टिकट Direct Link",
-     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZDhqZm9sbHVmMlpkRUJJR3l1dW1WbThDZGh3aVlMTG9MaVRTUXd1a1dNaGktNlZqZkg2aXAzVVAydEFKaDY5bDFWcjJVZ0VZZHhMUFdBcTJzcmg3NUJXcmNMRm5CSFNQTmtzaXEtTVJEa3FnOWhpSDVZbXRzNXAyT0VIMllRLUxSc09fZTE3WlJxV3hVelZlTkIwem9uYjBkZHhKQkIxRkxJdGxOYUNpMEc3ZjhyV0tOcmVkUHdncXUydlk5Z1RIclZ0TVpFb3FZSGtlYjJkQWNiSENyWGxVcUEyeDd0czJFZTN0RnF2c3FVcFRhSERxcUVfTXpFcWxYTHVPSFUtRHY5bWhQLTI2MWVJTGk0LVFiRG1jby1UU1_SAacCQVVfeXFMTlVDdlN1cHdkaGdSM0lnSHJoRnYySFpNcnAyWldITXd5MFdGQzJXbUlBNlFUaDlLMjI4VDd6XzhqRmZFRzB5Y1ZnbVliWU5qQU1JYnRaQWV1emZmc3EwMXZ6Yk5kQkpocTE5QnAtN2tzajJGNU1ud0l4dWFZMWFuR2lINUhQeVhGOFZrT3NTRmI4eXUwbC1TbkJhVFFHajFpQWNVVEZFT045Si1fT0psVWtDd3ZieXdZTUFPM19FYWg2aVk0dmpVTV9zb0wtZTdoaUdIb3N6YlNKX0dQOFl1UndHUzliODVLTUhCMGpCb1Q1a0RzX2puOFNUZEp6WmRiVmIzN05BV0hLRG9jTFlrMkloWERaa0RJWjdQQmFXR3lfTUVLYmRsZw?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "Adda247",
-      "Careers360",
-      "Dainik Bhaskar",
-      "Jagran Josh",
-      "News18 Hindi",
-      "PW",
-      "Prabhat Khabar",
-      "Telegraph India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-27T14:31+05:30",
-     "score": 8.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: राजस्थान सीईटी 12वीं लेवल एडमिट कार्ड recruitment.rajasthan.gov.in पर जारी, ये रहा हॉल टिकट Direct Link",
-       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZDhqZm9sbHVmMlpkRUJJR3l1dW1WbThDZGh3aVlMTG9MaVRTUXd1a1dNaGktNlZqZkg2aXAzVVAydEFKaDY5bDFWcjJVZ0VZZHhMUFdBcTJzcmg3NUJXcmNMRm5CSFNQTmtzaXEtTVJEa3FnOWhpSDVZbXRzNXAyT0VIMllRLUxSc09fZTE3WlJxV3hVelZlTkIwem9uYjBkZHhKQkIxRkxJdGxOYUNpMEc3ZjhyV0tOcmVkUHdncXUydlk5Z1RIclZ0TVpFb3FZSGtlYjJkQWNiSENyWGxVcUEyeDd0czJFZTN0RnF2c3FVcFRhSERxcUVfTXpFcWxYTHVPSFUtRHY5bWhQLTI2MWVJTGk0LVFiRG1jby1UU1_SAacCQVVfeXFMTlVDdlN1cHdkaGdSM0lnSHJoRnYySFpNcnAyWldITXd5MFdGQzJXbUlBNlFUaDlLMjI4VDd6XzhqRmZFRzB5Y1ZnbVliWU5qQU1JYnRaQWV1emZmc3EwMXZ6Yk5kQkpocTE5QnAtN2tzajJGNU1ud0l4dWFZMWFuR2lINUhQeVhGOFZrT3NTRmI4eXUwbC1TbkJhVFFHajFpQWNVVEZFT045Si1fT0psVWtDd3ZieXdZTUFPM19FYWg2aVk0dmpVTV9zb0wtZTdoaUdIb3N6YlNKX0dQOFl1UndHUzliODVLTUhCMGpCb1Q1a0RzX2puOFNUZEp6WmRiVmIzN05BV0hLRG9jTFlrMkloWERaa0RJWjdQQmFXR3lfTUVLYmRsZw?oc=5",
-       "publishedAt": "2026-11-27T14:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court rejects plea to remove video of Italian politician’s ‘Vote Chor’ slogan at Bharat Summit 2026",
-     "link": "https://www.thehindu.com/news/national/supreme-court-rejects-plea-to-remove-video-of-italian-politicians-vote-chor-slogan-at-bharat-summit-2026/article71749802.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Hindustan Times",
-      "Live Law",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T14:25+05:30",
-     "score": 7.92,
-     "summary": "After the Bench said it was dismissing the petition, the petitioner’s counsel urged that the authorities be asked to treat the same as a representation",
-     "image": "https://th-i.thgim.com/public/incoming/gdgpx1/article71749821.ece/alternates/LANDSCAPE_1200/Screenshot%202428.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court rejects plea to remove video of Italian politician’s ‘Vote Chor’ slogan at Bharat Summit 2026",
-       "link": "https://www.thehindu.com/news/national/supreme-court-rejects-plea-to-remove-video-of-italian-politicians-vote-chor-slogan-at-bharat-summit-2026/article71749802.ece",
-       "publishedAt": "2026-11-27T14:25+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court dismisses plea against Italian leader’s ‘vote chor’ slogan at Telangana event",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-dismisses-plea-against-italian-leader-s-vote-chor-slogan-at-telangana-event-101795768491988.html",
-       "publishedAt": "2026-11-27T14:23+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Italian leader's 'Vote Chor' slogan row: SC dismisses plea to remove Filibeck's videos",
-       "link": "https://timesofindia.indiatimes.com/india/italian-leaders-vote-chor-slogan-row-sc-dismisses-plea-to-takedown-filibecks-videos/articleshow/136213623.cms",
-       "publishedAt": "2026-11-27T13:12+05:30"
-      },
-      {
-       "source": "Rediff.com",
-       "title": "SC refuses to take down Italian politician's 'vote chor' clip",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTVsdTNBZFdiRlhTd1BNUFZoSWFWTHlrQTFJLUJ3YU9aMmN6TjNpRFFHay1kTUVuQmhYZlJtbDhzdV9ubDZmOWlSdHJGYnZnRWdPNXYzR0dRVHBMMmdMalR3dExRb1dCUXM3Y1RrT1VMNWJPcUlFWWhPTWVqVmtEZl9ZcTZHaUM0WWxjLVpYYzhWYTRLY0tlV1luUHY3T2k3SExzRXd6Nk9jQVhuWU50VHZKX0g0Ni16STFZVXpYZUE3WWxfVGRzTzNXTGFWOGVZZUM2M2NCOA?oc=5",
-       "publishedAt": "2026-11-27T13:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delhi govt opens Kejriwal’s former residence as ‘Sheesh Mahal’ row returns to focus",
-     "link": "https://www.hindustantimes.com/india-news/delhi-govt-opens-arvind-kejriwal-s-former-residence-as-sheesh-mahal-row-returns-to-focus-101795762723410.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India",
-      "The Economic Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T12:32+05:30",
-     "score": 7.63,
-     "summary": "Visuals showed purported price tags on several items inside the bungalow, including a centre table, television, sofa and powder room fittings.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/27/1600x900/logo/giff_1795763828258_61ed_1795763844430_FjTt_f3cc3fdc-def1-494f-9f9a-43ca2830eaa3_XTjZ.gif",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Delhi govt opens Kejriwal’s former residence as ‘Sheesh Mahal’ row returns to focus",
-       "link": "https://www.hindustantimes.com/india-news/delhi-govt-opens-arvind-kejriwal-s-former-residence-as-sheesh-mahal-row-returns-to-focus-101795762723410.html",
-       "publishedAt": "2026-11-27T12:32+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Kejriwal's Sheesh Mahal: Public entry date?",
-       "link": "https://economictimes.indiatimes.com/news/new-updates/inside-arvind-kejriwals-sheesh-mahal-from-rs-11-56-lakh-chandelier-and-rs-5-69-lakh-curtains-to-public-opening-date-and-rs-20-ticket-price-check-when-entry-will-open-for-visitors/articleshow/136210499.cms",
-       "publishedAt": "2026-11-27T11:25+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Rs 11L chandelier, Rs 5.5L sofa': Delhi govt opens doors of 'Kejriwal's Sheesh Mahal'",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-opens-arvind-kejriwals-sheesh-mahal-to-media-plans-public-tours-with-rs-20-entry-fee/articleshow/136208848.cms",
-       "publishedAt": "2026-11-27T09:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram row LIVE: Supreme Court orders deepam to be lit at 'deepathoon' on November 28, suspends Board of Trustees",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-27-2026/article71749336.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T15:31+05:30",
-     "score": 7.49,
-     "summary": "The apex court declared that authorities 'wilfully disobeyed' court orders and issued show cause notices on contempt against the Tamil Nadu Chief Secretary, DGP, HR&CE Commissioner, Board of Trustees Chairperson and Trustees",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram row LIVE: Supreme Court orders deepam to be lit at 'deepathoon' on November 28, suspends Board of Trustees",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-27-2026/article71749336.ece",
-       "publishedAt": "2026-11-27T15:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "LIVE BLOG: Get Early Updates of Yeh Prem Mol Liya Review",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3dLRzVrbVluZ1NJT1RLSlVmT2VCandJMGFkWnVOTzgzZHR2TlVkUUgwc2VwTXF2RmdQdnZzdy00QW9reTAzZmRPeXNoZ04yWDFDSmswbU1uUmVfcER0bWhhQTFaeFRLVkcxRWFpZWJiaW03R1daOUZ1enBBS3VYQ2Zn?oc=5",
-     "source": "Rediff.com",
-     "sources": [
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "Telegraph India",
-      "The Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T15:20+05:30",
-     "score": 7.46,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Rediff.com",
-       "title": "LIVE BLOG: Get Early Updates of Yeh Prem Mol Liya Review",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3dLRzVrbVluZ1NJT1RLSlVmT2VCandJMGFkWnVOTzgzZHR2TlVkUUgwc2VwTXF2RmdQdnZzdy00QW9reTAzZmRPeXNoZ04yWDFDSmswbU1uUmVfcER0bWhhQTFaeFRLVkcxRWFpZWJiaW03R1daOUZ1enBBS3VYQ2Zn?oc=5",
-       "publishedAt": "2026-11-27T15:20+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Yeh Prem Mol Liya Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlhQRHpsdnZZdlducmwwNnJEQnYzUjJxWnp4alQ5dFNJR25leFZJcFlsYWVKbExXSkVnWmpxT3dyRUdyV1ZEVDVzYjdGNVNIMWZmQjBRcHlHdE8yaE1XUm5wYWFKNG5kMVc4ZUNMQXhoZjVKNlI1MDJjb3N1aUJxbFBTRm5hTWFwSnZRQg?oc=5",
-       "publishedAt": "2026-11-27T14:18+05:30"
       }
      ]
     }
