@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-07T23:32+05:30",
+ "updated": "2026-12-08T00:37+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T00:00+05:30",
+   "generatedAt": "2026-12-08T00:37+05:30",
+   "feeds": 16,
+   "headlines": 289,
+   "stories": [
+    {
+     "title": "Captain Smit Machchhar Is NDTV Indian Of The Year 2026: Full List Of Winners",
+     "link": "https://www.ndtv.com/india-news/captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-full-list-of-winners-12431231#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ETV Bharat",
+      "INDIA New England News",
+      "Indian Broadcasting World",
+      "MediaNews4U",
+      "NDTV",
+      "NDTV Profit",
+      "indica News",
+      "شبكة تواصل الإخبارية"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-07T23:04+05:30",
+     "score": 8.88,
+     "summary": "NDTV Indian of the Year has spent more than two decades tracking the people and initiatives leaving a lasting mark on public life and industry.",
+     "image": "https://c.ndtvimg.com/2026-12/kc68z0ba2_ndtvindianoftheyear_625x300_07_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Captain Smit Machchhar Is NDTV Indian Of The Year 2026: Full List Of Winners",
+       "link": "https://www.ndtv.com/india-news/captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-full-list-of-winners-12431231#publisher=newsstand",
+       "publishedAt": "2026-12-07T23:04+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gadi Eisenkot’s poisoned chalice",
+     "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "News On AIR",
+      "The Economist",
+      "The Guardian",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T23:36+05:30",
+     "score": 8.33,
+     "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+     "image": "https://static.toiimg.com/photo/msid-136536169,imgsize-70036.cms",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Gadi Eisenkot’s poisoned chalice",
+       "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+       "publishedAt": "2026-12-07T23:32+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "End of Netanyahu era? Gadi Eisenkot rushes to form Israel's next govt",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/end-of-netanyahu-era-gadi-eisenkot-rushes-to-form-israels-next-govt/articleshow/136536087.cms",
+       "publishedAt": "2026-12-07T22:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Alias Rukmini Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQellDRks1RzZyRXlmUnhpV2d2SFNqSnRxelVoekVqejgyS0MzbGFuVU9McXFfWjN4SzFFR1RacHpxSzJ4Q3BfcjBQU3FUWXJSaHhtZGpGMkhXOE1DOE9MN19UTGRsYUhQQVJ3RlBzSVJCNVhlamVzZGQ4bllqSEJLSkRuZXBMVFE?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Koimoi",
+      "Sacnilk",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T23:50+05:30",
+     "score": 7.94,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQellDRks1RzZyRXlmUnhpV2d2SFNqSnRxelVoekVqejgyS0MzbGFuVU9McXFfWjN4SzFFR1RacHpxSzJ4Q3BfcjBQU3FUWXJSaHhtZGpGMkhXOE1DOE9MN19UTGRsYUhQQVJ3RlBzSVJCNVhlamVzZGQ4bllqSEJLSkRuZXBMVFE?oc=5",
+       "publishedAt": "2026-12-07T23:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Someone may allege vote theft’: PM Modi takes dig at Opposition over Venice Art Biennale award",
+     "link": "https://www.hindustantimes.com/india-news/someone-may-allege-vote-theft-pm-modi-takes-dig-at-opposition-over-venice-art-biennale-award-101796652211675.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "News On AIR",
+      "Outlook Luxe",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T19:41+05:30",
+     "score": 7.68,
+     "summary": "The 108-day art, architecture, and design festival is spread across more than 20 venues in Delhi.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/PTI12-07-2026-000251B-0_1796652552019_0ArD_1796652564903_t7YZ_f465bf58-04b2-4128-8a0a-b23dc780ed45_BZLB.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "‘Someone may allege vote theft’: PM Modi takes dig at Opposition over Venice Art Biennale award",
+       "link": "https://www.hindustantimes.com/india-news/someone-may-allege-vote-theft-pm-modi-takes-dig-at-opposition-over-venice-art-biennale-award-101796652211675.html",
+       "publishedAt": "2026-12-07T19:35+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSFdYZU5HcC13NE1hbzBOeEdDMzdyekxjOFNBS0tWOENuMzNqZmZwWlc2ZVBjbWt3b084b0J3cFA2Nm93RkEtczUzSkZUS3cxWEhVb3hNWGxvOTJHOS0zam0xUm51QXpkckc5VUNmQ0prZF9Kc2xiXy1maGt4akhJWnZJSmZXQXBfdEladGZTeEJqM0c1d3NrYjlzM2lkbkY1aFRzUjVFYkMyNWNWdnhpZGFzNG5Pc0lhc0FPOHdTVHJmWkpJaWRBUDhHU2RqMHlNd0t5aHNtMXdQSVgxT0Fka1RYa0tWNUo0?oc=5",
+       "publishedAt": "2026-12-07T19:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+     "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Business Standard",
+      "Hindustan Times",
+      "Kashmir News Observer",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T23:29+05:30",
+     "score": 7.56,
+     "summary": "Commissioned into the IAF’s helicopter stream in June 2007, she has logged over 4,200 flying hours",
+     "image": "https://th-i.thgim.com/public/news/national/4rror9/article71788438.ece/alternates/LANDSCAPE_1200/767933.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+       "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+       "publishedAt": "2026-12-07T23:29+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Wing Commander Khushboo Gupta becomes first woman in IAF's history to lead operational flying unit",
+       "link": "https://www.hindustantimes.com/india-news/wing-commander-khushboo-gupta-becomes-first-woman-in-iafs-history-to-lead-operational-flying-unit-101796660867001.html",
+       "publishedAt": "2026-12-07T22:14+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Meet Wing Commander Khushboo Gupta, First Woman Officer To Lead Indian Air Force Flying Unit",
+       "link": "https://www.ndtv.com/india-news/meet-wing-commander-khushboo-gupta-first-woman-officer-to-lead-indian-air-force-flying-unit-12430899#publisher=newsstand",
+       "publishedAt": "2026-12-07T21:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T23:00+05:30",
    "generatedAt": "2026-12-07T23:32+05:30",
@@ -29170,173 +29335,6 @@
        "title": "How To Watch FIDE World Championship 2026 Game 4",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
        "publishedAt": "2026-11-27T19:14+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T23:00+05:30",
-   "generatedAt": "2026-11-27T23:26+05:30",
-   "feeds": 16,
-   "headlines": 258,
-   "stories": [
-    {
-     "title": "MI brings Rohit Sharma back as captain for IPL 2027",
-     "link": "https://economictimes.indiatimes.com/news/sports/cricket/rohit-sharma-returns-as-mumbai-indians-captain-for-ipl-2027-after-three-year-gap/articleshow/136222616.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Mumbai Indians | Official website",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T18:07+05:30",
-     "score": 7.86,
-     "summary": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 following Hardik Pandya's trade to Punjab Kings. The five-time IPL-winning skipper, who was replaced by Hardik ahead of the 2024 season, returns to the leadership role after three seasons. Rohit, who joined Mumbai Indians in 2011 and took over the captaincy in 2013, will lead the franchise in its 20th season of the IPL, chasing a sixth IPL title.",
-     "image": "https://static.toiimg.com/photo/msid-136222002,imgsize-600680.cms",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "MI brings Rohit Sharma back as captain for IPL 2027",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/rohit-sharma-returns-as-mumbai-indians-captain-for-ipl-2027-after-three-year-gap/articleshow/136222616.cms",
-       "publishedAt": "2026-11-27T18:07+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Rohit Sharma back as Mumbai Indians captain; five-time winner to lead team in IPL 2027",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/rohit-sharma-back-as-mumbai-indians-captain-five-time-winner-to-lead-mi-in-ipl-2027/articleshow/136221868.cms",
-       "publishedAt": "2026-11-27T17:49+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Rohit Sharma to lead Mumbai Indians again in IPL 2027",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTNBVkpkX0lDcUxOVUhIcE9meldGSW1oYmZRc1AtTW9RV0JvYkFhZEdzejQ1cExQb083cm9VN1htbGZsTEtlWDA2bVR2c2VTTnhKdVFBNk5weGV6aHk1Y2gyWnR2QmhJN0RwMnY1VW85aW9sbjBvVDBMZEtoRFlIZ1Y1eHlxSllxYWJ0M3FnQVIxelkxSjZ5eWgxa2JZQXJ1QnJzeTlJdmRuVmdoeVkweW16SkxlbWFOTkNEazRpcFlMUdIB0wFBVV95cUxOM0tVcGVuMUdzcTFZVG9VR0lZWGZUNE0tRW9YRlFVSFNSbEFNRXdjOTQzOHhCa0tPeXlxUERDQUNuajBHVGJLOXk1NmlNay05MDV4dUJScU5SRXB1OEhSZVk3X2J3S3hJTmhxbzhGWjFXOE1IZVNxS3lvSFl6bGlYRjF1ZnpjRXJQeWpnVkZMdkRTZ251WkhNbmhzaXhoaVF4eWhBRXhhMjEzcnVINlRCejZ4MXJ2VkpNTTE4UzlhMDZwOXJ4TF9rb0ZvdFo0cUNUSzNF?oc=5",
-       "publishedAt": "2026-11-27T17:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "High Court Rejects Tata Trusts Plea To Stall Crucial Tata Sons Board Meeting",
-     "link": "https://www.ndtv.com/india-news/tata-trusts-tata-sons-noel-tata-n-chandrasekaran-bombay-high-court-rejects-tata-trusts-plea-to-stall-crucial-tata-sons-board-meeting-12385951#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Bar and Bench",
-      "Live Law",
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T20:17+05:30",
-     "score": 6.97,
-     "summary": "Justice Abhay Ahuja rejected the Tata Trusts' plea to stay or postpone the meeting, but clarified that any decisions taken during the proceedings would remain subject to the final outcome of the petition.",
-     "image": "https://c.ndtvimg.com/2026-09/lahvbs7k_noel-tata-is-not-fine-with-another-stint-for-n-chandrasekharan-as-tata-sons-chairman_625x300_17_September_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "High Court Rejects Tata Trusts Plea To Stall Crucial Tata Sons Board Meeting",
-       "link": "https://www.ndtv.com/india-news/tata-trusts-tata-sons-noel-tata-n-chandrasekaran-bombay-high-court-rejects-tata-trusts-plea-to-stall-crucial-tata-sons-board-meeting-12385951#publisher=newsstand",
-       "publishedAt": "2026-11-27T20:17+05:30"
-      },
-      {
-       "source": "Bar and Bench",
-       "title": "No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' November 30 board meeting",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDFvMEE3NEJBVkhrdmNkbXhhU0FDOExxRm5QU0UzTHpLRXBrTDJ3cldubHppaDFQcWlyMzR1YXNaUjNLODQ4dmdTeTA4NXVESGdSdzVQMERmeFJ3bjJIZmxWV1NNZDdTRk9sUGhhM2lLV25oMjVvWWV1RXJvNE0tbFlYZWZpMzhXeEo1Z2RXLVhud3U0VGJ0RGdfMTRpaUJoU1NTZ0tvNllxLU9LaF9vQlZSejhncU9TOFlBeThEcTJ6QlZGRmUtMTF2ONIB2AFBVV95cUxNeHdjUzlzU3luZGlHcmlYY2xTWlJMc1ljXzZjV0RpTUhLY0phb2lFaFdxYjRRMDBoRlVIalFpMkE3amgtcHA0UU1aNUoyS0pzMXpJdlA5TDI1OFVsZFdzYjdqd1NzNXhEMm5OQUdUeGlZMVVRNktBdXhrOF90S0pONHpHOVhiVHNQcnlLVThlbWhKb0ZOT0IydUY1dmhEYmc0WGZ5QUstbDBQZW1ZTXVTa2lhRlJNNEdkaTV5NXNMaFFmZE92aWpubDk5NEkxRkZvclNPaUVPUjg?oc=5",
-       "publishedAt": "2026-11-27T18:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "UK pensions department hit by ‘serious cyber incident’, minister says – as it happened",
-     "link": "https://www.theguardian.com/politics/live/2026/nov/27/department-work-pensions-offline-cyber-incident-rosebank-slapps-latest-news-updates",
-     "source": "The Guardian",
-     "sources": [
-      "BBC",
-      "Financial Times",
-      "Firstpost",
-      "Reuters",
-      "The Guardian",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T22:03+05:30",
-     "score": 6.8,
-     "summary": "This blog is now closed, you can read more on this story here According to Downdetector , which tracks online service outages, reports of problems with the government website appeared to begin last night and peaked at about 8am this morning. Tory MP Neil Shastri-Hurst has also commented on the disruption at the DWP, saying the incident highlights the importance of protecting essential public services and ensuring…",
-     "image": "https://i.guim.co.uk/img/media/ecca9af59662e10c267bb8178c969d23ff13ef74/994_0_5006_4004/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=17d074cb194c2b8bb842d6179de17c6f",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "UK pensions department hit by ‘serious cyber incident’, minister says – as it happened",
-       "link": "https://www.theguardian.com/politics/live/2026/nov/27/department-work-pensions-offline-cyber-incident-rosebank-slapps-latest-news-updates",
-       "publishedAt": "2026-11-27T22:03+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "What we know about Department for Work and Pensions 'cyber incident'",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lVTZ4V0QwdmdyeGhOaTBVbURsbDJEd0xhTTdmTGstdDg2ZlpxVjktOVR0QTZJU044dXZxVU5qWkk3Wk5TOWI2QWlyMk1vaWk0cXA2NmFfUFcxVXM?oc=5",
-       "publishedAt": "2026-11-27T19:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "How To Watch Gukesh-Sindarov FIDE World Championship 2026 Game 4",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T19:14+05:30",
-     "score": 6.8,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "How To Watch Gukesh-Sindarov FIDE World Championship 2026 Game 4",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-       "publishedAt": "2026-11-27T19:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to Indian units",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-labour-unrest-zara-hm-among-brands-shifting-orders-to-india-other-asian-hubs/articleshow/136225135.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "Moneycontrol.com",
-      "NDTV",
-      "Telegraph India",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T19:49+05:30",
-     "score": 6.56,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136225479,imgsize-100834.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to Indian units",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-labour-unrest-zara-hm-among-brands-shifting-orders-to-india-other-asian-hubs/articleshow/136225135.cms",
-       "publishedAt": "2026-11-27T19:49+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to India, other Asian hubs",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcl9Sa1RnUmllOHM5RTZEMVJMYlBGaE1CNmdENDAyRVVFNFB4OVRMZVZRSDNvejlVU3NxYnFqMm9SUWdGSVNSQmpWc0NTR2xJalNiSTZFdE9ibFVXYmpOQmZ5WVBMdk00aVp5VlNaWncwNkJIdmIzYzUwU3k0d25qbWhPbmJKcjYxOVRyWnR2WG9oa3pzaVlMcUNrUzEwOTBtblAzUDZyZTFtbFlacGs4dkM4UDBaV281eFgwQ0l5ZkxUcXAtWVRtYXRDclFzWFRab21NMjg2Nmx2YWZOYmxmYnQ0a2JwTnBqMEFPWVY5MDZTUFI0VnhQaGhB0gH_AUFVX3lxTFBOWVZpcGRkVWIwUHNyRGJWUEwzRm1LalVJdTZsN1ZIMVNYRkpYWFZBNzBMYThZcWV6NU9KQVNnay0wNVRKWk9IaFF0c0ZzQUlHYk5IMXFremxpQmtlWVU4M3pETGFBVnAxMFV0UkVNSEROLVp6azhwc19BWEtKNVo4czF4MTV0aEVRR3FOSUtid1JWeGhFdlBqemlrRGxwbFN6aHVmSzlVLWZmc1ZoQmJGSkpjLVZFYVhEV0dlVjBZMXR6bXZzMmZteC1NOWIxVnNna2hSUE9YMWRMUmJoakRKRzdnbWd0UW5jYWRLVDFkMkxKU0stX0kxZVhrT0swRQ?oc=5",
-       "publishedAt": "2026-11-27T19:49+05:30"
       }
      ]
     }
