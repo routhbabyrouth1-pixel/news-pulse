@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-07T07:53+05:30",
+ "updated": "2026-12-07T09:39+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T09:00+05:30",
+   "generatedAt": "2026-12-07T09:39+05:30",
+   "feeds": 15,
+   "headlines": 175,
+   "stories": [
+    {
+     "title": "Aries Horoscope Today: December 7, 2026",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xOUxscUVPS3E2b1NZcjZsQVVsYUlma3dWa3FQdjdOa1ZPZm9HUkpoLTZ1WHdDUUllYll5WDc3ekZTcmtYdHNkS1g3SzlyTXdFTmtqY2xNTlUwRDY0WmwtQVJNazJtNHZGdkVDQjBtMXA0OVpX?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "AstroVed",
+      "ETV Bharat",
+      "Hindustan Times",
+      "India Today",
+      "MensXP",
+      "News18",
+      "Susan Miller Astrology Zone",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India",
+      "Vogue India"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-07T05:50+05:30",
+     "score": 11.55,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Aries Horoscope Today: December 7, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xOUxscUVPS3E2b1NZcjZsQVVsYUlma3dWa3FQdjdOa1ZPZm9HUkpoLTZ1WHdDUUllYll5WDc3ekZTcmtYdHNkS1g3SzlyTXdFTmtqY2xNTlUwRDY0WmwtQVJNazJtNHZGdkVDQjBtMXA0OVpX?oc=5",
+       "publishedAt": "2026-12-07T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC News",
+      "CNBC",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T09:17+05:30",
+     "score": 7.69,
+     "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+       "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T09:17+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "US stocks begin 23-hour trading in new era for Wall Street",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+       "publishedAt": "2026-12-07T06:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
+     "link": "https://www.ndtv.com/world-news/us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-incident-12427042#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T07:10+05:30",
+     "score": 7.34,
+     "summary": "Iran gave conflicting accounts of the incident, with its armed forces saying the American jet had been mistakenly shot down by another US F-16, while the semi-official Mehr news agency said the aircraft was downed by the Khordad air defence system.",
+     "image": "https://c.ndtvimg.com/2026-03/gqk4icns_ukraine-f16-fighter-jets_625x300_05_March_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
+       "link": "https://www.ndtv.com/world-news/us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-incident-12427042#publisher=newsstand",
+       "publishedAt": "2026-12-07T07:10+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+       "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-07T06:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan says huge car bomb used in mine attack, blames India",
+     "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "India Today",
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T08:06+05:30",
+     "score": 7.24,
+     "summary": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pakistan says huge car bomb used in mine attack, blames India",
+       "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+       "publishedAt": "2026-12-07T07:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5",
+     "source": "Livemint",
+     "sources": [
+      "Business Standard",
+      "Livemint",
+      "Moneycontrol.com",
+      "The Economic Times",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T06:42+05:30",
+     "score": 7.01,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Livemint",
+       "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5",
+       "publishedAt": "2026-12-07T06:42+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T07:00+05:30",
    "generatedAt": "2026-12-07T07:53+05:30",
@@ -29094,171 +29247,6 @@
        "title": "Jagan Mohan Reddy's YSRCP to back NDA's Delimitation Bill push in Parliament but with a rider",
        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVVKWTRBR19pRTVBVjY0LThjeGRhZnlMNDM2RXlJdTdMUklfYVVyMEFfOGZwM3RSTUV3TWw4YlhMamMydndtU3BfQlZCM2hrS2U1b19LVXhDdlQ5NllyekV3aEpfc0h3ckVnLU5OWlRUMkwtaXE0VllSWDlhNWF2NHFWdWZXcnFvSkR5b2F3TDdyVmthbUlkUVZOQURfYzFBTW1oR1VfMkxxQ3BzYzVNMFdsTU5BTTY2NEFkdmQybmxKLVc4anBFRElFU1F0Y2V3ZXh5VGhPamw1OWV1TXJmNG9nRG9CWXI4LUtSRTd5V1I?oc=5",
        "publishedAt": "2026-11-27T10:10+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T12:00+05:30",
-   "generatedAt": "2026-11-27T12:50+05:30",
-   "feeds": 16,
-   "headlines": 280,
-   "stories": [
-    {
-     "title": "Mahanadi Coalfields Ltd.",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJvS2lIZE0xTy1wc1Y4Z3cwMDVEeG5kRFBrM084dkZHNVNtRmlXeEtUQW44S3VETlpXS0o3d29YVXIwVEhfMDVnc2dfTDBUaXptOWN2MHd1RHdOMEw4TzBPQUNWTWJUZGlvNl9PTUhhNm9pTTREUmo3VmRUTVRzQ05EVm5MR0RfX3I1Um4wVFpIU05nS2g0?oc=5",
-     "source": "Moneycontrol.com",
-     "sources": [
-      "BusinessLine",
-      "HDFC Sky",
-      "Inshorts",
-      "Livemint",
-      "MensXP",
-      "Moneycontrol.com",
-      "Newsband",
-      "Reuters",
-      "Sahi",
-      "The Economic Times",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-27T11:54+05:30",
-     "score": 12.22,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Moneycontrol.com",
-       "title": "Mahanadi Coalfields Ltd.",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJvS2lIZE0xTy1wc1Y4Z3cwMDVEeG5kRFBrM084dkZHNVNtRmlXeEtUQW44S3VETlpXS0o3d29YVXIwVEhfMDVnc2dfTDBUaXptOWN2MHd1RHdOMEw4TzBPQUNWTWJUZGlvNl9PTUhhNm9pTTREUmo3VmRUTVRzQ05EVm5MR0RfX3I1Um4wVFpIU05nS2g0?oc=5",
-       "publishedAt": "2026-11-27T11:54+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Mahanadi Coalfields IPO listing today; Should investors hold or sell shares of the Coal India subsidiary?",
-       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPc1lyUDVFaDd6YTlTR2NUemV5WlY5NUlpemRNVlRjYlJwSHZPb054RkZ2VWlENHpQUU5kdkp3UU13bGMzZTg4bGhOY3NONWRwNHpkMUU2LXdqQ2V2c1REVDJwVUJHZVlmVXRyREc0cGhFdXliODczNEwzeGtzMU1FcUZxcU9TYUNqSGdZdUhYWnVQU1ctcmJLTS1JZkRMUF84TDBwUElnVlQ4RmxmZl8zbUFHZXVpU1AzZGpGd3ZjT19wT2laYzZBazZwOXlLbHdXZC1vR0F4U2d4VHlNbWlpMkc1eVJIQUlwNzBmRWlfblo0X0tTSFdza2VHQWl2MEd2SlYxWEMydlBla0F5WkJ2SU9Lci1aY0paZGNiTDJsSkVUMy1wYmZic9IBrgJBVV95cUxNcWtZM0R2blJ5UDVhWEJScFBScFRyanBWRzFPdWZIMDQwemgtSlhoaDFrLU1XTHdjUy02UWtwR0JiVlVzOEtReFcxSHUxTnZwcWRzd01IM2dXaEFJNHNVT1lrOG5qY0xlUU53Z1ZDMUxpeElENlpZR3ZvTHo4cWNqVkF0NS0tYld0eVRFUllISzN1cU9zdlRLU3VNZmgtamxIc3RVOGMya3hVWDFyd3hyZEFQbjN3Y2ctbGk0SXlUX20wX181cEludk14cU9EWjd6cDNLNkpvLUZDaVJuRExkY09jWGY3dGR6b3hiWWJBMERhNjhrMGhtVGhaR0tKa2FhRzdNUndEY0RCeWp3VG4zYWhfSkc4dXNLYlg1WVNubm9rbGtxckNqZzdNV3dmQQ?oc=5",
-       "publishedAt": "2026-11-27T07:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kejriwal's Sheesh Mahal: Public entry date?",
-     "link": "https://economictimes.indiatimes.com/news/new-updates/inside-arvind-kejriwals-sheesh-mahal-from-rs-11-56-lakh-chandelier-and-rs-5-69-lakh-curtains-to-public-opening-date-and-rs-20-ticket-price-check-when-entry-will-open-for-visitors/articleshow/136210499.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Inshorts",
-      "Moneycontrol.com",
-      "NDTV",
-      "The Economic Times",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T11:25+05:30",
-     "score": 7.88,
-     "summary": "Delhi Minister Parvesh Verma told NDTV that former chief minister Arvind Kejriwal spent Rs 56 crore on the government bungalow, dubbed 'Sheesh Mahal' by the BJP.",
-     "image": "https://c.ndtvimg.com/2026-11/l8ejrtg8_sheesh-mahal_625x300_27_November_26.jpeg",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Kejriwal's Sheesh Mahal: Public entry date?",
-       "link": "https://economictimes.indiatimes.com/news/new-updates/inside-arvind-kejriwals-sheesh-mahal-from-rs-11-56-lakh-chandelier-and-rs-5-69-lakh-curtains-to-public-opening-date-and-rs-20-ticket-price-check-when-entry-will-open-for-visitors/articleshow/136210499.cms",
-       "publishedAt": "2026-11-27T11:25+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Rs 11-Lakh Chandelier, 30-Lakh TV Unit: Inside Arvind Kejriwal's 'Sheesh Mahal'",
-       "link": "https://www.ndtv.com/india-news/arvind-kejriwals-sheesh-mahal-media-tour-begins-rs-11-lakh-chandelier-2-lakh-recliner-seen-12383158#publisher=newsstand",
-       "publishedAt": "2026-11-27T11:09+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Rs 11L chandelier, Rs 5.5L sofa': Delhi govt opens doors of 'Kejriwal's Sheesh Mahal'",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-opens-arvind-kejriwals-sheesh-mahal-to-media-plans-public-tours-with-rs-20-entry-fee/articleshow/136208848.cms",
-       "publishedAt": "2026-11-27T09:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Rs 5.47 lakh sofa, Rs 11 lakh chandelier': Delhi govt opens doors of Arvind Kejriwal's 'Sheesh Mahal'; h",
-       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbnZvdUdzRzN2VFZPbTUwdkFseFpSZ0Z1VDdFTlFINGYxTXo4aWVnNkpBaWxqczAxSGFzWnN0WWVEZlZaTVBVWHd3SVgzLTZydjloNjJnd0NzeHNfYVZpVmp4TlRMeTJLbGx6dkpuWUJRSWx3dHo2OTRURGEzSDJadVRyRFBBTG9IN0ZwandkREtzX3VaNzJCNnJWR21rMVRFRnZDSEd4ajFjNXJnQnpVSTJjLU5nd2pjaE4yWG5KVGMxdTJOakpySWZLT0FuOWtiVGRFT3FTZkJlRkMwcGhWM0NoTGVoN083NDJxTkVjbWF5VnZyYUFKZmJLVDU?oc=5",
-       "publishedAt": "2026-11-27T09:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 700 Points Lower Amid Mixed Global Cues",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDl6MlpsZWZjQ0pYSE5QSjdveVJzYnJ6UUFPQmJOTk9wMWNES3EzMGJubWpIUU5kZEVicnVNVzVfNmlUejBTaXF1Vkt5ZzRjWmZCd0pFc1pKcTE5cWVNSG9NLUtqMXZCN1lBN0pPc3pZeEVmMXpQR3FVb0ptOWI0dGhzbUdUSFlWNV84MjV1MzNBWVRkbkhwZThWVTVWOUgyc2piVkNfb01QbFVCSElxU3pGNUVKZENwbVdxSXVvRnlSbVdjV0g0WkNwMHBtN2ps0gHYAUFVX3lxTE0wVWdNUlVMWC1WNllySjMtT09fUTJ6Wk4tenBDMXkwbXUyMDJqVlJ6WVdHOGxKVFV6YmU0Um9lZlY5TUZfTml2UzNfTU5ZamZqQ0VKUDJVQlJ4NTZtcjJOOTFEWDRUbjc2RUVHV29fR2RGaUp4SmVmRVJQZDZHZWdCb1dLd1FjTmw5RmtWSFByU2NkNFJVTjBkdVNZRkJlLVc0R25qM2RXaU43ZTJEODR1UkR2U2VTZFVOZ3lVZmM0LS1KZVNMQXAxcFRzd284STJDUlJ5c2hrSQ?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T11:33+05:30",
-     "score": 7.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 700 Points Lower Amid Mixed Global Cues",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDl6MlpsZWZjQ0pYSE5QSjdveVJzYnJ6UUFPQmJOTk9wMWNES3EzMGJubWpIUU5kZEVicnVNVzVfNmlUejBTaXF1Vkt5ZzRjWmZCd0pFc1pKcTE5cWVNSG9NLUtqMXZCN1lBN0pPc3pZeEVmMXpQR3FVb0ptOWI0dGhzbUdUSFlWNV84MjV1MzNBWVRkbkhwZThWVTVWOUgyc2piVkNfb01QbFVCSElxU3pGNUVKZENwbVdxSXVvRnlSbVdjV0g0WkNwMHBtN2ps0gHYAUFVX3lxTE0wVWdNUlVMWC1WNllySjMtT09fUTJ6Wk4tenBDMXkwbXUyMDJqVlJ6WVdHOGxKVFV6YmU0Um9lZlY5TUZfTml2UzNfTU5ZamZqQ0VKUDJVQlJ4NTZtcjJOOTFEWDRUbjc2RUVHV29fR2RGaUp4SmVmRVJQZDZHZWdCb1dLd1FjTmw5RmtWSFByU2NkNFJVTjBkdVNZRkJlLVc0R25qM2RXaU43ZTJEODR1UkR2U2VTZFVOZ3lVZmM0LS1KZVNMQXAxcFRzd284STJDUlJ5c2hrSQ?oc=5",
-       "publishedAt": "2026-11-27T11:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bengali actor Mimi Chakraborty marries marine engineer Siddhartha Dutta; couple registers marriage in Kol",
-     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTVJhdXdwRUdiSU1WMmNlQnp0aW4tTEsyVnRwRE92OFA0eWtyMVVMRmp2SDFqV2YwMW1ZWlA1bkppaURaWUVLbnlNemcyZkt1UjhvaXNpeDhvbU5oZWdZbmJHakZXVk5RTHlUeVZ2Q0dQQ3haaC1IaEJSekdvd0IxZGxLMUR2azZqOVc3UUF1WGtHWkwyTE9mZ0t1VEpSUXNjTUdGWFNwZDdMbWM3al83RDVwaDFYU29ucloyZlZYLXRaWVhQbS1rRnRDLUdwTHhuVlBSVVVVZl90ak1TQ083Ry1YMkM0SE1ySTVwRVlRZUo3bmJNZFh0WnRJejh0NlQzaDVoX2tUQ21PcEk1YkpzVVdOaVQwS0NDRFlPcjJtYU1hdXJjVUZFa290LVk?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "India TV News",
-      "Inshorts",
-      "Telegraph India",
-      "The Times of India",
-      "t2ONLINE"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T11:14+05:30",
-     "score": 7.23,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "Bengali actor Mimi Chakraborty marries marine engineer Siddhartha Dutta; couple registers marriage in Kol",
-       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTVJhdXdwRUdiSU1WMmNlQnp0aW4tTEsyVnRwRE92OFA0eWtyMVVMRmp2SDFqV2YwMW1ZWlA1bkppaURaWUVLbnlNemcyZkt1UjhvaXNpeDhvbU5oZWdZbmJHakZXVk5RTHlUeVZ2Q0dQQ3haaC1IaEJSekdvd0IxZGxLMUR2azZqOVc3UUF1WGtHWkwyTE9mZ0t1VEpSUXNjTUdGWFNwZDdMbWM3al83RDVwaDFYU29ucloyZlZYLXRaWVhQbS1rRnRDLUdwTHhuVlBSVVVVZl90ak1TQ083Ry1YMkM0SE1ySTVwRVlRZUo3bmJNZFh0WnRJejh0NlQzaDVoX2tUQ21PcEk1YkpzVVdOaVQwS0NDRFlPcjJtYU1hdXJjVUZFa290LVk?oc=5",
-       "publishedAt": "2026-11-27T11:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Wordle today: The answer and hints for November 27, 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYVHB3Z2dZYVBBakxZS1ZHZndjYjk2b3RXQ09IcVkxUmFhZVNCZXpFdzByZjNtUU5ha0lkTjJaLUZFSU1XT1RySmlvUDRwUUxMakc1dEpvYXFDUl9aWUhTOFFyRW81QllBN0pzeDdqM0VsZGxMZG93YmNSRQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "CNET",
-      "Forbes",
-      "IGN India",
-      "Mashable",
-      "PC Guide"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T10:52+05:30",
-     "score": 7.17,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Wordle today: The answer and hints for November 27, 2026",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYVHB3Z2dZYVBBakxZS1ZHZndjYjk2b3RXQ09IcVkxUmFhZVNCZXpFdzByZjNtUU5ha0lkTjJaLUZFSU1XT1RySmlvUDRwUUxMakc1dEpvYXFDUl9aWUhTOFFyRW81QllBN0pzeDdqM0VsZGxMZG93YmNSRQ?oc=5",
-       "publishedAt": "2026-11-27T10:52+05:30"
       }
      ]
     }
