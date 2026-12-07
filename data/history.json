@@ -1,6 +1,207 @@
 {
- "updated": "2026-12-07T21:39+05:30",
+ "updated": "2026-12-07T23:32+05:30",
  "hours": [
+  {
+   "hour": "2026-12-07T23:00+05:30",
+   "generatedAt": "2026-12-07T23:32+05:30",
+   "feeds": 13,
+   "headlines": 333,
+   "stories": [
+    {
+     "title": "Anish Gawande quits NCP (SP), cites unity collapse",
+     "link": "https://economictimes.indiatimes.com/news/politics-and-nation/another-ncp-sp-exit-spokesperson-anish-gawande-quits-cites-collapse-of-opposition-unity/articleshow/136528921.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Scroll.in",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-07T19:06+05:30",
+     "score": 9.32,
+     "summary": "In a post on Instagram, Gawande said the “past week” shook his “faith in parliamentary democracy” and left him “disillusioned with the state of politics”.",
+     "image": "https://static.toiimg.com/photo/msid-136528999,imgsize-108326.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Anish Gawande quits NCP (SP), cites unity collapse",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/another-ncp-sp-exit-spokesperson-anish-gawande-quits-cites-collapse-of-opposition-unity/articleshow/136528921.cms",
+       "publishedAt": "2026-12-07T17:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "NCP (SP) spokesperson Anish Gawande quits party",
+       "link": "https://timesofindia.indiatimes.com/india/opposition-unity-has-collapsed-ncp-sp-spokesperson-anish-gawande-quits-party/articleshow/136528926.cms",
+       "publishedAt": "2026-12-07T17:49+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "NCP(SP) spokesperson Anish Gawande quits party, says ‘faith in parliamentary democracy shaken’",
+       "link": "https://www.hindustantimes.com/india-news/ncpsp-spokesperson-anish-gawande-resigns-from-party-says-faith-in-parliamentary-democracy-shaken-101796645450903.html",
+       "publishedAt": "2026-12-07T17:44+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Anish Gawande quits NCP(SP) days after delimitation row, says opposition unity ‘has now collapsed’",
+       "link": "https://indianexpress.com/article/cities/mumbai/anish-gawande-resigns-ncp-sharadchandra-pawar-national-spokesperson-10995382/",
+       "publishedAt": "2026-12-07T17:40+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Anish Gawande quits NCP (SP), resigns as national spokesperson",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM29JZDBBT0F5ampCa3BnTmVqNmhhWEpHeE55R1hCMTU3R1owaERqRktWNVFpaVl1WTczZUpMSWk0VTE3c00zazZrdVJ1aTFfRXoyVjdXU19OeHdaS25xRXAwTFczamhlV05MS2hER2N2QVV4RWNzMFNXYnprOVJ1R2NqOVFsVzU2U1dDX3F3NUx4d05HTmRpbElyZHhxUHd6SXJlaERKV2RIclgtYmRub3lTTmNSR1o2bS03bVZFN0ltMUd6ZWNtdl9B0gHQAUFVX3lxTE9nSlV0cVlwMkRHOXVPZWxDRkY5QlprOC1YMVItNHN5VWYzWUxGQlkydUhXbWVNSkhuaGl1X3RpUFZTT0V4U1p1NkFSVkk5MFdreFpSOS1vTmlURWJaWEZtTG9ZRnpyZWt2bjVyUmtiQjdtUU9QQWZubEJoOWdhR0xCVExFVnNxOC1MemlEMDk2bWl3MzJKUXlGZl93Y09vWVZiT2FqejZrV3FhQktWSzBCOGVCcFJ6b1ZSS2tZQjU4ZWIwNGZWbkJoV2pqQ3ZGenc?oc=5",
+       "publishedAt": "2026-12-07T19:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+     "link": "https://timesofindia.indiatimes.com/india/vote-theft-here-too-pm-modi-inaugurates-india-biennale-takes-lighthearted-dig-at-oppn/articleshow/136532518.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T19:41+05:30",
+     "score": 7.86,
+     "summary": "The 108-day art, architecture, and design festival is spread across more than 20 venues in Delhi.",
+     "image": "https://static.toiimg.com/photo/msid-136532553,imgsize-50862.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+       "link": "https://timesofindia.indiatimes.com/india/vote-theft-here-too-pm-modi-inaugurates-india-biennale-takes-lighthearted-dig-at-oppn/articleshow/136532518.cms",
+       "publishedAt": "2026-12-07T19:41+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "‘Someone may allege vote theft’: PM Modi takes dig at Opposition over Venice Art Biennale award",
+       "link": "https://www.hindustantimes.com/india-news/someone-may-allege-vote-theft-pm-modi-takes-dig-at-opposition-over-venice-art-biennale-award-101796652211675.html",
+       "publishedAt": "2026-12-07T19:35+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSFdYZU5HcC13NE1hbzBOeEdDMzdyekxjOFNBS0tWOENuMzNqZmZwWlc2ZVBjbWt3b084b0J3cFA2Nm93RkEtczUzSkZUS3cxWEhVb3hNWGxvOTJHOS0zam0xUm51QXpkckc5VUNmQ0prZF9Kc2xiXy1maGt4akhJWnZJSmZXQXBfdEladGZTeEJqM0c1d3NrYjlzM2lkbkY1aFRzUjVFYkMyNWNWdnhpZGFzNG5Pc0lhc0FPOHdTVHJmWkpJaWRBUDhHU2RqMHlNd0t5aHNtMXdQSVgxT0Fka1RYa0tWNUo0?oc=5",
+       "publishedAt": "2026-12-07T19:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh vs Sindarov Game 11 Live Updates: Sindarov pushes game into sharp endgame",
+     "link": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-11-live-score-updates-world-chess-championship-2026-10995471/",
+     "source": "The Indian Express",
+     "sources": [
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T18:54+05:30",
+     "score": 7.73,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/gukesh-vs-sindarov-game-11.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Gukesh vs Sindarov Game 11 Live Updates: Sindarov pushes game into sharp endgame",
+       "link": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-11-live-score-updates-world-chess-championship-2026-10995471/",
+       "publishedAt": "2026-12-07T18:54+05:30"
+      },
+      {
+       "source": "ESPN India",
+       "title": "Gukesh vs Sindarov LIVE: Latest updates from Game 11 of World Chess Championships 2026",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjNYdHFybHZyTUcyak9CZGZJNkpQWGxPM0xLRGpXZWMtdERKQ2dxMDFmWTFQRHFQNHk2MWktWF91bXF1SVBNcm1qb2Fqdk5ZdEY5VUpmTVZyV2syaGh0cUZFbmNETmgwV1I1bjFOcW5PWFFNODg2Z01nemFmclpaZ3p4am5VUzRDZUg3NURELVdNLWJtT0F1NmNkbEJ2TlZzZUtHYk9jZXpUVmhURUZtcDZOWk56X2hSMFBJbTU3UWtyQQ?oc=5",
+       "publishedAt": "2026-12-07T17:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+     "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Business Standard",
+      "Hindustan Times",
+      "Kashmir News Observer",
+      "NDTV",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T23:13+05:30",
+     "score": 7.1,
+     "summary": "Commissioned into the IAF’s helicopter stream in June 2007, she has logged over 4,200 flying hours",
+     "image": "https://th-i.thgim.com/public/news/national/4rror9/article71788438.ece/alternates/LANDSCAPE_1200/767933.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+       "link": "https://www.thehindu.com/news/national/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/article71788431.ece",
+       "publishedAt": "2026-12-07T23:13+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Wing Commander Khushboo Gupta becomes first woman in IAF's history to lead operational flying unit",
+       "link": "https://www.hindustantimes.com/india-news/wing-commander-khushboo-gupta-becomes-first-woman-in-iafs-history-to-lead-operational-flying-unit-101796660867001.html",
+       "publishedAt": "2026-12-07T22:14+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Meet Wing Commander Khushboo Gupta, First Woman Officer To Lead Indian Air Force Flying Unit",
+       "link": "https://www.ndtv.com/india-news/meet-wing-commander-khushboo-gupta-first-woman-officer-to-lead-indian-air-force-flying-unit-12430899#publisher=newsstand",
+       "publishedAt": "2026-12-07T21:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Simranpreet Brar ends 2026 season with silver medal at ISSF World Cup Final",
+     "link": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/",
+     "source": "The Indian Express",
+     "sources": [
+      "First Despatch",
+      "Olympics",
+      "Rediff.com",
+      "Sportstar",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-07T23:12+05:30",
+     "score": 7.01,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/Brar-shooting.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Simranpreet Brar ends 2026 season with silver medal at ISSF World Cup Final",
+       "link": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/",
+       "publishedAt": "2026-12-07T23:12+05:30"
+      },
+      {
+       "source": "Olympics",
+       "title": "ISSF World Cup Final 2026: Simranpreet Kaur Brar wins 25m pistol silver; Manu Bhaker returns empty-handed",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0FKaHIwSkgxSzFBbHpISlRGLVdaNFlINHBQZE1Kd0NOVkxPWGF6MmI1dWc3aGt5eWZWSFphMFYtZWF0RkI3UVAxdV82ZnNIUUdZZ2hwWW5vdmFHQy1EdXM3dDl6SlctUzVPMlZJeEVIZE5xM1NDOXdiM09zOGtZT3FpdkJzYURubU91WkhoV3lSd1VfMGJtTnB4cTdYa0dBcTRKTEtpbHJYNFAz?oc=5",
+       "publishedAt": "2026-12-07T20:39+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-07T21:00+05:30",
    "generatedAt": "2026-12-07T21:39+05:30",
@@ -29136,169 +29337,6 @@
        "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to India, other Asian hubs",
        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcl9Sa1RnUmllOHM5RTZEMVJMYlBGaE1CNmdENDAyRVVFNFB4OVRMZVZRSDNvejlVU3NxYnFqMm9SUWdGSVNSQmpWc0NTR2xJalNiSTZFdE9ibFVXYmpOQmZ5WVBMdk00aVp5VlNaWncwNkJIdmIzYzUwU3k0d25qbWhPbmJKcjYxOVRyWnR2WG9oa3pzaVlMcUNrUzEwOTBtblAzUDZyZTFtbFlacGs4dkM4UDBaV281eFgwQ0l5ZkxUcXAtWVRtYXRDclFzWFRab21NMjg2Nmx2YWZOYmxmYnQ0a2JwTnBqMEFPWVY5MDZTUFI0VnhQaGhB0gH_AUFVX3lxTFBOWVZpcGRkVWIwUHNyRGJWUEwzRm1LalVJdTZsN1ZIMVNYRkpYWFZBNzBMYThZcWV6NU9KQVNnay0wNVRKWk9IaFF0c0ZzQUlHYk5IMXFremxpQmtlWVU4M3pETGFBVnAxMFV0UkVNSEROLVp6azhwc19BWEtKNVo4czF4MTV0aEVRR3FOSUtid1JWeGhFdlBqemlrRGxwbFN6aHVmSzlVLWZmc1ZoQmJGSkpjLVZFYVhEV0dlVjBZMXR6bXZzMmZteC1NOWIxVnNna2hSUE9YMWRMUmJoakRKRzdnbWd0UW5jYWRLVDFkMkxKU0stX0kxZVhrT0swRQ?oc=5",
        "publishedAt": "2026-11-27T19:49+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-27T22:00+05:30",
-   "generatedAt": "2026-11-27T22:35+05:30",
-   "feeds": 16,
-   "headlines": 266,
-   "stories": [
-    {
-     "title": "512GB Galaxy Z Flip 8 gets $275 price drop for Black Friday",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOams3UlhiYjhQSVZMcDVEWFVPeTE1TlBEc2JleVpqZkZtS3F1MzR1dU9Vdmp3T25TVUxndklhYlNHMFBsV3RzOEF6dVRFTUl6ajVpZklwc0h6UC0xdkVOdDM5MlhLdjhBSm1EZFRodFNwdFNUSXRzWFdrY1lkcExqdQ?oc=5",
-     "source": "Android Authority",
-     "sources": [
-      "9to5Google",
-      "Android Authority",
-      "How-To Geek",
-      "Mashable",
-      "News18",
-      "PC Guide",
-      "PhoneArena",
-      "SamMobile",
-      "The Verge",
-      "samsung.com"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-27T18:06+05:30",
-     "score": 10.36,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Android Authority",
-       "title": "512GB Galaxy Z Flip 8 gets $275 price drop for Black Friday",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOams3UlhiYjhQSVZMcDVEWFVPeTE1TlBEc2JleVpqZkZtS3F1MzR1dU9Vdmp3T25TVUxndklhYlNHMFBsV3RzOEF6dVRFTUl6ajVpZklwc0h6UC0xdkVOdDM5MlhLdjhBSm1EZFRodFNwdFNUSXRzWFdrY1lkcExqdQ?oc=5",
-       "publishedAt": "2026-11-27T18:06+05:30"
-      },
-      {
-       "source": "News18",
-       "title": "Black Friday TV Buying: What The 'Sale Price' Hides",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2IyZ2JXMld6WWphYzNDWjdiVDlrbE1QakpCWGtoQi0tOC02UG1QczJGTEpoWjRBWm5ha2xrb1d1QkotbUMzaTZMRmxxUGEyZUVmc2JhMEJNVUQ3UERUTFBhYXVjQV9HT2hTcHp0d0Y2TTlrREdzelk2dmYtMjNmS19DZkV2QkVWQnVUbkpvcThxNUZBc2dZ0gGcAUFVX3lxTE5jREliNnhBbzhWQlpLT28xYmNwVHo0N0phSDVqTk1XSk03Z1VoZ3FodDdRSHNVdENRbzd2cXFManY5cDhweDVVaWdwWEZrQnVhTmRvY0YzLVNfS0xHeUZLcFMydFNtal9qdTZsc0p4Z2ZlVnZXcVR4QTZkcG0xcGVndzFucWgyNERIU1BtSGVrbUhmUEo5eDBrSzhkOQ?oc=5",
-       "publishedAt": "2026-11-27T17:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 8",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWMyd2ZYRmN5OVlKYktuWG5xYktxUTlyd3dzM0RqdmJta3l3SHF3bmtMZlpWU3dhVTJ5ZEMxVEs4NnZFWnBRaG1CWFg3RzhOWVJ0WlZnRk1pV2lyQTh4MlF5N081NG5ZTUFackNCdkI5MERoUmxlR25Kai1MemRNZ1pLSkF5d0lJZDc1VnNB?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "The Hans India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-27T21:10+05:30",
-     "score": 8.98,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 8",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWMyd2ZYRmN5OVlKYktuWG5xYktxUTlyd3dzM0RqdmJta3l3SHF3bmtMZlpWU3dhVTJ5ZEMxVEs4NnZFWnBRaG1CWFg3RzhOWVJ0WlZnRk1pV2lyQTh4MlF5N081NG5ZTUFackNCdkI5MERoUmxlR25Kai1MemRNZ1pLSkF5d0lJZDc1VnNB?oc=5",
-       "publishedAt": "2026-11-27T21:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "High Court Rejects Tata Trusts Plea To Stall Crucial Tata Sons Board Meeting",
-     "link": "https://www.ndtv.com/india-news/tata-trusts-tata-sons-noel-tata-n-chandrasekaran-bombay-high-court-rejects-tata-trusts-plea-to-stall-crucial-tata-sons-board-meeting-12385951#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Bar and Bench",
-      "ET Retail",
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T20:17+05:30",
-     "score": 8.12,
-     "summary": "Justice Abhay Ahuja rejected the Tata Trusts' plea to stay or postpone the meeting, but clarified that any decisions taken during the proceedings would remain subject to the final outcome of the petition.",
-     "image": "https://c.ndtvimg.com/2026-09/lahvbs7k_noel-tata-is-not-fine-with-another-stint-for-n-chandrasekharan-as-tata-sons-chairman_625x300_17_September_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "High Court Rejects Tata Trusts Plea To Stall Crucial Tata Sons Board Meeting",
-       "link": "https://www.ndtv.com/india-news/tata-trusts-tata-sons-noel-tata-n-chandrasekaran-bombay-high-court-rejects-tata-trusts-plea-to-stall-crucial-tata-sons-board-meeting-12385951#publisher=newsstand",
-       "publishedAt": "2026-11-27T20:17+05:30"
-      },
-      {
-       "source": "Bar and Bench",
-       "title": "No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' November 30 board meeting",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDFvMEE3NEJBVkhrdmNkbXhhU0FDOExxRm5QU0UzTHpLRXBrTDJ3cldubHppaDFQcWlyMzR1YXNaUjNLODQ4dmdTeTA4NXVESGdSdzVQMERmeFJ3bjJIZmxWV1NNZDdTRk9sUGhhM2lLV25oMjVvWWV1RXJvNE0tbFlYZWZpMzhXeEo1Z2RXLVhud3U0VGJ0RGdfMTRpaUJoU1NTZ0tvNllxLU9LaF9vQlZSejhncU9TOFlBeThEcTJ6QlZGRmUtMTF2ONIB2AFBVV95cUxNeHdjUzlzU3luZGlHcmlYY2xTWlJMc1ljXzZjV0RpTUhLY0phb2lFaFdxYjRRMDBoRlVIalFpMkE3amgtcHA0UU1aNUoyS0pzMXpJdlA5TDI1OFVsZFdzYjdqd1NzNXhEMm5OQUdUeGlZMVVRNktBdXhrOF90S0pONHpHOVhiVHNQcnlLVThlbWhKb0ZOT0IydUY1dmhEYmc0WGZ5QUstbDBQZW1ZTXVTa2lhRlJNNEdkaTV5NXNMaFFmZE92aWpubDk5NEkxRkZvclNPaUVPUjg?oc=5",
-       "publishedAt": "2026-11-27T18:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Rohit Sharma back as Mumbai Indians captain; five-time winner to lead team in IPL 2027",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/rohit-sharma-back-as-mumbai-indians-captain-five-time-winner-to-lead-mi-in-ipl-2027/articleshow/136221868.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Mumbai Indians | Official website",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-27T17:49+05:30",
-     "score": 7.96,
-     "summary": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 following Hardik Pandya's trade to Punjab Kings. The five-time IPL-winning skipper, who was replaced by Hardik ahead of the 2024 season, returns to the leadership role after three seasons. Rohit, who joined Mumbai Indians in 2011 and took over the captaincy in 2013, will lead the franchise in its 20th season of the IPL, chasing a sixth IPL title.",
-     "image": "https://static.toiimg.com/photo/msid-136222002,imgsize-600680.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Rohit Sharma back as Mumbai Indians captain; five-time winner to lead team in IPL 2027",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/rohit-sharma-back-as-mumbai-indians-captain-five-time-winner-to-lead-mi-in-ipl-2027/articleshow/136221868.cms",
-       "publishedAt": "2026-11-27T17:49+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Rohit Sharma to lead Mumbai Indians again in IPL 2027",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTNBVkpkX0lDcUxOVUhIcE9meldGSW1oYmZRc1AtTW9RV0JvYkFhZEdzejQ1cExQb083cm9VN1htbGZsTEtlWDA2bVR2c2VTTnhKdVFBNk5weGV6aHk1Y2gyWnR2QmhJN0RwMnY1VW85aW9sbjBvVDBMZEtoRFlIZ1Y1eHlxSllxYWJ0M3FnQVIxelkxSjZ5eWgxa2JZQXJ1QnJzeTlJdmRuVmdoeVkweW16SkxlbWFOTkNEazRpcFlMUdIB0wFBVV95cUxOM0tVcGVuMUdzcTFZVG9VR0lZWGZUNE0tRW9YRlFVSFNSbEFNRXdjOTQzOHhCa0tPeXlxUERDQUNuajBHVGJLOXk1NmlNay05MDV4dUJScU5SRXB1OEhSZVk3X2J3S3hJTmhxbzhGWjFXOE1IZVNxS3lvSFl6bGlYRjF1ZnpjRXJQeWpnVkZMdkRTZ251WkhNbmhzaXhoaVF4eWhBRXhhMjEzcnVINlRCejZ4MXJ2VkpNTTE4UzlhMDZwOXJ4TF9rb0ZvdFo0cUNUSzNF?oc=5",
-       "publishedAt": "2026-11-27T17:46+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0Mg?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "AP News",
-      "BBC",
-      "Reuters",
-      "The Economist",
-      "The Indian Express",
-      "Yahoo"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T21:40+05:30",
-     "score": 7.22,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0Mg?oc=5",
-       "publishedAt": "2026-11-27T21:40+05:30"
       }
      ]
     }
