@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-08T00:37+05:30",
+ "updated": "2026-12-08T02:24+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T02:00+05:30",
+   "generatedAt": "2026-12-08T02:24+05:30",
+   "feeds": 16,
+   "headlines": 253,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "Koimoi",
+      "NewsBytes",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-08T01:27+05:30",
+     "score": 10.91,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+       "publishedAt": "2026-12-08T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026",
+     "link": "https://www.ndtv.com/india-news/ndtv-indian-of-the-year-2026-flydubai-hero-captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-12429502#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ETV Bharat",
+      "INDIA New England News",
+      "Indian Broadcasting World",
+      "NDTV",
+      "NDTV Profit",
+      "indica News",
+      "شبكة تواصل الإخبارية"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T23:51+05:30",
+     "score": 7.72,
+     "summary": "Smit Machchhar has been working as a commercial pilot for more than 13 years.",
+     "image": "https://c.ndtvimg.com/2026-12/aupes9f3m_smit-machchhar-indian-of-the-year_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026",
+       "link": "https://www.ndtv.com/india-news/ndtv-indian-of-the-year-2026-flydubai-hero-captain-smit-machchhar-is-ndtv-indian-of-the-year-2026-12429502#publisher=newsstand",
+       "publishedAt": "2026-12-07T23:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bihar govt upgrades security cover of Lalu, Rabri to Z-plus",
+     "link": "https://www.hindustantimes.com/india-news/bihar-govt-upgrades-security-cover-of-lalu-rabri-to-zplus-101796657122001.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "THE WEEK",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-07T21:17+05:30",
+     "score": 7.29,
+     "summary": "In June this year, Lalu and Rabri’s security cover was downgraded to Z category along with many other leaders.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/lalurabri_1796657521238_hoLX_1796657521614_6fwz_f04a442a-626d-4ea5-914b-a12df78d2c45_wYSf.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Bihar govt upgrades security cover of Lalu, Rabri to Z-plus",
+       "link": "https://www.hindustantimes.com/india-news/bihar-govt-upgrades-security-cover-of-lalu-rabri-to-zplus-101796657122001.html",
+       "publishedAt": "2026-12-07T21:17+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Bihar restores Z+ security for Lalu, Rabri after 6 months; RJD says they declined",
+       "link": "https://timesofindia.indiatimes.com/india/6-months-after-withdrawal-bihar-govt-restores-z-security-cover-to-lalu-and-rabri/articleshow/136533638.cms",
+       "publishedAt": "2026-12-07T20:26+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "6 months after withdrawal, Bihar govt restores Z+ security cover to Lalu and Rabri",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUxDdjZVYlpzblNpOGhIOTJyMWFXR3FCS2dwZjUwZnlhYVVENWNXMXBfQ29iZEZSQzNJUjZUNWItTFRzTU5vUjhDMnQweFBZbDlLZDh4QnpmUy1sOWFBQVJ2NXJENGRDNWtRMmRIOXJBaUVGNVFGWHJNREhIdUhud0txcG8yajZ0N2kxbGJ3TWw2eXplSDh2dVk0MDBLQm5hVGE2WHZrUnAzTTBsQkp5cVUxSHVtWjhDaVd4M0JRUUhRQWs0SXI5c1k1WVBHM0pEM0hHSGFXU0ZYRjN6cWVXU0xB?oc=5",
+       "publishedAt": "2026-12-07T20:26+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T00:53+05:30",
+     "score": 7.24,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T00:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+     "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "The Economist",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-07T23:36+05:30",
+     "score": 7.03,
+     "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+       "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+       "publishedAt": "2026-12-07T23:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T00:00+05:30",
    "generatedAt": "2026-12-08T00:37+05:30",
@@ -29151,190 +29305,6 @@
        "title": "King song Daddy Cool: Shah Rukh Khan and Kareena Kapoor reunite for a peppy dance track, share sizzling chemistry | Bollywood",
        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUJnaWxjcmdUYzFkazFaU0swNzhpczI3TnBOT3VrNGVwcVh1ZFNBRXNCTEpqcWJlNm9uZHJtcjk2ZE1SU25fRDB6Z0dxS3pIRjZYMmR4VXNlM3A5Mi1DbUdsS3d5VTBLMFAzd0ZNY0M3VXl1Y2ZZQnlENDFsWHpoUEdqM0lFZm9BLVItdW1NYTRFTnFHSHhydHRvWVVSRFk1WFRhMUpac0NXRmpVb1NweFNoMmpmWUg4dTFSNnVzTjU3OHFYamwyQkVad0VaM21yeS16QjZibEs3dFhRdHM4U3FRNjhDODRDenY3UVY2cWtaUzduYVdmR3dOOE5lVEFqVkR1dUxBRVNuYm0tc1FfRERwTDZ1UdIBmwJBVV95cUxQcXJtcEFTLWlISk1zUDFLOHdHN1BGbHc5WGtzQlQzWDljLXFaUkRHNVJ5cjU4NHFnX3ZHU2VkZmFoVzZ4dVVPUm8wc1YxNzA2NFhRVTB0ZGlPR1B6WVB4RE96akRPZzVwdFI2dXR1bnJZU0dKQ1JHQ0dXcTd0Y1BOazRUcVJFRXRJRXR5Mi1PSGlUX2trSFRCbGxMN2p2bHlOSTg4Uk1ha2o1cU1DYXFDMmwySFFfY012Rm9LaFVoVG43bzBONm9LNkdVNEVfenlzYnJqYllpNnl0RV9oUEllRXZvUUtDTmN6SENnV3pDaEZZVHBLU2dTaEhkTVQyUDhtVWNxcjdtbU1GRFJOTktzb29YSG53QllwOEhJ?oc=5",
        "publishedAt": "2026-11-27T20:29+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T00:00+05:30",
-   "generatedAt": "2026-11-28T00:26+05:30",
-   "feeds": 16,
-   "headlines": 250,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "IMDb",
-      "India Today",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hans India",
-      "The Hindu",
-      "The New Indian Express"
-     ],
-     "sourceCount": 13,
-     "publishedAt": "2026-11-27T23:07+05:30",
-     "score": 14.03,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-       "publishedAt": "2026-11-27T23:07+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Ramayana Box Office Collection Day 22: Registers 4th-Biggest Third Week Of All Time In India!",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRjVjVU4zTExKSmplSldNejZGNUpBendXNkE5dEY3ejNzRmZWRlVpNDhXVE5KRC1iNVdYaXVSTGxrM21BSm1fMk5JOTNLR29SckoybGN6ZVNFeEFkZUNZVDZfa2Mxdw?oc=5",
-       "publishedAt": "2026-11-27T19:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing woman IAS officer",
-     "link": "https://timesofindia.indiatimes.com/city/chennai/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-woman-ias-officer/articleshow/136223753.cms",
-     "source": "Times of India",
-     "sources": [
-      "DinaMani",
-      "India Today",
-      "NDTV",
-      "Nakkheeran",
-      "Thanthi TV",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India",
-      "Times of India",
-      "Vikatan"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-27T19:24+05:30",
-     "score": 10.66,
-     "summary": "A police team led by inspector Bhuvaneshwari took him into custody from his residence after obtaining an arrest warrant from a magistrate's court in Kallakurichi.",
-     "image": "https://static.toiimg.com/photo/msid-136223768,imgsize-29558.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing woman IAS officer",
-       "link": "https://timesofindia.indiatimes.com/city/chennai/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-woman-ias-officer/articleshow/136223753.cms",
-       "publishedAt": "2026-11-27T18:40+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3lVSDRva2dnOXpxX3BranNjVnA1SHR2OVJQUFhITllET29LSzZoeFdsUVNiVTFBRE5YMGNWbUxhdEFDeVNITmJyYjF3S0JRTDFZLVprZEx6VVZzVHdTR0JmSlN0T0VIdlV1eUd6Wm1wVDhwRzlVaGVBcWhoaXRKdTFkV0RRVDZ4VDc5T3F3NGM4ckpnQUh5RVh3UFZUYXRnX3VoRk1iRjkwRkFpcVo5NElBeTYxd2JEakhna1JJb3pHd3o5UGNHZDl5U2h1VUVRd185MGFBRWlEMW45RUUzc09n0gHoAUFVX3lxTE9tZHV0TmliSjNuMzZWT3ZaNEtjTnhUaHdDS3NPMHlQaXVMQktvUGZHYmpOVkNmMnFvS2RDUVJraXJWNTdSQjc4TkUwcGtpM240dDFsTzg4dWw2UzUxQWhOdWRyLXgwVmM3ZWtUcUo5ZGd1SEh2MW9Mb2MtUzF0Y2lpSGFNYklUUl9DdHVGSzQ1XzFzY3J3OHVXY2N5QzBvN2FDbjJ0TlZ2RnFueTUxTnpNT1ZsamFnN0lTOVMzazJGa3liZ0hJNzZvNDJkb1hDeGNEMUpyc3Y3UnV3RWMzT291SmU0R3hpbW8?oc=5",
-       "publishedAt": "2026-11-27T19:24+05:30"
-      },
-      {
-       "source": "India Today",
-       "title": "TVK MLA Arul Vignesh arrested over woman IAS officer's harassment complaint",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWlBzNVhHVGpRNm1LUmNGQU5ObS1BMzBhRDEteG1EYjZKWHlzN3ZMWVd4QXozYm05TGVaY3hENjRsZG9yRGgxX0xrSVhJVEo5d0N5RzZFU1FvT1VPQWNQR1p2MWJlbzU1QWM0a0I0ektiQ1pINi02MENRT2VoSTJkNVUxMG4xcFN0cno4N1phRmxqTTdJNjBTUTFpMjFvbE5fd2YyeTQ2VzIyamF0YncyYWJCV3Z0RFBqQk45VkN3VW53clFsQUwtXzMyVHZ1YTNLdHp0aGJCWVpEbmtQSUVNbVZGQUJYTzFNa2d4dkZmcEQtMDVYaXfSAfsBQVVfeXFMT2NMNUhIUDNBemVsN2dBVzFlTHlXdm1sSGQwTGFjMTI2REdLN3hoSHBhUEwwZUxTc1B0Z3hrZG9ZaUtzYnRTZ2gzWXhNbzhZMkV2M1NDVUs3dUVLR283NHhjT0F0aUllY2NQNXBGbnpTQ0dJV29rOWF3clJuMlZjMG5lZ3cxd01taUN5Y1FyZ183cVlVbU5oa2NQYjhJb2V0bkE2ZkdjWlpyenc5U3JVRUxEclEzal9ELVgtTWg1R3FoY0xPR3R3eUVlQnMxZDJ5bEZGbjBobWVtbUEtTFYyV3dtcUtxd3c2Q3YtVnpBWjdNQ0tjVUxQSmhLeHc?oc=5",
-       "publishedAt": "2026-11-27T18:34+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bombay HC refuses to stall Tata Sons board meet amid dispute over Chandrasekaran’s reappointment",
-     "link": "https://www.hindustantimes.com/india-news/bombay-hc-refuses-to-stall-tata-sons-board-meet-amid-dispute-over-chandrasekaran-s-reappointment-noel-tata-101795787675172.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Bar and Bench",
-      "ET Retail",
-      "Hindustan Times",
-      "Rediff.com",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-27T19:35+05:30",
-     "score": 9.69,
-     "summary": "Two Tata trusts, Sir Dorabji Tata Trust and RD Tata Trust, moved the Bombay High Court challenging N Chandrasekaran’s reappointment.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/27/1600x900/tata_sons_1795789303257_daMW_1795789303366_UvsO_4cc6e6cf-eb77-4f9e-85ce-e9664d23dca2_shIN.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Bombay HC refuses to stall Tata Sons board meet amid dispute over Chandrasekaran’s reappointment",
-       "link": "https://www.hindustantimes.com/india-news/bombay-hc-refuses-to-stall-tata-sons-board-meet-amid-dispute-over-chandrasekaran-s-reappointment-noel-tata-101795787675172.html",
-       "publishedAt": "2026-11-27T19:35+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Tata Sons' Monday meet gets Bombay HC nod",
-       "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/bombay-hc-refuses-to-defer-tata-sons-board-meeting-scheduled-for-november-30/articleshow/136224066.cms",
-       "publishedAt": "2026-11-27T19:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "No interim relief for Tata Trusts as Bombay HC refuses to halt Tata Sons board meet",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/no-interim-relief-for-tata-trusts-tata-sons-board-meeting-to-be-held-as-scheduled-says-hc/articleshow/136223470.cms",
-       "publishedAt": "2026-11-27T18:39+05:30"
-      },
-      {
-       "source": "Bar and Bench",
-       "title": "No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' November 30 board meeting",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDFvMEE3NEJBVkhrdmNkbXhhU0FDOExxRm5QU0UzTHpLRXBrTDJ3cldubHppaDFQcWlyMzR1YXNaUjNLODQ4dmdTeTA4NXVESGdSdzVQMERmeFJ3bjJIZmxWV1NNZDdTRk9sUGhhM2lLV25oMjVvWWV1RXJvNE0tbFlYZWZpMzhXeEo1Z2RXLVhud3U0VGJ0RGdfMTRpaUJoU1NTZ0tvNllxLU9LaF9vQlZSejhncU9TOFlBeThEcTJ6QlZGRmUtMTF2ONIB2AFBVV95cUxNeHdjUzlzU3luZGlHcmlYY2xTWlJMc1ljXzZjV0RpTUhLY0phb2lFaFdxYjRRMDBoRlVIalFpMkE3amgtcHA0UU1aNUoyS0pzMXpJdlA5TDI1OFVsZFdzYjdqd1NzNXhEMm5OQUdUeGlZMVVRNktBdXhrOF90S0pONHpHOVhiVHNQcnlLVThlbWhKb0ZOT0IydUY1dmhEYmc0WGZ5QUstbDBQZW1ZTXVTa2lhRlJNNEdkaTV5NXNMaFFmZE92aWpubDk5NEkxRkZvclNPaUVPUjg?oc=5",
-       "publishedAt": "2026-11-27T18:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0MtIB2wFBVV95cUxPSkRPcDIydmdZZWJ3OEs3THZnSUwtWkZqaEpyWnY0TGJXTy1Ib0VOcDF5RHQxTlluQ2s5MkVZUU9OeUNuRDBMRkpjdmw3Y0Y0a3Zidkc0MzN6S3lzdGRhd21xS0dfNTVwWURiNENicnowWllCME9CRXlleDJQUHVqZGU4Uy11Y0c1ajJFOUtaeFljMmFsSEZibUdJLVItUC1NWHk0M0hXNWxlTnpaQ3dWQ3BmQm5XQnVHT3VEdEJNSW83Y2l1WnVmVE05QWNGZVBwVnR4WFo3QmpCcXc?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "BBC",
-      "Reuters",
-      "The Independent",
-      "The Indian Express",
-      "Yahoo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T21:40+05:30",
-     "score": 7.04,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Russia-Ukraine War Live Updates: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEg3TThQT1VmUENIWHJSMTZkbUYxZk9vMjdVc3I4UWVIdDJmWndERmJJQlJNTnhzaGg0T2V6VUpJNVgtVnRUMUFOVmJnOVJBajF0ak1yekFmOVVKWVdQc1U0WEtlRnVpSjh1dWhlLV9oMmc1WmZIenVuc2JmSjhmQXBka0p2LXhQWXh2b3dEclo3SUFjLTF2a3Bhd3dta2Z6a1RQcUdFMElOejJZOEM2UjM4dk8wYlpSLTJjNTFRaWVaYzZWc2V5Y3NmamcwRmJvUFk0MtIB2wFBVV95cUxPSkRPcDIydmdZZWJ3OEs3THZnSUwtWkZqaEpyWnY0TGJXTy1Ib0VOcDF5RHQxTlluQ2s5MkVZUU9OeUNuRDBMRkpjdmw3Y0Y0a3Zidkc0MzN6S3lzdGRhd21xS0dfNTVwWURiNENicnowWllCME9CRXlleDJQUHVqZGU4Uy11Y0c1ajJFOUtaeFljMmFsSEZibUdJLVItUC1NWHk0M0hXNWxlTnpaQ3dWQ3BmQm5XQnVHT3VEdEJNSW83Y2l1WnVmVE05QWNGZVBwVnR4WFo3QmpCcXc?oc=5",
-       "publishedAt": "2026-11-27T21:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "How To Watch FIDE World Championship 2026 Game 4",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T19:14+05:30",
-     "score": 6.63,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "How To Watch FIDE World Championship 2026 Game 4",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-       "publishedAt": "2026-11-27T19:14+05:30"
       }
      ]
     }
