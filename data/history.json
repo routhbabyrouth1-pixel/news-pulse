@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-08T14:34+05:30",
+ "updated": "2026-12-08T15:42+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T15:00+05:30",
+   "generatedAt": "2026-12-08T15:42+05:30",
+   "feeds": 16,
+   "headlines": 339,
+   "stories": [
+    {
+     "title": "India-Canada trade deal uncertain days ahead of Modi visit, but signing ‘99%’ likely",
+     "link": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ET Government",
+      "Prime Minister of Canada",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T13:09+05:30",
+     "score": 8.07,
+     "summary": "PM Modi is set to visit Canada on December 11-12; officials said negotiations are still under way, with a signing possible only once all issues have been settled",
+     "image": "https://th-i.thgim.com/public/incoming/95lh3i/article71790128.ece/alternates/LANDSCAPE_1200/2026-12-06T205957Z_1140683171_RC26WJAHNO54_RTRMADP_3_CANADA-INDIA-CARNEY.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "India-Canada trade deal uncertain days ahead of Modi visit, but signing ‘99%’ likely",
+       "link": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+       "publishedAt": "2026-12-08T13:09+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "India eyes trade hat-trick with US, EU and Canada",
+       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/six-days-three-trade-pacts-india-eyes-hat-trick-with-canada-us-and-eu/articleshow/136549021.cms",
+       "publishedAt": "2026-12-08T11:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "HT morning brief Dec 8: Escaped Chennai tiger spotted on road, schools shut; Pakistan's airstrike kills 3 in Afghanistan",
+     "link": "https://www.hindustantimes.com/india-news/ht-morning-brief-dec-8-escaped-chennai-tiger-spotted-on-road-schools-shut-pakistans-airstrike-kills-3-in-afghanistan-101796705727004.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "Rediff.com",
+      "The Economic Times",
+      "The News Minute"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:49+05:30",
+     "score": 7.6,
+     "summary": "Authorities issued an alert after a tiger escaped near Chennai, while Pakistani airstrikes in Afghanistan killed three security personnel.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/brief_1796709004888_IX3H_1796709025404_bvAZ_21f39f26-467e-402d-bde0-1a8ba8cdb133_vd6F.png",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "HT morning brief Dec 8: Escaped Chennai tiger spotted on road, schools shut; Pakistan's airstrike kills 3 in Afghanistan",
+       "link": "https://www.hindustantimes.com/india-news/ht-morning-brief-dec-8-escaped-chennai-tiger-spotted-on-road-schools-shut-pakistans-airstrike-kills-3-in-afghanistan-101796705727004.html",
+       "publishedAt": "2026-12-08T11:21+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Vandalur Zoo tiger spotted; schools and colleges shut",
+       "link": "https://economictimes.indiatimes.com/news/new-updates/tiger-that-escaped-chennais-vandalur-zoo-spotted-on-road-schools-and-colleges-shut-traffic-diverted-as-100-personnel-continue-search-on-day-4-watch-video/articleshow/136548403.cms",
+       "publishedAt": "2026-12-08T10:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market Today Live, December 8: Sensex at day's low, up 300 pts, Nifty holds 26,000 as Fed decision awaited; Data Patterns stock up 11%",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0R1N0ZpQWlIRHJCTWd4SWxEYkZ4ajFFaDd5Smg1SUVha0JkSGpTNjdVSlprQmFtRE9TZHFKR3ZHR1FvX0VBY240eWNtZmZnT0J3Tk93Yi1kcVgtODNMcjZ1RzJxampQMGtkeHFYWUE3c0RrMklvUTYybVN6cFZHOEs5UVkzVWx5YmlBaF9rbjRIcU1YWk84Rzd1UkNJcXlCRHc5Xzk5ZE5ONWFRYm4yazdhWTFKLXdLaGZVV3dsN0tJUnh4UUHSAcwBQVVfeXFMT0dZZnZlZE0wVGd2eXl4X190Vnc0emhWZDBrVHRGckNsV19tb05MRGJManFLRndPRTVJQnpHT0p4Ml9jalE2aml3emdKUXNBUVEwUFJIaVEtVHlUQnBOTmZIY29uMWJvSC1WTWp2TndTRTdIZ0NOdzVVa0ppSjJ6TXlZNF9rNFRVQ3JZS19PYkpWRXFuNngwSFlzYzd6YWxkZ1picDNtUmJzekJTME1Tb1ZLb21nX1dwOFNldkRYZE9xclpsOXd5UE94Mllj?oc=5",
+     "source": "BusinessLine",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T15:28+05:30",
+     "score": 7.46,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BusinessLine",
+       "title": "Stock Market Today Live, December 8: Sensex at day's low, up 300 pts, Nifty holds 26,000 as Fed decision awaited; Data Patterns stock up 11%",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0R1N0ZpQWlIRHJCTWd4SWxEYkZ4ajFFaDd5Smg1SUVha0JkSGpTNjdVSlprQmFtRE9TZHFKR3ZHR1FvX0VBY240eWNtZmZnT0J3Tk93Yi1kcVgtODNMcjZ1RzJxampQMGtkeHFYWUE3c0RrMklvUTYybVN6cFZHOEs5UVkzVWx5YmlBaF9rbjRIcU1YWk84Rzd1UkNJcXlCRHc5Xzk5ZE5ONWFRYm4yazdhWTFKLXdLaGZVV3dsN0tJUnh4UUHSAcwBQVVfeXFMT0dZZnZlZE0wVGd2eXl4X190Vnc0emhWZDBrVHRGckNsV19tb05MRGJManFLRndPRTVJQnpHT0p4Ml9jalE2aml3emdKUXNBUVEwUFJIaVEtVHlUQnBOTmZIY29uMWJvSC1WTWp2TndTRTdIZ0NOdzVVa0ppSjJ6TXlZNF9rNFRVQ3JZS19PYkpWRXFuNngwSFlzYzd6YWxkZ1picDNtUmJzekJTME1Tb1ZLb21nX1dwOFNldkRYZE9xclpsOXd5UE94Mllj?oc=5",
+       "publishedAt": "2026-12-08T15:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Not Pak's damaads': Khawaja Asif blames own officials after Balochistan mine attack",
+     "link": "https://timesofindia.indiatimes.com/world/pakistan/not-pakistans-sons-in-law-defence-minister-khawaja-asif-blames-own-officials-after-balochistan-mine-attack/articleshow/136555075.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Herald",
+      "India Today",
+      "Minute Mirror",
+      "News18",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:50+05:30",
+     "score": 7.07,
+     "summary": "Khawaja Asif, Pakistan's defence minister, has condemned the reluctance of civilian bureaucrats to serve in Balochistan. He underscored the sacrifices made by military personnel in this troubled region and urged civilian officials to share the risks faced by security forces. Asif warned that the recent Reko Diq attack poses a major threat to future investments in Pakistan and called for a united political front to…",
+     "image": "https://static.toiimg.com/photo/msid-136555115,imgsize-80298.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Not Pak's damaads': Khawaja Asif blames own officials after Balochistan mine attack",
+       "link": "https://timesofindia.indiatimes.com/world/pakistan/not-pakistans-sons-in-law-defence-minister-khawaja-asif-blames-own-officials-after-balochistan-mine-attack/articleshow/136555075.cms",
+       "publishedAt": "2026-12-08T14:50+05:30"
+      },
+      {
+       "source": "India Today",
+       "title": "Pak's own goal after blaming India, Khawaja Asif slams officials after Baloch attack",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWDVXcXFmTGRhZUZmLXJXUEFxdG5yRzdYdU1rVnhRUXdvSkZ1M3V3dXB3YlE3NGI1eW1tRHg0Yng5a0w1Sl9yTWJ6YVVDSXZZeFVqZWFmY0kxX2Y5NjVxck5Oblk0cVktNzFqdjJLbGNqSFBoYjVqZ2p0YTJXeXRuTUpLYVduMXlJUUljTzdIbmRzb0ZzNkc1SjlqMXA5XzRZRVRSZHlvUGJFaFhqNnRrSzNoRnl1dXRUaTJYWDhmdGo3amxXM2FXbzNaSnlqMjdyOFc2R1RR0gHbAUFVX3lxTE9tM21Uako2eF9wTzBTeF9FdWJzZ0tWaG1jTGpCU3VrSE5lS1lxSzg3R0tSOEE5ckItYkVTcU5WRHhRUXBLeEN5TmNLNk9BSnQyaWlCb0RfRUtNNFhkLV9lSlNpN3oxSmQtaEFKS29EOGdRNzJ6YXcxT05iM0ZPYUlOdm5mV3Z0OXBsLUxoUWlIcWYyOHB5MW5wTHpiUHpjMmx5bnR6bkZZZUtxaGdxN1RGM2JFZEkzNnVxR1JLVXZQTkh4aTBlY1I1VGVhU2NtOE5mbUNkM2t6QS02VQ?oc=5",
+       "publishedAt": "2026-12-08T12:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "12-year wait ends! Australia confirm two debutants, drop Hazlewood for NZ Test",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/12-year-wait-ends-australia-confirm-two-debutants-drop-josh-hazlewood-for-new-zealand-test/articleshow/136554321.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Fox Sports",
+      "ICC",
+      "The Age",
+      "Times of India",
+      "cricket.com.au"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:24+05:30",
+     "score": 6.92,
+     "summary": "Australia has made surprising selections for their upcoming Test against New Zealand, omitting Josh Hazlewood. Scott Boland has been included in the playing XI, highlighting a belief in his abilities. Additionally, Jack Clayton and Corey Rocchiccioli will make their Test debuts in this series opener. The captain, Pat Cummins, confirmed these choices while discussing the team's strategy and workload management.",
+     "image": "https://static.toiimg.com/photo/msid-136554461,imgsize-97622.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "12-year wait ends! Australia confirm two debutants, drop Hazlewood for NZ Test",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/12-year-wait-ends-australia-confirm-two-debutants-drop-josh-hazlewood-for-new-zealand-test/articleshow/136554321.cms",
+       "publishedAt": "2026-12-08T14:24+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Hazlewood dropped for Boland as Australia name two debutants for Perth Test",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFZwVjVEYmJpRXo3cVVwUEphV0F2VWdMLXVvV0ZIVWdOaHVUdUt5d0gtemhYektXX0VMS2V2UHJnc09nVFZvajN2VGhNQkhkY3lnT2E3MXh5Z3hHSjh4eXUzZlJLd3JSbGxXd3BHMFJCLWVpdldSSFl1WEp1QjJMeEZ5X0JUOGhobFVJbU52LXFFbklvNW5nQUg5Mm8wdGxpUFFoRFNlczhueG5oMlNaZDNCam5KdEVXT2IyTw?oc=5",
+       "publishedAt": "2026-12-08T14:01+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T14:00+05:30",
    "generatedAt": "2026-12-08T14:34+05:30",
@@ -29139,184 +29300,6 @@
        "title": "Rishabh Pant surpasses Ben Stokes to become leading six-hitter in WTC history",
        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOV0lRb2d0dnA3cFVpZTZJN2lwZ1V1LUZ3S1RSVnd0X1M0U1dSRXhzMER3SFIzQ3NoeUFMUXBreWtwRTUyLUZLN3hjSmk5aFZlNExJb1Jpb0lKQWtzTk5sT0VLT2QyQkxSc052Q3Z5ZjMxTXdaLVNUUXViaXdUaXhFUldsNUNNM2FwdDlob3NQZVBtZW04MGxwSTVGMnEzb3dMcUxYVWtJbHFJMm1yZkNRYmkzdzZxdnFQeC1adVc3SFZURkRraUdfMjV3SXl6VGkyT3RXYUNtV19xdGVzbUJLYnlQbmdtM2NHMWdoeVdmeU5zcGNlcWJOLTN5UGlDMVdlNndGWFJB?oc=5",
        "publishedAt": "2026-11-28T11:58+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T12:00+05:30",
-   "generatedAt": "2026-11-28T12:38+05:30",
-   "feeds": 16,
-   "headlines": 237,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "MensXP",
-      "NDTV",
-      "Pinkvilla",
-      "Rediff.com",
-      "Sacnilk",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-28T12:15+05:30",
-     "score": 12.69,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-28T12:15+05:30"
-      },
-      {
-       "source": "Pinkvilla",
-       "title": "Yeh Prem Mol Liya Opening Day Box Office: Ayushmann Khurrana and Sharvari starrer takes DULL start, collects Rs. 3.50 crore on Day 1",
-       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeEZCVkxLTXRzY2QzQkhnQUhWZTQ0YVJZbThVWE0xVnNMd3dhaFJHSzdvalZYeU9lSnQ4bmgtUVJ4YWJFYndPYXM2Yk1nbS1VVFVJTnhaRnFVWEtmdkZLZ2pCZnB5b1JtWjJQSHBqQWx1VUpzRm4yWFJHZm9ic043a0xSTXdjWThmLXdjaTd6T2FzNkt2SFVGemlGS1FwOUdqOGNkLVJidU1IVTBMZzk2YXFUeloyZmJmZTlsUXM1SnNHaFIxQ19zZVJrWndFMGFieVhPanB6bzJXTGEtelphWjF3WHZOQ1VPY3NLdk1JYXNJLWJYdkhobUlWTFZ0S3F2Q1ZZbGZid3VPd0lPWnJnZW5VUHVuVU3SAZwCQVVfeXFMTmpseWtwZ1ZETjhiRjhiYm5PUlBDNjViaXNvbV9EV21meE8xUFR1MldCTm5LRVBxU2t0WjUxV3RRSmRlLXM3b3lHakRCZXJDZ0RhNjJ2ZFkzWTBuY0U4ZDJYR3ZBMXZnOEd5OXpfM3I1a292cDd4dlV4bkpiZDRKWTBYdnNNd19qUlE5TnJtRkdEWnpJeTJ1dk0yaUFyQ2dHNjNVZ2ZXV05kTi1IOXBkWnJOLWhkN1pCTElCRFZHTU96QXhtNi13ZDhmakNvTmdmMHQtX21hMzVNSE55SHVkVzk0UFhfbzlCOExyWi0zaVNjbUdXNGhtNTV5ZERGa3k5NXRoVC00TWRoUUY0RjdXbjQtam9ucFJDUUEzc3M?oc=5",
-       "publishedAt": "2026-11-28T10:32+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Gunmaaster G9' box office collection day 1: Emraan Hashmi and Genelia Deshmukh's film opens at Rs 4.30 c",
-       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQSHJabzhkUlNWX2tmVUF5VEdTNk54NHNHbGJyeUx2Y25iaG1aVWFPV3lDdXp6QVBLeDV3bWNERFRvRzNFNUlqUUZtXzN3akFPQjF4NzhpZGtpdWVwMmhVRG1tdEcyYm51OXhBcV9oZkJTNGw5dU9FT1dycGVNUHNvOEtCZE9NYjNmVnU1eDJIRGdCYjNCQ3lvWmRRc2I0dDRYaXNFZU40QlY4VHg0RUg1R2JhbzdVLWFFRldzUjJwMkJGY2NYZ1U3RGtBbUpBWWdBSHpRWU1LZ09QX0ZiendybVZ4NVFBQnRoQXE2dXc3LTNpbEhzbzBRQXJIR3k2NmxBaXBXM2J5a25sN0V3dzktLTNmeURwWjZ5cUc2Y04xNXotdUg1c0Y1UE45QTJ4ZHI2V0x1QTNocG5IaGQ0cGZueVRxZ2ZVcjVaakpxek9qbEdmMnRJRFpnQ3UwM0IyU2ZZWUdzWVBR?oc=5",
-       "publishedAt": "2026-11-28T06:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-indian-man-carrying-gold-jewellery-in-car-shot-at-30-times-on-peru-highway/articleshow/136238886.cms",
-     "source": "Times of India",
-     "sources": [
-      "India News Network",
-      "India Today",
-      "Inshorts",
-      "NDTV",
-      "NewsBytes",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T10:32+05:30",
-     "score": 8.15,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136239843,imgsize-6124241.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-indian-man-carrying-gold-jewellery-in-car-shot-at-30-times-on-peru-highway/articleshow/136238886.cms",
-       "publishedAt": "2026-11-28T10:32+05:30"
-      },
-      {
-       "source": "India Today",
-       "title": "Video: Robbers ambush Indian man in Peru, spray bullets at car, flee with jewellery",
-       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX3VlOHNCdmxyWjB3bFN1UlMwbkp5Tk5YVGRTeGNlLXpNeHVCRDFLNHNBbVE3bmYzMlp4YXJ1SWRueFI0YVh5MXBiWVd3dkJkcjRsY1RTZUhpTnkxcy1vWFVqUGtRUFpab090WDFJZE5OUE4ySGxYcVZ3XzRDNUhuR3pUcWNnX2VfSVl5MGJaVVFhSEc4Y2E5eThKX1did0NwV1ZtZ0t3YkU5SzY3WDZHNVR5clVWcEVIbXozb0dmR2FPa1hHdThDS2JDUG9xNDlWT2JIYXFjaFczOGhUOGRBSk530gHnAUFVX3lxTE5lczFLc004OUdzVE5wWmlsNG1lUllqMzdiWWJPYXZWYmc5UFlsdHVrWTIxUER2S1BoU1J1TERIS1RMOE5RV1dhTXowMGlFTzNQSWt4U05wQWxZRmFScHlQZzBjODJ2b290ZGZCVkNFbHRrSERfUWtvZUdNTmdxdUFqUWJ1WWd6ckdDdlE0bGNDVEk2UDF2RGhiNzRyZDYyMVNnVFNCekc4Q0owMDJ1OEE4UlBzRFJYZkR4UjRTVUNVRmZxVk9SaUFRWm5FX3g1R2NmOHlNSEtMZGY1aDBtNHI3LVk1WUtjQQ?oc=5",
-       "publishedAt": "2026-11-28T08:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram row: 'Deepathoon' set for lamp lighting as preparations begin on hill",
-     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQTmNfSUVyV2FOX1JTQnVWR1pLSDJZUW1DVW00QTZlVTZmUEVMS0RzaWVQR2tYTzdFWGJ0NFdiR1NhSlJQRHJQT0ZKTGlsY1RxYkI1Qm9kRmJwb2hKcjl6VE1ZVXI2X3FKRzc3RWgteEZURGxjVURLV3NJVEx0T0xkY2k0YXN4TENid2d0d21TLUpNOGxQbTRPZ1N5T2VxU0dZQy16emhBRzdGZ0ItRXFiYXBmTDM3VlVxSHVXVnREVkdlMTJ3Yk9VOW1tNG5LbE10S29iaG9CQTE0WG5fdmhKX0ZHYzJGb3R4WTFmSGhDR19fR194MThicUtoN0pPWG5WVXlsNDladjM3WExoWFNISDFfSXhHTVpVOWNBZXU2UnB2UdIBqAJBVV95cUxOb3dhZjJSYkhKa2l1bUsxMVpJTDBCOGNUNC0zRzBidWdhTlN2WE5NVUxhcjd6OEFyNTdFcU5USzBQWl96bk5PeXNwU3lKZTJUaTJJMmJybXFTNzg1Ry04M0ZQWDc2YVUtWHpKekxpdWxhU293ZVpuOVhHWTB1WHRaTnF1REpiVks1dGxLOThEeFZGdkwtVC1NaUhkX1Q5R0FwNjA0Sm51b21yU1NIN1BYSnlxY0Zna0lHaW4zVUpvc3NHSzFNemhDbDladWJRWnRQejUtNUlYdWtPaGdsMDVXV2tEUzE4VXN1RWJmS1BDVDc2WktUUVdBLU1fZnUzUHZzN1RULVlFMEZleXhhUFNDb1ZKZHk0NXJfZWMwZzY5Zm9FaVhqaU1iWQ?oc=5",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T12:28+05:30",
-     "score": 7.47,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram row: 'Deepathoon' set for lamp lighting as preparations begin on hill",
-       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQTmNfSUVyV2FOX1JTQnVWR1pLSDJZUW1DVW00QTZlVTZmUEVMS0RzaWVQR2tYTzdFWGJ0NFdiR1NhSlJQRHJQT0ZKTGlsY1RxYkI1Qm9kRmJwb2hKcjl6VE1ZVXI2X3FKRzc3RWgteEZURGxjVURLV3NJVEx0T0xkY2k0YXN4TENid2d0d21TLUpNOGxQbTRPZ1N5T2VxU0dZQy16emhBRzdGZ0ItRXFiYXBmTDM3VlVxSHVXVnREVkdlMTJ3Yk9VOW1tNG5LbE10S29iaG9CQTE0WG5fdmhKX0ZHYzJGb3R4WTFmSGhDR19fR194MThicUtoN0pPWG5WVXlsNDladjM3WExoWFNISDFfSXhHTVpVOWNBZXU2UnB2UdIBqAJBVV95cUxOb3dhZjJSYkhKa2l1bUsxMVpJTDBCOGNUNC0zRzBidWdhTlN2WE5NVUxhcjd6OEFyNTdFcU5USzBQWl96bk5PeXNwU3lKZTJUaTJJMmJybXFTNzg1Ry04M0ZQWDc2YVUtWHpKekxpdWxhU293ZVpuOVhHWTB1WHRaTnF1REpiVks1dGxLOThEeFZGdkwtVC1NaUhkX1Q5R0FwNjA0Sm51b21yU1NIN1BYSnlxY0Zna0lHaW4zVUpvc3NHSzFNemhDbDladWJRWnRQejUtNUlYdWtPaGdsMDVXV2tEUzE4VXN1RWJmS1BDVDc2WktUUVdBLU1fZnUzUHZzN1RULVlFMEZleXhhUFNDb1ZKZHk0NXJfZWMwZzY5Zm9FaVhqaU1iWQ?oc=5",
-       "publishedAt": "2026-11-28T12:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "American Airlines Jets Clip Wings At Reagan National Airport",
-     "link": "https://www.ndtv.com/world-news/american-airlines-jets-clip-wings-at-reagan-national-airport-12387822#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "CNN",
-      "India Today",
-      "NDTV",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T10:55+05:30",
-     "score": 7.46,
-     "summary": "American Airlines Flight 638 clipped the wing of Flight 2152 while taxiing for departure at around 5:10 p.m. local time on Friday, the Federal Aviation Administration said.",
-     "image": "https://c.ndtvimg.com/2026-06/uuingud8_american-airlines_625x300_04_June_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "American Airlines Jets Clip Wings At Reagan National Airport",
-       "link": "https://www.ndtv.com/world-news/american-airlines-jets-clip-wings-at-reagan-national-airport-12387822#publisher=newsstand",
-       "publishedAt": "2026-11-28T10:55+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Two American Airlines planes clip wings while taxiing at Washington airport",
-       "link": "https://timesofindia.indiatimes.com/world/us/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-faa-to-probe/articleshow/136236334.cms",
-       "publishedAt": "2026-11-28T07:03+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Two American Airlines planes clip wings while taxiing at Washington airport; FAA to probe",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTGFnQ2YwREVpLUc0VmlBaTRYRXFWVExJcnNCNUs5cXNGck9hcjJDdHhRWHdxSWQ0WEtQYVE5SENnd3ZDRFdwZkpnbXRXNXd1d2ozMEtyUkNnNkVwX1Z4dUtBaWtXb24yWkxEdG9SZ0NDSXZ0cWVUTjd2SnZmUWVYUWprNkRnVFMxNUloTlBBY2dFYzJDa24xak9ZaHN3YzJUbUZQNGczdjBQNmZ1ZzY3djdHV3FaQjFIdFVrbHN6MTFNdzBJSHZkRnRyOXBIN2xnR0tqeFBzTVdRU09UMVRwVXctc0VwVzZQbURMbzBwZ2I?oc=5",
-       "publishedAt": "2026-11-28T07:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Putin commissions nuclear submarine carrying hypersonic missiles",
-     "link": "https://timesofindia.indiatimes.com/defence/international/russia-capable-of-building-powerful-nuclear-submarines-putin-unveils-new-weapon-carrying-hypersonic-missiles/articleshow/136238811.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "Anadolu Ajansı",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "Українські Національні Новини (УНН)"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T10:33+05:30",
-     "score": 6.73,
-     "summary": "Russian President Vladimir Putin oversaw the commissioning of a new nuclear-powered submarine called the Perm. This submarine is notable for being equipped with Russian-made Zircon hypersonic missiles. Putin stated that the navy will receive five additional submarines by 2030, enhancing its capabilities. The Perm is a fourth-generation submarine in the Yasen-M class designed for covert underwater operations.",
-     "image": "https://static.toiimg.com/photo/msid-136238922,imgsize-92890.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Putin commissions nuclear submarine carrying hypersonic missiles",
-       "link": "https://timesofindia.indiatimes.com/defence/international/russia-capable-of-building-powerful-nuclear-submarines-putin-unveils-new-weapon-carrying-hypersonic-missiles/articleshow/136238811.cms",
-       "publishedAt": "2026-11-28T10:33+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Russia capable of building powerful nuclear submarines': Putin unveils new weapon carrying hypersonic mi",
-       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWXB4OURCekR2X0IxMWdDTGc0VWJRNG93bDB1aVZ1WHZFbkY2TWh6YXFtdEE0LVVVSU9XcTB2eUFMU0dQaFZ4REpjYXY4UVBsMUtGYnJwbzZLVjJHeUM1T3ZNcDZvLW1RcWhaOTBuSTNVWWxSRzFNTk9EZVBzVkg3SUs2NHppX1BZV2M2YkpOcjY5RFdGR05CSHhXUzc4bWM2bVZRdTVXaTZpZ2NxanVUOHpadWVpUVJXci11dGNwZlpQZjh1VWFOQVhMdEh5SlRyeE9rVERiTm5fd0lxUURJZWNaN2E3cmRkSHNpTUZEN3JlbERZNFdyeEc4cWZQNzNJS0JSRi1UM0NRTDNnNkFzRmF0eGUyYVJRd3otSNIBogJBVV95cUxNYlNqV1loU3R1VHpWa2w0VU9uVEhQX1lOallxOXh6RXpMcXo1anNyTVhWWDdDcE5tVTloemVkWlVWNThlLTdfTDJ2ekNaUEZGaVZ4M2YzOXN3ZUFmQU9qWFFCUkNVVGR5VmFIVW14SnVyb3ZBT3YwenFlSEQ5MExGODFRYW9FMkw1M2dLQlVHT21ocXV4akFid2RYYlJ1cTZ3NWZ3Q25IZGtScTZTSTZyc1dCWlhiWVlwUC1qdWNtQnpYd2otT3lMS0RlUFFzWm5nek1TdXJGaDhqWENacFh2TEFKcU9zdHcySm0wMzZKd0lKRHVuc3lCWGRlMzIwY00yNTdPN0RpZ3prVlRoZTJ0V2Q3cGxhOWxEelZKaGtEYVdxQQ?oc=5",
-       "publishedAt": "2026-11-28T10:33+05:30"
       }
      ]
     }
