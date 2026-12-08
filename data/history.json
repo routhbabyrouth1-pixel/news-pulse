@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-09T00:28+05:30",
+ "updated": "2026-12-09T01:34+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T01:00+05:30",
+   "generatedAt": "2026-12-09T01:34+05:30",
+   "feeds": 16,
+   "headlines": 248,
+   "stories": [
+    {
+     "title": "Woman Gang-Raped Near Kolkata, Suspects Caught While Assaulting Another",
+     "link": "https://www.ndtv.com/india-news/woman-gang-raped-near-kolkata-suspects-caught-while-assaulting-another-woman-12436677#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Deccan Herald",
+      "Inshorts",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T00:05+05:30",
+     "score": 8.0,
+     "summary": "During the police operation, they rescued another woman from the field, who was allegedly being sexually assaulted and was trying to escape.",
+     "image": "https://c.ndtvimg.com/2022-12/0htt5beg_india-police-generic_625x300_23_December_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Woman Gang-Raped Near Kolkata, Suspects Caught While Assaulting Another",
+       "link": "https://www.ndtv.com/india-news/woman-gang-raped-near-kolkata-suspects-caught-while-assaulting-another-woman-12436677#publisher=newsstand",
+       "publishedAt": "2026-12-09T00:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+     "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T21:20+05:30",
+     "score": 7.79,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136566942,imgsize-57906.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUluYVNfekljMG91ZXpwRHItVWZudDdpOUxFNDNGYzJsSnFHSHp4MXY1blRXM1lzQkNXRkFtYlpsRzlBVHFTMGNJTkxJQ082UlR4el93b0JPaVkwVHVUSllQOXRTMklyeWdxcWNZYTllSXFXN2tWLWlZT3J4Z2psMy1lYkpiZ2JvS0hvVTAybHJTeUdnMzFQNnVNSXdETmZwOV9RSlBmZlVHdzM4bWtSNFQwajMzQ2pZdkZ0SDlvUWFFS3QyaTNyQ2pSSW9oRnEzTzQxVDV3?oc=5",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XTTA5bXZQbGlGM3RFSzFZSXlhUDFPZW13S3lkREFCUkZQV1VIZE9xUWRjUUpBNkxZVG03a1ZUNC1VaW5VZnM5NVhidXRlTkNTOWJ5N1ZKdGxTdWlWWmxleGRlSEpXenpyNEg1T2ZHby05Nl9iXzFMTlF3RzdKbHM?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "India Today",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T23:20+05:30",
+     "score": 7.13,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XTTA5bXZQbGlGM3RFSzFZSXlhUDFPZW13S3lkREFCUkZQV1VIZE9xUWRjUUpBNkxZVG03a1ZUNC1VaW5VZnM5NVhidXRlTkNTOWJ5N1ZKdGxTdWlWWmxleGRlSEpXenpyNEg1T2ZHby05Nl9iXzFMTlF3RzdKbHM?oc=5",
+       "publishedAt": "2026-12-08T23:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India relaxes financial terms for releasing bulk Scotch imports in UK trade dispute",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkNVSGhGVEx0TUtYb3JUM1dmNjFaNWlqRUhCX1ZlSUJFX0Z6VEh5TERucjIzR3JfNjdLUmNhdWxfVFRiaDlaM1VhRnlRbDU4b3Etb1hRbU8zVmVaQmFxaUlXU0lxcUFvcHcxMUpkVTVzUEFXMWJVTHFCSjl2Yy1YOHNWWkZVT1ZJRlRpeC15VlFXNEN6YkMzOURvYXJ4Zkt6NjZ6M195OGpoUVAybTdyOTZJZjh6Qmd1djhfdW5VcXI1TmM?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "ETLegalWorld",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T22:23+05:30",
+     "score": 6.97,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "India relaxes financial terms for releasing bulk Scotch imports in UK trade dispute",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkNVSGhGVEx0TUtYb3JUM1dmNjFaNWlqRUhCX1ZlSUJFX0Z6VEh5TERucjIzR3JfNjdLUmNhdWxfVFRiaDlaM1VhRnlRbDU4b3Etb1hRbU8zVmVaQmFxaUlXU0lxcUFvcHcxMUpkVTVzUEFXMWJVTHFCSjl2Yy1YOHNWWkZVT1ZJRlRpeC15VlFXNEN6YkMzOURvYXJ4Zkt6NjZ6M195OGpoUVAybTdyOTZJZjh6Qmd1djhfdW5VcXI1TmM?oc=5",
+       "publishedAt": "2026-12-08T22:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+     "link": "https://timesofindia.indiatimes.com/india/sonam-wangchuk-seeks-paper-ballots-across-nation-cites-ladakh-hill-council-polls/articleshow/136572290.cms",
+     "source": "Times of India",
+     "sources": [
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T00:17+05:30",
+     "score": 6.88,
+     "summary": "Sonam Wangchuk, a climate activist, proposed the replacement of EVMs with ballot papers during elections in India. He highlighted the recent Ladakh elections where low temperatures disabled EVMs, resulting in the use of paper ballots. This allowed for transparent results, showing Congress's victory over BJP, which received only 20 seats. Asgar Ali Karbalai emphasized that the election results reflect a strong…",
+     "image": "https://static.toiimg.com/photo/msid-136572349,imgsize-148100.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+       "link": "https://timesofindia.indiatimes.com/india/sonam-wangchuk-seeks-paper-ballots-across-nation-cites-ladakh-hill-council-polls/articleshow/136572290.cms",
+       "publishedAt": "2026-12-09T00:17+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlNtWmJBZXhnTnFfUDYwOE1SM2c3QlhOSzZaMVVuTjlKQ2ZFVGJIeE5CMGgxbWVNZTNoZ2pBM3c5SWM1VGttSlBrMFpnVjFGOW51b3h5aGFISWh6eUJBTHBDS1Etbk0wbm5yRnV2aTBpaXROWktPMXMtVDZudVZ4bmw5REtBWWdjekY4el9XclJnUTM3eGlVNlJOVXhyYzJCalllalJCSkVFRG5jX0RIY1lUUEt5VDRaeUNyWV85OXFFckpFQTdLVHJSZGFTbElmeVV6ZjJfN3hnTllvWHpLMjZR?oc=5",
+       "publishedAt": "2026-12-09T00:17+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T00:00+05:30",
    "generatedAt": "2026-12-09T00:28+05:30",
@@ -29226,168 +29375,6 @@
        "title": "India sees robust growth momentum, flags El Nino, West Asia risks",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWZ3WW40QXdLcVJLMlpJcVlhMnJjZktyXzhCajN5U2dibWxaR3dmUVBFQUxHU1RBQUlFUXlmcWhjZW51UElMRVRqSzltX0d2bGVKekZhblBqLV9JNHZxODAwdWtKYVJzbkJKS3FnOG43X2VVQVlhVDB5M29kQk82QUtWWEd5eVZrQ3h0UTIzd19jT3NmQTFWTFh1eWpFZEt5NkRmV2xWX2pnODlYc0NGYVpkdFl4YWJEMXM4OWk3NkhackhEbE04?oc=5",
        "publishedAt": "2026-11-28T17:35+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T20:00+05:30",
-   "generatedAt": "2026-11-28T20:19+05:30",
-   "feeds": 17,
-   "headlines": 314,
-   "stories": [
-    {
-     "title": "Ramayana Part 1 Box Office Collection Day 23: Ranbir Kapoor film crosses Rs 1,800 cr; sets $30 mn North America record",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "Telegraph India",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "www.theweek.in"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-28T20:02+05:30",
-     "score": 11.33,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana Part 1 Box Office Collection Day 23: Ranbir Kapoor film crosses Rs 1,800 cr; sets $30 mn North America record",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-       "publishedAt": "2026-11-28T20:02+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTJ6TDRTR3lJWldQS1RMTW8xeEFld2swelBORF9BcEJ5VGZkeTlZT1NsT0t2NTVjbU4yVE85dUZSQ3l0cTkxNTd5UUxJOVBMdG50Y3ZxVTBzaXA4c3lfQ2NUUDF3dnhhMW5RbG92TTVxZ1BnMzBBSWVRUElkaEZSa0xaeklpS1RxOHA0a1ZR?oc=5",
-       "publishedAt": "2026-11-28T18:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The News Minute",
-      "Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T20:06+05:30",
-     "score": 7.47,
-     "summary": "Rahul Gandhi alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country",
-     "image": "https://c.ndtvimg.com/2026-11/w0iivoyz7_rahul-gandhi-mk-stalin_625x300_28_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-       "publishedAt": "2026-11-28T20:06+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "\"Think About The Country\": Rahul Gandhi On DMK's Support For Delimitation",
-       "link": "https://www.ndtv.com/india-news/think-about-the-country-rahul-gandhi-on-dmks-support-for-delimitation-12389716#publisher=newsstand",
-       "publishedAt": "2026-11-28T19:57+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Number 850 represents murder of democracy': Rahul attacks BJP over delimitation",
-       "link": "https://timesofindia.indiatimes.com/india/blank-cheque-to-redraw-electoral-map-to-bjps-advantage-rahul-gandhi-on-delimitation-bill-top-quotes/articleshow/136247216.cms",
-       "publishedAt": "2026-11-28T18:14+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "How DMK changed its stand on delimitation",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/from-burning-the-bill-to-backing-it-how-dmk-changed-its-stand-on-the-controversial-delimitation/articleshow/136246565.cms",
-       "publishedAt": "2026-11-28T17:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Several students killed in blast beside Afghan school",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "The Hindu",
-      "Xinhua"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T19:45+05:30",
-     "score": 7.41,
-     "summary": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Several students killed in blast beside Afghan school",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-       "publishedAt": "2026-11-28T15:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'This is... alarming': some Amazon Kindle 2026 owners are reporting the backs of their ereaders are coming apart too easily",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT2RETF9DQzk0d0M3MkZNYWk4MHp1Z3ZlQXJCR2tLaUViWkZXZG1faUFtNS1zSHg2OF92a1RPdU1QRDdfUkJRNjZ4N2RFZU5VbW5WY2x6cWdFUGxYcXdsSG41NXJhYXNXbVozcHhINWVRY3J6bHRWX0pRcW5HV1FodXNUSnUwM0FnM1RBbDVnczMzMmF6dmZDTTFIX2liV3NNQ05OVUtuaktLcHV2TVhLZTZ4NGwxMUcyNUFVdHFiSFQ5ZzE5dWZtVnNSVEdUaXRZbVRGMDZub0JNVXBaaFg0NTFiVlRYRHVNMjJhZzEzY0w2LUJia2dRT3Y1am0?oc=5",
-     "source": "TechRadar",
-     "sources": [
-      "Android Authority",
-      "Android Police",
-      "Mezha.net",
-      "TechRadar",
-      "Wisevoter"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T18:00+05:30",
-     "score": 7.11,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "TechRadar",
-       "title": "'This is... alarming': some Amazon Kindle 2026 owners are reporting the backs of their ereaders are coming apart too easily",
-       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT2RETF9DQzk0d0M3MkZNYWk4MHp1Z3ZlQXJCR2tLaUViWkZXZG1faUFtNS1zSHg2OF92a1RPdU1QRDdfUkJRNjZ4N2RFZU5VbW5WY2x6cWdFUGxYcXdsSG41NXJhYXNXbVozcHhINWVRY3J6bHRWX0pRcW5HV1FodXNUSnUwM0FnM1RBbDVnczMzMmF6dmZDTTFIX2liV3NNQ05OVUtuaktLcHV2TVhLZTZ4NGwxMUcyNUFVdHFiSFQ5ZzE5dWZtVnNSVEdUaXRZbVRGMDZub0JNVXBaaFg0NTFiVlRYRHVNMjJhZzEzY0w2LUJia2dRT3Y1am0?oc=5",
-       "publishedAt": "2026-11-28T18:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as India land on thin ice",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSThUT2lYRE93X3RseXRMZnVaajVWLVlhT18zaVBHeEhmUFRoUFZkMTlfTFgtSWZqXzNSTndIQk9JVHR4SGc4OTB5NV9BTkdOa1FRc3lJd0ZkOXQ1X0ZmT2NoSHJhdXFrVE5IRlRFRU53ejdDTTU4VmNnRExIRzNhODh2a2owRWtGZmVNTDZJOENtY1R1aUNBdmhQLXJSdHptZ3VCRzNxcUw3S0Z3ekR2MUhR?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "BCCI",
-      "Cricbuzz",
-      "ICC",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T17:00+05:30",
-     "score": 6.95,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as India land on thin ice",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSThUT2lYRE93X3RseXRMZnVaajVWLVlhT18zaVBHeEhmUFRoUFZkMTlfTFgtSWZqXzNSTndIQk9JVHR4SGc4OTB5NV9BTkdOa1FRc3lJd0ZkOXQ1X0ZmT2NoSHJhdXFrVE5IRlRFRU53ejdDTTU4VmNnRExIRzNhODh2a2owRWtGZmVNTDZJOENtY1R1aUNBdmhQLXJSdHptZ3VCRzNxcUw3S0Z3ekR2MUhR?oc=5",
-       "publishedAt": "2026-11-28T17:00+05:30"
       }
      ]
     }
