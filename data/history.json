@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-08T21:33+05:30",
+ "updated": "2026-12-08T22:41+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T22:00+05:30",
+   "generatedAt": "2026-12-08T22:41+05:30",
+   "feeds": 16,
+   "headlines": 282,
+   "stories": [
+    {
+     "title": "Nine dead after boat capsizes in Bihar’s Sone river",
+     "link": "https://www.hindustantimes.com/india-news/nine-dead-five-missing-after-boat-capsizes-in-bihar-s-sone-river-101796738838277.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "News On AIR",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-08T21:13+05:30",
+     "score": 9.06,
+     "summary": "Three persons managed to swim to safety, while four were rescued and taken to the nearest government hospital",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/State-Disaster-Response-Force--SDRF--and-local-div_1796742671213_dM7B.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Nine dead after boat capsizes in Bihar’s Sone river",
+       "link": "https://www.hindustantimes.com/india-news/nine-dead-five-missing-after-boat-capsizes-in-bihar-s-sone-river-101796738838277.html",
+       "publishedAt": "2026-12-08T19:37+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Bihar boat tragedy leaves 9 dead, 4 injured",
+       "link": "https://economictimes.indiatimes.com/news/india/bihar-boat-tragedy-at-least-9-dead-4-injured-after-boat-carrying-16-people-capsizes-in-sone-river/articleshow/136563865.cms",
+       "publishedAt": "2026-12-08T19:29+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Bihar boat tragedy: 9 dead, including 5 children, after boat capsizes in Sone river",
+       "link": "https://timesofindia.indiatimes.com/city/patna/at-least-6-people-drown-as-boat-capsizes-in-bihars-sone-river/articleshow/136561020.cms",
+       "publishedAt": "2026-12-08T18:02+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Boat capsizes in Bihar’s Sone river, at least nine people dead",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzdJSVNGRmRKMzIwdFdId2EtSVVWUVJ3dVNmb2FJTmtCWXFGbm9yd3FLY1AyXzZtajVkalo3NTEwOGpwTmpZY1k1UFlkS2ZYdDBKSUZibHctZzROUVdCRTU4NW9QSUVaWDBtaG9KbDNTRmREa1JfOGJVZkN6RnNJQmpnTDBNbFlmVGtXVDAxdTNfM0x4RHBKcUEyR3VDZ9IBpAFBVV95cUxOUkpTOGdpbEx0QVpyX0dhUzNJamwyY0tkRGF2d1lyQVNXRW12TmZsc1lGV05FWUdhSjFtRzNqdVFCdjZNVkNlX3VzUmpMUk9WaFZuLW5lUjlueEV5UmNZbVRKel9fR0JZMXJ6QVUyZk9weXBfMURxWVNlYlFTbWdBeUNiemNtalJzeEJ2MUNvdkJELThrdGhncm5PRUZ0dTJtRklOaQ?oc=5",
+       "publishedAt": "2026-12-08T21:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "Dawn",
+      "NDTV",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T19:52+05:30",
+     "score": 7.03,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+       "publishedAt": "2026-12-08T19:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+     "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+     "source": "Times of India",
+     "sources": [
+      "ANI News",
+      "Deccan Herald",
+      "India Today",
+      "NDTV",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T21:20+05:30",
+     "score": 6.93,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136566942,imgsize-57906.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUluYVNfekljMG91ZXpwRHItVWZudDdpOUxFNDNGYzJsSnFHSHp4MXY1blRXM1lzQkNXRkFtYlpsRzlBVHFTMGNJTkxJQ082UlR4el93b0JPaVkwVHVUSllQOXRTMklyeWdxcWNZYTllSXFXN2tWLWlZT3J4Z2psMy1lYkpiZ2JvS0hvVTAybHJTeUdnMzFQNnVNSXdETmZwOV9RSlBmZlVHdzM4bWtSNFQwajMzQ2pZdkZ0SDlvUWFFS3QyaTNyQ2pSSW9oRnEzTzQxVDV3?oc=5",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Migratory birds': MEA dismisses B'desh claim that Indian drones violated its airspace",
+     "link": "https://timesofindia.indiatimes.com/india/migratory-birds-mea-dismisses-bangladesh-claim-indian-drones-violated-its-airspace/articleshow/136561627.cms",
+     "source": "Times of India",
+     "sources": [
+      "DW.com",
+      "India Today",
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T18:12+05:30",
+     "score": 6.63,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136561663,imgsize-71002.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Migratory birds': MEA dismisses B'desh claim that Indian drones violated its airspace",
+       "link": "https://timesofindia.indiatimes.com/india/migratory-birds-mea-dismisses-bangladesh-claim-indian-drones-violated-its-airspace/articleshow/136561627.cms",
+       "publishedAt": "2026-12-08T18:12+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Migratory birds': MEA dismisses Bangladesh claim Indian drones violated its airspace",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc0c0V3Q5cldUTnp1ZnpBZ05vY2p2REd5dy1KN0dWLU96bFJQTmlSZ3V4dFR3aWl5bUxDelpDMnhYNjhXRzlGcHJJRW1yZ0E2aEFWdnJBOHJvMDh1RFB0djZQM0VoOFhNZzE4Ty1kRjhfcFVMY0stQU5IRkU1ZXVRSkVDd2lzY1VsQzhXMXNIR3UxTlBYdGI2V3l1dE9KTEFaaDBDYXFQQ2FGMlR5T3A1SXVuSDFYNXBiY1dBQmxSZUUwLWJnMzFHc09sU0MxWE5BVkxTek1pVS1hcEdBTUlmMnFmajk?oc=5",
+       "publishedAt": "2026-12-08T18:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Absurd tactics to cover up failures': India rejects Pak's Balochistan attack claim",
+     "link": "https://timesofindia.indiatimes.com/india/absurd-tactics-to-cover-up-own-failures-mea-rejects-pakistans-balochistan-attack-claim-slams-strikes-on-afghanistan/articleshow/136561881.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Times of India",
+      "ThePrint",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T18:22+05:30",
+     "score": 6.43,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136561919,imgsize-1199290.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Absurd tactics to cover up failures': India rejects Pak's Balochistan attack claim",
+       "link": "https://timesofindia.indiatimes.com/india/absurd-tactics-to-cover-up-own-failures-mea-rejects-pakistans-balochistan-attack-claim-slams-strikes-on-afghanistan/articleshow/136561881.cms",
+       "publishedAt": "2026-12-08T18:22+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Absurd tactics to cover up own failures': MEA rejects Pakistan's Balochistan attack claim, slams strikes",
+       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNa3JZdlRuNUI3dWFENlJleGVsTklYYXhHRXZVajQxcHg4LVJ0dXFXem9admhWYUl5c3FwVmNUcnZrQWZEWUhycWdZT3g1U1NGLXkxb1MxX3UwaWRnYWk4ZDdoaDhqZWdIMzB5ZUVfOHdEX3lKUlFydWIyWTFmcGZ4bFpvNS04QlEyeVhkdFlLT1JROWZ5OWlYbks5Z2JLUVlEMWFTZUlRRDJYdHBMNmtKWnl2dV9USHZCYlBuVWJUaGdYZS1fa2xxZHYzTmNhbVFOY2hueUVFd1laN1ZUQUN3NGc5cUwyZ09mWEZNOTIxcnppTkk0b2FWR0E1QlBkcnliTUMtRHRobDk1MHBjUG1LOQ?oc=5",
+       "publishedAt": "2026-12-08T18:22+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T21:00+05:30",
    "generatedAt": "2026-12-08T21:33+05:30",
@@ -29223,178 +29399,6 @@
        "title": "'Vetrivel, Veeravel': Historic lighting of Deepam, emotional celebrations captured in 9 videos",
        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjZrak1EN2hkTlphS0lJQy1ieHJHTUQ5eEE1WE1iMHdxZEFHa3lNRDVrbXRrSGdQRFNkNkNCNjhLR281ZjFTc1lFb2hjdjB2dFZYd0J5RzFpUUphT04xN0hpSlFyQUVFX0JoQ0VSTEpSVUFXeXBNNnN4V09BVS1ZMzl4Y2JGbHRacTBteXlMdFF2ZGJneWFDd2hCeXU4aFlvQ05UU0JrUFZkaXZDTjZlN3VzcjBvNnVmRVNEY245dWc4U2lRSzZjVHJOdlpTZFIxY0ozSVp4VmVIY2dzTDdVMWRnRnZTUk5FNDNTT0ZB?oc=5",
        "publishedAt": "2026-11-28T18:24+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T18:00+05:30",
-   "generatedAt": "2026-11-28T18:26+05:30",
-   "feeds": 15,
-   "headlines": 275,
-   "stories": [
-    {
-     "title": "I've searched the internet to find the 65 best Black Friday laptop deals from Apple, Dell, Asus, HP, and more",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Android Authority",
-      "Android Police",
-      "BigGo Finance",
-      "Gizmodo",
-      "Mashable",
-      "PC Gamer",
-      "PC Guide",
-      "PCMag",
-      "SoundGuys",
-      "Tampa Bay 28",
-      "TechRadar"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-28T13:47+05:30",
-     "score": 11.35,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "I've searched the internet to find the 65 best Black Friday laptop deals from Apple, Dell, Asus, HP, and more",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-       "publishedAt": "2026-11-28T13:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "India Today",
-      "MensXP",
-      "NDTV",
-      "Sacnilk",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-28T18:10+05:30",
-     "score": 10.26,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-28T18:10+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana Part 1 Box Office Collection Day 23: Ranbir Kapoor film loses 8,800 shows, yet to break even despite earning Rs 1,790 cr",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-       "publishedAt": "2026-11-28T18:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram row LIVE: Karthigai lamp lit at 'deepathoon'; Supreme Court appointed retired Judges oversee the ceremony",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Frontline Magazine",
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T18:20+05:30",
-     "score": 9.48,
-     "summary": "Supreme Court declared that Executive authorities had wilfully disobeyed the orders of the court over the failure to light the ceremonial Karthigai Deepam at the disputed stone pillar on Thirupparankundram",
-     "image": "https://th-i.thgim.com/public/incoming/dqwicm/article71754525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2017.13.28.jpeg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram row LIVE: Karthigai lamp lit at 'deepathoon'; Supreme Court appointed retired Judges oversee the ceremony",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-       "publishedAt": "2026-11-28T18:20+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "In Supreme Court-Appointed Judges' Presence, Deepam Lit On Madurai Hilltop Pillar",
-       "link": "https://www.ndtv.com/india-news/in-supreme-court-appointed-judges-presence-deepam-lit-on-madurai-hilltop-pillar-12389046#publisher=newsstand",
-       "publishedAt": "2026-11-28T17:35+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Karthigai Deepam lighting LIVE: Ceremonial lamp lit on Madurai hilltop under SC-appointed judges' watch",
-       "link": "https://www.hindustantimes.com/india-news/karthigai-deepam-lighting-live-updates-deepathoon-pillar-thirupparankundram-hill-madurai-tvk-supreme-court-tamil-nadu-101795857165277.html",
-       "publishedAt": "2026-11-28T15:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "[Out] RSSB CET 12th Level Admit Card 2026 Live: राजस्थान CET एडमिट कार्ड recruitment.rajasthan.gov.in जारी, हॉल टिकट डाउनलोड करें",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc1RhcGJIQkZZcl9nN3V5dVFDNzVCMW9LcEpZM3BUSDhwWXBlLUNrdU42X2JWVGxrRHB2UGVlcVU4cC1VU2h0VmNqdUlOLXg5b1NJMHRpOFMyUHBPTDRhTXVnZWY0a0NIOEkza0s4MnRBbnNxRmxfa3NTVERGaHFJM1F4Qk4wNFcwTDJfcGNTZEQ4X3haaDdYNjRmVEdlMkNscy1qNFJXTHFJazZ5UGRVRFczaHBETFJkSW1wV09iY2g3MnVxNl9LRmxFeEF6NHVCTElRM3BaMTRXN3lZdXZrM0xiU1VScXFkeXRVenRB0gH0AUFVX3lxTFBmUlBvZ2VZbGdnQTVJV21nSjkzNTdVZXVuUG44elNqWE1fYzhvSDdQTTNmNGZxOEhfVEc5NFdnMGNtZk5aaFp5LURPak1VcnFaMGVIaWRYMk1Ielo3OFZJZ19jWUZQVUc1WTAyVTQ2MXY5VTdjMDF5NjU5STVtT1NWMzR4LUFRUTJNclBRNlVNN1RBTTZ5Z0RDQVhUTU42UW5HamVMSTdXdHQ3QVQta2l0dmk4dlNfdEc3c1RIdXNyTmV6bHprVkxra1EyM2JHTUk4cS1GWktkakJGWnJWNXJFRUZ4ZXFhZGx5STBKMmZFaDU5M3c?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "AglaSem News",
-      "Careers360",
-      "Dainik Bhaskar",
-      "Inshorts",
-      "Jagran Josh",
-      "News18 Hindi",
-      "Telegraph India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T16:23+05:30",
-     "score": 7.71,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "[Out] RSSB CET 12th Level Admit Card 2026 Live: राजस्थान CET एडमिट कार्ड recruitment.rajasthan.gov.in जारी, हॉल टिकट डाउनलोड करें",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc1RhcGJIQkZZcl9nN3V5dVFDNzVCMW9LcEpZM3BUSDhwWXBlLUNrdU42X2JWVGxrRHB2UGVlcVU4cC1VU2h0VmNqdUlOLXg5b1NJMHRpOFMyUHBPTDRhTXVnZWY0a0NIOEkza0s4MnRBbnNxRmxfa3NTVERGaHFJM1F4Qk4wNFcwTDJfcGNTZEQ4X3haaDdYNjRmVEdlMkNscy1qNFJXTHFJazZ5UGRVRFczaHBETFJkSW1wV09iY2g3MnVxNl9LRmxFeEF6NHVCTElRM3BaMTRXN3lZdXZrM0xiU1VScXFkeXRVenRB0gH0AUFVX3lxTFBmUlBvZ2VZbGdnQTVJV21nSjkzNTdVZXVuUG44elNqWE1fYzhvSDdQTTNmNGZxOEhfVEc5NFdnMGNtZk5aaFp5LURPak1VcnFaMGVIaWRYMk1Ielo3OFZJZ19jWUZQVUc1WTAyVTQ2MXY5VTdjMDF5NjU5STVtT1NWMzR4LUFRUTJNclBRNlVNN1RBTTZ5Z0RDQVhUTU42UW5HamVMSTdXdHQ3QVQta2l0dmk4dlNfdEc3c1RIdXNyTmV6bHprVkxra1EyM2JHTUk4cS1GWktkakJGWnJWNXJFRUZ4ZXFhZGx5STBKMmZFaDU5M3c?oc=5",
-       "publishedAt": "2026-11-28T16:23+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Got ourselves into a hole': DK slams catching as collapse puts follow-on in sight",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/weve-got-ourselves-into-a-hole-dinesh-karthik-slams-indias-catching-as-batting-collapse-puts-follow-on-in-sight/articleshow/136245128.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Moneycontrol.com",
-      "The Indian Express",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T16:54+05:30",
-     "score": 7.12,
-     "summary": "In the ongoing Christchurch Test, Team India finds itself struggling against New Zealand, with former keeper Dinesh Karthik pointing out inefficient catching as a pivotal issue. After missing some vital catches, Indian side trails in the match, with their batting lineup also underwhelming. This dual pressure raises alarms about the possibility of a follow-on, casting doubt on India's journey to the WTC final.",
-     "image": "https://static.toiimg.com/photo/msid-136245408,imgsize-364729.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Got ourselves into a hole': DK slams catching as collapse puts follow-on in sight",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/weve-got-ourselves-into-a-hole-dinesh-karthik-slams-indias-catching-as-batting-collapse-puts-follow-on-in-sight/articleshow/136245128.cms",
-       "publishedAt": "2026-11-28T16:54+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'We've got ourselves into a hole': Dinesh Karthik slams India's catching as batting collapse puts follow-",
-       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQT1hFVkU0SkpNcmVjaUFpNmJ2bFlBS1E5bVhSTTc2VmNnZGZrUlhSdC1UR1prcGpiUUo1VElHY1JTeENETkJqdEpSaWRRSWlmczRxb3d2dWJjZXRMWTZ4LWZHcm5LN2NHZ1RoOFQ2SE92ZVB2UktINDgxWm1TMkFFUDQxd3p5aXFxcU1FNW8tZjJoRnVZUWZjbm8xZ3lWTVNKSzdRazlLQk9qbHg5MER3WGd4eDg0VVIteVQ3dVN3ZFlxRHM4UzVhYVdqaDd4OHE4UmwtTnEtdXpQeGM2M09jUlhZR25uX1pBQW1xZi1FejZqZE1JOFBaMDBIVHFfZ29KemZ1ejdVa0xBNFIzUkdJQlJDZUlQa2dRQ3I2T2U5VVMtSzNJWFZGUzJ3M1NhUkdfTDVn?oc=5",
-       "publishedAt": "2026-11-28T16:54+05:30"
       }
      ]
     }
