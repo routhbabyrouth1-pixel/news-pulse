@@ -1,6 +1,165 @@
 {
- "updated": "2026-12-08T22:41+05:30",
+ "updated": "2026-12-09T00:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T00:00+05:30",
+   "generatedAt": "2026-12-09T00:28+05:30",
+   "feeds": 16,
+   "headlines": 258,
+   "stories": [
+    {
+     "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in NY",
+     "link": "https://timesofindia.indiatimes.com/world/us/us-rep-alexandria-ocasio-cortez-announces-2028-senate-bid-to-succeed-chuck-schumer-in-new-york/articleshow/136563664.cms",
+     "source": "Times of India",
+     "sources": [
+      "AP News",
+      "C-SPAN",
+      "CNN",
+      "Politico",
+      "The Guardian",
+      "The New York Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-08T19:22+05:30",
+     "score": 8.9,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136563760,imgsize-1323279.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in NY",
+       "link": "https://timesofindia.indiatimes.com/world/us/us-rep-alexandria-ocasio-cortez-announces-2028-senate-bid-to-succeed-chuck-schumer-in-new-york/articleshow/136563664.cms",
+       "publishedAt": "2026-12-08T19:22+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in New York",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclFRaXc0djZuZk9RYXIyOU9FNUZJdDlTVHp4c3FzMFFHSWJORFZXcXM3eGpZaEtaa0JIZHh4bHE2NC1xaVB1eTZoNlRlVVhSOGdBZktFeXRnNVQ5ZnphX3lXWVF0QWhoQ2doaUEwRmtqeEdZLXlIdmRzM0ZYelhsRlFEMnJaUEdKcGJsX2xUc096TDdhal96blN2RVA3LWkyRG1MWWtyNmVWTGVxdVNwRGplSDRaci1IcHFYcnRQNWE0MWloSVMwenNzck43dmdPUVhNRHpUdmU3X1cycTRLNzNZbVgwUzc3UVdXRE53VTlFVDdRdjBMQtIB_gFBVV95cUxQRHo4WE9sUGtfUU1oRmZDQ0lXN2JxV0NOMGszSUlIVXliNmwtNmlJNW1zSHpnaUJXXzNGUTh1NzhIaXU4MWJmV0t0dWJqeUtXamxCZUpCY0dKRWtzRTkxbzV4aEVMX2FGWUNNLUlHZkh5TUt2b3ZNTFc4bDhNamRkRy16Q0o3MENOdEhpY1d2Y2gtSmJDWFZMbWlzMnJqTVI5S29DaFFhbjhDSjJ3NklRMXZCdW1GRFV2aXVuUjAtTG9zU25Fa3phQTJOZnJaYWxnbFBvNDAtemZIbXBZdnRQX0JHY1FYckllb1czNmtpbndudndOa2ZBRDhCYXo0Zw?oc=5",
+       "publishedAt": "2026-12-08T19:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Arab News",
+      "Dawn",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu",
+      "ThePrint",
+      "TheWire.in"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-08T19:52+05:30",
+     "score": 8.42,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+       "publishedAt": "2026-12-08T19:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkE0MHVuMC1ZVEhyV203ejZBQ0VvVDNuZlRyRzdteURSN2Q1aGlxc1ZZbmlqN3ozOVowS3RnT3lBWTBGSS1uc29DVFl4TTBrRnhlVVdHWWxVRC0wa2JRbWpMb1lJZ0JyYW5wQ0VDMHRXVVhOUjlZVTFYM2wyUW52Y3FZS0YwbUx1Z0wzZlBWYlBROEpFZ2RkeWdlVGJyU3NNVGRKS3hsU2xkR1VMTngyWg?oc=5",
+     "source": "TechCrunch",
+     "sources": [
+      "Beebom Gadgets",
+      "TechCrunch",
+      "TechRadar",
+      "The Verge",
+      "TradingView"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T21:30+05:30",
+     "score": 7.0,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "TechCrunch",
+       "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkE0MHVuMC1ZVEhyV203ejZBQ0VvVDNuZlRyRzdteURSN2Q1aGlxc1ZZbmlqN3ozOVowS3RnT3lBWTBGSS1uc29DVFl4TTBrRnhlVVdHWWxVRC0wa2JRbWpMb1lJZ0JyYW5wQ0VDMHRXVVhOUjlZVTFYM2wyUW52Y3FZS0YwbUx1Z0wzZlBWYlBROEpFZ2RkeWdlVGJyU3NNVGRKS3hsU2xkR1VMTngyWg?oc=5",
+       "publishedAt": "2026-12-08T21:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google launches Nano Banana 3 with precise creative control, hi-resolution output & more",
+     "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-nano-banana-3-with-precise-creative-control-hi-resolution-output-and-more-ceo-sundar-pichai-shares-photos-in-a-swipeable-carousel/articleshow/136569904.cms",
+     "source": "Times of India",
+     "sources": [
+      "9to5Google",
+      "Bloomberg.com",
+      "The Times of India",
+      "Times of India",
+      "WIRED",
+      "blog.google"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T23:02+05:30",
+     "score": 6.93,
+     "summary": "Google has unveiled the Nano Banana 3, a game-changer in image editing innovation. Tailored for designers and creators, it offers remarkable features like object isolation and transparent background generation. With seamless integration into leading software such as Adobe and Figma, the Nano Banana 3 enhances user flexibility and ensures a streamlined creative journey, ultimately transforming the way visuals are…",
+     "image": "https://static.toiimg.com/photo/msid-136570080,imgsize-229702.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Google launches Nano Banana 3 with precise creative control, hi-resolution output & more",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-nano-banana-3-with-precise-creative-control-hi-resolution-output-and-more-ceo-sundar-pichai-shares-photos-in-a-swipeable-carousel/articleshow/136569904.cms",
+       "publishedAt": "2026-12-08T23:02+05:30"
+      },
+      {
+       "source": "9to5Google",
+       "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HX0psdzNxbkhwTzZJOHpvcEo1eU9iazRmOHNmbTdyU2VnU1lRQlFCVlM4T3Y1bmRPOFdjdjV2b0V2SndTZGljSDRMYUJsOU4yN3dQcVJZOTlVUGdrWDR2ZGZDa3NOQQ?oc=5",
+       "publishedAt": "2026-12-08T22:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+     "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "The New Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T21:20+05:30",
+     "score": 6.85,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136566942,imgsize-57906.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://timesofindia.indiatimes.com/india/indias-big-anti-terror-move-nia-declares-hafiz-saeed-7-others-fugitives/articleshow/136566879.cms",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "India's big anti-terror move: NIA declares Hafiz Saeed, 7 others fugitives",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUluYVNfekljMG91ZXpwRHItVWZudDdpOUxFNDNGYzJsSnFHSHp4MXY1blRXM1lzQkNXRkFtYlpsRzlBVHFTMGNJTkxJQ082UlR4el93b0JPaVkwVHVUSllQOXRTMklyeWdxcWNZYTllSXFXN2tWLWlZT3J4Z2psMy1lYkpiZ2JvS0hvVTAybHJTeUdnMzFQNnVNSXdETmZwOV9RSlBmZlVHdzM4bWtSNFQwajMzQ2pZdkZ0SDlvUWFFS3QyaTNyQ2pSSW9oRnEzTzQxVDV3?oc=5",
+       "publishedAt": "2026-12-08T21:20+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T22:00+05:30",
    "generatedAt": "2026-12-08T22:41+05:30",
@@ -29229,176 +29388,6 @@
        "title": "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as India land on thin ice",
        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSThUT2lYRE93X3RseXRMZnVaajVWLVlhT18zaVBHeEhmUFRoUFZkMTlfTFgtSWZqXzNSTndIQk9JVHR4SGc4OTB5NV9BTkdOa1FRc3lJd0ZkOXQ1X0ZmT2NoSHJhdXFrVE5IRlRFRU53ejdDTTU4VmNnRExIRzNhODh2a2owRWtGZmVNTDZJOENtY1R1aUNBdmhQLXJSdHptZ3VCRzNxcUw3S0Z3ekR2MUhR?oc=5",
        "publishedAt": "2026-11-28T17:00+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T19:00+05:30",
-   "generatedAt": "2026-11-28T19:31+05:30",
-   "feeds": 13,
-   "headlines": 233,
-   "stories": [
-    {
-     "title": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T19:23+05:30",
-     "score": 7.73,
-     "summary": "Rahul Gandhi alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country",
-     "image": "https://static.toiimg.com/photo/msid-136247259,imgsize-38480.cms",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-       "publishedAt": "2026-11-28T19:23+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Number 850 represents murder of democracy': Rahul attacks BJP over delimitation",
-       "link": "https://timesofindia.indiatimes.com/india/blank-cheque-to-redraw-electoral-map-to-bjps-advantage-rahul-gandhi-on-delimitation-bill-top-quotes/articleshow/136247216.cms",
-       "publishedAt": "2026-11-28T18:14+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "How DMK changed its stand on delimitation",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/from-burning-the-bill-to-backing-it-how-dmk-changed-its-stand-on-the-controversial-delimitation/articleshow/136246565.cms",
-       "publishedAt": "2026-11-28T17:50+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "\"Our 3 MPs Will Vote In Favour\": BRS Announces Support For Delimitation Bill",
-       "link": "https://www.ndtv.com/india-news/our-3-mps-will-vote-in-favour-brs-announces-support-for-delimitation-bill-12389126#publisher=newsstand",
-       "publishedAt": "2026-11-28T17:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Frontline Magazine",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T19:29+05:30",
-     "score": 7.49,
-     "summary": "To ensure compliance and maintain order, the Supreme Court had placed the security of the hillock under the control of the Central Reserve Police Force (CRPF)",
-     "image": "https://th-i.thgim.com/public/incoming/dqwicm/article71754525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2017.13.28.jpeg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece",
-       "publishedAt": "2026-11-28T19:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India failed to build partnerships in second Test, admits Bahutule",
-     "link": "https://www.thehindu.com/sport/cricket/india-failed-to-build-partnerships-in-second-test-admits-bahutule/article71754187.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Cricbuzz",
-      "ICC",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T17:40+05:30",
-     "score": 7.19,
-     "summary": "India spin bowling coach Sairaj Bahutule says the batters could not convert starts in the second Test against New Zealand in Christchurch, while dropped catches and wide lines also hurt as India slipped to 116 for six in reply to 356",
-     "image": "https://th-i.thgim.com/public/incoming/n8517g/article71754210.ece/alternates/LANDSCAPE_1200/INDIA%20Afghanistan%20ODI%2026.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "India failed to build partnerships in second Test, admits Bahutule",
-       "link": "https://www.thehindu.com/sport/cricket/india-failed-to-build-partnerships-in-second-test-admits-bahutule/article71754187.ece",
-       "publishedAt": "2026-11-28T17:40+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as India land on thin ice",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSThUT2lYRE93X3RseXRMZnVaajVWLVlhT18zaVBHeEhmUFRoUFZkMTlfTFgtSWZqXzNSTndIQk9JVHR4SGc4OTB5NV9BTkdOa1FRc3lJd0ZkOXQ1X0ZmT2NoSHJhdXFrVE5IRlRFRU53ejdDTTU4VmNnRExIRzNhODh2a2owRWtGZmVNTDZJOENtY1R1aUNBdmhQLXJSdHptZ3VCRzNxcUw3S0Z3ekR2MUhR?oc=5",
-       "publishedAt": "2026-11-28T17:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "7 Killed, Over 90 Injured In Explosion At School In Afghanistan",
-     "link": "https://www.ndtv.com/world-news/7-killed-over-90-injured-in-explosion-at-school-in-afghanistan-12388797#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T16:23+05:30",
-     "score": 6.98,
-     "summary": "Initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, occurred due to negligence at the depot storing explosives belonging to mining companies, an official said.",
-     "image": "https://c.ndtvimg.com/2024-09/kfim27vg_kabul-blast-generic_625x300_02_September_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "7 Killed, Over 90 Injured In Explosion At School In Afghanistan",
-       "link": "https://www.ndtv.com/world-news/7-killed-over-90-injured-in-explosion-at-school-in-afghanistan-12388797#publisher=newsstand",
-       "publishedAt": "2026-11-28T15:55+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Several students killed in blast beside Afghan school",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-       "publishedAt": "2026-11-28T15:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Vetrivel, Veeravel': Historic lighting of Deepam, celebrations captured in videos",
-     "link": "https://timesofindia.indiatimes.com/india/vetrivel-veeravel-historic-lighting-of-deepam-emotional-celebrations-captured-in-9-videos/articleshow/136246533.cms",
-     "source": "Times of India",
-     "sources": [
-      "Bar and Bench",
-      "Frontline Magazine",
-      "NDTV",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T18:24+05:30",
-     "score": 6.56,
-     "summary": "On Saturday, Madurai devotees witnessed the lighting of the Karthigai Deepam at Thiruparankundram hill. This ceremony took place under the supervision of Supreme Court-appointed judges. A significant gathering celebrated the event while following strict security measures and guidelines. A devotee expressed concerns over previous noncompliance with the Supreme Court's orders. Prime Minister Narendra Modi also…",
-     "image": "https://static.toiimg.com/photo/msid-136247527,imgsize-19702920.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Vetrivel, Veeravel': Historic lighting of Deepam, celebrations captured in videos",
-       "link": "https://timesofindia.indiatimes.com/india/vetrivel-veeravel-historic-lighting-of-deepam-emotional-celebrations-captured-in-9-videos/articleshow/136246533.cms",
-       "publishedAt": "2026-11-28T18:24+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Vetrivel, Veeravel': Historic lighting of Deepam, emotional celebrations captured in 9 videos",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjZrak1EN2hkTlphS0lJQy1ieHJHTUQ5eEE1WE1iMHdxZEFHa3lNRDVrbXRrSGdQRFNkNkNCNjhLR281ZjFTc1lFb2hjdjB2dFZYd0J5RzFpUUphT04xN0hpSlFyQUVFX0JoQ0VSTEpSVUFXeXBNNnN4V09BVS1ZMzl4Y2JGbHRacTBteXlMdFF2ZGJneWFDd2hCeXU4aFlvQ05UU0JrUFZkaXZDTjZlN3VzcjBvNnVmRVNEY245dWc4U2lRSzZjVHJOdlpTZFIxY0ozSVp4VmVIY2dzTDdVMWRnRnZTUk5FNDNTT0ZB?oc=5",
-       "publishedAt": "2026-11-28T18:24+05:30"
       }
      ]
     }
