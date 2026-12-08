@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-09T04:28+05:30",
+ "updated": "2026-12-09T05:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T05:00+05:30",
+   "generatedAt": "2026-12-09T05:28+05:30",
+   "feeds": 16,
+   "headlines": 143,
+   "stories": [
+    {
+     "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T02:47+05:30",
+     "score": 8.05,
+     "summary": "Afghanistan's Ministry of Defence has reported conducting airstrikes in Pakistan in retaliation for a prior military action. This escalation follows a Pakistani operation targeting militants in the western Afghan province of Nimroz. Both countries have accused each other of cross-border attacks and undermining security. Pakistan's Prime Minister mentioned significant militant casualties in their operation against…",
+     "image": "https://static.toiimg.com/photo/msid-136573652,imgsize-101692.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
+       "publishedAt": "2026-12-09T02:29+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+       "publishedAt": "2026-12-09T02:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "Moneycontrol.com",
+      "National Security Agency (NSA) (.gov)",
+      "OpenAI",
+      "Reuters",
+      "The Guardian"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T04:07+05:30",
+     "score": 6.94,
+     "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed…",
+     "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+       "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+       "publishedAt": "2026-12-09T04:07+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Anthropic bans its Claude AI from attempts to break cryptography",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0EtUEtUZmlFYWZCcVVoT0FNc3AxVGJxSEliYld2NUdfNWxjeHZUQWY1VklpOFJDN1lHbVlvMDRDaVgyZ1ZhdDRrelZTb1pjZHQ4dF94STdzSjItamJPY1FjTmtGeVhWTGZFY20xMDBxSHRSNU9uNGo4Rjh5S2dDcWVRWUxJcmpBc2EyUVdwU3J0VnJrTnhqbUZ5UVNueGNGelpRaDg3U0U4dWZkRC1ONUNtN1dRMmtmSElYWnBRZTEySkpiLVYw0gHMAUFVX3lxTE41QTdQbjQ5SzJEZzRyTFZYcmZOaHczY2taRkt6c1BIa2NQdko4bWQtYXVfVDhsYmljR2tGZXhHaFFiXzE2UG9DSG1mcnV2TjdBYUpSdjRMNkIxY3pfSU1rY3JGZUxPTzUyOWJEOHJONDdENWFQc2p5LW03cmhfRktvMWk3NEY3YUFlMEY1WXBiMGsyWGljaUQtSmpSSlVCMnNjdkV3WHdQV1p2enRGWjFOdENfaXM1aWN3bTBjT2FwUlY1Vm5XZjdMMFBhdw?oc=5",
+       "publishedAt": "2026-12-09T00:04+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+     "link": "https://timesofindia.indiatimes.com/india/sonam-wangchuk-seeks-paper-ballots-across-nation-cites-ladakh-hill-council-polls/articleshow/136572290.cms",
+     "source": "Times of India",
+     "sources": [
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T00:17+05:30",
+     "score": 6.3,
+     "summary": "Sonam Wangchuk, a climate activist, proposed the replacement of EVMs with ballot papers during elections in India. He highlighted the recent Ladakh elections where low temperatures disabled EVMs, resulting in the use of paper ballots. This allowed for transparent results, showing Congress's victory over BJP, which received only 20 seats. Asgar Ali Karbalai emphasized that the election results reflect a strong…",
+     "image": "https://static.toiimg.com/photo/msid-136572349,imgsize-148100.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+       "link": "https://timesofindia.indiatimes.com/india/sonam-wangchuk-seeks-paper-ballots-across-nation-cites-ladakh-hill-council-polls/articleshow/136572290.cms",
+       "publishedAt": "2026-12-09T00:17+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Sonam Wangchuk seeks paper ballots across nation, cites Ladakh hill council polls",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlNtWmJBZXhnTnFfUDYwOE1SM2c3QlhOSzZaMVVuTjlKQ2ZFVGJIeE5CMGgxbWVNZTNoZ2pBM3c5SWM1VGttSlBrMFpnVjFGOW51b3h5aGFISWh6eUJBTHBDS1Etbk0wbm5yRnV2aTBpaXROWktPMXMtVDZudVZ4bmw5REtBWWdjekY4el9XclJnUTM3eGlVNlJOVXhyYzJCalllalJCSkVFRG5jX0RIY1lUUEt5VDRaeUNyWV85OXFFckpFQTdLVHJSZGFTbElmeVV6ZjJfN3hnTllvWHpLMjZR?oc=5",
+       "publishedAt": "2026-12-09T00:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "Firstpost",
+      "NDTV",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T01:25+05:30",
+     "score": 6.08,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+       "publishedAt": "2026-12-09T01:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistan says air attacks kill dozens in Afghanistan",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T02:47+05:30",
+     "score": 5.93,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Pakistan says air attacks kill dozens in Afghanistan",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+       "publishedAt": "2026-12-09T02:47+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T04:00+05:30",
    "generatedAt": "2026-12-09T04:28+05:30",
@@ -29200,155 +29354,6 @@
        "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
        "publishedAt": "2026-11-28T22:23+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T00:00+05:30",
-   "generatedAt": "2026-11-29T00:18+05:30",
-   "feeds": 16,
-   "headlines": 231,
-   "stories": [
-    {
-     "title": "Ramayana Box Office Collection Day 24",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWM5RmVKVXRmdlB0VnAzdnRpUWFpWFBEZ1Nac2hKZm85RTV5a21oZXM4VXk0MjJjS1RaWm1idEtlYTBLNnI3YlV0dWgySDFvXzZtbTg1aDRFLXYwbi1La1ZWb0Y5V3RRZ3g3OEpIZVpDYml5Mk9rZ2ctdGk1UmtubUg4d2ZPcXV0emJz?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Bollywood Hungama",
-      "India TV News",
-      "Sacnilk",
-      "THE WEEK",
-      "The Economic Times",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T23:41+05:30",
-     "score": 8.4,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Ramayana Box Office Collection Day 24",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWM5RmVKVXRmdlB0VnAzdnRpUWFpWFBEZ1Nac2hKZm85RTV5a21oZXM4VXk0MjJjS1RaWm1idEtlYTBLNnI3YlV0dWgySDFvXzZtbTg1aDRFLXYwbi1La1ZWb0Y5V3RRZ3g3OEpIZVpDYml5Mk9rZ2ctdGk1UmtubUg4d2ZPcXV0emJz?oc=5",
-       "publishedAt": "2026-11-28T23:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "How To Watch FIDE World Championship 2026 Game 4",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "DD News",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T23:10+05:30",
-     "score": 7.31,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "How To Watch FIDE World Championship 2026 Game 4",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-       "publishedAt": "2026-11-28T23:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India beat China to take Women's Asian hockey crown",
-     "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "ESPN India",
-      "Hockey India",
-      "News On AIR",
-      "Sportstar",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T21:32+05:30",
-     "score": 7.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "India beat China to take Women's Asian hockey crown",
-       "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-       "publishedAt": "2026-11-28T21:32+05:30"
-      },
-      {
-       "source": "Sportstar",
-       "title": "India vs China Highlights: India beats China 3-1 in the Women's Hockey Asian Champions Trophy 2026 Final; Win 3rd title in row",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzBlNDd0ZVRGWjN2UjZJaEN6NGRtUWFiSUdrQUNUVGt4djl1SUhNNFhkSW1kSGllZ0dFc2dodEc4dHlmbWE2SlhXOUl4NldzeFBwSXJZa1lxZk9iLUdWZG1yU2J5Z3JNNHBSQkFfWU5aNVV6Ulo0REZlZ011N1NzN3h1d0VpUlV3RS02dTdSd05kVTlYblk5QUlUUU5hRmkwM2g4c1hJdFVOSW1UZHhJYW1qMW1jbTdaYU5rbS1pVHJaQQ?oc=5",
-       "publishedAt": "2026-11-28T21:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T21:29+05:30",
-     "score": 7.03,
-     "summary": "To ensure compliance and maintain order, the Supreme Court had placed the security of the hillock under the control of the Central Reserve Police Force (CRPF)",
-     "image": "https://th-i.thgim.com/public/incoming/dqwicm/article71754525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2017.13.28.jpeg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece",
-       "publishedAt": "2026-11-28T21:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-feel-sorry-kapil-devs-strong-reaction-to-mohammed-sirajs-continued-test-snub-in-new-zealand/articleshow/136251365.cms",
-     "source": "Times of India",
-     "sources": [
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T22:06+05:30",
-     "score": 6.89,
-     "summary": "Kapil Dev expressed his disappointment over Mohammed Siraj's absence from India's playing XI in the ongoing Test series. Given Siraj's impressive track record in SENA conditions, many, including Jeremy Coney, are baffled by this choice. They emphasised the pacer's earlier performances, notably in England, which showcased his skills.",
-     "image": "https://static.toiimg.com/photo/msid-136251431,imgsize-593198.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-feel-sorry-kapil-devs-strong-reaction-to-mohammed-sirajs-continued-test-snub-in-new-zealand/articleshow/136251365.cms",
-       "publishedAt": "2026-11-28T22:06+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub in New Zealand",
-       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWl9wd0NVWUNDb2oyZ0c4eGNTenc1dU5BMEljS2JCbTREV1EwNnltT0RrdWVkQUZQVFlDeWZWUDBFd1RCeU0tYmRaNXZTM1NfWWhLcnFSUVEwenNFYUpZc2x6bFMtSUNzRmFfSGRpeEc4dC1fSHZVR3BUbXVkdG90S1VYMzh5Q0pzcHNZY3RUU2M3LTE1cndnUjJPcWphaG5ZRjREVVBnNGhnYng4S1F4Zkl5UlRpc3ZWQ1VYQzRzRE1YRjlVUUkwRmNZN2Q4N1RLOGJrOGVGazhpVHVhT3gtN0gtZnVNSV9jLUxMYnRJcFZxYmcyaXcwRXhNenlVZGJtZ0RyLWdsdVRsUHFiek5LNEpVYXRpU0lfbGRr?oc=5",
-       "publishedAt": "2026-11-28T22:06+05:30"
       }
      ]
     }
