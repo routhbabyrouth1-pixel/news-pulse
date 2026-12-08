@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-08T09:31+05:30",
+ "updated": "2026-12-08T10:36+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T10:00+05:30",
+   "generatedAt": "2026-12-08T10:36+05:30",
+   "feeds": 16,
+   "headlines": 238,
+   "stories": [
+    {
+     "title": "Wordle today: The answer and hints for December 7, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Bdy1oaUZzTElGZGRjYnByXzNublh2OWdYTlJCNkFrUWVYUUpxRGJKbDRJN3hodXo3VHl5UXUyeFQ5SEVURXZSZHptWncwMGpWc3IxcEc3WmJZcm1CMjhHdEJXZEw0NFBJV1BBZ2p4MjNWOGo0RzVxV0Fn?oc=5",
+     "source": "Mashable",
+     "sources": [
+      "ETV Bharat",
+      "Hindustan Times",
+      "India Today",
+      "Mashable",
+      "News18",
+      "NewsBreak: Local News & Alerts",
+      "Odisha TV",
+      "Parade Magazine",
+      "Susan Miller Astrology Zone",
+      "The Economic Times",
+      "The New York Times",
+      "The Times of India"
+     ],
+     "sourceCount": 16,
+     "publishedAt": "2026-12-08T08:47+05:30",
+     "score": 17.45,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Mashable",
+       "title": "Wordle today: The answer and hints for December 7, 2026",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Bdy1oaUZzTElGZGRjYnByXzNublh2OWdYTlJCNkFrUWVYUUpxRGJKbDRJN3hodXo3VHl5UXUyeFQ5SEVURXZSZHptWncwMGpWc3IxcEc3WmJZcm1CMjhHdEJXZEw0NFBJV1BBZ2p4MjNWOGo0RzVxV0Fn?oc=5",
+       "publishedAt": "2026-12-08T08:47+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Horoscope Today: December 8, 2026",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCZXJTeHlBSDRheElSSW15eTlNYTJpbWZzd2dKSEdEeFJheXJwLXQ3R0RRcS1ISTdQU0FTZThIMExWd0lmSWhFb2VvMXhPQi1vUW9KbjJUMjRnc0hFTEFGLXF5Q3FMSHBPN2FheA?oc=5",
+       "publishedAt": "2026-12-08T06:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Maatrubhumi collection day 4 LIVE updates: Salman Khan film witnesses 69 percent drop, earns Rs 37 cr worldwide",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkZyM2s4OV8tZzZBbWZaZWpYa3Y5MDZ4dzhFQTFtdHdWcDB6Y182UnlKejVKY0hwdzl4VEVfa1kyMllvaXFMdnF5NUZ3NktPUmFoMG9MNEVoVG9BVDh5amR1UTk0cFUwMk9KV3RGUUZmTVNUVHNGZzJydDJVSzJBVDliMk84ZGJ3Z092ZUVFc3Vway0tS2dlRVFVNVlmWVJ0ZHdQbTJUdll0Sy1WOGpoVzYzajJ6SFRRUm5HQURIaDU1SVhIR1ZrVll4UllaaVY5cTdocWtMMUVOU2c?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "Deccan Chronicle",
+      "NDTV",
+      "Telegraph India",
+      "The Indian Express",
+      "The Quint",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T10:30+05:30",
+     "score": 7.17,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Maatrubhumi collection day 4 LIVE updates: Salman Khan film witnesses 69 percent drop, earns Rs 37 cr worldwide",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkZyM2s4OV8tZzZBbWZaZWpYa3Y5MDZ4dzhFQTFtdHdWcDB6Y182UnlKejVKY0hwdzl4VEVfa1kyMllvaXFMdnF5NUZ3NktPUmFoMG9MNEVoVG9BVDh5amR1UTk0cFUwMk9KV3RGUUZmTVNUVHNGZzJydDJVSzJBVDliMk84ZGJ3Z092ZUVFc3Vway0tS2dlRVFVNVlmWVJ0ZHdQbTJUdll0Sy1WOGpoVzYzajJ6SFRRUm5HQURIaDU1SVhIR1ZrVll4UllaaVY5cTdocWtMMUVOU2c?oc=5",
+       "publishedAt": "2026-12-08T10:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Pentagon prepares to halt Ukraine support, withdraw troops from Europe if Congress fails to pass budge",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVGd1MUliLW13dWItdGswUk9VSkRIMGxhNWJOYTNMZVpXUmxTZERyVjhOVnE4OUx5N2R3SldlUHhoQWxlQnctbG9ma2xoZmdGYm5OX3RlbDhMdXNOX29ZZ0ZSeFBqTmVHM3BRcjZCSDgxTUprM0QwSHloT2ttWHRLbFhkc2JNdUJUTWFqNzBwZnB3U3kxZGdzbnRhN0ZEbXRvR1JOZFJ3Q1E2ZDU0T1I1d25fYzRGcUdyeUEza0Rxa1lBN0ZUdHMydEo4SlpONHFiYjMwZDdmQmZKWllKQ0hKakpvYzBSblJMOUZzck9HbU5nMC1CZl9udkZTcGMwVlAtd01lclBZbTVUTEtRbEHSAZMCQVVfeXFMTmlRcnNtVnBZTnlGN0NUYW1KdGkyT196WC12LURPdktzakhiTk56RHVaLUtqRlhiVkxTSGZmV01iMFVBVGJzSkw0aGc4YmMwaVdPejJ2YXU5bDFRZWIzdmRVWkpRWkp1LVQ4cGVQNzlEcWVvZXZENWZjZ3lYdTY5Y2tPY2hJd0pWTlZQV1NmRklWVEQyM0FQQVpxUEliSTZNZVc4eDRLYTM0YVJtbU9wTHN2Mm9jY0UxSGJkaE41VTBlc290Rm9ic05ZbVJnM1V4OHV0SmZGdjRfaElHampHVllnSEFyRXhQRk1LVjJZdGJqdmRPemdDRGFoRFk4cTdwTVdWWVV4b1JrYUFJRkdCOWdZRlE?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "Al Jazeera",
+      "Axios",
+      "CNN",
+      "The Times of India",
+      "WSJ"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T08:25+05:30",
+     "score": 7.14,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "US Pentagon prepares to halt Ukraine support, withdraw troops from Europe if Congress fails to pass budge",
+       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVGd1MUliLW13dWItdGswUk9VSkRIMGxhNWJOYTNMZVpXUmxTZERyVjhOVnE4OUx5N2R3SldlUHhoQWxlQnctbG9ma2xoZmdGYm5OX3RlbDhMdXNOX29ZZ0ZSeFBqTmVHM3BRcjZCSDgxTUprM0QwSHloT2ttWHRLbFhkc2JNdUJUTWFqNzBwZnB3U3kxZGdzbnRhN0ZEbXRvR1JOZFJ3Q1E2ZDU0T1I1d25fYzRGcUdyeUEza0Rxa1lBN0ZUdHMydEo4SlpONHFiYjMwZDdmQmZKWllKQ0hKakpvYzBSblJMOUZzck9HbU5nMC1CZl9udkZTcGMwVlAtd01lclBZbTVUTEtRbEHSAZMCQVVfeXFMTmlRcnNtVnBZTnlGN0NUYW1KdGkyT196WC12LURPdktzakhiTk56RHVaLUtqRlhiVkxTSGZmV01iMFVBVGJzSkw0aGc4YmMwaVdPejJ2YXU5bDFRZWIzdmRVWkpRWkp1LVQ4cGVQNzlEcWVvZXZENWZjZ3lYdTY5Y2tPY2hJd0pWTlZQV1NmRklWVEQyM0FQQVpxUEliSTZNZVc4eDRLYTM0YVJtbU9wTHN2Mm9jY0UxSGJkaE41VTBlc290Rm9ic05ZbVJnM1V4OHV0SmZGdjRfaElHampHVllnSEFyRXhQRk1LVjJZdGJqdmRPemdDRGFoRFk4cTdwTVdWWVV4b1JrYUFJRkdCOWdZRlE?oc=5",
+       "publishedAt": "2026-12-08T08:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stay humble: Home Minister Amit Shah's advice to Vaibhav Sooryavanshi",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQk5WVTd2UUZpQkpYRDFOYUtxVWF6eXczYVkwajJ0ODNETkRZOWNhdDc4dk9vRTNCYUxiMm9LVUFQdk1RT21Fck9fR0FvcjRMRUlwci15a3o1TkN2enFUWnk4dHUzSmlBRWtkc1llYkRNbnFxS0hBZW9TcURaWXVHZXpGTFEyZ0doU2tWSjl6dWExNGdiZFV3bVQ5UXhGYVVPUGphMk1OR0lJUzdIY0djenlkZXkxYzJsYWRJUEp30gHDAUFVX3lxTE9nOFlVaTJCTGRJVXRFYVhLVjNWQThCTVM0SUlzaGVoT1BycE04QzRrTVlYa2NYbGNxdlNkYWpkQmtFdWhQS0MteDNuYzJQVHllNkVfcGRsN2ViOWlSUEgtbTRwdFpGaERpakYxcHhmaXp0UGxpWDBKYzByQVVRNUxBN1ZWcUk1aml0UjJyNVdXVklFbTRLZ21Tck5uRFp1dmtUSzA2VDNiV0x0SU1sREstYkZpQ1F0anJ2SkFvNEpZX0FURQ?oc=5",
+     "source": "India Today",
+     "sources": [
+      "Gulf News",
+      "India Today",
+      "NDTV Sports",
+      "Pragativadi",
+      "Social News XYZ",
+      "The Statesman"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T06:48+05:30",
+     "score": 7.12,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "India Today",
+       "title": "Stay humble: Home Minister Amit Shah's advice to Vaibhav Sooryavanshi",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQk5WVTd2UUZpQkpYRDFOYUtxVWF6eXczYVkwajJ0ODNETkRZOWNhdDc4dk9vRTNCYUxiMm9LVUFQdk1RT21Fck9fR0FvcjRMRUlwci15a3o1TkN2enFUWnk4dHUzSmlBRWtkc1llYkRNbnFxS0hBZW9TcURaWXVHZXpGTFEyZ0doU2tWSjl6dWExNGdiZFV3bVQ5UXhGYVVPUGphMk1OR0lJUzdIY0djenlkZXkxYzJsYWRJUEp30gHDAUFVX3lxTE9nOFlVaTJCTGRJVXRFYVhLVjNWQThCTVM0SUlzaGVoT1BycE04QzRrTVlYa2NYbGNxdlNkYWpkQmtFdWhQS0MteDNuYzJQVHllNkVfcGRsN2ViOWlSUEgtbTRwdFpGaERpakYxcHhmaXp0UGxpWDBKYzByQVVRNUxBN1ZWcUk1aml0UjJyNVdXVklFbTRLZ21Tck5uRFp1dmtUSzA2VDNiV0x0SU1sREstYkZpQ1F0anJ2SkFvNEpZX0FURQ?oc=5",
+       "publishedAt": "2026-12-08T06:48+05:30"
+      },
+      {
+       "source": "NDTV Sports",
+       "title": "\"Those Words Will Stay With Me\": Vaibhav Sooryavanshi On Amit Shah's Advice",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejZBdGhjTWpYSktINXptMHdGYUZyWlhPeTJGMXQ1OENBdG9HLTBUMGtSTTRqRjhXQ0hvRzFYNkpDZFdWY3hvbEdSS0hqRVFuZ2hhRFhXMXF1SjE3R2VxdTdBaUl2Ti1DLXdsODB2RTJPVXBJLWphTEU3dUhGS1otV2h5Vkc3TW1HQ3lWdi1YVThaZDdhanh6Q2NBdUt5WERicjNmbDlBanhsX2RnNkE?oc=5",
+       "publishedAt": "2026-12-08T06:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "Deccan Herald",
+      "ESPN India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T08:17+05:30",
+     "score": 7.12,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T08:17+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T09:00+05:30",
    "generatedAt": "2026-12-08T09:31+05:30",
@@ -29157,169 +29311,6 @@
        "title": "Aries Horoscope Today: November 28, 2026",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YaVJDQ1pkekViNU1zYlI0SllMYUoySkJwWTZsNnhMME5ydmE4VGdoMTc0ekdDeHM5ZWdZeWxMNFBjZkpxdW84Wk1OYjl6OUlDSFpfOHBTdzN1VmVkd2Z0MDJkdmQ1elVXdkhTR2xHUWtkVGM4VUE?oc=5",
        "publishedAt": "2026-11-28T05:50+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T08:00+05:30",
-   "generatedAt": "2026-11-28T08:21+05:30",
-   "feeds": 16,
-   "headlines": 123,
-   "stories": [
-    {
-     "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnVOemVTTW9GN3hGUUk4VnoxajB0dWdpNlNOdWlZSjJKaTViMlpHMmdZRW45bFNGeEF0RmdJcUJLTmZmeGRlODk5M0pKa2I1bGxZRGVtQ3JDMGNxUEZZTjZsM1haQmhRNXBTSkRiN05lZ2VCV285aEYza2ZaTm9ZdHhFM1pmQjhfSnRxMHlvZkt2QjFLQ3Q4emRLZ2RZa09xUC1NVzJuR2Vuc205SXNmN05KeHplT0lHdDhXNEExclhUUFNQa2fSAdcBQVVfeXFMTTRlTG5vdVhrNllmS2t4OHNGQm81TTRwblRKMng0WDl1bU1ZUV9Rakt1NHBpWWFxMWwxT3NNRUp2WnRtclIzMG4yQV8tajJUWUF1Y0hrS3lHaW9tU01EQ1p6eGRjSFlWbHkzb3l0Mm0zWmJFUmQ1TlhHekpTZmpFSkFsUkp3STByY0VsR3lDcllkWFdzd0NyQlFxMm1CNHY4WWJtaVM5Nm9iQjA4dzZIU1haaTlVOGtYNUxqNVRzaGtzczdSOGVTbnlPZ2JRRXlEV19ZUU1LM0k?oc=5",
-     "source": "Cricinfo",
-     "sources": [
-      "AFP.com",
-      "Cricbuzz",
-      "Cricinfo",
-      "ICC",
-      "Sport Nation",
-      "The News Mill",
-      "cricket.com.au"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T06:37+05:30",
-     "score": 8.21,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricinfo",
-       "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnVOemVTTW9GN3hGUUk4VnoxajB0dWdpNlNOdWlZSjJKaTViMlpHMmdZRW45bFNGeEF0RmdJcUJLTmZmeGRlODk5M0pKa2I1bGxZRGVtQ3JDMGNxUEZZTjZsM1haQmhRNXBTSkRiN05lZ2VCV285aEYza2ZaTm9ZdHhFM1pmQjhfSnRxMHlvZkt2QjFLQ3Q4emRLZ2RZa09xUC1NVzJuR2Vuc205SXNmN05KeHplT0lHdDhXNEExclhUUFNQa2fSAdcBQVVfeXFMTTRlTG5vdVhrNllmS2t4OHNGQm81TTRwblRKMng0WDl1bU1ZUV9Rakt1NHBpWWFxMWwxT3NNRUp2WnRtclIzMG4yQV8tajJUWUF1Y0hrS3lHaW9tU01EQ1p6eGRjSFlWbHkzb3l0Mm0zWmJFUmQ1TlhHekpTZmpFSkFsUkp3STByY0VsR3lDcllkWFdzd0NyQlFxMm1CNHY4WWJtaVM5Nm9iQjA4dzZIU1haaTlVOGtYNUxqNVRzaGtzczdSOGVTbnlPZ2JRRXlEV19ZUU1LM0k?oc=5",
-       "publishedAt": "2026-11-28T06:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US battered by Thanksgiving storms: Thousands without power as floods wreak havoc",
-     "link": "https://timesofindia.indiatimes.com/world/us/us-battered-by-thanksgiving-storms-hundreds-of-thousands-without-power-as-floods-wreak-havoc/articleshow/136235994.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "The Guardian",
-      "The Hindu",
-      "The Weather Channel",
-      "Times of India",
-      "Yahoo"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T06:59+05:30",
-     "score": 7.96,
-     "summary": "Heavy rains and high winds downed trees and power lines and led to water rescues from New York to Virginia Skies cleared along the US eastern seaboard on Friday, and power was being restored to hundreds of thousands of customers whose Thanksgiving plans were disrupted by heavy rains and high winds that swept over the region a day earlier. The storms snarled travel, downed trees and power lines and led to water…",
-     "image": "https://static.toiimg.com/photo/msid-136236012,imgsize-135012.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "US battered by Thanksgiving storms: Thousands without power as floods wreak havoc",
-       "link": "https://timesofindia.indiatimes.com/world/us/us-battered-by-thanksgiving-storms-hundreds-of-thousands-without-power-as-floods-wreak-havoc/articleshow/136235994.cms",
-       "publishedAt": "2026-11-28T06:14+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Thousands still without power after storms that snarled Thanksgiving travel",
-       "link": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-       "publishedAt": "2026-11-28T03:44+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Thanksgiving storms leave nearly a million without power across the US",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV05RRm9ueHQ3Qmdpb09FZUJxVWN4R3JUVGk5SWI5SGh3MlNJZGVxTXNrRURzTmN1OWgzejIxN0dxSzZfTjNaaV9paGZfN3I1cVZUOTJMYTlEdUFlUFZEN2ItM01pVVMtWEcwVVczQjBtMUVfeFc0Y2MzbDdRSlFzcXRPMnRMWUdkSFRjTHUwS281OVBMTnNQV2Q2Y21LM1pCZ3dXa19zVFFSQ0RsTndLMFVR0gG3AUFVX3lxTFBLT2JDS2VjblItcVVUbkdIUWZXc1IwcUJGSGNKZTZUUHhhYXlrazIyZGtXNDFvaGJSOGxmVEZYVDVzM1ZIdWU3cEJJbXNuSC1ybjNUQmcwa21vY3VPTWkwRTBMVHREWENlNTg3ajdFUTFRcU1McVJMWF9VSTB4UGxzTzVpWlZjSU5sQjZTNXJyYnJPTEc3NFIwM3Q3LVZIV1NyV0cyYktESTEzR1drcFdLaHQwclBnbw?oc=5",
-       "publishedAt": "2026-11-28T06:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Quordle hints and answers for Saturday, November 28 (game #1769)",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHczTW56cnRiekpWcjRqRUM1RWNqWk1PVmx2LVZ6VXZMS3hmMFlaZExmRHFmaG1fenNBNXlNeGtnUVdYVU5BdWZrSVVDZTFpMXJzRFZnZVI3eVdaTmZ5WGFtWmlWOWhXM0ZsNDhfUWxiYWQ5U2d6VzdVQWczZHpMVFByczZaSGlXU29NZ3ZVQlU2X2JjSkpsdGd3?oc=5",
-     "source": "TechRadar",
-     "sources": [
-      "Analytics Insight",
-      "TechRadar",
-      "Technobezz",
-      "The Eastern Herald",
-      "Yahoo Tech"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T05:30+05:30",
-     "score": 7.02,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "TechRadar",
-       "title": "Quordle hints and answers for Saturday, November 28 (game #1769)",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHczTW56cnRiekpWcjRqRUM1RWNqWk1PVmx2LVZ6VXZMS3hmMFlaZExmRHFmaG1fenNBNXlNeGtnUVdYVU5BdWZrSVVDZTFpMXJzRFZnZVI3eVdaTmZ5WGFtWmlWOWhXM0ZsNDhfUWxiYWQ5U2d6VzdVQWczZHpMVFByczZaSGlXU29NZ3ZVQlU2X2JjSkpsdGd3?oc=5",
-       "publishedAt": "2026-11-28T05:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Two American Airlines planes clip wings while taxiing at Washington airport",
-     "link": "https://timesofindia.indiatimes.com/world/us/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-faa-to-probe/articleshow/136236334.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "India Today",
-      "The Times of India",
-      "The Washington Post",
-      "Times of India",
-      "upi"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T07:03+05:30",
-     "score": 6.84,
-     "summary": "Two American Airlines planes clipped their wings while taxiing at Ronald Reagan Washington National Airport. The incident occurred around 5.10pm ET and led to an emergency response. No injuries were reported as the Federal Aviation Administration began investigating the event. Both aircraft returned to their gates for inspection, after which American Airlines arranged alternative travel for passengers.",
-     "image": "https://static.toiimg.com/photo/msid-136236375,imgsize-797490.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Two American Airlines planes clip wings while taxiing at Washington airport",
-       "link": "https://timesofindia.indiatimes.com/world/us/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-faa-to-probe/articleshow/136236334.cms",
-       "publishedAt": "2026-11-28T07:03+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Two American Airlines planes clip wings while taxiing at Washington airport; FAA to probe",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTGFnQ2YwREVpLUc0VmlBaTRYRXFWVExJcnNCNUs5cXNGck9hcjJDdHhRWHdxSWQ0WEtQYVE5SENnd3ZDRFdwZkpnbXRXNXd1d2ozMEtyUkNnNkVwX1Z4dUtBaWtXb24yWkxEdG9SZ0NDSXZ0cWVUTjd2SnZmUWVYUWprNkRnVFMxNUloTlBBY2dFYzJDa24xak9ZaHN3YzJUbUZQNGczdjBQNmZ1ZzY3djdHV3FaQjFIdFVrbHN6MTFNdzBJSHZkRnRyOXBIN2xnR0tqeFBzTVdRU09UMVRwVXctc0VwVzZQbURMbzBwZ2I?oc=5",
-       "publishedAt": "2026-11-28T07:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-     "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "Filme Shilmy",
-      "MissMalini",
-      "Moneycontrol.com",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T06:20+05:30",
-     "score": 6.75,
-     "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-       "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-28T06:20+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTDhDaFFzQk5McHJKWmIySTJfMkFZb3dLelRTMG1wdWNOUEgzMDF6TWxGaEh3RXNWRmZYOGtZS293bmNDTmNlSjc2eU9VYzYzUnJwUE9uVzZyYnc?oc=5",
-       "publishedAt": "2026-11-28T06:20+05:30"
       }
      ]
     }
