@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-08T15:42+05:30",
+ "updated": "2026-12-08T17:31+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T17:00+05:30",
+   "generatedAt": "2026-12-08T17:31+05:30",
+   "feeds": 13,
+   "headlines": 392,
+   "stories": [
+    {
+     "title": "2,500 Garment Workers Fired Or Suspended After Bangladesh Wage Protests",
+     "link": "https://www.ndtv.com/world-news/2-500-garment-workers-fired-or-suspended-after-bangladesh-wage-protests-12433784#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Daily Observer",
+      "NDTV",
+      "Reuters",
+      "The Financial Express",
+      "The Times of India",
+      "WWD"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T15:20+05:30",
+     "score": 8.14,
+     "summary": "Workers returned to factories at the end of last month after weeks of protests over pay and working conditions forced hundreds of factories to suspend operations, rattling the world's second-largest garment industry after China, which employs nearly 4 million people.",
+     "image": "https://c.ndtvimg.com/2026-12/opqj1o7du_bangladesh-protest_625x300_08_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "2,500 Garment Workers Fired Or Suspended After Bangladesh Wage Protests",
+       "link": "https://www.ndtv.com/world-news/2-500-garment-workers-fired-or-suspended-after-bangladesh-wage-protests-12433784#publisher=newsstand",
+       "publishedAt": "2026-12-08T15:20+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Bangladesh garment factories fire, suspend workers after wage protests",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
+       "publishedAt": "2026-12-08T14:29+05:30"
+      }
+     ]
+    },
+    {
+     "title": "National Herald case: Subramanian Swamy withdraws plea in Delhi HC against Sonia, Rahul",
+     "link": "https://www.thehindu.com/news/national/national-herald-case-subramanian-swamy-withdraws-plea-in-delhi-hc-against-sonia-rahul/article71791050.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Live Law",
+      "PGurus",
+      "Rediff.com",
+      "The Hindu",
+      "The Indian Express",
+      "thesamaja.com"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-08T16:57+05:30",
+     "score": 7.98,
+     "summary": "Subramanian Swamy had approached the High Court in 2021 seeking to lead certain evidence before the trial court in the case",
+     "image": "https://th-i.thgim.com/public/incoming/r6js7v/article71791076.ece/alternates/LANDSCAPE_1200/TH24-Phukan-RajG9HGRFSK9.3.jpg.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "National Herald case: Subramanian Swamy withdraws plea in Delhi HC against Sonia, Rahul",
+       "link": "https://www.thehindu.com/news/national/national-herald-case-subramanian-swamy-withdraws-plea-in-delhi-hc-against-sonia-rahul/article71791050.ece",
+       "publishedAt": "2026-12-08T16:57+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "National Herald case: Subramanian Swamy withdraws plea, trial court can proceed against Gandhis",
+       "link": "https://indianexpress.com/article/legal-news/national-herald-case-subramnaian-swamy-withdraws-plea-trial-court-against-sonia-rahul-gandhi-10996737/",
+       "publishedAt": "2026-12-08T16:13+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "Stay On National Herald Case Trial Against Sonia Gandhi, Rahul Gandhi Vacated As Subramanian Swamy...",
+       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN2RJV0RxTHdNZWxhVE45cEh6Q1I4MGlHRUdqQm5TXzNmaThkcGxDd2o2NS1kQTAtVmlvZFZibGs2WHVNXzk3LUdxd203ZXZvUzhqUzluemR6NkxCTUdLeXlQY1pEbjJFSXp0TmNJOHp4RXgwRXhGdlhiWkpUSzR6bG9TSFZDRWh5STY1YkFhcHQ3TWFHR1pSOXBtbUM2ZDZUVXlCdUJXb05naVNGUEhCc29NTHdsUTZOQVluS1p6MDhRNGU1YU5BbWU1eHRpUlVCTzAtTHYzT0hKbG5rc0VUUEtXNmtmYVBwc3ZFUkNvdXVYcnhCdFF5eEhTdkNOOERYaU1saGY1SDJOR05uZEk40gGUAkFVX3lxTE1sM1FMWGlpanVld1BOUFY2X09McFRQSmo2WFZSX2M4d28tamFMX1NLNk0waXRKeTFRU1U3YUo0OENuTTdEdkpZS3hkYkNOeWh5M2NkcG9HUm1pNmRqRk53QXAyMjRQdVp1OXJWOXFVNWdhYU9uOW5aZTcwNk1aZW8zNUxwd3pSa2JIenZyYTZ2amJlWlJlMTJxRTU2bm45Z3NpZGRqdF85eDRqTEM3dVJrTkdEcWN1a1c2V1Z6ZllfaVJ3Y2dhd3VOQ09UdlVtTFBIVEpIQ1lCMWU5N3pESkVqRDA4S0NSNS1SQXdCMXB5N2hmZ0lfa3hCTFItcmpoT25zZW9ueXkzbnRLX1FFa29LbFk5MQ?oc=5",
+       "publishedAt": "2026-12-08T15:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Land of gurus, martyrs': PM Modi sounds Punjab poll bugle at Moga rally in green turban",
+     "link": "https://timesofindia.indiatimes.com/india/land-of-gurus-martyrs-pm-modi-sounds-punjab-poll-bugle-at-moga-rally-in-green-turban/articleshow/136554426.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:59+05:30",
+     "score": 6.95,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136554474,imgsize-1103099.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Land of gurus, martyrs': PM Modi sounds Punjab poll bugle at Moga rally in green turban",
+       "link": "https://timesofindia.indiatimes.com/india/land-of-gurus-martyrs-pm-modi-sounds-punjab-poll-bugle-at-moga-rally-in-green-turban/articleshow/136554426.cms",
+       "publishedAt": "2026-12-08T14:59+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Land of gurus, martyrs': PM Modi dons green turban, sounds Punjab poll bugle at Moga rally after BJP-SAD",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTdLQ1ZIOUt4NEF3UFpoR18zcU5nSmVoWlI2ZUNjNWpqNWVvRUR3NDU2TVB2WFNzaTBPTFE3R1J4VmVnZmZZSVVSVGpUUTY2MmdneEo3NXVEblRpdXVrUFNHOEJ4WWc2dFRjenctWHJXZDlKY0FWVUdOa3gwdGdwYU5MMXJCMzByOF9tbUl5cEhzcURDWHNkajV5aFdHUGhVcUl6eDJ6VFoyei1tTlpfRzN4ajFuMDEyOGFwRU55Ml9WQXlQdjJlSF85VHNEV19QZnphSEVXRVdqbXVySWtlYXgxUkQ4eVk?oc=5",
+       "publishedAt": "2026-12-08T14:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Human life cheap under BJP': Rahul Gandhi, Kharge, Opposition leaders attack Odisha govt over 42 hooch deaths",
+     "link": "https://www.hindustantimes.com/india-news/human-life-cheap-under-bjp-rahul-gandhi-kharge-opposition-leaders-attack-odisha-govt-over-42-hooch-deaths-101796716994772.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:44+05:30",
+     "score": 6.63,
+     "summary": "Investigators suspect that a consignment of around 500 litres of illicit liquor was responsible for the deaths.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/ANI-20260909458-0_1796719156004_otkg_1796719249831_alYt_64da98d1-8cc7-4e66-84d9-e7dca409b055_xPcn.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "'Human life cheap under BJP': Rahul Gandhi, Kharge, Opposition leaders attack Odisha govt over 42 hooch deaths",
+       "link": "https://www.hindustantimes.com/india-news/human-life-cheap-under-bjp-rahul-gandhi-kharge-opposition-leaders-attack-odisha-govt-over-42-hooch-deaths-101796716994772.html",
+       "publishedAt": "2026-12-08T14:44+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "Odisha CM orders 'bulldozer action' after hooch deaths",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlZoOUU4S3cwajQ5MEl3QlVEYkprODZxcU9NU2UwdWNVOFRQVmpXZ0xxTWNnYWlHR3NMbV84OGE2eFVpQ0wyQ2NPZFZVcUk1UFVGX1VpZkpYdEVYXzJnRUJLc052a3RNemVVNk5OY0M1SlZ1dUJ4ZHhybVJ5Y3F1ZVg4bjdZUkw2OExONk0yQnlqQjlZYkJ1UWE0MEoyX1nSAaQBQVVfeXFMTk54N0pibFI3c1BBWFZXcFZRaUlCYU9MMWRTeV96N2RRaDQ5Q2d0Q1lQU2VRek8wVjJhY3N0SXluekFmSTZYRFl3cWtneDR1dnV1b05IWTVINHdJaFlXOWdoazdhZXZHdWRoTFdOckdvRUVLdWVXWlN4YWk2Y1lkOXZOdzhkSjdXMnQ2bGwyRC1SZ3o5YTRGaUNJSmdrWUduTVRELTU?oc=5",
+       "publishedAt": "2026-12-08T13:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Shraddha Kapoor's Eetha crosses Rs 35 crore, maintains lead over Salman Khan's 'Maatrubhumi'",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-5-live-the-shraddha-kapoor-starrer-crosses-rs-35-crore-maintains-lead-over-salman-khans-maatrubhumi/articleshow/136553930.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Pinkvilla",
+      "Sacnilk",
+      "Telegraph India",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T14:08+05:30",
+     "score": 6.59,
+     "summary": "In just five days, Shraddha Kapoor's film 'Eetha' has amassed a total of Rs 35.57 crore at the box office. The film opened strong with Rs 6.15 crore and experienced notable growth during the weekend. However, a sharp decline of 53.8% was recorded on Monday after a robust Sunday performance. On another note, Salman Khan’s film 'Maatrubhumi' garnered Rs 24.51 crore, falling over Rs 11 crore short.",
+     "image": "https://static.toiimg.com/photo/msid-136554068,imgsize-314404.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Shraddha Kapoor's Eetha crosses Rs 35 crore, maintains lead over Salman Khan's 'Maatrubhumi'",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-5-live-the-shraddha-kapoor-starrer-crosses-rs-35-crore-maintains-lead-over-salman-khans-maatrubhumi/articleshow/136553930.cms",
+       "publishedAt": "2026-12-08T14:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Eetha Box Office Collection Day 5 (Live): The Shraddha Kapoor starrer crosses Rs 35 crore, maintains lead",
+       "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOWTk0cmxGblVwTXRCNUQ5UDUxSHlqSjlWZHZLZXh6ampMOWk2aG5RNUpqQzJLQnBUNG16ZmFQTjUtZmdTajdLclpWd293d3RfVDFEX2NUUWlhNl95dHFPbWJ5R3JmemJVdUNEaHgxZlMzUHMzSHhZZWtZUXA3el91NE5tRER2WlZmQUNsQkkyMHNNaHpwSFBkR0R3LUphcnIxUDRySnVmRWo0ZGRWRmRlV0daMXNOZGduX1IyUU90NElWUHZaN0N5MlhLWDhmZHhqZ0VKYno3YTRxdk9tT0lEZzloMkdnUnpBNXJQbE1kcnI2X0JkUkpzMlRweDAta2plUUhjR3hWR0xJSzBBWnNJQTBZdUZXN0dHZ0JpbWZzTTFSQWVBcm9jMjdTbjk2ZTIxR2tFY0pzUjNXSW1ycnFYSHMtZUlmeFBtdVpWRDgwdkNiY01O?oc=5",
+       "publishedAt": "2026-12-08T14:08+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T15:00+05:30",
    "generatedAt": "2026-12-08T15:42+05:30",
@@ -29131,175 +29306,6 @@
        "title": "Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; hill access capped at 50 devotees amid confusion over entry",
        "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
        "publishedAt": "2026-11-28T15:12+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T14:00+05:30",
-   "generatedAt": "2026-11-28T14:20+05:30",
-   "feeds": 16,
-   "headlines": 265,
-   "stories": [
-    {
-     "title": "65 Black Friday laptop deals I recommend: Apple, Dell, Lenovo, and more",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "BigGo Finance",
-      "Gizmodo",
-      "HuffPost",
-      "Mashable",
-      "PC Gamer",
-      "PC Guide",
-      "PCMag",
-      "Rolling Stone",
-      "SoundGuys",
-      "Stuff",
-      "TechRadar",
-      "What Hi-Fi?"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-28T13:47+05:30",
-     "score": 13.02,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "65 Black Friday laptop deals I recommend: Apple, Dell, Lenovo, and more",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-       "publishedAt": "2026-11-28T13:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "The Economic Times",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T13:33+05:30",
-     "score": 8.37,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-28T13:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-indian-man-carrying-gold-jewellery-in-car-shot-at-30-times-on-peru-highway/articleshow/136238886.cms",
-     "source": "Times of India",
-     "sources": [
-      "India News Network",
-      "India Today",
-      "Inshorts",
-      "NDTV",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T10:38+05:30",
-     "score": 7.88,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136239843,imgsize-6124241.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-indian-man-carrying-gold-jewellery-in-car-shot-at-30-times-on-peru-highway/articleshow/136238886.cms",
-       "publishedAt": "2026-11-28T10:32+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Indian Man Shot In Peru Highway Ambush As Masked Gunmen Fire 30+ Rounds, Steal Gold Jewellery",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcExnU2JCRW1FZnVSSzdCTmZQZ001X25IUTctVC16UGNXUXdERzAtOXFxa2k0YkhkMmFMVFNUaXdYQktXdGt6SGVGaS1obDR4M1JzRVd4VGVCdjZpZ0pEdF9jTGRSTHJLdUVWSjZmSzI4VjRYS0tRWDJ5OGtZY3VXNXZYcDk4WjNqZk5wSUhDdXA1S2FwbG9oUzdCSFV6WmpzS1lRQXlZRE5IMWVqYXlzalBCWXMyZ3VmWlFOTEp1d3VvZVQ4eDN2V3MzR1nSAdQBQVVfeXFMT3VnMEFSOUFrNXpjR2x2RXpna0h5TGxTSGtDdTg5dVE5R3RIVFBvTUc1YzQzMU5UZE9uR0tKM3FyYXYyZWJQd3ZxVWdJck41MGZGRWZQaUN2dWRVd0FKYmhkZk0xYlRtZExxUFdXTWt3b3Rma1hhVVBHenkwSEJYZFNNMzRGa3EtV0hWZC1JZ1Foel9zQmJpMjFGUTVGMmNuSGxJVGVXSUdjMWNXRlJ6RzNtNVVEcjRnbWlDRjc4cnBfNHNJYlVsRnBMUkNEZEdmX0Fjbk8?oc=5",
-       "publishedAt": "2026-11-28T10:38+05:30"
-      },
-      {
-       "source": "India Today",
-       "title": "Video: Robbers ambush Indian man in Peru, spray bullets at car, flee with jewellery",
-       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX3VlOHNCdmxyWjB3bFN1UlMwbkp5Tk5YVGRTeGNlLXpNeHVCRDFLNHNBbVE3bmYzMlp4YXJ1SWRueFI0YVh5MXBiWVd3dkJkcjRsY1RTZUhpTnkxcy1vWFVqUGtRUFpab090WDFJZE5OUE4ySGxYcVZ3XzRDNUhuR3pUcWNnX2VfSVl5MGJaVVFhSEc4Y2E5eThKX1did0NwV1ZtZ0t3YkU5SzY3WDZHNVR5clVWcEVIbXozb0dmR2FPa1hHdThDS2JDUG9xNDlWT2JIYXFjaFczOGhUOGRBSk530gHnAUFVX3lxTE5lczFLc004OUdzVE5wWmlsNG1lUllqMzdiWWJPYXZWYmc5UFlsdHVrWTIxUER2S1BoU1J1TERIS1RMOE5RV1dhTXowMGlFTzNQSWt4U05wQWxZRmFScHlQZzBjODJ2b290ZGZCVkNFbHRrSERfUWtvZUdNTmdxdUFqUWJ1WWd6ckdDdlE0bGNDVEk2UDF2RGhiNzRyZDYyMVNnVFNCekc4Q0owMDJ1OEE4UlBzRFJYZkR4UjRTVUNVRmZxVk9SaUFRWm5FX3g1R2NmOHlNSEtMZGY1aDBtNHI3LVk1WUtjQQ?oc=5",
-       "publishedAt": "2026-11-28T08:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bloodbath at Rohtak hotel: How 'girlfriend' lured gangster into murder trap; 4 shot dead",
-     "link": "https://timesofindia.indiatimes.com/city/gurgaon/bloodbath-at-rohtak-hotel-how-girlfriend-lured-gangster-into-murder-trap-4-men-shot-dead/articleshow/136241902.cms",
-     "source": "Times of India",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India",
-      "United News of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T13:26+05:30",
-     "score": 7.1,
-     "summary": "Jhanvi Chaudhary allegedly posed as Sunny Ritolia's girlfriend to facilitate a murder plot by the Himanshu Bhau gang. On November 25, she brought Sunny to the Milan hotel, where armed assailants opened fire, resulting in four deaths. The conspiracy to kill Sunny had been planned for months, with Jhanvi being given a flat and a car. After the shooting, she quickly fled to the Delhi airport and left for Bangkok.",
-     "image": "https://static.toiimg.com/photo/msid-136242041,imgsize-106946.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Bloodbath at Rohtak hotel: How 'girlfriend' lured gangster into murder trap; 4 shot dead",
-       "link": "https://timesofindia.indiatimes.com/city/gurgaon/bloodbath-at-rohtak-hotel-how-girlfriend-lured-gangster-into-murder-trap-4-men-shot-dead/articleshow/136241902.cms",
-       "publishedAt": "2026-11-28T13:26+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Bloodbath at Rohtak hotel: How 'girlfriend' lured gangster into murder trap; 4 men shot dead",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV0hPeTlVWlRTZ1EyQmkzQ24xcFVqSjU0Mnl0LWE5VjI5YUViQkp3RUR4YVpsMFEtYWp0Si1yaDNFT2RRdXdxVTVoVDJCdXF4TDZEWTgyMTdXb2FTdGdESE9BWkxoWU1KQmNjcjU4TElxdXFJRlE0cWtfcThxc3NCN0VHQkQzSXhPSWhmT0t2VVh2VEVOMkJKV2hsOTVSYWhMbjJMdk13NjJWb0VnZ0VPUHhaUDF0emE4YmhpZkV5cG9fR2s4X0QwN24xZVUta2FCMnZUVTEwWHFaYUg3ZG5ldVFYVnBCZGpIS3ZvMFplU0s1RTFsNWc?oc=5",
-       "publishedAt": "2026-11-28T13:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ben Stokes dethroned! Rishabh Pant creates history in Christchurch",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/rishabh-pant-surpasses-ben-stokes-to-become-leading-six-hitter-in-wtc-history/articleshow/136240428.cms",
-     "source": "Times of India",
-     "sources": [
-      "Awaz The Voice",
-      "Inshorts",
-      "Sportstar",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T11:58+05:30",
-     "score": 6.9,
-     "summary": "Rishabh Pant achieved a milestone by surpassing Ben Stokes as the player with the most sixes in World Test Championship history. He reached 89 sixes during India's first innings against New Zealand in Christchurch. Despite this achievement, Pant was dismissed after scoring 23 runs off 39 balls in the same match. India faced difficulties in their first innings after New Zealand scored 356 runs.",
-     "image": "https://static.toiimg.com/photo/msid-136240488,imgsize-45957.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Ben Stokes dethroned! Rishabh Pant creates history in Christchurch",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/rishabh-pant-surpasses-ben-stokes-to-become-leading-six-hitter-in-wtc-history/articleshow/136240428.cms",
-       "publishedAt": "2026-11-28T11:58+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Rishabh Pant surpasses Ben Stokes to become leading six-hitter in WTC history",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOV0lRb2d0dnA3cFVpZTZJN2lwZ1V1LUZ3S1RSVnd0X1M0U1dSRXhzMER3SFIzQ3NoeUFMUXBreWtwRTUyLUZLN3hjSmk5aFZlNExJb1Jpb0lKQWtzTk5sT0VLT2QyQkxSc052Q3Z5ZjMxTXdaLVNUUXViaXdUaXhFUldsNUNNM2FwdDlob3NQZVBtZW04MGxwSTVGMnEzb3dMcUxYVWtJbHFJMm1yZkNRYmkzdzZxdnFQeC1adVc3SFZURkRraUdfMjV3SXl6VGkyT3RXYUNtV19xdGVzbUJLYnlQbmdtM2NHMWdoeVdmeU5zcGNlcWJOLTN5UGlDMVdlNndGWFJB?oc=5",
-       "publishedAt": "2026-11-28T11:58+05:30"
       }
      ]
     }
