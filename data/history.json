@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-08T18:47+05:30",
+ "updated": "2026-12-08T20:31+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T20:00+05:30",
+   "generatedAt": "2026-12-08T20:31+05:30",
+   "feeds": 13,
+   "headlines": 299,
+   "stories": [
+    {
+     "title": "Nine dead, 7 missing after boat capsizes in Bihar’s Sone river",
+     "link": "https://www.hindustantimes.com/india-news/nine-dead-five-missing-after-boat-capsizes-in-bihar-s-sone-river-101796738838277.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-08T19:37+05:30",
+     "score": 8.02,
+     "summary": "Five women, two children and the boatman, Chandrashekhar Mahto, were rescued and taken to the nearest government hospital",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/State-Disaster-Response-Force--SDRF--and-local-div_1796741110935_pAmw.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Nine dead, 7 missing after boat capsizes in Bihar’s Sone river",
+       "link": "https://www.hindustantimes.com/india-news/nine-dead-five-missing-after-boat-capsizes-in-bihar-s-sone-river-101796738838277.html",
+       "publishedAt": "2026-12-08T19:37+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Bihar boat tragedy leaves 9 dead, 4 injured",
+       "link": "https://economictimes.indiatimes.com/news/india/bihar-boat-tragedy-at-least-9-dead-4-injured-after-boat-carrying-16-people-capsizes-in-sone-river/articleshow/136563865.cms",
+       "publishedAt": "2026-12-08T19:29+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Bihar boat tragedy: 9 dead, including 5 children, after boat capsizes in Sone river",
+       "link": "https://timesofindia.indiatimes.com/city/patna/at-least-6-people-drown-as-boat-capsizes-in-bihars-sone-river/articleshow/136561020.cms",
+       "publishedAt": "2026-12-08T18:02+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "At least 6 drown, including 4 children, as boat capsizes in Bihar's Sone river",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR29oMThwbzVPQVp2TnBJVmtzNENmY1Q2bTZkX1Z1OTduRm9sUWhxQXcySlFobTdrY3FnRzdxQTFlMldwMFByQ21nbDBCRHZjdWFQUXBQSmFBNHl3QUFZQm82TzBKQlByLXpiX21sNVlaVk9CMGpXOV9uSnlnQjFnQ3BQdlYtVlBXdzA4eVZVSmk2NXRmU3Y4VExoa2NKYzQ0WEdVNTFWZmNPMVZSVGRoRFROOWJmQnVyN1Q4Ql8yYldqdDVuczNvZ1BPR0ZiU0k?oc=5",
+       "publishedAt": "2026-12-08T18:02+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India-Canada ties reset ahead of Modi's visit: Misri",
+     "link": "https://economictimes.indiatimes.com/news/india/india-canada-relations-strengthened-ahead-of-modis-high-stakes-visit/articleshow/136559628.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Deccan Herald",
+      "ET Government",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T17:24+05:30",
+     "score": 7.98,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "India-Canada ties reset ahead of Modi's visit: Misri",
+       "link": "https://economictimes.indiatimes.com/news/india/india-canada-relations-strengthened-ahead-of-modis-high-stakes-visit/articleshow/136559628.cms",
+       "publishedAt": "2026-12-08T17:16+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "India-Canada trade deal uncertain days ahead of Modi’s visit, but signing ‘99%’ likely",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUl81M0xCY0ZQNEdtWnpFY3dpRF9BS3VPODc3VWhjWVAtVE00NW11Q3FrejFBZWswdDNMd05LM1E4NXVDNkR6dEVEY2pZdzZOeGlsM0JwZVIyV3Z6VGxPYm0wUk9kb0FMeG4zV1B0WnNVTERFQVRoSGxMbGp4eWd2QUM2YnZHLVdsRUQyb3kwcUo3V2thSkF3bHVtVGJwb3JmVDdTcV9vVlN4SGpZMm92OHl3ZG5MeDFuMXVIRkt5c3E1SmJDV3RqUzRlUEYtWmlZbWRQMThB0gHcAUFVX3lxTE1JXzJyN0xOUzFfOGZ4ZjBVbDlWTXdDUy1EQUZ0OTVvLWwybVpOUU1uV09aNWxRR1kzVW5lOWkyNjVPeF9tbko4TWZteWwtTEkzUG1kOFNscTJNaFh6U0dRMk9Jd3NTVE0wdVdLVXB3VzBVSzZ4cFpuU2pvVHRjLWxnS1VPOWw1TGsxeG40RlctUnloTVJkUjAwaFdWbFJMNnF5Um85aFdCX1ZDV09KbFdySENBSU5BNnk5X0pvS21pcFFPT2wxbmRDTS1lU1BIT1dSdzVhcW1ralNHd1E?oc=5",
+       "publishedAt": "2026-12-08T17:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Migratory birds': MEA dismisses B'desh claim that Indian drones violated its airspace",
+     "link": "https://timesofindia.indiatimes.com/india/migratory-birds-mea-dismisses-bangladesh-claim-indian-drones-violated-its-airspace/articleshow/136561627.cms",
+     "source": "Times of India",
+     "sources": [
+      "DW.com",
+      "India Today",
+      "NDTV",
+      "The Daily Star",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T18:12+05:30",
+     "score": 6.8,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136561663,imgsize-71002.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Migratory birds': MEA dismisses B'desh claim that Indian drones violated its airspace",
+       "link": "https://timesofindia.indiatimes.com/india/migratory-birds-mea-dismisses-bangladesh-claim-indian-drones-violated-its-airspace/articleshow/136561627.cms",
+       "publishedAt": "2026-12-08T18:12+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Migratory birds': MEA dismisses Bangladesh claim Indian drones violated its airspace",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc0c0V3Q5cldUTnp1ZnpBZ05vY2p2REd5dy1KN0dWLU96bFJQTmlSZ3V4dFR3aWl5bUxDelpDMnhYNjhXRzlGcHJJRW1yZ0E2aEFWdnJBOHJvMDh1RFB0djZQM0VoOFhNZzE4Ty1kRjhfcFVMY0stQU5IRkU1ZXVRSkVDd2lzY1VsQzhXMXNIR3UxTlBYdGI2V3l1dE9KTEFaaDBDYXFQQ2FGMlR5T3A1SXVuSDFYNXBiY1dBQmxSZUUwLWJnMzFHc09sU0MxWE5BVkxTek1pVS1hcEdBTUlmMnFmajk?oc=5",
+       "publishedAt": "2026-12-08T18:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "AAP, Congress played ‘dirty games’ to stop women’s quota but failed: Modi in Punjab",
+     "link": "https://www.hindustantimes.com/india-news/aap-congress-played-dirty-games-to-stop-women-s-quota-but-failed-modi-in-punjab-101796724105651.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T15:45+05:30",
+     "score": 6.7,
+     "summary": "The rally was Modi’s first in the poll-bound state since the BJP and the SAD revived their alliance ahead of next year’s assembly elections.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/ANI-20261208183-0_1796724665015_Xddb_1796724679107_epGJ_66b7d48a-f7f0-457b-87c9-4866a44c244c_KFjB.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "AAP, Congress played ‘dirty games’ to stop women’s quota but failed: Modi in Punjab",
+       "link": "https://www.hindustantimes.com/india-news/aap-congress-played-dirty-games-to-stop-women-s-quota-but-failed-modi-in-punjab-101796724105651.html",
+       "publishedAt": "2026-12-08T15:45+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "AAP, Congress conspired to deny women’s quota, trapped Punjab’s youth in drugs: Modi",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeURxM0Z5Y1pWSXBZYi1lMGRXMkdlTGN5SUZfRWRWTGFuWFhvR2tzNWU4RDBkMDdOai1ZQ2piWnFOMm1mUDJHa1VYdE9KWHE2dTdvcVBhNXhvOUNZdC1sMmtaRS1VamQ3d3lNRjM4cGNubnMwZHNaTUYta1JsTGcyOHBVbG5xZzFFRVU3RU9HYnNHUlVRSWxHN29ZS2R4RG9NS1kyN3BTbGNWeVVWd3piVjlB0gG4AUFVX3lxTFBwd2ZxcllaNm9tOUNTS3RWaTliRzJNbjF3Nkp4STFOUDgtR1BtR08xUVN0NUZNUzlTa1E0SUEtWTRCbzlvYXpkUWVTMTU4NkVoV0ljTENjamRPdTJmS18zSkljNWlyekJDTlNNaU9lelV3NEhXcW13SnhNUUk0SDlwTXViWU9hQWRBbGs0djBaeWptNUhKRmdoWmhMd1ZvV3pwYVdlaEV4cGJkMTJ3bnZ1U3F4V0lVX1g?oc=5",
+       "publishedAt": "2026-12-08T15:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Score 600 runs': Sanju Samson gets massive IPL 2027 target to revive India T20I hopes",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/score-600-runs-sanju-samson-gets-massive-ipl-2027-target-to-revive-india-t20i-hopes/articleshow/136557088.cms",
+     "source": "Times of India",
+     "sources": [
+      "BCCI",
+      "Inshorts",
+      "Rediff.com",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T16:04+05:30",
+     "score": 6.51,
+     "summary": "With Sanju Samson missing from India's squad for the upcoming Sri Lanka series, R Ashwin has made it clear that the batter cannot afford an ordinary IPL 2027 campaign. He believes Samson needs to score 600 runs and make a strong statement with his performances.",
+     "image": "https://static.toiimg.com/photo/msid-136557230,imgsize-33352.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Score 600 runs': Sanju Samson gets massive IPL 2027 target to revive India T20I hopes",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/score-600-runs-sanju-samson-gets-massive-ipl-2027-target-to-revive-india-t20i-hopes/articleshow/136557088.cms",
+       "publishedAt": "2026-12-08T16:04+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Score 600 runs': Sanju Samson gets massive IPL 2027 target to revive India T20I hopes",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaVU3OGVJSTBXTHJUMktRSXF3RjRkYm1iazMzRVh5WFZmazB2ZlZMMGZzai12cFE1U2pfUXlZSXdQaGlZbmdMMWdpRFAyWUFoa2hvTUxpUHh2bkpCeE9LOEdNaUpDMjJlQUJrXzlwdFYzXzNCd0o4Z29PUjl3QkMzRjhOX2dXZ2xuYTAzMFRsU1cxaHFlQXlUcTFMUHZ4Z0pLWmVaUmtKY2U5RDR6V2FodXJXWjdYeWMxZGZrN3FHRnZJMDN0T0JKc1JUQnBjOHNSU29WUXFFSUN5aU40dXdNclE4M0k3Q0dtM2RfWVBxc2dwX00tb05Qd1hXdU1EV2I4QkJz0gGIAkFVX3lxTE1uenQ2UGFqajl4Q1d5eGgtOUtXT0s0LUxJMUtYbEowTFo1R25KVTRHNklMUTZpbEk5X3preDFnTk5raWpuSUhjNU5fR2ZrZXRwR1VKSnlqTEc3d1Fqam42RzRicXItN3UwU0duQlplUmhycEJLbkFHRUJ1M2pDSWY2Z1RRanlFS2FCU3lSWURHS05icFotWHQtM3B6amZoQ0pSVFpWRU5Rd3dNTWdFWE5ZTGt4Sk9lQ19HckNVSFFZMUFIdW1wbG5mT2t3UGZxZ2oxZFFPczV5VE1qREhab1dHZnFWeTB4U2liTDNFUU9XVW5GZXJIN09ZWW1jbUkxSXFORGlWbEFBdA?oc=5",
+       "publishedAt": "2026-12-08T16:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T18:00+05:30",
    "generatedAt": "2026-12-08T18:47+05:30",
@@ -29173,180 +29354,6 @@
        "title": "NCP-SP's decision to 'back' delimitation bill unilateral: Raut",
        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1BNRXdndm1PWG14OFlvWU80SV9PU2VPSEdsUkl4S3FXdmxfckxsS0dldFp5RHlrd09Za0hjTGw4N2pxM2JfblQ4VElaSm1fQjRFclNUa0ppcVZSZmU1SGpITXctMmlkeVVCZ1c1OGU0Yk54V2ltM1ZCOFVjWTlTUDZWVjI5dmNheDNNR0FZYVllX2Viazh1T3hfMzQ0dW05YTcxc2s1STVsUVpmRXlFdmNjTVM3d2pYSVp1eWMxbkVnTGFra3ZFb2VIdUdFdkFwS1NsY1VR?oc=5",
        "publishedAt": "2026-11-28T13:34+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T16:00+05:30",
-   "generatedAt": "2026-11-28T16:21+05:30",
-   "feeds": 16,
-   "headlines": 264,
-   "stories": [
-    {
-     "title": "7 Killed, Over 90 Injured In Explosion At School In Afghanistan",
-     "link": "https://www.ndtv.com/world-news/7-killed-over-90-injured-in-explosion-at-school-in-afghanistan-12388797#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC News",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-28T15:55+05:30",
-     "score": 10.43,
-     "summary": "Initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, occurred due to negligence at the depot storing explosives belonging to mining companies, an official said.",
-     "image": "https://c.ndtvimg.com/2024-09/kfim27vg_kabul-blast-generic_625x300_02_September_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "7 Killed, Over 90 Injured In Explosion At School In Afghanistan",
-       "link": "https://www.ndtv.com/world-news/7-killed-over-90-injured-in-explosion-at-school-in-afghanistan-12388797#publisher=newsstand",
-       "publishedAt": "2026-11-28T15:55+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-       "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-28T15:44+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "7 students killed in Afghanistan school blast; at least 99 hurt",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/several-students-killed-in-explosion-at-school-in-afghanistans-kunar-province/articleshow/136241941.cms",
-       "publishedAt": "2026-11-28T13:27+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Afghanistan school blast: 7 killed, 99 injured",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/afghanistan-school-blast-several-students-feared-dead-after-explosion-at-middle-school-in-eastern-kunar-province/articleshow/136241854.cms",
-       "publishedAt": "2026-11-28T13:25+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-       "link": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-       "publishedAt": "2026-11-28T13:12+05:30"
-      }
-     ]
-    },
-    {
-     "title": "I've searched the internet to find the 65 best Black Friday laptop deals from Apple, Dell, Asus, HP, and more",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Android Police",
-      "BigGo Finance",
-      "How-To Geek",
-      "Mashable",
-      "PC Gamer",
-      "PC Guide",
-      "PCMag",
-      "Tampa Bay 28"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-28T14:00+05:30",
-     "score": 8.72,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "I've searched the internet to find the 65 best Black Friday laptop deals from Apple, Dell, Asus, HP, and more",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFNwSVR4TzRBNXhBVVN3c29UWVRlZGpsSlU0MzVOaWs1UVZyRFZZOUpfX1lLVG9nRjZPRmg5WnBTbmlYbXcwbmZrN3pocGx6UzZGaTRuak5wN0VBZ3hfYmlSbWpiS3lkU3E4YUk1MUJyQUU5?oc=5",
-       "publishedAt": "2026-11-28T14:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thirupparankundram row: 'Deepathoon' lamp lighting expected soon; CRPF urges devotees to stay away from hilltop area",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The News Minute",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T16:14+05:30",
-     "score": 8.48,
-     "summary": "Supreme Court declared that Executive authorities had wilfully disobeyed the orders of the court over the failure to light the ceremonial Karthigai Deepam at the disputed stone pillar on Thirupparankundram",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/crpf_1795859265650_RCk7_1795859265798_vGbp_ff18da27-3344-4419-84f5-1126ae3d7430_XYI8.jpeg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Thirupparankundram row: 'Deepathoon' lamp lighting expected soon; CRPF urges devotees to stay away from hilltop area",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-       "publishedAt": "2026-11-28T16:14+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Karthigai Deepam lighting LIVE: Retired SC judges climb Thirupparankundram Hill before ceremonial lamp lighting",
-       "link": "https://www.hindustantimes.com/india-news/karthigai-deepam-lighting-live-updates-deepathoon-pillar-thirupparankundram-hill-madurai-tvk-supreme-court-tamil-nadu-101795857165277.html",
-       "publishedAt": "2026-11-28T15:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "MensXP",
-      "NDTV",
-      "Sacnilk",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T15:26+05:30",
-     "score": 8.22,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-28T15:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "[Out] RSSB CET 12th Level Admit Card 2026 Live: राजस्थान CET एडमिट कार्ड recruitment.rajasthan.gov.in जारी, हॉल टिकट डाउनलोड करें",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc1RhcGJIQkZZcl9nN3V5dVFDNzVCMW9LcEpZM3BUSDhwWXBlLUNrdU42X2JWVGxrRHB2UGVlcVU4cC1VU2h0VmNqdUlOLXg5b1NJMHRpOFMyUHBPTDRhTXVnZWY0a0NIOEkza0s4MnRBbnNxRmxfa3NTVERGaHFJM1F4Qk4wNFcwTDJfcGNTZEQ4X3haaDdYNjRmVEdlMkNscy1qNFJXTHFJazZ5UGRVRFczaHBETFJkSW1wV09iY2g3MnVxNl9LRmxFeEF6NHVCTElRM3BaMTRXN3lZdXZrM0xiU1VScXFkeXRVenRB0gH0AUFVX3lxTFBmUlBvZ2VZbGdnQTVJV21nSjkzNTdVZXVuUG44elNqWE1fYzhvSDdQTTNmNGZxOEhfVEc5NFdnMGNtZk5aaFp5LURPak1VcnFaMGVIaWRYMk1Ielo3OFZJZ19jWUZQVUc1WTAyVTQ2MXY5VTdjMDF5NjU5STVtT1NWMzR4LUFRUTJNclBRNlVNN1RBTTZ5Z0RDQVhUTU42UW5HamVMSTdXdHQ3QVQta2l0dmk4dlNfdEc3c1RIdXNyTmV6bHprVkxra1EyM2JHTUk4cS1GWktkakJGWnJWNXJFRUZ4ZXFhZGx5STBKMmZFaDU5M3c?oc=5",
-     "source": "Jagran Josh",
-     "sources": [
-      "AglaSem News",
-      "Careers360",
-      "Dainik Bhaskar",
-      "Inshorts",
-      "Jagran Josh",
-      "News18 Hindi",
-      "Telegraph India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T14:14+05:30",
-     "score": 7.7,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Jagran Josh",
-       "title": "[Out] RSSB CET 12th Level Admit Card 2026 Live: राजस्थान CET एडमिट कार्ड recruitment.rajasthan.gov.in जारी, हॉल टिकट डाउनलोड करें",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc1RhcGJIQkZZcl9nN3V5dVFDNzVCMW9LcEpZM3BUSDhwWXBlLUNrdU42X2JWVGxrRHB2UGVlcVU4cC1VU2h0VmNqdUlOLXg5b1NJMHRpOFMyUHBPTDRhTXVnZWY0a0NIOEkza0s4MnRBbnNxRmxfa3NTVERGaHFJM1F4Qk4wNFcwTDJfcGNTZEQ4X3haaDdYNjRmVEdlMkNscy1qNFJXTHFJazZ5UGRVRFczaHBETFJkSW1wV09iY2g3MnVxNl9LRmxFeEF6NHVCTElRM3BaMTRXN3lZdXZrM0xiU1VScXFkeXRVenRB0gH0AUFVX3lxTFBmUlBvZ2VZbGdnQTVJV21nSjkzNTdVZXVuUG44elNqWE1fYzhvSDdQTTNmNGZxOEhfVEc5NFdnMGNtZk5aaFp5LURPak1VcnFaMGVIaWRYMk1Ielo3OFZJZ19jWUZQVUc1WTAyVTQ2MXY5VTdjMDF5NjU5STVtT1NWMzR4LUFRUTJNclBRNlVNN1RBTTZ5Z0RDQVhUTU42UW5HamVMSTdXdHQ3QVQta2l0dmk4dlNfdEc3c1RIdXNyTmV6bHprVkxra1EyM2JHTUk4cS1GWktkakJGWnJWNXJFRUZ4ZXFhZGx5STBKMmZFaDU5M3c?oc=5",
-       "publishedAt": "2026-11-28T14:14+05:30"
       }
      ]
     }
