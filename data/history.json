@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-09T03:26+05:30",
+ "updated": "2026-12-09T04:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T04:00+05:30",
+   "generatedAt": "2026-12-09T04:28+05:30",
+   "feeds": 16,
+   "headlines": 200,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 5",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2pDSUpod1N2SVpSR3pzODhRX1daQXNTM3pvZVpKZEtZajh1NzZOOFpNOFNRZ3VpTVk1eWJFR0R5dTZ0eHo3ZzhDcnhoQ3lnenlQU2hySjI5ZkREVXdzMGM1U3daX3dIam1SMlI4QlA4eU15QnJ5MmdRYVk5aWFIZmx4WDc0cnM?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Gulte",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Hollywood Reporter India",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T01:23+05:30",
+     "score": 7.53,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 5",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2pDSUpod1N2SVpSR3pzODhRX1daQXNTM3pvZVpKZEtZajh1NzZOOFpNOFNRZ3VpTVk1eWJFR0R5dTZ0eHo3ZzhDcnhoQ3lnenlQU2hySjI5ZkREVXdzMGM1U3daX3dIam1SMlI4QlA4eU15QnJ5MmdRYVk5aWFIZmx4WDc0cnM?oc=5",
+       "publishedAt": "2026-12-09T01:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Afghanistan Says It Targeted Pak's Balochistan In Retaliation For Airstrikes",
+     "link": "https://www.ndtv.com/world-news/afghanistan-says-it-targeted-paks-balochistan-in-retaliation-for-airstrikes-12436897#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "AP News",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T03:13+05:30",
+     "score": 7.29,
+     "summary": "Afghanistan's defense ministry said on Wednesday its forces carried out airstrikes in Pakistan's Balochistan province in retaliation for Pakistani strikes on Monday night, killing or wounding 24 Pakistani intelligence officers and military personnel.",
+     "image": "https://c.ndtvimg.com/2026-12/5xbdiyo6k_afghanistan-targets-balochistan_625x300_09_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Afghanistan Says It Targeted Pak's Balochistan In Retaliation For Airstrikes",
+       "link": "https://www.ndtv.com/world-news/afghanistan-says-it-targeted-paks-balochistan-in-retaliation-for-airstrikes-12436897#publisher=newsstand",
+       "publishedAt": "2026-12-09T02:12+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+       "publishedAt": "2026-12-09T03:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Nothing announces its Ear note AI note-taking earbuds for $199",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bkVZWFl3SWhDUDBxT25fNWxpRWdGUVNQZGs5SF9OdDd0RllrVEhUNzkxNzc1Z3ozWWFIRmNPQnB6MGdveU43WUJsTDZDTy1haEdsaVhJVGRBNmwtbHhWcUEtMlJpa1FySmdlc2F0QlNubWM?oc=5",
+     "source": "Android Authority",
+     "sources": [
+      "9to5Google",
+      "Android Authority",
+      "Beebom Gadgets",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T23:03+05:30",
+     "score": 6.6,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Android Authority",
+       "title": "Nothing announces its Ear note AI note-taking earbuds for $199",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bkVZWFl3SWhDUDBxT25fNWxpRWdGUVNQZGs5SF9OdDd0RllrVEhUNzkxNzc1Z3ozWWFIRmNPQnB6MGdveU43WUJsTDZDTy1haEdsaVhJVGRBNmwtbHhWcUEtMlJpa1FySmdlc2F0QlNubWM?oc=5",
+       "publishedAt": "2026-12-08T23:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "Xinhua"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T01:25+05:30",
+     "score": 6.24,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+       "publishedAt": "2026-12-09T01:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+     "source": "The Guardian",
+     "sources": [
+      "Moneycontrol.com",
+      "National Security Agency (NSA) (.gov)",
+      "OpenAI",
+      "Reuters",
+      "The Guardian"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T04:07+05:30",
+     "score": 6.11,
+     "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed…",
+     "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+       "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+       "publishedAt": "2026-12-09T04:07+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Anthropic bans its Claude AI from attempts to break cryptography",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0EtUEtUZmlFYWZCcVVoT0FNc3AxVGJxSEliYld2NUdfNWxjeHZUQWY1VklpOFJDN1lHbVlvMDRDaVgyZ1ZhdDRrelZTb1pjZHQ4dF94STdzSjItamJPY1FjTmtGeVhWTGZFY20xMDBxSHRSNU9uNGo4Rjh5S2dDcWVRWUxJcmpBc2EyUVdwU3J0VnJrTnhqbUZ5UVNueGNGelpRaDg3U0U4dWZkRC1ONUNtN1dRMmtmSElYWnBRZTEySkpiLVYw0gHMAUFVX3lxTE41QTdQbjQ5SzJEZzRyTFZYcmZOaHczY2taRkt6c1BIa2NQdko4bWQtYXVfVDhsYmljR2tGZXhHaFFiXzE2UG9DSG1mcnV2TjdBYUpSdjRMNkIxY3pfSU1rY3JGZUxPTzUyOWJEOHJONDdENWFQc2p5LW03cmhfRktvMWk3NEY3YUFlMEY1WXBiMGsyWGljaUQtSmpSSlVCMnNjdkV3WHdQV1p2enRGWjFOdENfaXM1aWN3bTBjT2FwUlY1Vm5XZjdMMFBhdw?oc=5",
+       "publishedAt": "2026-12-09T00:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T03:00+05:30",
    "generatedAt": "2026-12-09T03:26+05:30",
@@ -29202,163 +29349,6 @@
        "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub in New Zealand",
        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWl9wd0NVWUNDb2oyZ0c4eGNTenc1dU5BMEljS2JCbTREV1EwNnltT0RrdWVkQUZQVFlDeWZWUDBFd1RCeU0tYmRaNXZTM1NfWWhLcnFSUVEwenNFYUpZc2x6bFMtSUNzRmFfSGRpeEc4dC1fSHZVR3BUbXVkdG90S1VYMzh5Q0pzcHNZY3RUU2M3LTE1cndnUjJPcWphaG5ZRjREVVBnNGhnYng4S1F4Zkl5UlRpc3ZWQ1VYQzRzRE1YRjlVUUkwRmNZN2Q4N1RLOGJrOGVGazhpVHVhT3gtN0gtZnVNSV9jLUxMYnRJcFZxYmcyaXcwRXhNenlVZGJtZ0RyLWdsdVRsUHFiek5LNEpVYXRpU0lfbGRr?oc=5",
        "publishedAt": "2026-11-28T22:06+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T23:00+05:30",
-   "generatedAt": "2026-11-28T23:13+05:30",
-   "feeds": 16,
-   "headlines": 240,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "ETV Bharat",
-      "India Today",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-28T21:01+05:30",
-     "score": 9.69,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-28T21:01+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana Part 1 Box Office Collection Day 23: Ranbir Kapoor film crosses Rs 1,800 cr; sets $30 mn North America record",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-       "publishedAt": "2026-11-28T21:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India beat China to take Women's Asian hockey crown",
-     "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "ESPN India",
-      "Hockey India",
-      "News On AIR",
-      "Sportstar",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T21:32+05:30",
-     "score": 8.22,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "India beat China to take Women's Asian hockey crown",
-       "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-       "publishedAt": "2026-11-28T21:32+05:30"
-      },
-      {
-       "source": "Sportstar",
-       "title": "India vs China Highlights: India beats China 3-1 in the Women's Hockey Asian Champions Trophy 2026 Final; Win 3rd title in row",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzBlNDd0ZVRGWjN2UjZJaEN6NGRtUWFiSUdrQUNUVGt4djl1SUhNNFhkSW1kSGllZ0dFc2dodEc4dHlmbWE2SlhXOUl4NldzeFBwSXJZa1lxZk9iLUdWZG1yU2J5Z3JNNHBSQkFfWU5aNVV6Ulo0REZlZ011N1NzN3h1d0VpUlV3RS02dTdSd05kVTlYblk5QUlUUU5hRmkwM2g4c1hJdFVOSW1UZHhJYW1qMW1jbTdaYU5rbS1pVHJaQdIByAFBVV95cUxPek5qVS1SbFd1eUlwOG4xOXYxaF9JRHZrMnpyS3dneDRZa1lsYTEtbVpaOUxJa1I2SmZwOHd4LUw4LXdzWWJyVEthSGIyeXFlRmxpUFJTbmdOR1BheGhuank4VFE0QXlndjNtZ2Nqb0FOUXdmUC1Ud0RybGYzZ0RIdnJCb1dqdGNmYk9DMDRMRV9PNWFFMWlGNV96T0E2dVFiV2d3bkU1WFotNXczVmszcWRhRGhUWVZLYlg5LUxrV1g0VEJiZHRnNg?oc=5",
-       "publishedAt": "2026-11-28T21:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Telegram Issues Security Alert to Users on Older iOS Versions; Durov Says \"iPhones Are Being Mass-Hacked\"",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XV0tMblJsR3V3MlItWUpQUjVCd2NLNDhTTnhiX0M5eFdGYld6S3czTTJrS3VIenM1VEsyb2tDcHlFREU0SXUyRFJodEtTYzkzdDN3U0Z2anRsVUk1OFpJdmRqaHM1endZelk5RW9fMzQzeUtTaGc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "Coin Edition",
-      "India Today",
-      "Mezha.net",
-      "Notebookcheck",
-      "dev.ua"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T20:55+05:30",
-     "score": 6.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Telegram Issues Security Alert to Users on Older iOS Versions; Durov Says \"iPhones Are Being Mass-Hacked\"",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XV0tMblJsR3V3MlItWUpQUjVCd2NLNDhTTnhiX0M5eFdGYld6S3czTTJrS3VIenM1VEsyb2tDcHlFREU0SXUyRFJodEtTYzkzdDN3U0Z2anRsVUk1OFpJdmRqaHM1endZelk5RW9fMzQzeUtTaGc?oc=5",
-       "publishedAt": "2026-11-28T20:55+05:30"
-      },
-      {
-       "source": "Mezha.net",
-       "title": "Telegram warns iPhone users on older iOS versions to update",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeGFma3pjLXAxU2xlak9FX2RNWGFEbG5Ub0xyUWxTaGY4WkhaZEZPcTV0UnB2TXBpRWhUSXhselZLM1lJSUtKalNYcDBiRG9aZ3N5dWxfdkJzTXBDdzd5ZUNIejBYSEZXNzVEaWVXVDh2ME5mSi1HRlJ6ZTl5Qm9mbnlHWEJYS3M?oc=5",
-       "publishedAt": "2026-11-28T20:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUlFZXdrQ045NjNWMjFEZnEzQTVmcjBfTHBkc1ZfX21JdE1EWmE2WXpGRFJ4c1l6TjFMakxmcFZMa3EwT3NONlZrWXhNLWRFcFFhUl9NY3Mtb1hsUTBRSjM1dFFPYmViSEIxbVNJdlUxeUdoWEhPUUh0SEh5MW1jTmVtNGtObW5FTk0ydE9NSTBFdTdEZm1xMkJreGlKMkRieVY3SmN5RWRYQU9xLTZrZkVRVkHSAboBQVVfeXFMT2xkaW9oSWY5NEpmRTU5NlBXem9RTUd1RTlURm9aVDNZQ2VCMnBzZ09vajd0cHB1YU5IalZ3SGpnWlp6LURkdWh1THBTUHNYZm5yNWdnMHJrc1NsYXlTck1lUmctUVBFa1BnTXU0dTd6dGg5cHFkRFF2aUZxWnRwWk16czFmT3NSa2ltVlc0RTYydENGNHVGWW9rTlZPRnU1NnRTX21sMUZBcGdvQmdnZEhlNUUtZnBfeWRB?oc=5",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T19:45+05:30",
-     "score": 6.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUlFZXdrQ045NjNWMjFEZnEzQTVmcjBfTHBkc1ZfX21JdE1EWmE2WXpGRFJ4c1l6TjFMakxmcFZMa3EwT3NONlZrWXhNLWRFcFFhUl9NY3Mtb1hsUTBRSjM1dFFPYmViSEIxbVNJdlUxeUdoWEhPUUh0SEh5MW1jTmVtNGtObW5FTk0ydE9NSTBFdTdEZm1xMkJreGlKMkRieVY3SmN5RWRYQU9xLTZrZkVRVkHSAboBQVVfeXFMT2xkaW9oSWY5NEpmRTU5NlBXem9RTUd1RTlURm9aVDNZQ2VCMnBzZ09vajd0cHB1YU5IalZ3SGpnWlp6LURkdWh1THBTUHNYZm5yNWdnMHJrc1NsYXlTck1lUmctUVBFa1BnTXU0dTd6dGg5cHFkRFF2aUZxWnRwWk16czFmT3NSa2ltVlc0RTYydENGNHVGWW9rTlZPRnU1NnRTX21sMUZBcGdvQmdnZEhlNUUtZnBfeWRB?oc=5",
-       "publishedAt": "2026-11-28T19:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5",
-     "source": "DW.com",
-     "sources": [
-      "DW.com",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T17:50+05:30",
-     "score": 6.6,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "DW.com",
-       "title": "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5",
-       "publishedAt": "2026-11-28T17:50+05:30"
       }
      ]
     }
