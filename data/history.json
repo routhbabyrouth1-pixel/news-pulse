@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-08T05:26+05:30",
+ "updated": "2026-12-08T06:40+05:30",
  "hours": [
+  {
+   "hour": "2026-12-08T06:00+05:30",
+   "generatedAt": "2026-12-08T06:40+05:30",
+   "feeds": 16,
+   "headlines": 130,
+   "stories": [
+    {
+     "title": "Train Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Koimoi",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Hollywood Reporter India",
+      "The Times of India",
+      "iDiva"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-08T01:27+05:30",
+     "score": 9.15,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Train Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDRhWW82SWdFdXBwcElXNmdXdGI2UVJoUE1IcTdkYkNLR19LczZ1Ylp4ZW5XQzQ0ZmlWRGNIbVMwMndfdEhRUWZHSURObEUxVmIzQVlid3RjbHVRQ2kwd000VmlyallfQ3NTa0k5QVo0ZlN4MGk1bkxlOHU?oc=5",
+       "publishedAt": "2026-12-08T01:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ESPN India",
+      "FIDE",
+      "News On AIR",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T04:45+05:30",
+     "score": 7.18,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "Gukesh Is Back As He Beats Sindarov In World Championship Game 11",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KQzJfZlVoLXgzNmhVT3lSNDRDT2d1R1BFVXdvTC1RSkRoRkR1b3J3YlR6b2pzZVJPc0hRc2ZvYlJDYlNpOHVIN1ktdmRVQ1hTZ3FaWElsdkRqTzUzOWFET2M1aWwtckE0cGdySERrVVg5RmlnR2ZzN0liTnljVDQ?oc=5",
+       "publishedAt": "2026-12-08T04:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report",
+     "link": "https://www.ndtv.com/world-news/us-state-department-payment-tool-shifts-shuts-down-after-hack-report-12431806#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Investing.com",
+      "NDTV",
+      "RuntimeWire",
+      "WRGA Rome's Newstalk",
+      "Washington Examiner",
+      "wrganews.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T04:40+05:30",
+     "score": 7.04,
+     "summary": "A US State Department payment tool that sends money worldwide was breached two weeks ago, NBC News reported on Monday, citing two people familiar with the incident.",
+     "image": "https://c.ndtvimg.com/2026-12/2u3e6am22_shifts_625x300_08_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report",
+       "link": "https://www.ndtv.com/world-news/us-state-department-payment-tool-shifts-shuts-down-after-hack-report-12431806#publisher=newsstand",
+       "publishedAt": "2026-12-08T04:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+     "source": "Investopedia",
+     "sources": [
+      "CNBC",
+      "Investopedia",
+      "Investor's Business Daily",
+      "The New Indian Express",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-08T03:42+05:30",
+     "score": 7.01,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investopedia",
+       "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+       "publishedAt": "2026-12-08T03:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+     "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CNN",
+      "NASA Science (.gov)",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-08T05:56+05:30",
+     "score": 6.93,
+     "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
+     "image": "https://static.toiimg.com/photo/msid-136544462,imgsize-333048.cms",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+       "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+       "publishedAt": "2026-12-08T05:56+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Nasa unveils first images from Roman Space Telescope, captures 300m stars in Milky Way",
+       "link": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms",
+       "publishedAt": "2026-12-08T04:32+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUEpXRFFSbk1pWERiR2w5UmszUmJpdFJFdjJhaVRITENxUEV2anBQRnlHa1ZTSm9OMlZVUUZvWnFIMGJ3b2R2NTdfLWplellJVWZIUllpMHl5d2I3VU9NaDJ4aDN6UUYzdEplXzhYNzBCZ2xSUEFldUZkSHV3NWtiWE10Rm9SWHRsTVhxZGFmUFVCX2ZwRjdzMkdaQ1VHUHd4VThVQUlCaUd1d2JaYU5MMVpPdDdlTTU1YXM1SnZJXzQwU0pVOWFRNzNQZXRpMWVnYjhydUxyU0lkZzVLRldfVTNB0gHoAUFVX3lxTE9zd2pmMFVnMVBMS2E1cU5zSUpKX1QwSXJVdG5BTGhFYTNCNFpKVFFJSGhRbFdjbjFaT0RxOHJqTG5DV3ZROEp0TFlTcG02d3hFOXFwQzF5cUVVNjhnNWU5NzFoS0phdzFXdjJibm5kMEZqckhpWGpZbmtnVTl4RG9fNENfVmdmNjJ5Y3Rkbm1EZFJtNnpTTms2YXNCdy01bzdCb2gyWlkxRVIzbHp0dGVhSW9oVF8telVBVG9UekJhZ1M5cnV1SG1ueFBYTG1GLTBaVHRJbFNUcWJSLTNUeUR5b0JmMC1ObjU?oc=5",
+       "publishedAt": "2026-12-08T03:47+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-08T05:00+05:30",
    "generatedAt": "2026-12-08T05:26+05:30",
@@ -29146,153 +29297,6 @@
        "title": "Hackers Reportedly Breach US Air Force's Cloud Computing Platform: Report",
        "link": "https://www.ndtv.com/world-news/hackers-reportedly-breach-us-air-forces-cloud-computing-platform-report-12387118#publisher=newsstand",
        "publishedAt": "2026-11-28T04:31+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-28T04:00+05:30",
-   "generatedAt": "2026-11-28T04:26+05:30",
-   "feeds": 17,
-   "headlines": 192,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "The Hans India",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-28T02:07+05:30",
-     "score": 9.76,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RaXJxcXNRN1N2MzZkSEo1SlpWdTJBSTVvQ3NVNkpidmV3VnlpVGpUVWhQRXdWUXhwRnF0VERxM011dXlHWmdUeVVYejRwdmM5N3poWGlBbElhQlJ3c3NlQkRDVmZTUXRpdkh4aGZBWVNWMUFZYW9mcV9NT3Q?oc=5",
-       "publishedAt": "2026-11-28T02:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Nov. 28, #1,000",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2VtS3dmVmRyTTJuUjdBS0h1RVRZcE1kdzFjWlFyZ0hCTDRsWlZnbmNrc1lqRi1GbFFocVJIb084cHRvVGVxR2pRb2tMd1ZPUFZRbFpFTUFkN1hMTW5tTEpLYWdhN1hxQXFDNWF1Sm1BOWhBTVhDTFdqTndyTXB6SWtsSkNXbTNTaXRUamRudjNjSGptV1M4?oc=5",
-     "source": "CNET",
-     "sources": [
-      "CNET",
-      "Gadget Bridge",
-      "Mashable",
-      "PC Guide",
-      "Parade Magazine",
-      "TechRadar",
-      "Yahoo Tech",
-      "cwibc.co.id"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-28T02:30+05:30",
-     "score": 9.18,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "CNET",
-       "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Nov. 28, #1,000",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2VtS3dmVmRyTTJuUjdBS0h1RVRZcE1kdzFjWlFyZ0hCTDRsWlZnbmNrc1lqRi1GbFFocVJIb084cHRvVGVxR2pRb2tMd1ZPUFZRbFpFTUFkN1hMTW5tTEpLYWdhN1hxQXFDNWF1Sm1BOWhBTVhDTFdqTndyTXB6SWtsSkNXbTNTaXRUamRudjNjSGptV1M4?oc=5",
-       "publishedAt": "2026-11-28T02:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India storm into Asian Champions Trophy final with 6-2 win over Malaysia",
-     "link": "https://indianexpress.com/article/sports/hockey/india-asian-champions-trophy-final-6-2-win-over-malaysia-10981686/",
-     "source": "The Indian Express",
-     "sources": [
-      "ESPN India",
-      "Hockey India",
-      "Olympics",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-27T22:57+05:30",
-     "score": 6.39,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/11/India-w-hocket-ACt.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "India storm into Asian Champions Trophy final with 6-2 win over Malaysia",
-       "link": "https://indianexpress.com/article/sports/hockey/india-asian-champions-trophy-final-6-2-win-over-malaysia-10981686/",
-       "publishedAt": "2026-11-27T22:42+05:30"
-      },
-      {
-       "source": "Olympics",
-       "title": "Women’s Asian Champions Trophy 2026 hockey: India beat Malaysia 6-2 to set up final against China",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPektRQXlxeVVNS3ZMZjR4NF9wZVhqcjFZQUUzbVl5c2pBZkJpV0M3UGJNZm1qdzByWFVXVHJxWm9FNnFMUTN6MkJsdWxVWGotaFJlWjV2eS1EVUgwUmw2OHNSNzNhZVljRzV4NVFHU0FBX3J2dHJ2SF9sUFFuczJDLVlkcnBmNll4UjN0UEpDckl3T3B2c2JSY3ZHd0N4bG44NC1DQWZ3d01nelpZOGlSeEh3cU4?oc=5",
-       "publishedAt": "2026-11-27T22:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-     "source": "The Hindu",
-     "sources": [
-      "DinaMani",
-      "Nakkheeran",
-      "Thanthi TV",
-      "The Hindu",
-      "Vikatan"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T01:56+05:30",
-     "score": 6.09,
-     "summary": "The TVK MLA was subsequently brought to the Circuit House in Kallakurichi on the Salem-Ulundurpet highway for questioning, where a large posse of police personnel has been deployed",
-     "image": "https://th-i.thgim.com/public/incoming/4jgn4y/article71751190.ece/alternates/LANDSCAPE_1200/Arul%20vignesh%20arrest%201.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-       "publishedAt": "2026-11-28T01:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSU9hekxJRTJMT0h2SWFYdW5VNXhsOXY3c2I2R251YnJ4akhzMFNQWldkM3ZrV2pqOXNmOUV3eXN4SkJvMG52dVphdkhodGRUWmdMUXJIeUhzRzlOTXZzbmNUS2w0ZWlXckZ3S1JTVVJldXdlTVZBMmxILVE3THUzZnN0LVVyMURza0RieEpqMkZUN1pTb1dDSmhzNmYycHM1cVZWSnJyZXVBRm9razdMTUhxRUJGd9IBuwFBVV95cUxNb0QxM1BfUlBfWVVkeUxZZTUtZ1BUR1lobVBoV0Z0VGR5LVNxV2k4MURwdmZ3RlM0M09xdERpWV9CUkFadkR2LUp0QmtzeGo4R0V2OWZFXzVjVU13MWlmTXBtRTJCVHUwYUgwSmx0OUpRcW1xdGNaVGhfUVVyZ25zUlpraGJYcE51MFZnLXgxN2xOTDFFSGhBTHAyeVhveUxKN3NGclZqZUlNc1FhZ0RNVUxKVXNVNWpOZ3d3?oc=5",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "sources": [
-      "Crude Oil Prices Today | OilPrice.com",
-      "ET EnergyWorld",
-      "FXEmpire",
-      "Reuters",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-27T23:00+05:30",
-     "score": 5.59,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Crude Oil Prices Today | OilPrice.com",
-       "title": "OPEC Faces Growing Pressure As Iraq Pushes for Higher Quota",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSU9hekxJRTJMT0h2SWFYdW5VNXhsOXY3c2I2R251YnJ4akhzMFNQWldkM3ZrV2pqOXNmOUV3eXN4SkJvMG52dVphdkhodGRUWmdMUXJIeUhzRzlOTXZzbmNUS2w0ZWlXckZ3S1JTVVJldXdlTVZBMmxILVE3THUzZnN0LVVyMURza0RieEpqMkZUN1pTb1dDSmhzNmYycHM1cVZWSnJyZXVBRm9razdMTUhxRUJGd9IBuwFBVV95cUxNb0QxM1BfUlBfWVVkeUxZZTUtZ1BUR1lobVBoV0Z0VGR5LVNxV2k4MURwdmZ3RlM0M09xdERpWV9CUkFadkR2LUp0QmtzeGo4R0V2OWZFXzVjVU13MWlmTXBtRTJCVHUwYUgwSmx0OUpRcW1xdGNaVGhfUVVyZ25zUlpraGJYcE51MFZnLXgxN2xOTDFFSGhBTHAyeVhveUxKN3NGclZqZUlNc1FhZ0RNVUxKVXNVNWpOZ3d3?oc=5",
-       "publishedAt": "2026-11-27T23:00+05:30"
       }
      ]
     }
