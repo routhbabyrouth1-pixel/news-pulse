@@ -1,6 +1,185 @@
 {
- "updated": "2026-12-09T06:47+05:30",
+ "updated": "2026-12-09T08:39+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T08:00+05:30",
+   "generatedAt": "2026-12-09T08:39+05:30",
+   "feeds": 16,
+   "headlines": 157,
+   "stories": [
+    {
+     "title": "Horoscope Today: December 9, 2026",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ZERQYWxhQ05ublpNRnNUN1ZSdzZHYzZiNlhZeDRpQkN5ay1YWUF6WGgzeEJRWjZ4VVU1bGRvemo4RE5TSTUyS3o1QUNpYUJSU2hDWUZ6T1M3dVgwWlN3bXlTVXQxV2FNYWRKSw?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "News18",
+      "OrissaPOST",
+      "Susan Miller Astrology Zone",
+      "The Economic Times",
+      "The Times of India",
+      "Times Now",
+      "Vogue India",
+      "Yahoo",
+      "iDiva"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-09T06:00+05:30",
+     "score": 11.86,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Horoscope Today: December 9, 2026",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ZERQYWxhQ05ublpNRnNUN1ZSdzZHYzZiNlhZeDRpQkN5ay1YWUF6WGgzeEJRWjZ4VVU1bGRvemo4RE5TSTUyS3o1QUNpYUJSU2hDWUZ6T1M3dVgwWlN3bXlTVXQxV2FNYWRKSw?oc=5",
+       "publishedAt": "2026-12-09T06:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T07:36+05:30",
+     "score": 8.32,
+     "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+     "image": "https://static.toiimg.com/photo/msid-136576757,imgsize-2466211.cms",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+       "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+       "publishedAt": "2026-12-09T07:32+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
+       "publishedAt": "2026-12-09T06:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump's Saudi nuclear gamble survives a Senate scare",
+     "link": "https://economictimes.indiatimes.com/news/defence/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/articleshow/136576911.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "India Today",
+      "NDTV",
+      "Reuters",
+      "The Economic Times",
+      "The Guardian"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T06:25+05:30",
+     "score": 8.0,
+     "summary": "The nuclear agreement, signed by leaders from both the US and Saudi governments in July, is slated to go into effect Dec. 14.",
+     "image": "https://c.ndtvimg.com/2026-12/uhyk6gjx2_trump-and-bin-salman_625x300_09_December_26.jpeg",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Trump's Saudi nuclear gamble survives a Senate scare",
+       "link": "https://economictimes.indiatimes.com/news/defence/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/articleshow/136576911.cms",
+       "publishedAt": "2026-12-09T06:25+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "US Senate Turns Away Effort To Reject Trump's Nuclear Deal With Saudi",
+       "link": "https://www.ndtv.com/world-news/us-senate-turns-away-effort-to-reject-trumps-nuclear-deal-with-saudi-arabia-12437096#publisher=newsstand",
+       "publishedAt": "2026-12-09T05:51+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+       "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+       "publishedAt": "2026-12-09T05:37+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+       "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+       "publishedAt": "2026-12-09T05:19+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Cyclone 'Kaani' Over Indian Ocean Likely To Intensify Today",
+     "link": "https://www.ndtv.com/india-news/cyclone-kaani-over-indian-ocean-likely-to-intensify-today-12437226#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Down To Earth",
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T07:35+05:30",
+     "score": 7.32,
+     "summary": "The IMD added that the storm is likely to head towards west-Southwest and will cross the Maldives around the evening of December 11.",
+     "image": "https://c.ndtvimg.com/2025-10/b5t9bme4_cyclone-generic_625x300_26_October_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Cyclone 'Kaani' Over Indian Ocean Likely To Intensify Today",
+       "link": "https://www.ndtv.com/india-news/cyclone-kaani-over-indian-ocean-likely-to-intensify-today-12437226#publisher=newsstand",
+       "publishedAt": "2026-12-09T07:35+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Cyclone Kaani formed over Indian Ocean, to turn ‘severe’ later today",
+       "link": "https://www.hindustantimes.com/india-news/cyclone-kaani-formed-over-east-equatorial-indian-ocean-to-turn-severe-later-today-imd-bay-of-bengal-weather-alert-rain-101796776278123.html",
+       "publishedAt": "2026-12-09T06:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "How Dhoni's 'decisions made in anger' lesson changed a WC-winning captain's life",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/how-ms-dhonis-decisions-made-in-anger-lesson-changed-a-world-cup-winning-captains-life/articleshow/136568045.cms",
+     "source": "Times of India",
+     "sources": [
+      "ANI News",
+      "India Today",
+      "Rediff.com",
+      "THE WEEK",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T06:00+05:30",
+     "score": 7.31,
+     "summary": "Ayush Mhatre, who got the opportunity to play under the former India captain at Chennai Super Kings (CSK), said MS Dhoni's calm approach had a strong influence on him. He also believes that the veteran's presence in the dressing room makes a big difference to the players.",
+     "image": "https://static.toiimg.com/photo/msid-136568453,imgsize-58159.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "How Dhoni's 'decisions made in anger' lesson changed a WC-winning captain's life",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/how-ms-dhonis-decisions-made-in-anger-lesson-changed-a-world-cup-winning-captains-life/articleshow/136568045.cms",
+       "publishedAt": "2026-12-09T06:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "How MS Dhoni's 'decisions made in anger' lesson changed a World Cup-winning captain's life",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUDROcnJFQnJDc3hxd3NlR08zcl9qc0oxMnZoQVZ6N1NGSU5WeHd2cndsWThXbmVwYWstVExLSldhdXg1YXFKSFd6Wlp4OHJOemdOazg4OEFRS1FLQmZGWkdVUzZ5OTh3eWQ4RVFnSHFkRGsxZzdnVWNRWGxmUmNVM1dNdlFZdzhsN1N0Vm5zdkRSNmJzUlhETGRFd2lpV1R2OU81Y3pYMDdfcldiR1lyRWJIblhmczlUM29BeDEzMkk4R0FYdGVNZXd1TGtEeWd3Wi1kSjFCQzBHQXZxRzhEWFBGd1lGUlBIcy0xNkFZVUtuNGJJRWo5dm9QdDlBbG9EZ1dKbC1zYw?oc=5",
+       "publishedAt": "2026-12-09T06:00+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T06:00+05:30",
    "generatedAt": "2026-12-09T06:47+05:30",
@@ -29183,175 +29362,6 @@
        "title": "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTA5eWlKLUtjLXNTVnNndjF1ZUNUSlFNX01VZGJQZVJ4T3NocmdKbDZkS1lua1drY3F0VThfNmRhZ1ViX19zaHVnd3VCVWFRbkd0a2NZTHloakR2OXR1ZWNJVk5UZWluYWRHLXF2eGhmbzFHU2dwcEhUc3JCc3hEMXBJblhfV0x5WHpxVWhKWDg0RDE0VnBOcDhxWWNoVVBHOWhDZUliZw?oc=5",
        "publishedAt": "2026-11-28T23:47+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T02:00+05:30",
-   "generatedAt": "2026-11-29T02:16+05:30",
-   "feeds": 17,
-   "headlines": 220,
-   "stories": [
-    {
-     "title": "ENE Repeat Box Office Collection Day 10",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "FlipItMoney",
-      "Gulte",
-      "India Today",
-      "Koimoi",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 11,
-     "publishedAt": "2026-11-29T01:27+05:30",
-     "score": 11.96,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "ENE Repeat Box Office Collection Day 10",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVVZbURHRUhGdklwYzJ3NVk4YkxLdzl6TFpoRjZFZXc5UVJqMC1Bb1RJMFY1Sm9QcFJUUkJ4OG5xWmlyc3pVT2JXN28xdUE3dnJKbGtHRFE5ajRXZktkS0o3V2RKOTBvQmo5dFFmZ3NOMDVZWUY0anhPQmxFekQ1a05iVm4?oc=5",
-       "publishedAt": "2026-11-29T01:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh’s preparation catches Sindarov by surprise, but Game 4 ends in a draw",
-     "link": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/",
-     "source": "The Indian Express",
-     "sources": [
-      "Chess.com",
-      "DD News",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T00:12+05:30",
-     "score": 9.15,
-     "summary": "Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 4 in the World Chess Championship. The match ended in a stalemate after 34 moves, leaving the overall score tied at 2-2. Neither player has achieved a decisive advantage in the first four games of the championship. Sindarov demonstrated patience despite facing clock pressure, managing to neutralise Gukesh's offensive moves.",
-     "image": "https://images.indianexpress.com/2026/11/Gukesh-Game-4.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Gukesh’s preparation catches Sindarov by surprise, but Game 4 ends in a draw",
-       "link": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/",
-       "publishedAt": "2026-11-29T00:12+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "4th draw in a row! Gukesh, Sindarov remain locked at 2-2 after Game 4 of World C'ship",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/fourth-draw-in-a-row-gukesh-sindarov-remain-locked-at-2-2-after-game-4-of-world-chess-championship/articleshow/136253857.cms",
-       "publishedAt": "2026-11-28T23:51+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-       "publishedAt": "2026-11-28T23:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
-     "link": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T22:51+05:30",
-     "score": 7.93,
-     "summary": "The NDA government has called a special session of Parliament to discuss crucial matters, including the Delimitation Bill. This move has put opposition unity on trial as key members reassess their stance on the legislation. Significant support has emerged from the Nationalist Congress Party and Dravida Munnetra Kazhagam, while Rahul Gandhi remains a vocal advocate for preserving democracy. The growing discord within…",
-     "image": "https://static.toiimg.com/photo/msid-136253155,imgsize-102948.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "After SIR unity, the delimitation divide: How BJP punctured Cong’s oppn unity claims",
-       "link": "https://timesofindia.indiatimes.com/india/after-sir-unity-the-delimitation-divide-how-bjp-punctured-congresss-opposition-unity-claims/articleshow/136252166.cms",
-       "publishedAt": "2026-11-28T22:51+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "After SIR unity, the delimitation divide: How BJP punctured Congress’s opposition unity claims",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOclJzUEs5eGp3cGYyZXgtdTdfTFp6S2tDa0FzQTlkYmpRaGJCdHMwZkJTaVBBbEdpZVhvMlhTa09ucXM0WkRJVElydF9VWXMwaTNiQU16UGdPQ0ppMlZFZDBzejhtOGNWclg1VWJEQ2p1VDczeHdZcmRBZkF2b2pLR2dvWEZFWWZUS2xONWFoVWdOSTFzRWZWcjRiRzJsc1czY0hrMWNJb0pEVjU2T01PaTMtdi1zSGhWWGpyTUhQbEdIT1FzZ2JxTlduLVZEdE5DYXBKOERLbVFadnlJTnFJajJ3ZDFGRnYtYlFUMnFBWHk?oc=5",
-       "publishedAt": "2026-11-28T22:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Man United at-risk of going bottom of Premier League after 4-0 Brentford loss",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzdIdThRZkgxN3ppU0ljeXJxNFhDNUFVUVZmQm9tdEV6NEtwWnhUTW1IV2pQVlFPazI5V1FteXR4Q2ZJZmxreFdSRmwzUmdRcFlsSzdNVzh0RWR4eWhvU2k0bHZmblRJcWdJVDlQaXFCSXJzQzhXdXJGTTQtYWJZSUNiWWc3WlFTOEtBcQ?oc=5",
-     "source": "ESPN India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "ESPN India",
-      "Goal.com",
-      "Manchester United",
-      "Sky Sports",
-      "Sportstar"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-28T22:25+05:30",
-     "score": 7.73,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ESPN India",
-       "title": "Man United at-risk of going bottom of Premier League after 4-0 Brentford loss",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzdIdThRZkgxN3ppU0ljeXJxNFhDNUFVUVZmQm9tdEV6NEtwWnhUTW1IV2pQVlFPazI5V1FteXR4Q2ZJZmxreFdSRmwzUmdRcFlsSzdNVzh0RWR4eWhvU2k0bHZmblRJcWdJVDlQaXFCSXJzQzhXdXJGTTQtYWJZSUNiWWc3WlFTOEtBcQ?oc=5",
-       "publishedAt": "2026-11-28T22:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian",
-     "sources": [
-      "BBC",
-      "CNN",
-      "Reuters",
-      "The Guardian",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T01:34+05:30",
-     "score": 7.63,
-     "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu’s party said he would meet Eisenkot for coalition talks…",
-     "image": "https://i.guim.co.uk/img/media/92fb2499439ae67fe5cdbbb54d4ac0153bd599e0/1072_115_3332_2665/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=139c4471b3d94550aac9d5cf28f36d67",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-       "publishedAt": "2026-11-29T01:34+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
-       "publishedAt": "2026-11-28T22:23+05:30"
       }
      ]
     }
