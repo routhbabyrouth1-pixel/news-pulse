@@ -1,6 +1,184 @@
 {
- "updated": "2026-12-10T00:28+05:30",
+ "updated": "2026-12-10T01:47+05:30",
  "hours": [
+  {
+   "hour": "2026-12-10T01:00+05:30",
+   "generatedAt": "2026-12-10T01:47+05:30",
+   "feeds": 16,
+   "headlines": 267,
+   "stories": [
+    {
+     "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+     "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "Mint",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "Whispers in the Corridors"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-09T23:51+05:30",
+     "score": 9.43,
+     "summary": "Mr. Kapoor will replace Misri on December 30, will travel from Thursday with PM Modi on four-nation tour",
+     "image": "https://th-i.thgim.com/public/incoming/ptowie/article71796594.ece/alternates/LANDSCAPE_1200/2024-06-15T181039Z_1141618638_RC2SB8ADL2EX_RTRMADP_3_UKRAINE-CRISIS-SUMMIT.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+       "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+       "publishedAt": "2026-12-09T23:51+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Who is Pavan Kapoor? Veteran diplomat with stints in Russia, Israel to replace Vikram Misri as India's foreign secretary",
+       "link": "https://www.livemint.com/news/india/who-is-pavan-kapoor-veteran-diplomat-with-stints-in-russia-israel-to-replace-vikram-misri-as-indias-foreign-secretary-11796837575008.html",
+       "publishedAt": "2026-12-09T23:18+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Pavan Kapoor appointed next foreign secretary, to succeed Vikram Misri on Dec 30",
+       "link": "https://timesofindia.indiatimes.com/india/pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-december-30/articleshow/136598103.cms",
+       "publishedAt": "2026-12-09T21:09+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Deputy NSA Pavan Kapoor named foreign secretary-designate, to replace Vikram Misri",
+       "link": "https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html",
+       "publishedAt": "2026-12-09T21:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Alias Rukmini Box Office Collection Day 6",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVERScDlTdnh2b3A1dk1ZOTRsc2ZvdGtVVXZEM3VwQVVDQmxPTkFWNG1iR21CWVNVQXptVjNoREF0N2ZCdjFNZTdoTVFtSjdJLWxWd2JUb1B6NjVWbzJjVldxRXF5SEZ3N0N4ZkRucTVaVE9SNkt4VmRsczRfb1dtbnIzTU44SG8?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Gulte",
+      "NDTV",
+      "Pinkvilla",
+      "Sacnilk",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-10T01:05+05:30",
+     "score": 9.01,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 6",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVERScDlTdnh2b3A1dk1ZOTRsc2ZvdGtVVXZEM3VwQVVDQmxPTkFWNG1iR21CWVNVQXptVjNoREF0N2ZCdjFNZTdoTVFtSjdJLWxWd2JUb1B6NjVWbzJjVldxRXF5SEZ3N0N4ZkRucTVaVE9SNkt4VmRsczRfb1dtbnIzTU44SG8?oc=5",
+       "publishedAt": "2026-12-10T01:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-10T00:48+05:30",
+     "score": 8.03,
+     "summary": "The Ministry of Railways has introduced a new catering framework for 39 pairs of Vande Bharat trains, which will also be extended to upcoming services in phases",
+     "image": "https://static.toiimg.com/photo/msid-136604080,imgsize-330176.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+       "publishedAt": "2026-12-10T00:48+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains",
+       "link": "https://www.hindustantimes.com/india-news/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-101796839441536.html",
+       "publishedAt": "2026-12-10T00:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Amid criticism, IRCTC rolls back compulsory meals on 39 Vande Bharat trains; passengers can continue to o",
+       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjdkSFUzRjY3YU5ZbEx5VnlJYTd2ZUlhTU9GNzVaSGpxbjRVdjN2eWlBT0RKcTJMQ2k5ZUJXYUY3ZWdlRG1lTlNOZHM5enM3Q2J2UW1rbEFncXQtWFBVejJHZE5FU2tYSTV6QzlSYU5xeGVYa04yQTU4bVlUb3hvQkU0TFBKNXhFbkVKWW1zRkhxS0ZmQXpabVBVVEl0UDFNMkdybjU1SlpESkd5cHZib25WQ0p6Wkx6aFA2QS1rNmpibnpyVnpaLU1PaXlzWndpOVk5TXVHdUJobzg0SHdkbUNab0gzd2h5NG9nT0xoWC1xUGNoSGR4Ny0xNVBJM2NVSk9Dd1dvbDFjMU4wTXNnX0drVVRLeTlHc0NxNTJHaGM?oc=5",
+       "publishedAt": "2026-12-10T00:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Knesset to vote on installing new Israeli government on Thursday",
+     "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-10T00:33+05:30",
+     "score": 7.55,
+     "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to…",
+     "image": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=d83b32ecaf0683937cac982884192623",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Knesset to vote on installing new Israeli government on Thursday",
+       "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+       "publishedAt": "2026-12-09T22:58+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT016VXdsRDIta3p2WTNrYndscDVHaUNlUFNNV05HTXJrSEN0QVRCQjNEVmNGUDlvLWR3c2FLcW9PalN6b3licWlFU0tTX0xETlE1Z3ZuRlNpT093blRidzlXQS1GazhwQzRDOFRUME5NUFdoa3RJWEZvSmVRLVFQR21PaEk0eTdLSTNHeHNCVlVVVlpxMDRZT0pGSW5VSnVXY0tEQk00MHA4VEnSAbABQVVfeXFMTzJNdkdYWFB0LVdRT0dWdzZMaHY5QVlBSnFUeE1hSVQydjJfT01fdUNYMngwV3ZXakxzbFBJcktacHd2ejNvczZsbUVSWlJrRzhOb29hRHh2UGN0dkxkbDJkSk54X0Y4MXYwYmhxbVd0ZmxsVDNDOEFOMjhSX2dpRnNhTFh1cWxCNEZUNm1aWGNleGVvcVp5eXJxb2ZOYlZwSWQ1ZEFfdUp4aFRTeGF5UVk?oc=5",
+       "publishedAt": "2026-12-10T00:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live updates: Federal reserve gives final interest rate decision of 2026",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16U045NDRKNUE3bFJ1dGFkMlQ2Qmh5VTkxQ0xDSFhJUXNKQW5LWE84aWpqS1h0djNTbmtzbmFJa3pRR2t1YlpLN3hpa1ZvU3l2M2plRVh3?oc=5",
+     "source": "BBC",
+     "sources": [
+      "BBC",
+      "Business Insider",
+      "CNBC",
+      "The New York Times",
+      "UBS"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T00:16+05:30",
+     "score": 7.25,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BBC",
+       "title": "Live updates: Federal reserve gives final interest rate decision of 2026",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16U045NDRKNUE3bFJ1dGFkMlQ2Qmh5VTkxQ0xDSFhJUXNKQW5LWE84aWpqS1h0djNTbmtzbmFJa3pRR2t1YlpLN3hpa1ZvU3l2M2plRVh3?oc=5",
+       "publishedAt": "2026-12-10T00:16+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-10T00:00+05:30",
    "generatedAt": "2026-12-10T00:28+05:30",
@@ -29194,173 +29372,6 @@
        "title": "Kevin Pietersen dons kurta, sips chai, learns local lingo, turns into Phulera native for new Panchayat promo | Web Series",
        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc2R2eF93ZUUyaEJtaUpnWlo0MTlmZkF0LWxrTlN6M0M2Q1FZS09nbTF4NUZfY3RaaElKbzE4RVFrdjZ4NThwdEhHaGN3TFFwSnpNMGU2TWtVZExfSXpkajlRUnd6NjFBc0QwMEh1YUhTT002N2wzQXB4VmdTdXhWeDV1em01MEtuRDllTE1nRWFuaExrb0UtSnk4MjRKUTVETDYwM3BlbndkZW1Fdk83aU1fRl9aQnBPQVhEZ0xmS2owYjRZS1pXb29TUUF0UlBPSXBULUs0dEg3R1ZKWkxqc3R1MFN6Z0hqeEt5MzlVQ2MzM05SSTItYzFaalEwNW5WNjg2M0phcUtQWXRaZGl6U0t30gGXAkFVX3lxTE5yUUFkZjlvWU0yNVN1dE5JXzJPdjU2QU9HSVhXTFZIOWVTWDhVTVJ6S2dZS0RlcWRzaXBmUVNBcjFBd3NVYWpMUkhkb0RCQXlZc0JBRjl3Wl8tYlQ5Y1VJR2lESDFJS2VhcnZBSktMbVU2RGp4dVNLcnU4YVk1QzZJUVN4djVFaDJ6M21uUjBYdXFsc0c2MDdtaU5UaEczdmVKT1dWZ2ZhQ29ZNzZiVmg4SmRiemctV05PbjQ4TzNYVDVSYjd2YUstbEVCWkoyWVRoUFM0UV9PQlVscGFsS285OVdHb0hCUThlY0JYdWxreVV6SVp0bXJYa3dpWUZObnM3WEp3WERkdjBrTWpJdVZHOXhvVFU5NA?oc=5",
        "publishedAt": "2026-11-29T08:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T12:00+05:30",
-   "generatedAt": "2026-11-29T12:36+05:30",
-   "feeds": 16,
-   "headlines": 222,
-   "stories": [
-    {
-     "title": "5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video",
-     "link": "https://www.livemint.com/news/us-news/50magnitude-earthquake-shakes-los-angeles-delta-flight-aborts-landing-at-lax-watch-video-11795923390670.html",
-     "source": "Mint",
-     "sources": [
-      "India Today",
-      "Los Angeles Times",
-      "Mint",
-      "NBC Los Angeles",
-      "NDTV",
-      "The Economic Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T09:36+05:30",
-     "score": 9.25,
-     "summary": "California sits on the active Ring of Fire and is laced with 15,700 geological faults, including the San Andreas fault about 30 miles north-northeast of Los Angeles City Hall.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/equake_1795924822256_P0Ky_1795924829824_E5fo_ed15f84b-7bb9-4758-957f-10298566ea0e_OCJf.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video",
-       "link": "https://www.livemint.com/news/us-news/50magnitude-earthquake-shakes-los-angeles-delta-flight-aborts-landing-at-lax-watch-video-11795923390670.html",
-       "publishedAt": "2026-11-29T09:36+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Terrifying moment as flight aborts landing during 5.0 earthquake in Los Angeles",
-       "link": "https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms",
-       "publishedAt": "2026-11-29T07:10+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Delta plane aborts landing amid LA tremors",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/los-angeles-area-rattled-by-5-0-magnitude-earthquake-delta-plane-aborts-landing-at-airport-as-tremors-shake-homes-trigger-car-alarms/articleshow/136258106.cms",
-       "publishedAt": "2026-11-29T06:51+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Terrifying moment as flight abords landing during 5.0 earthquake in Los Angeles",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcnBzLVNwNFZSSmZoVVZ4UlF3dlVRMUlKVWdUaktFQzcyZFVoOERQR29lM1JxMUVMYmRremRDOGRFcnhnUVV6bzVQeFBkQVZGQkVsMjlmdXh1dEstMlBaVzlrZ0ZZLWlVMThWcUt6Qkt6Y3VBUm0tMDNndHRaV0lvb1NiNnJjNHRlWlhYSHBYbXpPdl9seW5tSFJPNW1HYjduNkIwMWs2UExna1I3VklyNDBOTVMxTEIyYzBhekhzSWFoa3g2SU4zYmZMbTV2SjNsVXlIMUgwNnZ4c1RKSC13VDdqckh5SHlV0gHuAUFVX3lxTE5KYW9iN0tKaEJvZkVuR0JuQm4wdjFldDRhZURXWDJVa0NsTG1XSVFyTU5wY2tWOVFNNUVZbkZWOWRUNlpJM2pyUEFLTmdGMHZfMUN4ajVPeVVWT21sUlNoeGJWZDBENjlGQ1pEckU4cTh5Tm5vYjdkRy0tZ29ndEhzOHJRRzgyRDZKSHIwODNXS2s2QXpHNjFrRU1OTkFZQmJVODlqaGpNTWV6UkRfRHFuM2MyVFVGUUFyQ2tadFJxZFpvTktYQi1WT1lYNjhsNms3bEp3Z2N5VnQySFU0REs0cU1iN1dzM2FGTFlfT2c?oc=5",
-       "publishedAt": "2026-11-29T07:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill Live: Congress leaders to meet Stalin, Sharad Pawar; Shiv Sena UBT MPs to discuss Bill in Delhi",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "source": "The Hindu",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T12:32+05:30",
-     "score": 7.49,
-     "summary": "The Shiv Sena (UBT) has issued a whip, directing its MPs to remain present in Delhi today to discuss the delimitation bill",
-     "image": "https://c.ndtvimg.com/2026-11/cx3soonbv_stalin_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill Live: Congress leaders to meet Stalin, Sharad Pawar; Shiv Sena UBT MPs to discuss Bill in Delhi",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-       "publishedAt": "2026-11-29T12:18+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
-       "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
-       "publishedAt": "2026-11-29T11:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Wordle today: The answer and hints for November 28, 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "CNET",
-      "Forbes",
-      "Gadget Bridge",
-      "Mashable",
-      "The Economic Times"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T11:57+05:30",
-     "score": 7.39,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Wordle today: The answer and hints for November 28, 2026",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-       "publishedAt": "2026-11-29T11:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Every team at Europe's top software firm SAP has one task as it plans 10,000+ layoff",
-     "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-europes-most-valuable-software-company-sap-plans-10000-layoffs-the-company-has-asked-every-team-to-find-/articleshow/136260664.cms",
-     "source": "Times of India",
-     "sources": [
-      "Bloomberg.com",
-      "CIO",
-      "CNBC",
-      "Reuters",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T11:29+05:30",
-     "score": 6.88,
-     "summary": "Europe's most valuable software company SAP is preparing to cut at least 10,000 jobs, or at least 9% of its global workforce, as it restructures around AI. Every department has been asked to identify potential cuts, with product, engineering and sales in focus. CEO Christian Klein is pushing an AI-first strategy, while CFO Dominik Asam recently hinted that SAP's headcount would shrink after rising this year.",
-     "image": "https://static.toiimg.com/photo/msid-136260698,imgsize-57572.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Every team at Europe's top software firm SAP has one task as it plans 10,000+ layoff",
-       "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-europes-most-valuable-software-company-sap-plans-10000-layoffs-the-company-has-asked-every-team-to-find-/articleshow/136260664.cms",
-       "publishedAt": "2026-11-29T11:29+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
-       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
-       "publishedAt": "2026-11-29T11:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Netanyahu's Rotation Deal: Last Throw Of The Dice Or Genuine Olive Branch?",
-     "link": "https://www.ndtv.com/world-news/benjamin-netanyahus-rotation-gambit-with-gadi-eisenkot-in-israel-last-throw-of-the-dice-or-genuine-olive-branch-12391085#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "NDTV",
-      "Telegraph India",
-      "The Economist",
-      "The Times of Israel"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T08:29+05:30",
-     "score": 6.81,
-     "summary": "Benjamin Netanyahu and his rival Gadi Eisenkot will meet for coalition talks on Sunday.",
-     "image": "https://c.ndtvimg.com/2026-11/iorj6whh0_netanyahu_625x300_29_November_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Netanyahu's Rotation Deal: Last Throw Of The Dice Or Genuine Olive Branch?",
-       "link": "https://www.ndtv.com/world-news/benjamin-netanyahus-rotation-gambit-with-gadi-eisenkot-in-israel-last-throw-of-the-dice-or-genuine-olive-branch-12391085#publisher=newsstand",
-       "publishedAt": "2026-11-29T08:29+05:30"
       }
      ]
     }
