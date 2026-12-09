@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-09T22:58+05:30",
+ "updated": "2026-12-10T00:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-10T00:00+05:30",
+   "generatedAt": "2026-12-10T00:28+05:30",
+   "feeds": 16,
+   "headlines": 283,
+   "stories": [
+    {
+     "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+     "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "Mint",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India",
+      "Whispers in the Corridors"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-09T23:51+05:30",
+     "score": 9.4,
+     "summary": "Mr. Kapoor will replace Misri on December 30, will travel from Thursday with PM Modi on four-nation tour",
+     "image": "https://th-i.thgim.com/public/incoming/ptowie/article71796594.ece/alternates/LANDSCAPE_1200/2024-06-15T181039Z_1141618638_RC2SB8ADL2EX_RTRMADP_3_UKRAINE-CRISIS-SUMMIT.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+       "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+       "publishedAt": "2026-12-09T23:51+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Who is Pavan Kapoor? Veteran diplomat with stints in Russia, Israel to replace Vikram Misri as India's foreign secretary",
+       "link": "https://www.livemint.com/news/india/who-is-pavan-kapoor-veteran-diplomat-with-stints-in-russia-israel-to-replace-vikram-misri-as-indias-foreign-secretary-11796837575008.html",
+       "publishedAt": "2026-12-09T23:18+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Pavan Kapoor appointed next foreign secretary, to succeed Vikram Misri on Dec 30",
+       "link": "https://timesofindia.indiatimes.com/india/pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-december-30/articleshow/136598103.cms",
+       "publishedAt": "2026-12-09T21:09+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Deputy NSA Pavan Kapoor named foreign secretary-designate, to replace Vikram Misri",
+       "link": "https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html",
+       "publishedAt": "2026-12-09T21:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sara Ali Khan and Ibrahim Ali Khan BREAK THEIR SILENCE on Orry's 'fake friend' remark and call his commen",
+     "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQMFRXSHU3dUdJSTFMdGJ3djl2NEZRZVRfR1lqR0REYnh2ZDg0NlIyczd4VjNwTW5rc2JwUFJ6VzY2QUlLZ3lZTTI1RnliWnNkYUJKNGJScWhldnhpZWNWaW5uQ3ZpcmdmZHdsZlJUSWM2Y2M1d21ST3ZidjN6OXZSejJlNzJuSXpZaW1wcE96QnNVSXhmb3BDNjhSU1g2bFNZRVJXeXR0dnYwN3RsTnBOOFhmTTZLU3ZrWU84VkJLOVBlSTF2ZGV0TXlaNHpuZkRlcFhMelRaQW1iOW53NFZxSUl4REF2cE1hWEhWYU5zSlVRNkl4QmtDM1hHN0ttaWFhc0U4a2x6a2FpVXQzS25GRHlzMjJYa0J6ZFJvbllIYVlxRWE1Q0xKOGhLRzhfUVEzYTlKNFpTTnpTSTZUeW1iYjBCWFU4WG5SeEphMWhDQnZ1a1BQTUFLMkFXUjhKbm1iOVBrd2lvdG5aRmpuVm5rMVNFc0dxSndMZTJpYVlaMVlmYWZIeU5UblRpRlZlQQ?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "Moneycontrol.com",
+      "NDTV",
+      "News18",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T21:00+05:30",
+     "score": 7.92,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "Sara Ali Khan and Ibrahim Ali Khan BREAK THEIR SILENCE on Orry's 'fake friend' remark and call his commen",
+       "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQMFRXSHU3dUdJSTFMdGJ3djl2NEZRZVRfR1lqR0REYnh2ZDg0NlIyczd4VjNwTW5rc2JwUFJ6VzY2QUlLZ3lZTTI1RnliWnNkYUJKNGJScWhldnhpZWNWaW5uQ3ZpcmdmZHdsZlJUSWM2Y2M1d21ST3ZidjN6OXZSejJlNzJuSXpZaW1wcE96QnNVSXhmb3BDNjhSU1g2bFNZRVJXeXR0dnYwN3RsTnBOOFhmTTZLU3ZrWU84VkJLOVBlSTF2ZGV0TXlaNHpuZkRlcFhMelRaQW1iOW53NFZxSUl4REF2cE1hWEhWYU5zSlVRNkl4QmtDM1hHN0ttaWFhc0U4a2x6a2FpVXQzS25GRHlzMjJYa0J6ZFJvbllIYVlxRWE1Q0xKOGhLRzhfUVEzYTlKNFpTTnpTSTZUeW1iYjBCWFU4WG5SeEphMWhDQnZ1a1BQTUFLMkFXUjhKbm1iOVBrd2lvdG5aRmpuVm5rMVNFc0dxSndMZTJpYVlaMVlmYWZIeU5UblRpRlZlQQ?oc=5",
+       "publishedAt": "2026-12-09T21:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Over 13k Airbus planes have switches that could shut engines mid-flight: NZ regulator",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/over-13000-airbus-planes-have-switches-that-could-shut-engines-mid-flight-new-zealand-regulator/articleshow/136597840.cms",
+     "source": "Times of India",
+     "sources": [
+      "Air Data News",
+      "Bedford Gazette",
+      "Business Today",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India",
+      "Transport Accident Investigation Commission (TAIC)"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T21:13+05:30",
+     "score": 7.83,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136598291,imgsize-35718.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Over 13k Airbus planes have switches that could shut engines mid-flight: NZ regulator",
+       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/over-13000-airbus-planes-have-switches-that-could-shut-engines-mid-flight-new-zealand-regulator/articleshow/136597840.cms",
+       "publishedAt": "2026-12-09T21:13+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Over 13,000 Airbus planes have switches that could shut engines mid-flight: New Zealand regulator",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTS1PVVB0NmJPN1hTc2pXOUNkU0pBcTlxWDEyMmdxWVJxUV90Qktrd0xzbkRlLVRvcGFzV1hiOVhGeENRV1VKeWhGQ3VzNEpzUmZYMjNETy10dkRDV1FfV3JjRF9meFNhaWp6d2lCa0dBWVB1OUwzY1p5RFIxdEFaUXhsQVdWTTVfZWRXaExSd3JpSTZ0RGQ0ODdFMXVOZUw2enlXdkgwOGZNLWhoRVBtNFBfUHd5bDB2RHV3cklUYnVGX2todGFQZTQ5aEVSdHFXbmFjTkNzUTczd2N3aEdQeFpQaUlWYm5ISW5FMV84UXBXU3gxS2xIaA?oc=5",
+       "publishedAt": "2026-12-09T21:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+     "source": "CNBC",
+     "sources": [
+      "Beinsure",
+      "CNBC",
+      "Reuters",
+      "UBS",
+      "WSJ"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T00:11+05:30",
+     "score": 7.45,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CNBC",
+       "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+       "publishedAt": "2026-12-10T00:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delhi Capitals set to appoint KL Rahul as captain",
+     "link": "https://economictimes.indiatimes.com/news/sports/cricket/delhi-capitals-set-to-appoint-kl-rahul-as-captain-replacing-axar-patel-for-ipl-2027/articleshow/136598664.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Khel Now",
+      "Outlook India",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T21:30+05:30",
+     "score": 6.88,
+     "summary": "KL Rahul is no stranger to IPL captaincy, having previously led the Punjab Kings and Lucknow Super Giants. Since moving to DC at the last mega auction, the wicketkeeper-batter has been the backbone of their batting and a strong voice in the dressing room. He amassed 539 runs in his first season with the team and followed it up with an even better tally of 593 in 2026.",
+     "image": "https://static.toiimg.com/photo/msid-136598277,imgsize-44929.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Delhi Capitals set to appoint KL Rahul as captain",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/delhi-capitals-set-to-appoint-kl-rahul-as-captain-replacing-axar-patel-for-ipl-2027/articleshow/136598664.cms",
+       "publishedAt": "2026-12-09T21:30+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Exclusive | KL Rahul set to be announced as new Delhi Capitals captain",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/exclusive-kl-rahul-set-to-be-announced-as-new-delhi-capitals-captain/articleshow/136598154.cms",
+       "publishedAt": "2026-12-09T21:11+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Exclusive | IPL 2027: KL Rahul set to be announced as new Delhi Capitals captain",
+       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmktN1dybWttUm5IalZsbjBlbFMxV25HUV9TTFdKMm5PQS1ISXktMW1YMEF3NEUzU3N6VmpiQ0JBY2RiN1pxakRNdlVZamRhT2M2LWtJaTRmLWxObnVmUmw5M3doMnc1RENjdFFiZm0wd3YwYlJ2ZzB1U3dXS0pLcW1aODdNNDhWY2k4TzhkTjhOeXFvT1FBR3RSYVZxVjZEbnJMNXdPZjRkN0h3emttakNTZ3djS1hFT3ZCRS0ya254dTNma2lLdWxGU2ZUUHk0ZnR4TWlGakN1d2tucUR4WWpaNUFLZldweWZVRm9CVQ?oc=5",
+       "publishedAt": "2026-12-09T21:11+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T22:00+05:30",
    "generatedAt": "2026-12-09T22:58+05:30",
@@ -29185,189 +29361,6 @@
        "title": "Netanyahu's Rotation Deal: Last Throw Of The Dice Or Genuine Olive Branch?",
        "link": "https://www.ndtv.com/world-news/benjamin-netanyahus-rotation-gambit-with-gadi-eisenkot-in-israel-last-throw-of-the-dice-or-genuine-olive-branch-12391085#publisher=newsstand",
        "publishedAt": "2026-11-29T08:29+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T11:00+05:30",
-   "generatedAt": "2026-11-29T11:29+05:30",
-   "feeds": 17,
-   "headlines": 255,
-   "stories": [
-    {
-     "title": "India News Live Updates, 29 November 2026: 13 killed as SUV rams heavy vehicle in Jharkhand",
-     "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/",
-     "source": "The Indian Express",
-     "sources": [
-      "ETV Bharat",
-      "Hindustan Times",
-      "India Today",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Vogue India",
-      "iDiva"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-29T09:40+05:30",
-     "score": 9.81,
-     "summary": "The accident occurred around 2.30 a.m. on the Ranchi-Patna Highway near Painki village in the Kujju area, a senior police officer said",
-     "image": "https://images.indianexpress.com/2026/11/jharkhand-4.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "India News Live Updates, 29 November 2026: 13 killed as SUV rams heavy vehicle in Jharkhand",
-       "link": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/",
-       "publishedAt": "2026-11-29T09:40+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "13 killed as SUV rams into heavy vehicle in Jharkhand’s Ramgarh; PM Modi announces ex-gratia",
-       "link": "https://www.thehindu.com/news/national/jharkhand/several-killed-as-suv-rams-into-heavy-vehicle-in-jharkhands-ramgarh/article71756895.ece",
-       "publishedAt": "2026-11-29T09:36+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh",
-       "link": "https://www.hindustantimes.com/india-news/13-killed-as-scorpio-en-route-to-rajrappa-temple-crashes-in-jharkhand-s-ramgarh-101795917740547.html",
-       "publishedAt": "2026-11-29T07:40+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Sagittarius Horoscope Today: November 29, 2026",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yNS1rYlFNVy1JYUh1cFNTam5QTHIyUFkxU3g3QlRtcjNfaFdsb3VyWkM0Y05zWll3azRxNkQ4UG1Lc2FLSURVRkM3VHV0dlpRNnMwOFlNVC1YQ0V4ajZNV1N1YlVpSHlVQUJSbWJNN2duNC1TRl9ZeXMwZzV4QQ?oc=5",
-       "publishedAt": "2026-11-29T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Akash Deep ruled out of 2nd NZ Test due to concussion, Prasidh Krishna replaces him",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/india-suffer-major-blow-as-akash-deep-ruled-out-of-2nd-nz-test-due-to-concussion-prasidh-krishna-named-substitute/articleshow/136258347.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "India Today",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T08:49+05:30",
-     "score": 7.86,
-     "summary": "During the intense Test match with New Zealand, Akash Deep faced a concussion from a helmet hit but was tenacious enough to bat on until Prasidh Krishna stepped in as substitute. Akash's 29-run contribution became key during a vital partnership with Dhruv Jurel, who achieved 88 runs. Their combined efforts allowed India to bounce back from a tough spot, highlighting their resilience amid adversity in the Test series.",
-     "image": "https://static.toiimg.com/photo/msid-136258402,imgsize-1917722.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Akash Deep ruled out of 2nd NZ Test due to concussion, Prasidh Krishna replaces him",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/india-suffer-major-blow-as-akash-deep-ruled-out-of-2nd-nz-test-due-to-concussion-prasidh-krishna-named-substitute/articleshow/136258347.cms",
-       "publishedAt": "2026-11-29T07:41+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Akash Deep out of IND vs NZ 2nd Test with concussion, Prasidh named substitute",
-       "link": "https://indianexpress.com/article/sports/cricket/akash-deep-concussion-ruled-out-ind-vs-nz-2nd-test-prasidh-krishna-sub-10982930/",
-       "publishedAt": "2026-11-29T07:38+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
-       "publishedAt": "2026-11-29T08:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot sets 24-hour deadline for ‘genuine’ talks, key coalition meeting with Netanyahu today",
-     "link": "https://www.hindustantimes.com/india-news/eisenkot-sets-24-hour-deadline-for-genuine-talks-key-coalition-meeting-with-netanyahu-today-at-herzliya-hotel-101795922735435.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Al Jazeera",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T10:05+05:30",
-     "score": 7.52,
-     "summary": "Eisenkot said he was willing to assess whether the Likud was serious about forming a unity government but sought commitments on policy and governance.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/netanyahu_eisenkot_n_1795923744554_8OeS_1795923765555_YjbW_0d444677-25a7-49a3-ab27-6f09ef7b5ae4_y8KB.png",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Eisenkot sets 24-hour deadline for ‘genuine’ talks, key coalition meeting with Netanyahu today",
-       "link": "https://www.hindustantimes.com/india-news/eisenkot-sets-24-hour-deadline-for-genuine-talks-key-coalition-meeting-with-netanyahu-today-at-herzliya-hotel-101795922735435.html",
-       "publishedAt": "2026-11-29T10:05+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'If Likud is ready for genuine unity': Eisenkot gives Netanyahu 24 hrs for coalition talks after Israeli",
-       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNalRycEJaR3hpZ3FRVm5kamxMTEI4bTN0cG12QVhUN0IxWi0xWTJuRDM2Rm95dFpVT2hkbWZNb251RDlPaUJ3SEpyY2tkOWRaV1M2TXZLcUI1aG9UQXFqZkRiUmt6S0hJZ2NBUEk1TnBxazMtT01iQ2xDZk11d2tidXBMNnlVTDNGT1hScGhCRFU1UjZPTlFhRXhmMV8zU1lPV2gxMHlhRDVBOURKemFkVGJVQVVvejJNSk1McnJqc3Z3VU96aDVseGlVN29Kbm92S1hoVE1pMEt4U2xhMm5TZ3k3WUI2eU1KdjBrUW9mWXRuN3EtQ0ZzeWFPd2ZtbGpVc0RJRkViNml0UkotRnBsTlFVUW1VaG5aaEczdWtabU5vZw?oc=5",
-       "publishedAt": "2026-11-29T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDlTVVNHeS1sa0tjLUJvWFMzaFJhcVJra1NhZnJ5RXBYSldYV2ZTd3hYV1FCY2ZBdWJ4U0g5dXdnT1F2bTBwR0N0c3E0ZDdpWjg1WTN0YTV4aFl1dk1VYVNKd1VFT29vYnhGbkNaVjlOWTlTNC1lN2lDZ0w5NzNGTFJoODdkTXJJLWo3V05JSFRvRVF3bmJ3?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "BCCI",
-      "Cricbuzz",
-      "Rediff.com",
-      "Telegraph India",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T09:30+05:30",
-     "score": 7.17,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDlTVVNHeS1sa0tjLUJvWFMzaFJhcVJra1NhZnJ5RXBYSldYV2ZTd3hYV1FCY2ZBdWJ4U0g5dXdnT1F2bTBwR0N0c3E0ZDdpWjg1WTN0YTV4aFl1dk1VYVNKd1VFT29vYnhGbkNaVjlOWTlTNC1lN2lDZ0w5NzNGTFJoODdkTXJJLWo3V05JSFRvRVF3bmJ3?oc=5",
-       "publishedAt": "2026-11-29T09:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
-     "link": "https://indianexpress.com/article/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-2-ayushmann-khurranas-film-sees-31-jump-earns-rs-18-75-crore-worldwide-10983114/",
-     "source": "The Indian Express",
-     "sources": [
-      "Deccan Chronicle",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T10:26+05:30",
-     "score": 6.89,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/11/yeh_prem_mol_liya-box-office.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
-       "link": "https://indianexpress.com/article/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-2-ayushmann-khurranas-film-sees-31-jump-earns-rs-18-75-crore-worldwide-10983114/",
-       "publishedAt": "2026-11-29T10:26+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
-       "publishedAt": "2026-11-29T09:15+05:30"
       }
      ]
     }
