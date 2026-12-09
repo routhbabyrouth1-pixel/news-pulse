@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-10T01:47+05:30",
+ "updated": "2026-12-10T03:41+05:30",
  "hours": [
+  {
+   "hour": "2026-12-10T03:00+05:30",
+   "generatedAt": "2026-12-10T03:41+05:30",
+   "feeds": 16,
+   "headlines": 216,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 6",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVERScDlTdnh2b3A1dk1ZOTRsc2ZvdGtVVXZEM3VwQVVDQmxPTkFWNG1iR21CWVNVQXptVjNoREF0N2ZCdjFNZTdoTVFtSjdJLWxWd2JUb1B6NjVWbzJjVldxRXF5SEZ3N0N4ZkRucTVaVE9SNkt4VmRsczRfb1dtbnIzTU44SG8?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Gulte",
+      "Hindustan Times",
+      "NDTV",
+      "Sacnilk",
+      "The Hindu",
+      "The Quint",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-10T01:05+05:30",
+     "score": 10.32,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 6",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVERScDlTdnh2b3A1dk1ZOTRsc2ZvdGtVVXZEM3VwQVVDQmxPTkFWNG1iR21CWVNVQXptVjNoREF0N2ZCdjFNZTdoTVFtSjdJLWxWd2JUb1B6NjVWbzJjVldxRXF5SEZ3N0N4ZkRucTVaVE9SNkt4VmRsczRfb1dtbnIzTU44SG8?oc=5",
+       "publishedAt": "2026-12-10T01:05+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Maatrubhumi box office collection day 6: Salman Khan's film collects almost one-third of Shraddha Kapoor's Eetha, crawls past ₹28 crore | Bollywood",
+       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRkNOT0pxUkx5cmZtUnkzSnlHSVo0ZVo5MnZpbFB5MkF1djE2SWd0b0tSU0E3MTFBOWhPMTJ2V2luNHhZeDRMenlaTUNzNW9qWllIZzIzLUpWbnZwVWZZNXQ0bG9hbDFyLVNpTG5pYXFtSkl3OGxJVjBpU05MZUwxTWRxSDdLOFJFcGx2dXg0NUVZTXhxdEkzWl9aS0c2VUJvYnh0c2xUa0xLUkdBRGcza29CWDRHYjZxZ0VKelBKaDJBN0hHenBaS1FBZi13RXQxckxTZVZWdWRQTUdDVFZmVlA3STJjU3ItZVZ4SzhzVkx0TWZSc3dEeUJmQmQyWXhNUEtRcDloMjZhSTBtY2tLSTRWOVNieEotb2dfNF80a1hFUzRFSTU5U2phdmN1RUIzTk1r0gG4AkFVX3lxTE53SEpHQzU2Tk5FaUdYY3JyaUpxVGh1OEY0a2Q3T1p3dFJrVDJTdXJuYndBNnNSV3N0amRKamtPRXdQZEFlTm82eHE3bUY0cUNiVmdndURZWHQ1VTFsUkNUVXpCZUNZcmRCaVNYR3VUWjRjay1pQXIzb0pzeWRRTXotTncwa0RvU2FBblRCbmdqbTlEMW5NZDkxLVlWUDJEbTFQYzVrTTdmS3c2ZndpcW9feldaU2Q4LV9lMGdNdGRvWUtJVktpcm85SkJaLXJrempfdmVYNlhySWRvTFJGeXllSk5KbzlYU09GM2tPQ1hONm90Ym8xckVFVkVBSjdVOV8yel9wNDJXVXpaaXNHVzVSVm02U0tTaGtFN1QwMHNZVHIzZlNVNVNjNkM5YTlHaEVfLW1JTkZLdg?oc=5",
+       "publishedAt": "2026-12-09T22:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "Inshorts",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-10T00:48+05:30",
+     "score": 7.82,
+     "summary": "The Ministry of Railways has introduced a new catering framework for 39 pairs of Vande Bharat trains, which will also be extended to upcoming services in phases",
+     "image": "https://static.toiimg.com/photo/msid-136604080,imgsize-330176.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+       "publishedAt": "2026-12-10T00:48+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains",
+       "link": "https://www.hindustantimes.com/india-news/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-101796839441536.html",
+       "publishedAt": "2026-12-10T00:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Amid criticism, IRCTC rolls back compulsory meals on 39 Vande Bharat trains; passengers can continue to o",
+       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjdkSFUzRjY3YU5ZbEx5VnlJYTd2ZUlhTU9GNzVaSGpxbjRVdjN2eWlBT0RKcTJMQ2k5ZUJXYUY3ZWdlRG1lTlNOZHM5enM3Q2J2UW1rbEFncXQtWFBVejJHZE5FU2tYSTV6QzlSYU5xeGVYa04yQTU4bVlUb3hvQkU0TFBKNXhFbkVKWW1zRkhxS0ZmQXpabVBVVEl0UDFNMkdybjU1SlpESkd5cHZib25WQ0p6Wkx6aFA2QS1rNmpibnpyVnpaLU1PaXlzWndpOVk5TXVHdUJobzg0SHdkbUNab0gzd2h5NG9nT0xoWC1xUGNoSGR4Ny0xNVBJM2NVSk9Dd1dvbDFjMU4wTXNnX0drVVRLeTlHc0NxNTJHaGM?oc=5",
+       "publishedAt": "2026-12-10T00:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Fed’s Warsh sees productivity gains but keeps focus firmly on prices",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZndVbU9tVm9QQWhLRWFsWVU4dy1Mc3JGX0Z4QUsxamNYekh0djR2YVJDMlVNY29XRjU2bjZpaF9rTDliTU1jN0tLM085TTQtODVXQUtURndobktXa014WmNOQnd5Tkx0N3RpV0NxTXpiMUE1eGpXRlppRWJ0eVBMTDFFaGN3ak81SV9lXy1yNE8ybVdZUmUtMmlGcWxzbHVwdDhvRzNxTnlabVpJeGM5RXdHMFVTRE0?oc=5",
+     "source": "FXStreet",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "FXStreet",
+      "The Hindu",
+      "Vox"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T01:35+05:30",
+     "score": 7.15,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "FXStreet",
+       "title": "Fed’s Warsh sees productivity gains but keeps focus firmly on prices",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZndVbU9tVm9QQWhLRWFsWVU4dy1Mc3JGX0Z4QUsxamNYekh0djR2YVJDMlVNY29XRjU2bjZpaF9rTDliTU1jN0tLM085TTQtODVXQUtURndobktXa014WmNOQnd5Tkx0N3RpV0NxTXpiMUE1eGpXRlppRWJ0eVBMTDFFaGN3ak81SV9lXy1yNE8ybVdZUmUtMmlGcWxzbHVwdDhvRzNxTnlabVpJeGM5RXdHMFVTRE0?oc=5",
+       "publishedAt": "2026-12-10T01:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "NDTV",
+      "Reuters",
+      "The Guardian"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T01:05+05:30",
+     "score": 7.07,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+       "publishedAt": "2026-12-10T01:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ghaziabad woman, fiancé slit sister's throat over iPhone 13 theft, burn body",
+     "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-horror-woman-her-fianc-slit-sisters-throat-over-iphone-13-theft-dump-body-in-garbage-heap-set-it-on-fire/articleshow/136599071.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "Rediff.com",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T22:28+05:30",
+     "score": 6.19,
+     "summary": "A dispute over an iPhone 13 allegedly led to the murder of a 21-year-old woman in Ghaziabad, with her younger sister and the latter’s fiancé arrested. Police said the accused attacked the victim with a wooden stick, slit her throat with a blade, wrapped her body in a rug, dumped it in an e-rickshaw and set it on fire to destroy evidence.",
+     "image": "https://static.toiimg.com/photo/msid-136599388,imgsize-1524553.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Ghaziabad woman, fiancé slit sister's throat over iPhone 13 theft, burn body",
+       "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-horror-woman-her-fianc-slit-sisters-throat-over-iphone-13-theft-dump-body-in-garbage-heap-set-it-on-fire/articleshow/136599071.cms",
+       "publishedAt": "2026-12-09T21:55+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "She Hid An iPhone. Her Sister, Boyfriend Slit Her Throat, Burnt Body",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWg2MnNrRy1NX1BMNnJpTWthSDJobG9nZm1fNTZOb2R6WkEtQ3padWtQSW5tNTBmTkpVcElaVmNFZjBJSlRqOWNnaWhld2w3QWdUWEJPOE4zVzJONlNzUzYtX0pseFpkRkNoTGJRU09ja09DeEJQd19YQnB4SDNhaWtoNjBMNVhqVnBWdjNpeXM1Y1BrUnhPNi1xMjhVY0xubFJUUjMzWU9VZw?oc=5",
+       "publishedAt": "2026-12-09T22:28+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-10T01:00+05:30",
    "generatedAt": "2026-12-10T01:47+05:30",
@@ -29221,157 +29385,6 @@
        "title": "Wordle today: The answer and hints for November 28, 2026",
        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
        "publishedAt": "2026-11-29T11:57+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T13:00+05:30",
-   "generatedAt": "2026-11-29T13:49+05:30",
-   "feeds": 16,
-   "headlines": 232,
-   "stories": [
-    {
-     "title": "17 best Black Friday TV deals 2026: OLEDs From $799",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZUJnZmhaRzExclJ1bUo2RnJTZ0dSQUgyUFluQThNbnRpaHVvS1k2d2YtcnVoRXpMMVNtNEFTTG9yRG0tT3YwZTN4T3JhX0dfOHJiWVNvLTZlR2dIRGpWbV9hSy1qX1ZY?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Gizmodo",
-      "Mashable",
-      "Neowin",
-      "NewsOne",
-      "PC Gamer",
-      "PCMag",
-      "Tampa Bay 28",
-      "Tom's Guide",
-      "WIRED"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-29T13:36+05:30",
-     "score": 10.1,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "17 best Black Friday TV deals 2026: OLEDs From $799",
-       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZUJnZmhaRzExclJ1bUo2RnJTZ0dSQUgyUFluQThNbnRpaHVvS1k2d2YtcnVoRXpMMVNtNEFTTG9yRG0tT3YwZTN4T3JhX0dfOHJiWVNvLTZlR2dIRGpWbV9hSy1qX1ZY?oc=5",
-       "publishedAt": "2026-11-29T13:36+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
-     "link": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "TheWire.in",
-      "Whispers in the Corridors"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T13:13+05:30",
-     "score": 7.4,
-     "summary": "While acknowledging that the revised proposals addressed some concerns raised during parliamentary debates and public discussions on the earlier Bills introduced in April 2026, the letter said several serious issues remained unresolved",
-     "image": "https://th-i.thgim.com/public/incoming/jbpok3/article71755650.ece/alternates/LANDSCAPE_1200/NEHA%20BORA%20PRESS%20CONFERENCE%20DELHI%202.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
-       "link": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
-       "publishedAt": "2026-11-29T13:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "ABC News - Breaking News, Latest News and Videos",
-      "Al Jazeera",
-      "CAIR",
-      "NDTV",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T12:52+05:30",
-     "score": 7.21,
-     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-     "image": "https://static.toiimg.com/photo/msid-136260580,imgsize-77830.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-       "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-       "publishedAt": "2026-11-29T12:43+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
-       "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
-       "publishedAt": "2026-11-29T11:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
-     "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T13:36+05:30",
-     "score": 6.71,
-     "summary": "The Congress's outreach comes after both regional allies - DMK and NCP(SP) - confirmed they would vote for the delimitation bill",
-     "image": "https://c.ndtvimg.com/2026-11/cx3soonbv_stalin_625x300_29_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
-       "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
-       "publishedAt": "2026-11-29T12:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kevin Pietersen arrives in Phulera for Panchayat 5",
-     "link": "https://economictimes.indiatimes.com/news/new-updates/kevin-pietersen-in-panchayat-5-former-england-cricketers-phulera-avatar-goes-viral-ahead-of-december-3-premiere/articleshow/136259762.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "ET BrandEquity",
-      "Hindustan Times",
-      "MediaBrief",
-      "Telegraph India",
-      "The Economic Times",
-      "afaqs!"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T10:24+05:30",
-     "score": 6.58,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Kevin Pietersen arrives in Phulera for Panchayat 5",
-       "link": "https://economictimes.indiatimes.com/news/new-updates/kevin-pietersen-in-panchayat-5-former-england-cricketers-phulera-avatar-goes-viral-ahead-of-december-3-premiere/articleshow/136259762.cms",
-       "publishedAt": "2026-11-29T10:24+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Kevin Pietersen dons kurta, sips chai, learns local lingo, turns into Phulera native for new Panchayat promo | Web Series",
-       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc2R2eF93ZUUyaEJtaUpnWlo0MTlmZkF0LWxrTlN6M0M2Q1FZS09nbTF4NUZfY3RaaElKbzE4RVFrdjZ4NThwdEhHaGN3TFFwSnpNMGU2TWtVZExfSXpkajlRUnd6NjFBc0QwMEh1YUhTT002N2wzQXB4VmdTdXhWeDV1em01MEtuRDllTE1nRWFuaExrb0UtSnk4MjRKUTVETDYwM3BlbndkZW1Fdk83aU1fRl9aQnBPQVhEZ0xmS2owYjRZS1pXb29TUUF0UlBPSXBULUs0dEg3R1ZKWkxqc3R1MFN6Z0hqeEt5MzlVQ2MzM05SSTItYzFaalEwNW5WNjg2M0phcUtQWXRaZGl6U0t30gGXAkFVX3lxTE5yUUFkZjlvWU0yNVN1dE5JXzJPdjU2QU9HSVhXTFZIOWVTWDhVTVJ6S2dZS0RlcWRzaXBmUVNBcjFBd3NVYWpMUkhkb0RCQXlZc0JBRjl3Wl8tYlQ5Y1VJR2lESDFJS2VhcnZBSktMbVU2RGp4dVNLcnU4YVk1QzZJUVN4djVFaDJ6M21uUjBYdXFsc0c2MDdtaU5UaEczdmVKT1dWZ2ZhQ29ZNzZiVmg4SmRiemctV05PbjQ4TzNYVDVSYjd2YUstbEVCWkoyWVRoUFM0UV9PQlVscGFsS285OVdHb0hCUThlY0JYdWxreVV6SVp0bXJYa3dpWUZObnM3WEp3WERkdjBrTWpJdVZHOXhvVFU5NA?oc=5",
-       "publishedAt": "2026-11-29T08:30+05:30"
       }
      ]
     }
