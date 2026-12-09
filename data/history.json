@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-09T21:08+05:30",
+ "updated": "2026-12-09T22:58+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T22:00+05:30",
+   "generatedAt": "2026-12-09T22:58+05:30",
+   "feeds": 16,
+   "headlines": 304,
+   "stories": [
+    {
+     "title": "Pavan Kapoor to succeed Vikram Misri as Foreign Secretary",
+     "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India",
+      "Whispers in the Corridors"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-09T22:44+05:30",
+     "score": 9.71,
+     "summary": "Mr. Kapoor’s service has been extended beyond his date of superannuation, allowing him to continue as Foreign Secretary until December 29, 2028, or until further orders.",
+     "image": "https://th-i.thgim.com/public/incoming/ptowie/article71796594.ece/alternates/LANDSCAPE_1200/2024-06-15T181039Z_1141618638_RC2SB8ADL2EX_RTRMADP_3_UKRAINE-CRISIS-SUMMIT.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Pavan Kapoor to succeed Vikram Misri as Foreign Secretary",
+       "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+       "publishedAt": "2026-12-09T22:44+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Ajit Doval's Deputy Pavan Kapoor To Succeed Vikram Misri As Foreign Secretary",
+       "link": "https://www.ndtv.com/india-news/ajit-dovals-deputy-pavan-kapoor-to-succeed-vikram-misri-as-foreign-secretary-12441160#publisher=newsstand",
+       "publishedAt": "2026-12-09T21:40+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Pavan Kapoor appointed next foreign secretary, to succeed Vikram Misri on Dec 30",
+       "link": "https://timesofindia.indiatimes.com/india/pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-december-30/articleshow/136598103.cms",
+       "publishedAt": "2026-12-09T21:09+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Deputy NSA Pavan Kapoor named foreign secretary-designate, to replace Vikram Misri",
+       "link": "https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html",
+       "publishedAt": "2026-12-09T21:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Authorities race to contain spread of Nipah virus in southern India",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Down To Earth",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu",
+      "The News Minute"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T20:56+05:30",
+     "score": 8.16,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Authorities race to contain spread of Nipah virus in southern India",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
+       "publishedAt": "2026-12-09T20:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google launches Nano Banana 3 with custom styles, layered editing, and transparent backgrounds",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqZnNZN25Kak5XRy1COVpuSlVQNFAtRS1DS3NfRFVvUjNDR0xfalc4dnZzNDBocTF2VjVQeDVSbjVyWXJmcm9JUlpEaTZPNEdVUG1OY0ZlUGV6NTh2WWc?oc=5",
+     "source": "Marketing4eCommerce",
+     "sources": [
+      "Ars Technica",
+      "Google Cloud",
+      "Marketing4eCommerce",
+      "The Hindu",
+      "The Verge",
+      "blog.google"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T19:55+05:30",
+     "score": 7.99,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Marketing4eCommerce",
+       "title": "Google launches Nano Banana 3 with custom styles, layered editing, and transparent backgrounds",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqZnNZN25Kak5XRy1COVpuSlVQNFAtRS1DS3NfRFVvUjNDR0xfalc4dnZzNDBocTF2VjVQeDVSbjVyWXJmcm9JUlpEaTZPNEdVUG1OY0ZlUGV6NTh2WWc?oc=5",
+       "publishedAt": "2026-12-09T19:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+     "source": "CNBC",
+     "sources": [
+      "CNBC",
+      "Reuters",
+      "UBS",
+      "WSJ",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T22:48+05:30",
+     "score": 7.47,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CNBC",
+       "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+       "publishedAt": "2026-12-09T22:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ghaziabad woman, fiancé slit sister's throat over iPhone 13 theft, burn body",
+     "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-horror-woman-her-fianc-slit-sisters-throat-over-iphone-13-theft-dump-body-in-garbage-heap-set-it-on-fire/articleshow/136599071.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bhaskar English",
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T22:28+05:30",
+     "score": 7.22,
+     "summary": "A dispute over an iPhone 13 allegedly led to the murder of a 21-year-old woman in Ghaziabad, with her younger sister and the latter’s fiancé arrested. Police said the accused attacked the victim with a wooden stick, slit her throat with a blade, wrapped her body in a rug, dumped it in an e-rickshaw and set it on fire to destroy evidence.",
+     "image": "https://static.toiimg.com/photo/msid-136599388,imgsize-1524553.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Ghaziabad woman, fiancé slit sister's throat over iPhone 13 theft, burn body",
+       "link": "https://timesofindia.indiatimes.com/city/ghaziabad/ghaziabad-horror-woman-her-fianc-slit-sisters-throat-over-iphone-13-theft-dump-body-in-garbage-heap-set-it-on-fire/articleshow/136599071.cms",
+       "publishedAt": "2026-12-09T21:55+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "She Hid An iPhone. Her Sister, Boyfriend Slit Her Throat, Burnt Body",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWg2MnNrRy1NX1BMNnJpTWthSDJobG9nZm1fNTZOb2R6WkEtQ3padWtQSW5tNTBmTkpVcElaVmNFZjBJSlRqOWNnaWhld2w3QWdUWEJPOE4zVzJONlNzUzYtX0pseFpkRkNoTGJRU09ja09DeEJQd19YQnB4SDNhaWtoNjBMNVhqVnBWdjNpeXM1Y1BrUnhPNi1xMjhVY0xubFJUUjMzWU9VZw?oc=5",
+       "publishedAt": "2026-12-09T22:28+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T21:00+05:30",
    "generatedAt": "2026-12-09T21:08+05:30",
@@ -29205,193 +29368,6 @@
        "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
        "publishedAt": "2026-11-29T09:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T10:00+05:30",
-   "generatedAt": "2026-11-29T10:34+05:30",
-   "feeds": 16,
-   "headlines": 162,
-   "stories": [
-    {
-     "title": "Wordle today: The answer and hints for November 28, 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "CNET",
-      "ETV Bharat",
-      "Forbes",
-      "India Today",
-      "Mashable",
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "iDiva"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-29T09:01+05:30",
-     "score": 11.24,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Wordle today: The answer and hints for November 28, 2026",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-       "publishedAt": "2026-11-29T09:01+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Sagittarius Horoscope Today: November 29, 2026",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yNS1rYlFNVy1JYUh1cFNTam5QTHIyUFkxU3g3QlRtcjNfaFdsb3VyWkM0Y05zWll3azRxNkQ4UG1Lc2FLSURVRkM3VHV0dlpRNnMwOFlNVC1YQ0V4ajZNV1N1YlVpSHlVQUJSbWJNN2duNC1TRl9ZeXMwZzV4QQ?oc=5",
-       "publishedAt": "2026-11-29T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "13 killed after SUV crashes on Ranchi-Patna highway",
-     "link": "https://timesofindia.indiatimes.com/city/ranchi/scorpio-carrying-14-people-crashes-on-ranchi-patna-highway-13-dead/articleshow/136258344.cms",
-     "source": "Times of India",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T07:43+05:30",
-     "score": 9.28,
-     "summary": "A road accident occurred near Painki village in Jharkhand's Ramgarh district on Sunday. Thirteen individuals, including three women, were traveling in a Scorpio when it collided with another vehicle. All the victims were residents of Nalanda district in Bihar. The bodies of the deceased will be sent for post-mortem examination in a government hospital. Investigations are ongoing to determine the exact cause of the…",
-     "image": "https://static.toiimg.com/photo/msid-136258368,imgsize-56923.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "13 killed after SUV crashes on Ranchi-Patna highway",
-       "link": "https://timesofindia.indiatimes.com/city/ranchi/scorpio-carrying-14-people-crashes-on-ranchi-patna-highway-13-dead/articleshow/136258344.cms",
-       "publishedAt": "2026-11-29T07:43+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Scorpio carrying 14 people crashes on Ranchi-Patna highway; 13 dead",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNG5mcnB4NHVScWhxOFpjYUhqWGlqMnpzQmFHTWlqNmgtOGJyVHVXem9Wb0dIWTJWTXBncmxsdWVyV3NjRS00TkR5cGFtT0JTb1ZOMVp5VkhaLWdxNXM3TEZ0OWN5eEJGU0V3SEVPdU5xYW0xV1RHMXhPVnA5THN0ZlVQNndYTXpjTFBNdzM1ckh1a3dydFNDVWxjZ21BcEVrZEJMN0hMLUV2UmcyekpGU0dvYUJfWUUyQTV5RzBYT1J2eWx6YlNNRlJpZmdGQzhiS2VERTlVY9IB3AFBVV95cUxQTkRkUHpUSTgtMGU5YVRjQk9MRzNSN2VZM2RiYUkyZWRoVlljeGJZZ0hzWktReE1wazdzak81X0F3WFJaS1NfNjAwY3cyZE4wSElpVjJUdTV6SDAyUDVjZHY2RlBMMDEwU01wYUdkaml1elJqWEpkTkZNZWJnWEpPTXBfZFRRSkp3UElxTlVFeGlRQ2stVkk2eHhrdDY1UTlqcWlsaVhrTnBaT01ZaDgzTW5WRWRNaGtJbjFBbTVwbVEySFVoOGM4UFdnR2JXWGU4bEVnVjJ0MUw2X29P?oc=5",
-       "publishedAt": "2026-11-29T07:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Iran Used Starlink In Attacks On US Forces, Elon Musk Was 'Enraged': Report",
-     "link": "https://www.ndtv.com/world-news/us-iran-war-tehran-used-starlink-starshield-in-attacks-on-us-forces-elon-musk-was-enraged-report-12391013#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "News.com.au",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of Israel",
-      "The Washington Post",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T07:47+05:30",
-     "score": 8.29,
-     "summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran's efforts against US forces, the Washington Post said in a report.",
-     "image": "https://c.ndtvimg.com/2026-10/qdb8os_elon-musk_625x300_11_October_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Iran Used Starlink In Attacks On US Forces, Elon Musk Was 'Enraged': Report",
-       "link": "https://www.ndtv.com/world-news/us-iran-war-tehran-used-starlink-starshield-in-attacks-on-us-forces-elon-musk-was-enraged-report-12391013#publisher=newsstand",
-       "publishedAt": "2026-11-29T07:47+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Iran used Musk’s Starlink to coordinate attacks on US forces",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms",
-       "publishedAt": "2026-11-29T06:49+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Iran used Starlink in attacks on U.S. forces: report",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1pRdGh1VXRPZEYwWHUtbldCRHNlb0dHNm4wc0NTazJFSVNDLXNxT2UzRVotWGp0QTVsMUlXaFZ3WldRNEM4Nk8wUFFGazNvYzRmamVTakxBQ3BmZy1MVGpqSWdJUGQ0Vm5FbFJwcjFsTExKY3VvSnlEd09YS2hfYUUxMjJPZl9fcEtoRmhLaU44WGZub3V3ZlVDbGtiU1EyZ3pMdFJ4N01USmROU2ZzbXFyd9IBugFBVV95cUxNdDRKVmRBRkNocWJPYlZ3Nnl3VjFXZERvQzFUS0RsZV9YMEs1dzVIVmNRU090LWI5aUpLM2ZiSGZ2Y19jenpyT3pOdlJheUkxaWtueU5rMWxCWUotYVdXRy1RVVI0bFRWSFRkaEs3cThweDJ2REw2RkVobDJmM3RBZThKLXU2VG03SG1rYkVKNS1mbFdvQlIzZ1Y0eEcyaTlwY2s0MHpRZmJsZFdIRUhHWnJZZGNBRzl1bUE?oc=5",
-       "publishedAt": "2026-11-29T05:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ramayana Part 1 box office collection Day 24 Live updates: Ranbir Kapoor film earns Rs 1,814 crore, Rs 15 crore short of Baahubali 2’s India net record",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "India Today",
-      "Moneycontrol.com",
-      "NDTV",
-      "Telegraph India",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T10:20+05:30",
-     "score": 7.71,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana Part 1 box office collection Day 24 Live updates: Ranbir Kapoor film earns Rs 1,814 crore, Rs 15 crore short of Baahubali 2’s India net record",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj?oc=5",
-       "publishedAt": "2026-11-29T10:20+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delhi fire: 4 killed, 2 injured in blaze",
-     "link": "https://economictimes.indiatimes.com/news/india/delhi-fire-4-killed-2-injured-in-blaze-at-vishwas-nagar/articleshow/136258316.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "NDTV",
-      "Republic World",
-      "The Economic Times",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T07:34+05:30",
-     "score": 7.57,
-     "summary": "Six people were rescued and rushed to Hedgewar Hospital. While four of them died, two others sustained burn injuries.",
-     "image": "https://c.ndtvimg.com/2026-11/130ugqkn5_delhi-house-fire-vishwas-nagar_625x300_29_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Delhi fire: 4 killed, 2 injured in blaze",
-       "link": "https://economictimes.indiatimes.com/news/india/delhi-fire-4-killed-2-injured-in-blaze-at-vishwas-nagar/articleshow/136258316.cms",
-       "publishedAt": "2026-11-29T07:34+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "4 Killed In Delhi House Fire, E-Rickshaw Charging Point Likely Caused Blaze",
-       "link": "https://www.ndtv.com/delhi-news/4-killed-in-delhi-house-fire-e-rickshaw-charging-point-likely-caused-blaze-12390953#publisher=newsstand",
-       "publishedAt": "2026-11-29T07:22+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "4 dead in Delhi house fire, cops suspect e-rickshaw charging point sparked blaze",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/4-dead-in-delhi-house-fire-cops-suspect-e-rickshaw-charging-point-sparked-blaze/articleshow/136258210.cms",
-       "publishedAt": "2026-11-29T07:15+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "4 dead in Delhi house fire, cops suspect e-rickshaw charging point sparked blaze",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVS1BMTZaNXZPc3pmWFc0N1VZVkVVLWhmMjNqbUhXTVJqVWFrc2hjSnpqRFZzUFhSMThmSU02OTRpSGlfakcxNHlRMHMwcFBUM2ZwSEpvYmlHMl91cW9LZm1lOFVhZjNMX3RBQjRoX08yTmlvcE1tOTF5THNFS193bWRqOTBNQjBwV1VOQ2poWUs5TVhfWmUzVEUxaDhfY201YWV0VVlWekdGV20yRzc4M3FpdGZFc0s0amw2OU1Wb3RwYVRQWXZwUklkam1ubkx4ZElWV2dJMVl1TFZmcWJGXzNRV3NGdGfSAewBQVVfeXFMUHdMLWtReXpGSEYxRXE2ZmpfYUZZeWYwTUFEdGN4amxFamR1QzZxdklfMnJxdU9aRTlkLVZvNS1LMnBaV2RQN0lscldtUTZPWVIxX1FmQUhXR3ZSc2UzbFVaQm5rNFhyN250OURDV2tOcUdod1MzblN1U1ZZeGwyWFZrX3BPTXlkU3FvYzF4RnQxMDJHYVZfNWJRZVhkdW9aUkFfcGxYSmtDTXNvQnpRdGhJUTBzakpzbFpKbDc3OHBsMGZJS3E1ZlpjbHNjWGtzOGVEYVBGdUxtcG1LMTB2aHlfXzFuaUFKZXdxOHQ?oc=5",
-       "publishedAt": "2026-11-29T07:15+05:30"
       }
      ]
     }
