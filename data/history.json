@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-09T05:28+05:30",
+ "updated": "2026-12-09T06:47+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T06:00+05:30",
+   "generatedAt": "2026-12-09T06:47+05:30",
+   "feeds": 16,
+   "headlines": 117,
+   "stories": [
+    {
+     "title": "Alias Rukmini Box Office Collection Day 5",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2pDSUpod1N2SVpSR3pzODhRX1daQXNTM3pvZVpKZEtZajh1NzZOOFpNOFNRZ3VpTVk1eWJFR0R5dTZ0eHo3ZzhDcnhoQ3lnenlQU2hySjI5ZkREVXdzMGM1U3daX3dIam1SMlI4QlA4eU15QnJ5MmdRYVk5aWFIZmx4WDc0cnM?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deccan Chronicle",
+      "Gulte",
+      "IndiaGlitz",
+      "IndulgExpress",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-09T01:23+05:30",
+     "score": 8.16,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Alias Rukmini Box Office Collection Day 5",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2pDSUpod1N2SVpSR3pzODhRX1daQXNTM3pvZVpKZEtZajh1NzZOOFpNOFNRZ3VpTVk1eWJFR0R5dTZ0eHo3ZzhDcnhoQ3lnenlQU2hySjI5ZkREVXdzMGM1U3daX3dIam1SMlI4QlA4eU15QnJ5MmdRYVk5aWFIZmx4WDc0cnM?oc=5",
+       "publishedAt": "2026-12-09T01:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T02:47+05:30",
+     "score": 7.83,
+     "summary": "Afghanistan's Ministry of Defence has reported conducting airstrikes in Pakistan in retaliation for a prior military action. This escalation follows a Pakistani operation targeting militants in the western Afghan province of Nimroz. Both countries have accused each other of cross-border attacks and undermining security. Pakistan's Prime Minister mentioned significant militant casualties in their operation against…",
+     "image": "https://static.toiimg.com/photo/msid-136573652,imgsize-101692.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
+       "publishedAt": "2026-12-09T02:29+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+       "publishedAt": "2026-12-09T02:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T06:15+05:30",
+     "score": 7.41,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+       "publishedAt": "2026-12-09T06:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat",
+     "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "Xinhua"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T06:03+05:30",
+     "score": 7.18,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136576757,imgsize-2466211.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
+       "publishedAt": "2026-12-09T06:03+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcDVuTi1wWFM3WlIycjJkWEpWUHVhSGVSWXNtRVljS3ZUUkdEVWNwUXJtVDVfbklVMWx0ZEViaU1KcUtNNlhLLTFuRGZFN3JlV3Vsc0R5NkVqMkt3RnExR3BTWnRNb1ljS21oUzVlc3RfcllpeHZGcmlCVmVyMmlBa29yYlFrNzZzeXU3TUYzRnFXeTJWVFF1OTJRcnpxSXc1QXhSQ19QRFdwNTZnRnNORTNCaUhWX2hmelBZZUhlSzBtVU12Z0ZKMXA0ZmpoMVluMDlpTER2ZnVjQnVvLTdyRnFGRDRtN1pUUkpmNEdMVXZVY3dqaFdzNE9n?oc=5",
+       "publishedAt": "2026-12-09T06:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Bloomberg.com",
+      "Digital Markets Act",
+      "Reuters",
+      "The Economic Times",
+      "WSJ"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T06:35+05:30",
+     "score": 6.04,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
+       "publishedAt": "2026-12-09T06:35+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T05:00+05:30",
    "generatedAt": "2026-12-09T05:28+05:30",
@@ -29197,158 +29347,6 @@
        "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
        "publishedAt": "2026-11-29T01:34+05:30"
       },
-      {
-       "source": "The Indian Express",
-       "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
-       "publishedAt": "2026-11-28T22:23+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T01:00+05:30",
-   "generatedAt": "2026-11-29T01:22+05:30",
-   "feeds": 16,
-   "headlines": 222,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 9",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Bollywood Hungama",
-      "India TV News",
-      "India Today",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Economic Times",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-29T01:11+05:30",
-     "score": 11.07,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 9",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0tXdXM0YnVNcHcxNkNVZy1DblJzWHJENFppMHNCT2RRaEppZktjVFZPMmc5V1hoMzFvRFNncEZKWHZyUFgyZWpQSDRQb1p3anJtT0xMa0xISHNrT3Etc0ExT3lwdHBGN2I5bTZoZ2l4UEtuaTMzN1RBcGk2Z2ZqdW14UDZ2UGM3aDhTa0NiYks?oc=5",
-       "publishedAt": "2026-11-29T01:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T23:10+05:30",
-     "score": 7.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-       "publishedAt": "2026-11-28T23:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India beat China to take Women's Asian hockey crown",
-     "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "ESPN India",
-      "Hockey India",
-      "News On AIR",
-      "Sportstar",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T21:32+05:30",
-     "score": 7.11,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "India beat China to take Women's Asian hockey crown",
-       "link": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-       "publishedAt": "2026-11-28T21:32+05:30"
-      },
-      {
-       "source": "Sportstar",
-       "title": "India vs China Highlights: India beats China 3-1 in the Women's Hockey Asian Champions Trophy 2026 Final; Win 3rd title in row",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzBlNDd0ZVRGWjN2UjZJaEN6NGRtUWFiSUdrQUNUVGt4djl1SUhNNFhkSW1kSGllZ0dFc2dodEc4dHlmbWE2SlhXOUl4NldzeFBwSXJZa1lxZk9iLUdWZG1yU2J5Z3JNNHBSQkFfWU5aNVV6Ulo0REZlZ011N1NzN3h1d0VpUlV3RS02dTdSd05kVTlYblk5QUlUUU5hRmkwM2g4c1hJdFVOSW1UZHhJYW1qMW1jbTdaYU5rbS1pVHJaQdIByAFBVV95cUxPek5qVS1SbFd1eUlwOG4xOXYxaF9JRHZrMnpyS3dneDRZa1lsYTEtbVpaOUxJa1I2SmZwOHd4LUw4LXdzWWJyVEthSGIyeXFlRmxpUFJTbmdOR1BheGhuank4VFE0QXlndjNtZ2Nqb0FOUXdmUC1Ud0RybGYzZ0RIdnJCb1dqdGNmYk9DMDRMRV9PNWFFMWlGNV96T0E2dVFiV2d3bkU1WFotNXczVmszcWRhRGhUWVZLYlg5LUxrV1g0VEJiZHRnNg?oc=5",
-       "publishedAt": "2026-11-28T21:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-feel-sorry-kapil-devs-strong-reaction-to-mohammed-sirajs-continued-test-snub-in-new-zealand/articleshow/136251365.cms",
-     "source": "Times of India",
-     "sources": [
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-28T22:06+05:30",
-     "score": 6.65,
-     "summary": "Kapil Dev expressed his disappointment over Mohammed Siraj's absence from India's playing XI in the ongoing Test series. Given Siraj's impressive track record in SENA conditions, many, including Jeremy Coney, are baffled by this choice. They emphasised the pacer's earlier performances, notably in England, which showcased his skills.",
-     "image": "https://static.toiimg.com/photo/msid-136251431,imgsize-593198.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-feel-sorry-kapil-devs-strong-reaction-to-mohammed-sirajs-continued-test-snub-in-new-zealand/articleshow/136251365.cms",
-       "publishedAt": "2026-11-28T22:06+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'I feel sorry': Kapil Dev's strong reaction to Mohammed Siraj's continued Test snub in New Zealand",
-       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWl9wd0NVWUNDb2oyZ0c4eGNTenc1dU5BMEljS2JCbTREV1EwNnltT0RrdWVkQUZQVFlDeWZWUDBFd1RCeU0tYmRaNXZTM1NfWWhLcnFSUVEwenNFYUpZc2x6bFMtSUNzRmFfSGRpeEc4dC1fSHZVR3BUbXVkdG90S1VYMzh5Q0pzcHNZY3RUU2M3LTE1cndnUjJPcWphaG5ZRjREVVBnNGhnYng4S1F4Zkl5UlRpc3ZWQ1VYQzRzRE1YRjlVUUkwRmNZN2Q4N1RLOGJrOGVGazhpVHVhT3gtN0gtZnVNSV9jLUxMYnRJcFZxYmcyaXcwRXhNenlVZGJtZ0RyLWdsdVRsUHFiek5LNEpVYXRpU0lfbGRr?oc=5",
-       "publishedAt": "2026-11-28T22:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3laRXJ1MzRaN25nbmRDWUs4VEttQ3RXOHB6YlFzOVZkX0VaNFdmc292ck9VODJ4WjVUWXhPdjlrQV9SN2pTNXpFNHRTTFlBOWtwU1oxSlU2cFRqZnVQMVRncVRwT2ttVWRQZV9pa3RGRklqblRyUnRyS0QzTmttdTdKVkVZMk1hMjF3emhSSHNXaXFVWTNWQVpMQjBLZHVlTl9wYkMzSEd4WG94amZyM1Z0OVpVU2ViVmkzN0NVQk9DMzlTTFZ1SW4wYWlSM3JTYU9NVlpwYmxsVGVsT25Db2o3SlMxQks3MjVRUHN5MWLSAfcBQVVfeXFMTV90SlhmQXBKRGFfQVB2Uk15YVl4ZUZ1OG9MTXJ0cU9HdlM2ZmtFNFZTN0gtOVUtQWRjbWgyVjhRLVR2UDhHYlhGYllPTFZ6LW1kSGVuZDRCZHBQYnpkZGFUbXA5MC14eFZ1aTF4WklKYXAydUhHUHFid09BXzhyYnJNX1B4R0hDWmVyWWFkUmRwaXVRSkpiUHN1bkREcThhLVo2WUJxQi16S0lLbk5NZ2t6SlNYbHNCaU1id0QxYmhjQ296LUhNSmVEa2J3dE5hNk9scktZMlh3djIxUFNGTWFwdEtqWlViSHVhLXJVNGU5eVh1YmVGUQ?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "BBC",
-      "CNN",
-      "Reuters",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-28T22:23+05:30",
-     "score": 6.25,
-     "summary": "",
-     "image": null,
-     "articles": [
       {
        "source": "The Indian Express",
        "title": "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
