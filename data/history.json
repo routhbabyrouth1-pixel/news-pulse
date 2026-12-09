@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-09T15:24+05:30",
+ "updated": "2026-12-09T17:11+05:30",
  "hours": [
+  {
+   "hour": "2026-12-09T17:00+05:30",
+   "generatedAt": "2026-12-09T17:11+05:30",
+   "feeds": 15,
+   "headlines": 335,
+   "stories": [
+    {
+     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
+     "source": "CNBC",
+     "sources": [
+      "Bloomberg.com",
+      "Business Standard",
+      "CNBC",
+      "Deccan Chronicle",
+      "Investing.com",
+      "Investopedia",
+      "Reuters",
+      "WSJ"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-09T15:56+05:30",
+     "score": 8.98,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CNBC",
+       "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
+       "publishedAt": "2026-12-09T15:56+05:30"
+      },
+      {
+       "source": "WSJ",
+       "title": "Asian Stocks Fall as Markets Await Fed Rate Decision",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5",
+       "publishedAt": "2026-12-09T11:26+05:30"
+      }
+     ]
+    },
+    {
+     "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+     "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Firstpost",
+      "FourWeekMBA",
+      "The Economic Times",
+      "Wisevoter",
+      "eia.media",
+      "شبكة تواصل الإخبارية"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T15:03+05:30",
+     "score": 7.8,
+     "summary": "The mathematical, machine-only language is beyond human understanding, making oversight extremely tricky.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+       "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+       "publishedAt": "2026-12-09T15:03+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "AI alarm sparks rally! Quick Heal, eMudhra, other cybersecurity stocks jump up to 9% after Microsoft warning",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-alarm-sparks-rally-quick-heal-emudhra-other-cybersecurity-stocks-jump-up-to-9-after-microsoft-warning/articleshow/136582770.cms",
+       "publishedAt": "2026-12-09T12:01+05:30"
+      },
+      {
+       "source": "شبكة تواصل الإخبارية",
+       "title": "Neuralese: The secret language that only AI agents can understand, causing panic among tech bosses",
+       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiazgzNXFBYlhJWlJydHdIUmxIeHFDbWptNzcxaXpxMFdwaXBIaUFyc3A5UmpLdDhaYTV2cFYtZTdDMTg2ZWV3b0Q5aEt2QndUTzZ3?oc=5",
+       "publishedAt": "2026-12-09T12:19+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Air India's big reveal: India's first Airbus A350-1000 touches down in Delhi; watch",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/air-indias-big-reveal-indias-first-airbus-a350-1000-touches-down-in-delhi-whats-special-about-it/articleshow/136585362.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-09T13:54+05:30",
+     "score": 7.57,
+     "summary": "The aircraft, the largest member of the Airbus A350 family, combines advanced technology, enhanced fuel efficiency and improved passenger comfort",
+     "image": "https://static.toiimg.com/photo/msid-136585953,imgsize-7185658.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Air India's big reveal: India's first Airbus A350-1000 touches down in Delhi; watch",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/air-indias-big-reveal-indias-first-airbus-a350-1000-touches-down-in-delhi-whats-special-about-it/articleshow/136585362.cms",
+       "publishedAt": "2026-12-09T13:54+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Air India welcomes Airbus A350-1000 in Delhi, first Indian airline to do so",
+       "link": "https://www.hindustantimes.com/india-news/air-india-s-first-airbus-a350-1000-lands-in-delhi-101796804201078.html",
+       "publishedAt": "2026-12-09T13:46+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Air India's First Airbus's Flagship A350-1000 Arrives. Why It Is Significant",
+       "link": "https://www.ndtv.com/india-news/video-almost-here-says-air-india-whats-it-see-the-big-reveal-airbus-a350-1000-12437709#publisher=newsstand",
+       "publishedAt": "2026-12-09T13:20+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Air India receives first Airbus A350-1000 aircraft, marks India debut",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHJucGJiM1NhWHMxamRWLWpHOFg1NTNidWlRcW94dHZHYjBEYnZsOS1fNTY1T0swUDV0Y25qeU9rUklVSXZndEU3NnFTd2U0YWVxMUFiTjVnVkRvb1ZNaTRYSkFpSUFaMUNkcWh4SHRZTjk2WERJSUZGNTl3ekxhYkE5X3BhaHhNMlNoN0NOM2pKRVNzLWdUYV9sNkxzOU9fTXdMZ0dobFkxaHNLOWxWQ3ItR01TY0xPaUVWemd1VdIBxgFBVV95cUxPV09rWmM5X0U1MjV3d1J3YmpqYjJCWjdMV1NYODdMLTJBUXNEcXgxQXp3eUpkcVpwVUlzSlI4NGdKaW1RSTlIS0plZnJ4TmpuYTJ4LU5ydnhMTGQwOVZCSFV0dC03RTRQZkZfaHduRGIyd1BNanYxdzVPTWJ3VVNFR3RQQldaWnVObVNNcWExNUtodko2WWVRYk1tVTd6T1BYd0s1ZlZVc0VVVlVHdkxiQUkzcG5fNjBOXzJhOFlmS25HMy1Denc?oc=5",
+       "publishedAt": "2026-12-09T11:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+     "source": "BusinessLine",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-09T16:34+05:30",
+     "score": 7.4,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BusinessLine",
+       "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+       "publishedAt": "2026-12-09T16:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Big pay rise for Suryansh Shedge! PBKS trade all-rounder to GT for Gurnoor Brar",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-trade-big-pay-rise-for-suryansh-shedge-punjab-kings-trade-india-all-rounder-to-gujarat-titans-for-gurnoor-brar/articleshow/136585006.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Cricket World",
+      "IPL",
+      "Sportstar",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-09T13:25+05:30",
+     "score": 7.12,
+     "summary": "Punjab Kings and Gujarat Titans completed a player trade ahead of the IPL 2027 Player Auction. Suryansh Shedge moves to Gujarat Titans for a revised fee of Rs 1 crore. Gurnoor Brar will return to Punjab Kings at his existing fee of Rs 1.3 crore. Shedge expressed excitement about joining the successful franchise and contributing as an all-rounder.",
+     "image": "https://static.toiimg.com/photo/msid-136585168,imgsize-622314.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Big pay rise for Suryansh Shedge! PBKS trade all-rounder to GT for Gurnoor Brar",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-trade-big-pay-rise-for-suryansh-shedge-punjab-kings-trade-india-all-rounder-to-gujarat-titans-for-gurnoor-brar/articleshow/136585006.cms",
+       "publishedAt": "2026-12-09T13:25+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWFNZE5FRzlyWUxlTDU3bmNxSXgtb0pYRkRSZ2RwZExpbzFiREtaSldyQ0ZRWmt1SV91MlZteGFka3NnZUx2blAzc2ZOX2I0VFJaY1UyMWRPTTFsajFaQmdyYmtubjhWWTJMNmtGbmhvUXRKTGtMSHFoQmZleDlxZHNTMFBqSERrSXNWbXI2cldhZFRzSVJLVEkxUnRsTHRXX3VQNDg2WWhfY282c19lNjJlV2tnUdIBxwFBVV95cUxPb2V3a090U2U1YzZMXy1xeTI3Ui1Ua1NHbWMxbXpiaTFWWXpjT1Fwb1lwUVlCellaU2VsLU1CQzc2R1lBR1VDMmdsWEI1Ul85Nl9IMXIxY3VBNXhwMlIwSkx0TXBac1NyOWRKUE1nUUF6THVqbnRFVVJYOFplb2RKVzZ6VkJrWVd4aEFlVHAzUEQxNVJTcnR4TUxEQkZGc19ONDVwZmNidVdzN2doYnJfLTlaWkd0bTM1T3I2Um9CZVB3b2s1eXhv?oc=5",
+       "publishedAt": "2026-12-09T12:55+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-09T15:00+05:30",
    "generatedAt": "2026-12-09T15:24+05:30",
@@ -29261,151 +29444,6 @@
        "title": "Iowa blast: EPA finds no lead contamination in drinking water, further test results awaited",
        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw?oc=5",
        "publishedAt": "2026-11-29T05:07+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T06:00+05:30",
-   "generatedAt": "2026-11-29T06:33+05:30",
-   "feeds": 16,
-   "headlines": 95,
-   "stories": [
-    {
-     "title": "Bhogi Box Office Collection Day 2",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHX05wZ014ME94dmZVSEx0VldDeW9kMHVlT1l5c2ZMMVZLVWFwR0xjZFU2UjFFc2FqVlhHS3lGajFaNWZVNFFnUTRDZWtpVjdPUmZScGpWWEk5aW9qZThKQk9qSUs2M1J0YmZ5X0FwNTQtS0hDXzNYRGEtVlg?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "FlipItMoney",
-      "India TV News",
-      "Koimoi",
-      "Sacnilk",
-      "THE WEEK",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-29T01:27+05:30",
-     "score": 10.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 2",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHX05wZ014ME94dmZVSEx0VldDeW9kMHVlT1l5c2ZMMVZLVWFwR0xjZFU2UjFFc2FqVlhHS3lGajFaNWZVNFFnUTRDZWtpVjdPUmZScGpWWEk5aW9qZThKQk9qSUs2M1J0YmZ5X0FwNTQtS0hDXzNYRGEtVlg?oc=5",
-       "publishedAt": "2026-11-29T01:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Honeytrap in Haryana gang war? India to tap Thai cops",
-     "link": "https://timesofindia.indiatimes.com/india/honeytrap-in-haryana-gang-war-india-to-tap-thai-cops/articleshow/136257259.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "Rediff.com",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T03:48+05:30",
-     "score": 6.59,
-     "summary": "In a startling turn of events, Janhvi is under suspicion for orchestrating a honeytrap that led to a gruesome quadruple murder in Rohtak. Reports suggest that she fled to Thailand shortly after, with Indian agencies noting that her passport was issued alarmingly close to the incident. Investigations indicate that she lured her target, Sahil Ritoli, to a fatal hotel meeting, with ties to gangsters in Georgia…",
-     "image": "https://static.toiimg.com/photo/msid-136257265,imgsize-112418.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Honeytrap in Haryana gang war? India to tap Thai cops",
-       "link": "https://timesofindia.indiatimes.com/india/honeytrap-in-haryana-gang-war-india-to-tap-thai-cops/articleshow/136257259.cms",
-       "publishedAt": "2026-11-29T03:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Honeytrap in Haryana gang war? India to tap Thai cops",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWVlqU0NVb29LZU5kM3BiUEN0RV8zdUt4WmdpNm1Cb2JWbzNXaEV0VE1pamtjeXJEOURnNm92U0cxS01seXRJMFFIMUcxMU1EN0xkWDZHUFJMNlNqZW83WXBSNWdmNDJqU3F5cDNRVFpGejlMZFRMQkpoa2JCSlprOHJNdVY1OUMxQnNZcnB5emdvT21uMlE3UnNoYWE5d01EOVozaGUyMjRhQWlTZHQtOFBXVkpWZW9rNzhidw?oc=5",
-       "publishedAt": "2026-11-29T03:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "[@TV] November 28: How to watch WWE WarGames 2026 live stream, men's and women's WarGames matches Ｓｔｒｅａｍｓ ＯＮ Ｔｖ Ｃｏｖｅｒａｇｅ",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVExuYWM4b3QwZE55QmZabEVHdHd0cklMcnpvVE1yTS10SWs4Z1JlTW9Cc0ZfVHg5WjNhZlZSTk1SUnV3QTNuY3ZucjZvdldfNnk1VF9R?oc=5",
-     "source": "tallahatchienews.ms",
-     "sources": [
-      "Billboard",
-      "ESPN India",
-      "Forbes",
-      "Netflix",
-      "tallahatchienews.ms"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T06:03+05:30",
-     "score": 6.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "tallahatchienews.ms",
-       "title": "[@TV] November 28: How to watch WWE WarGames 2026 live stream, men's and women's WarGames matches Ｓｔｒｅａｍｓ ＯＮ Ｔｖ Ｃｏｖｅｒａｇｅ",
-       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVExuYWM4b3QwZE55QmZabEVHdHd0cklMcnpvVE1yTS10SWs4Z1JlTW9Cc0ZfVHg5WjNhZlZSTk1SUnV3QTNuY3ZucjZvdldfNnk1VF9R?oc=5",
-       "publishedAt": "2026-11-29T06:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "GTA 6 physical launch sales: what UK, Spain and France show",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGRnVlE0YS1rU3FNRVdNVm9zcUdNa0ZfQl9VdVJ3MHFZeDFTenhIdUl3ZE9yUUpnaWRKY2R0RF9WdmVNVnBuMzQ4MHhSQV9CY3E5U1M4bmdZR2U5V2JPbE9rdExjeE90YllWUS1paGNkTkc3NGNsZThwV1JGT0dHWWxVUDZ1am0xUlpz?oc=5",
-     "source": "NeoTeo",
-     "sources": [
-      "Forbes",
-      "GamesIndustry.biz",
-      "NeoTeo",
-      "Team-BHP",
-      "The Alinea Insight newsletter"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T04:52+05:30",
-     "score": 5.97,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NeoTeo",
-       "title": "GTA 6 physical launch sales: what UK, Spain and France show",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGRnVlE0YS1rU3FNRVdNVm9zcUdNa0ZfQl9VdVJ3MHFZeDFTenhIdUl3ZE9yUUpnaWRKY2R0RF9WdmVNVnBuMzQ4MHhSQV9CY3E5U1M4bmdZR2U5V2JPbE9rdExjeE90YllWUS1paGNkTkc3NGNsZThwV1JGT0dHWWxVUDZ1am0xUlpz?oc=5",
-       "publishedAt": "2026-11-29T04:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
-     "source": "WSJ",
-     "sources": [
-      "Bloomberg",
-      "CNBC",
-      "The Hindu",
-      "The Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T05:12+05:30",
-     "score": 5.96,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "WSJ",
-       "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
-       "publishedAt": "2026-11-29T05:12+05:30"
       }
      ]
     }
