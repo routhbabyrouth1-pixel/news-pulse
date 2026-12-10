@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-10T03:41+05:30",
+ "updated": "2026-12-10T16:43+05:30",
  "hours": [
+  {
+   "hour": "2026-12-10T16:00+05:30",
+   "generatedAt": "2026-12-10T16:43+05:30",
+   "feeds": 17,
+   "headlines": 454,
+   "stories": [
+    {
+     "title": "Bihar Educator ‘Khan Sir’ injured in road accident in Bhojpur",
+     "link": "https://www.thehindu.com/news/national/bihar/khan-sir-injured-in-road-accident-in-bihars-bhojpur/article71799136.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "Jagran Josh",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-10T15:57+05:30",
+     "score": 11.37,
+     "summary": "Ara Sadar SDPO-2 Ranjit Kumar Singh said a police team has been dispatched to the spot to probe into the circumstances that led to the accident",
+     "image": "https://th-i.thgim.com/public/incoming/ipiymp/article71799157.ece/alternates/LANDSCAPE_1200/two%20frame%203.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Bihar Educator ‘Khan Sir’ injured in road accident in Bhojpur",
+       "link": "https://www.thehindu.com/news/national/bihar/khan-sir-injured-in-road-accident-in-bihars-bhojpur/article71799136.ece",
+       "publishedAt": "2026-12-10T15:57+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Khan Sir Accident: Educator critically injured in Bihar",
+       "link": "https://economictimes.indiatimes.com/news/new-updates/khan-sir-accident-what-happened-to-the-popular-educator-and-youtuber-who-met-with-a-accident-and-crictically-injured-in-bihar/articleshow/136617905.cms",
+       "publishedAt": "2026-12-10T15:21+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Khan Sir injured in road accident in Ara, family plans air ambulance transfer to Delhi",
+       "link": "https://timesofindia.indiatimes.com/india/khan-sir-injured-in-road-accident-in-ara-family-plans-air-ambulance-transfer-to-delhi/articleshow/136616665.cms",
+       "publishedAt": "2026-12-10T14:24+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Educator Khan sir injured in road accident in Bihar, undergoing treatment at own hospital",
+       "link": "https://www.hindustantimes.com/india-news/educator-khan-sir-injured-in-road-accident-near-arrah-in-bihar-wife-confirms-101796888148308.html",
+       "publishedAt": "2026-12-10T13:34+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "YouTuber-educator Khan Sir injured in road accident in Bihar",
+       "link": "https://indianexpress.com/article/india/khan-sir-accident-bihar-injured-youtuber-educator-10999691/",
+       "publishedAt": "2026-12-10T13:27+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Khan Sir suffers serious injuries in Bihar road accident, expected to be airlifted to Delhi shortly",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd1E5OHY0czhwSDFVYklFcjlPOE5aTHJZbG1lT3RDUktQQzVuZ3FQdEpWTTFzbkFwaUNkZFlHVGlwS1VlUjcyWlVBb01KTXpzV05yMG1JMWo0bGNzbTNFTnN4V3JIa2JjZ0k5R09ULU84SWtTdmJzMWZvak5tVnFQQmhPUld0Rk9FUl82U1RDcUxSREVYdWIzem9WamtLWGFZWkxZWFMwOUdvcjJIbGJTa1pHRzNmem5HY2NLUk9xNDR4X1RtQW1KeWF0T1VTUWhLNHlHZy1GaENQQ3F0aFY1Sg?oc=5",
+       "publishedAt": "2026-12-10T12:50+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Popular Educator Khan Sir Injured In Car Crash In Bihar's Arrah District",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDdBalJaT3QxcEhtb0ZBMHNnQzFTU2o4dXNQWm03QTdLMFRNd19IWHp2b215VDhXaFNRUURhb1JpZ0djcWh1Zml6VlQxSGZ2X2luR2h6OWJtYmlHazN3bVItV19xRWJ6WnBwNHJ4ZkFyenp3WFBHVHJQZ3VoamRvUE9BaXd1Um5mYlhsMC1IQzdjSEptdUV5N05lOUpTNGhRUGxteWltdm00Yk9XV0Q5UjZR?oc=5",
+       "publishedAt": "2026-12-10T12:31+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Vicky Kaushal on Love & War: ‘Still can’t believe I’m in a Sanjay Leela Bhansali film’",
+     "link": "https://indianexpress.com/article/entertainment/bollywood/vicky-kaushal-on-love-war-still-cant-believe-im-in-a-sanjay-leela-bhansali-film-10999812/",
+     "source": "The Indian Express",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "Telegraph India",
+      "The Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-10T16:17+05:30",
+     "score": 8.43,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/vicky-kaushal.jpeg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Vicky Kaushal on Love & War: ‘Still can’t believe I’m in a Sanjay Leela Bhansali film’",
+       "link": "https://indianexpress.com/article/entertainment/bollywood/vicky-kaushal-on-love-war-still-cant-believe-im-in-a-sanjay-leela-bhansali-film-10999812/",
+       "publishedAt": "2026-12-10T16:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Love & War trailer: Ranbir Kapoor, Alia Bhatt and Vicky Kaushal bring fighter jets, friendship and betrayal to Sanjay Leela Bhansali's love triangle | Bollywood",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQTE5SeXdMMmgyQzVZTXpldEN0bW1SbmNPSVRkVnlLSG1lY2lqZk5VcU40S1MyUnE2Y0tCYjctMVA5RlBXSlBZTkdZMTBKblJPNUdodE5GV1VlQUxIQUZ0akJhcENBSE1tTk8tM1g3UGY4dXNFZUUtN0ZyVEEyam1qaFJNQzRaSnQzY2JTeDFlNlpjSnJUNTJHWDFhTG40ZHI4cTJFS0lncVBiQkpIMjBCSTVOUlFvQkpWLUhheVJqTXMzb2MwZUpNR0dCN1BldVdvVW9vTmJLZGNWTElUUm9KZVVvWTVMbFVCV3RtMWpXcjlGMEl1YVBFYWNGNU82WVV6bzhuSElreEhpbU9MSFM3YUV6Nm40MHVaeE5zVmJBNi1Bd3JrQUNkZE5IaGtSdUFGYUlNTGE0MHVIWFR10gHCAkFVX3lxTFBySVVlLXN5RHdFanpaWVhUdG5YMGh2R196VDVaR29fUkRlRTY4NGRsdkZZYnJ4LTZqUGxTUjJsdW0wX1JLVm9NWkh6ODlnVTEyUUhlVmZSam1vV1J3Zm1rdklwN1BmVnVtR0VPRzNLVmNvOTNKRGhkVFBVTFU4S3RGREVyQ1JzYVdEQ3l0S1pKamlBMDBrd0xvXzlXLWFCUkVfMmVLNXFZVDhyQ21mYnluamxYQk82SDFyWWktbmpEd25DYi1RNGw4enpDVFBuOHhTNnRFQTdQNkw2MlF6VEVDN3lsU05hOEFUSXdpR2dzVDRxZE82d0lSR2w0akNCRkhGMElmRG55aGRYQnhXRUNvVGhDaHp3WU5BY3NVQ0xIYTh5SUp0OVRCU2ZvVHlZdUdOWS1FQlNMZTNQZU1LbVp0d2c?oc=5",
+       "publishedAt": "2026-12-10T13:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+     "link": "https://www.thehindu.com/news/national/punjab/former-punjab-aap-minister-laljit-bhullar-death/article71798779.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "Mint",
+      "Rediff.com",
+      "Scroll.in",
+      "Telegraph India",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-10T13:24+05:30",
+     "score": 7.82,
+     "summary": "The AAP MLA reportedly took his own life in a jail in Amritsar; he was arrested on March 23 in a suicide abetment case",
+     "image": "https://th-i.thgim.com/public/news/national/eejaft/article71798791.ece/alternates/LANDSCAPE_1200/Laljit%20Bhullar%20facebook.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Former Punjab Minister Laljit Bhullar dies; State declares half-day mourning",
+       "link": "https://www.thehindu.com/news/national/punjab/former-punjab-aap-minister-laljit-bhullar-death/article71798779.ece",
+       "publishedAt": "2026-12-10T13:24+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "AAP MLA Laljit Bhullar dies in jail: Why the former Punjab minister was behind bars",
+       "link": "https://www.hindustantimes.com/india-news/aap-laljit-bhullar-dies-by-suicide-why-the-former-punjab-minister-was-in-jail-amritsar-warehouse-official-randhawa-suicide-case-101796885434120.html",
+       "publishedAt": "2026-12-10T12:45+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Who was Laljit Singh Bhullar? AAP MLA, former Punjab minister jailed in abetment case, dies by suicide",
+       "link": "https://www.livemint.com/news/india/who-was-laljit-singh-bhullar-aap-mla-former-punjab-minister-jailed-in-abetment-case-dies-by-suicide-11796882328716.html",
+       "publishedAt": "2026-12-10T11:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Next year seen as Earth's hottest yet, UK weather office says",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Barron's",
+      "Reuters",
+      "The Times of Israel"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T14:44+05:30",
+     "score": 7.17,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Next year seen as Earth's hottest yet, UK weather office says",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
+       "publishedAt": "2026-12-10T14:44+05:30"
+      }
+     ]
+    },
+    {
+     "title": "How To Watch FIDE World Championship 2026 Game 13",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00anQzeF9iZjJseEU5ajhDYVRpOXI4a29iOU5KRUk0SEFWcGd4bHpyUVFnYXFlZk1tclBGaVBxMUVTNkFlcVRmbllKOXhSYjRreWdLeGJNLVJ4VjBBelFzckRvblhsRGx6RHB6eHQ1VWZQaW54QzRZRmYyazZUdEE?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "ESPN India",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-10T14:32+05:30",
+     "score": 7.14,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "How To Watch FIDE World Championship 2026 Game 13",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00anQzeF9iZjJseEU5ajhDYVRpOXI4a29iOU5KRUk0SEFWcGd4bHpyUVFnYXFlZk1tclBGaVBxMUVTNkFlcVRmbllKOXhSYjRreWdLeGJNLVJ4VjBBelFzckRvblhsRGx6RHB6eHQ1VWZQaW54QzRZRmYyazZUdEE?oc=5",
+       "publishedAt": "2026-12-10T14:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-10T03:00+05:30",
    "generatedAt": "2026-12-10T03:41+05:30",
@@ -29230,161 +29425,6 @@
        "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbWFNN0lsZTZpSXk5dFhqRXFTN05Cd2NpNEp1Wkx3d2VRbEQwZXJJcEJLMkpHYkV4Z0RCczRwb0hKOWZXQmM5YnFzTzRQdzJDbmFzWEZ6YU0wMGM3bE1VX1RqVlVBd1BVMHZuVFMzMGRtVTVTY0l4NUVDOWIxZ3NTNFdUeWJXcjc0bFdjU0EyYjJ4Ui1JUzVPQ0JOY0pDUldTT0lISzB2Z3pYQ0RoQTVRWjlsUVdua3ItS3czMmtjTHhYSFF5Y0ZQNDlhc19MOVFDWU9BMmdQNGNjcDJXWXNuR2toeFdSbkJN?oc=5",
        "publishedAt": "2026-11-29T11:17+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T15:00+05:30",
-   "generatedAt": "2026-11-29T15:22+05:30",
-   "feeds": 16,
-   "headlines": 244,
-   "stories": [
-    {
-     "title": "Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "The News Minute",
-      "The Quint",
-      "The Times of India",
-      "Whispers in the Corridors"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T14:41+05:30",
-     "score": 9.39,
-     "summary": "Stalin rejects Rahul’s overture; DMK’s Kanimozhi meets Kharge to convey that the party is committed to support the delimitation Bill",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-       "publishedAt": "2026-11-29T14:41+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Delimitation Bill puts INDIA bloc to test; Kharge reaches out to Stalin, Pawar",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnZ0OTQ0RzR6SVNlZFlGY2RIX3R6NnBnQmxDR2hIaUhOaF80RU1HeC1LcmJaNDE4NWFuWEVrZVlkVVV3dDA1a3dYMGhuQTJfemdHSXQza0xTMHhXblRPemF6ZDNiWkJoMzNhNEl6bFJROVBxMUthNlY4ZlNsYW5ScGJPSnI2OXNET3dva3l3VFdyNzNNdzRQNnBIWERkNWNTUHAzZGRLSEVUemI5azRsdFIxcUhIUGR0Y1ZMLU5xdG5pTzYyaFN4VnJOM3B6aGhzcTBISXlTMWs5UzNk?oc=5",
-       "publishedAt": "2026-11-29T09:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
-     "link": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "Scroll.in",
-      "The Hindu",
-      "The Times of India",
-      "Whispers in the Corridors"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T13:13+05:30",
-     "score": 7.14,
-     "summary": "While acknowledging that the revised proposals addressed some concerns raised during parliamentary debates and public discussions on the earlier Bills introduced in April 2026, the letter said several serious issues remained unresolved",
-     "image": "https://th-i.thgim.com/public/incoming/jbpok3/article71755650.ece/alternates/LANDSCAPE_1200/NEHA%20BORA%20PRESS%20CONFERENCE%20DELHI%202.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
-       "link": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
-       "publishedAt": "2026-11-29T13:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
-     "link": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "AP News",
-      "Anadolu Ajansı",
-      "Dawn",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T14:06+05:30",
-     "score": 6.98,
-     "summary": "Pakistan had reaffirmed its support for Saudi Arabia under a trilateral agreement that treats an attack on one member as an attack on all.",
-     "image": "https://c.ndtvimg.com/2026-11/vblnqz6rc_houthis_625x300_29_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
-       "link": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
-       "publishedAt": "2026-11-29T14:06+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "After months of holding back, Pakistan to send troops to Saudi Arabia amid Houthi attacks",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGEtdVVOU0NrcGtfNjdRMmlpM3lwaTRCa191eDc2MzhnUXl2QmFiVllZMmk5a21ENndEbHlUcmJ6ek40MkZBZnh4TV9IcWVxbFJuYXRncjFrN3FKSE1Ucnd1NXc0c0o5VFI4OW92bFNteUQ0YWRSQno1QWw3bmw0Z19ucVE4Tmc3S2xmOXdhbzZJaFJMckVCZ3lsZk5XNHlieGZzQ00xTzhqUzVRb2wzVFlzVFFlSGNDck9yd1UycXU4b19PeDc5OG56aVdzWGREUXEwMDktYmJWVFV4V2thdUxoZC05VXYt?oc=5",
-       "publishedAt": "2026-11-29T12:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "CAIR",
-      "NDTV",
-      "The Guardian",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T12:52+05:30",
-     "score": 6.96,
-     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-     "image": "https://static.toiimg.com/photo/msid-136260580,imgsize-77830.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-       "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-       "publishedAt": "2026-11-29T12:43+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
-       "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
-       "publishedAt": "2026-11-29T11:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Wordle today: The answer and hints for November 28, 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "CNET",
-      "Forbes",
-      "Gadget Bridge",
-      "Mashable",
-      "cwibc.co.id"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T11:57+05:30",
-     "score": 6.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Wordle today: The answer and hints for November 28, 2026",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVmJ0ZFhrVzFva29nYkFmVUc3Z2RJTVBkUXpNVUV1clVjQzVRSWh6a2VxN05JX3RHb2NuVG9nVFZoR2pVQzBVeVhHTXNJT1dONHI1RENYQ0M3WXluRlBqd1poNTA3d0xyUFRSY3pHai1BamdWOUhtUnFpUQ?oc=5",
-       "publishedAt": "2026-11-29T11:57+05:30"
       }
      ]
     }
