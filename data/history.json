@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-11T11:14+05:30",
+ "updated": "2026-12-12T04:45+05:30",
  "hours": [
+  {
+   "hour": "2026-12-12T04:00+05:30",
+   "generatedAt": "2026-12-12T04:45+05:30",
+   "feeds": 16,
+   "headlines": 186,
+   "stories": [
+    {
+     "title": "Idupu Kayitham Box Office Collection Day 1",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHU5SHBjektWWnJEQnI2dFpBNFVDc0VwOTRKajRZNm84VGg2NTk2andTSlZiangtTmh4a1F4M05TWUJla0gtVW9oOEQyX3AwM1FBMFpZb1dVaVdLYUNhNndVTFRjQTBzOFpsN0NTU3BvV0taZXNsUkw1YS1pSmptMzROWVc0WDJm?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "AP7AM",
+      "Deccan Chronicle",
+      "Deccan Herald",
+      "FlipItMoney",
+      "IMDb",
+      "Koimoi",
+      "NDTV",
+      "Sacnilk",
+      "TeluguBulletin.com",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2026-12-12T02:30+05:30",
+     "score": 12.92,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Idupu Kayitham Box Office Collection Day 1",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHU5SHBjektWWnJEQnI2dFpBNFVDc0VwOTRKajRZNm84VGg2NTk2andTSlZiangtTmh4a1F4M05TWUJla0gtVW9oOEQyX3AwM1FBMFpZb1dVaVdLYUNhNndVTFRjQTBzOFpsN0NTU3BvV0taZXNsUkw1YS1pSmptMzROWVc0WDJm?oc=5",
+       "publishedAt": "2026-12-12T02:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+     "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "ET Government",
+      "Telegraph India",
+      "The Hindu",
+      "TheWire.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-12T02:28+05:30",
+     "score": 8.12,
+     "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+       "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+       "publishedAt": "2026-12-12T02:28+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNlRaSTl1Wmx6ZGdwaGUwTElmbnlKaWE5dTRqTUVoTWliZHVBelhpalNMTkNoZllsWEhzR2ozYkRlQ1hhTmNPSXN3VHJISzBPNFQ3LUxUeEVGdms?oc=5",
+       "publishedAt": "2026-12-11T22:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump Says Putin Agreed To 2 Separate Holiday Ceasefires With Ukraine",
+     "link": "https://www.ndtv.com/world-news/trump-says-putin-agreed-to-2-separate-holiday-ceasefires-with-ukraine-12451973#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNBC",
+      "NDTV",
+      "Reuters",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-12T02:39+05:30",
+     "score": 7.15,
+     "summary": "The two holiday ceasefires between Russia and Ukraine would run from December 31-January 2 and January 6-8, Trump has announced",
+     "image": "https://c.ndtvimg.com/2024-11/a3rrgh88_russia-ukraine-war_625x300_10_November_24.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Trump Says Putin Agreed To 2 Separate Holiday Ceasefires With Ukraine",
+       "link": "https://www.ndtv.com/world-news/trump-says-putin-agreed-to-2-separate-holiday-ceasefires-with-ukraine-12451973#publisher=newsstand",
+       "publishedAt": "2026-12-12T02:39+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Trump, Putin speak: Russia agrees to Ukraine holiday truce; exchange 3,404 prisoners",
+       "link": "https://timesofindia.indiatimes.com/world/us/trump-putin-speak-russia-agrees-to-ukraine-holiday-truce-3404-prisoners-to-be-exchanged/articleshow/136664168.cms",
+       "publishedAt": "2026-12-11T23:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iran announces second shutdown on Saturday amid gas shortages, flu spread",
+     "link": "https://timesofindia.indiatimes.com/world/middle-east/schools-public-institutions-shut-iran-announces-second-shutdown-on-saturday-amid-gas-shortages-flu-spread/articleshow/136666554.cms",
+     "source": "Times of India",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "NDTV",
+      "Reuters",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-12T01:32+05:30",
+     "score": 6.63,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136666579,imgsize-219220.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Iran announces second shutdown on Saturday amid gas shortages, flu spread",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/schools-public-institutions-shut-iran-announces-second-shutdown-on-saturday-amid-gas-shortages-flu-spread/articleshow/136666554.cms",
+       "publishedAt": "2026-12-12T01:32+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+       "publishedAt": "2026-12-12T01:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+     "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Bloomberg",
+      "New York Post",
+      "Telegraph India",
+      "Variety",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-12T02:06+05:30",
+     "score": 6.59,
+     "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+       "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+       "publishedAt": "2026-12-12T02:06+05:30"
+      },
+      {
+       "source": "Bloomberg",
+       "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
+       "publishedAt": "2026-12-11T23:24+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-11T11:00+05:30",
    "generatedAt": "2026-12-11T11:14+05:30",
@@ -29253,175 +29421,6 @@
        "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms",
        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVi1pYWNWUEhHNC1kNEoyTUgxTTRjZTFhTzNZbUJLOWNUZU1SM2s0ZjhhUTFraUZKU3YyODk4T2tPc3JNcTFWRzcyUGZOQmxBM1RocFdXaE5lVzl3STJmM2F4VUNkRzdyYV9vR1V5bDBmZEdQU2FBZEtYRnNFcGpnZUR1WDlnTW1rT1ZiLWVrSDdBRXlTMFVLLVprQWVCSXlURjN0dkdEQ2FtNW1xc1Axa2VPdnBfZmVaYUk0RmV5aEc1MFFueXpaLWtIVThmZVpwWjRFSVNHWjhzYjc4bkh0OGVYNWVhNENtVEE?oc=5",
        "publishedAt": "2026-11-29T13:34+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T17:00+05:30",
-   "generatedAt": "2026-11-29T17:18+05:30",
-   "feeds": 16,
-   "headlines": 264,
-   "stories": [
-    {
-     "title": "Delimitation Bill Live: INDIA bloc leaders at DMK chief Stalin's residence, as party firm on delimitation stand",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "The Hindu",
-      "The News Minute",
-      "The Quint",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T17:08+05:30",
-     "score": 10.47,
-     "summary": "Stalin rejects Rahul’s overture; DMK’s Kanimozhi meets Kharge to convey that the party is committed to support the delimitation Bill",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Abhay-Singh-Jagtap-followed-suit-on-Saturday--resi_1795951399685_NAFz.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill Live: INDIA bloc leaders at DMK chief Stalin's residence, as party firm on delimitation stand",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-       "publishedAt": "2026-11-29T16:59+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "2 NCP-SP leaders resign over party’s stand to back Delimitation Bill",
-       "link": "https://www.hindustantimes.com/india-news/2-ncp-sp-leaders-resign-over-party-s-stand-to-back-delimitation-bill-101795951408265.html",
-       "publishedAt": "2026-11-29T16:53+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Delimitation bill: Cong defends decision to support TVK as INDIA bloc leaders meet Stalin",
-       "link": "https://timesofindia.indiatimes.com/india/congress-defends-decision-to-support-tvk-amid-india-bloc-outreach-to-stalin-over-delimitation-bill/articleshow/136264840.cms",
-       "publishedAt": "2026-11-29T16:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources",
-     "link": "https://www.ndtv.com/india-news/hemant-sorens-jmm-may-support-centres-delimitation-push-in-big-blow-to-congress-say-sources-12392328#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T16:38+05:30",
-     "score": 7.39,
-     "summary": "This development comes as a high-profile delegation of INDIA bloc leaders heads to Chennai to persuade the DMK to reconsider its backing of the proposed legislation.",
-     "image": "https://c.ndtvimg.com/2024-06/ekrsenog_rahul-gandhi-hemant-soren_625x300_28_June_24.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources",
-       "link": "https://www.ndtv.com/india-news/hemant-sorens-jmm-may-support-centres-delimitation-push-in-big-blow-to-congress-say-sources-12392328#publisher=newsstand",
-       "publishedAt": "2026-11-29T16:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Will bow at his feet': Congress leader offers apology if Pawar withdraws bill support",
-     "link": "https://timesofindia.indiatimes.com/india/will-place-my-head-at-sharad-pawars-feet-congress-leader-offers-apology-after-backstabber-jibe-over-delimitation-bill/articleshow/136263598.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T15:01+05:30",
-     "score": 7.37,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136263651,imgsize-43128.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Will bow at his feet': Congress leader offers apology if Pawar withdraws bill support",
-       "link": "https://timesofindia.indiatimes.com/india/will-place-my-head-at-sharad-pawars-feet-congress-leader-offers-apology-after-backstabber-jibe-over-delimitation-bill/articleshow/136263598.cms",
-       "publishedAt": "2026-11-29T15:01+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Will place my head at Sharad Pawar's feet': Congress leader offers apology after 'backstabber' jibe over",
-       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX1hEMFJob2hmaDhIUHJOeklOd1QyOTVYX2hPWE15b1N4MVZYd2VCZGZNUWhKejZkZXdUWmtnUWlqMmFWdWNfdWROdTBiak1HUEFOdHNqTklHU0pnNlhYRlF0cmZsTEhJZjU4em9tejItTWRZanNQaDJJS0p6U3VSa2EzUXNlbElyV05Kazd1cm1ZTlBuNnhVc0ItOThLWDRwdlZqSXNtZTRnbmNZclVFRGRYRHhWVUM1N2tScEZYdnh6a0F3Wkh0OUxYVHota1hoNnZZbEYyOE1BY0hjYWlYOEViN3huX0ZDWUYwcjd5SEVqTDFsTFBKWGt0dVBPazFBWHF3SzF0eXJmUWNWc2t4UldHTdIBmAJBVV95cUxNSkI5eXBDQ0NWdVBfb3A0NF9pdTdEWGRhZzZKTEhVeVozUkY5aTQxck05WVpRVThlWF9lM1pYSmlIb3hNblV3V1RKMHBUT2V4OEpyY0ZUcFF0V0twMnVrQlA1V0dSSTlmY0UyWGRFM1JxTHJFQkpCaWhMTVQ2b1M5MGc3LUh4bnlJZkZjSnJtWTdKS2lpbnpXQ29lMlFfemx1ZUptRF93V2RBTHZzOXp4OTBHM1NPY0V0TWVGQnBVZklLTmF6cG9HU3RBTTVkTXBUV3hkLXBwZWFWX2dzU0VRbFN2LVgtT1gzbXNEYndRZFkydkpxZzJ3MzREZlhsMFI1WnUxMGZCTmtFcTZSa2puSmxFX3V2cUdi?oc=5",
-       "publishedAt": "2026-11-29T15:01+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "Dawn",
-      "NDTV",
-      "Reuters",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T15:49+05:30",
-     "score": 7.25,
-     "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
-     "image": "https://c.ndtvimg.com/2026-11/vblnqz6rc_houthis_625x300_29_November_26.jpeg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-       "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-       "publishedAt": "2026-11-29T15:49+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
-       "link": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
-       "publishedAt": "2026-11-29T14:06+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Pakistan deploys troops in Saudi Arabia, army says",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-       "publishedAt": "2026-11-29T14:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
-     "source": "Cricinfo",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Rediff.com",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T14:52+05:30",
-     "score": 7.09,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricinfo",
-       "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
-       "publishedAt": "2026-11-29T14:52+05:30"
       }
      ]
     }
