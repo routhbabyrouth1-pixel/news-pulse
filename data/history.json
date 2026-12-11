@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-10T16:43+05:30",
+ "updated": "2026-12-11T11:14+05:30",
  "hours": [
+  {
+   "hour": "2026-12-11T11:00+05:30",
+   "generatedAt": "2026-12-11T11:14+05:30",
+   "feeds": 16,
+   "headlines": 273,
+   "stories": [
+    {
+     "title": "After Gautam Gambhir's Explosive Press Conference Remarks, BCCI Issues Message To Virat Kohli: Sources",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTJlUUZZUElCdkhMS3daWjJOUW5MRkRfMnBXYWpNWWZPSnVJNHp0cXR3UUJtVThCQmY3cFJwQUhDLWZSVGgxRmlfakZRbXVLUkhQaE5PQWlUZWJQLXFYTnNhS3RuS3BNSTVfREtCNWkybkw3TlhHdks5YzUtbzlDb0FqdjBrSGZ5TjJwbEUtSlpfQ0I4UXFfX2JlMzhENlBKNnVQbEpjQ3pfSU5aMWtIV2hrNmRST2VHdkx5THREWnRtOGhpTWc?oc=5",
+     "source": "NDTV Sports",
+     "sources": [
+      "IBTimes India",
+      "India Today",
+      "Inshorts",
+      "NDTV Sports",
+      "News18",
+      "Outlook India",
+      "The Indian Express",
+      "The Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-11T09:06+05:30",
+     "score": 10.02,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "NDTV Sports",
+       "title": "After Gautam Gambhir's Explosive Press Conference Remarks, BCCI Issues Message To Virat Kohli: Sources",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTJlUUZZUElCdkhMS3daWjJOUW5MRkRfMnBXYWpNWWZPSnVJNHp0cXR3UUJtVThCQmY3cFJwQUhDLWZSVGgxRmlfakZRbXVLUkhQaE5PQWlUZWJQLXFYTnNhS3RuS3BNSTVfREtCNWkybkw3TlhHdks5YzUtbzlDb0FqdjBrSGZ5TjJwbEUtSlpfQ0I4UXFfX2JlMzhENlBKNnVQbEpjQ3pfSU5aMWtIV2hrNmRST2VHdkx5THREWnRtOGhpTWc?oc=5",
+       "publishedAt": "2026-12-11T09:06+05:30"
+      },
+      {
+       "source": "News18",
+       "title": "Virat Kohli's Brief Meeting With Gautam Gambhir After Explosive Remarks Raises Eyebrows | Watch",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3d6UXZzNXNKZVlFaWNUNkxrSmNxWnpnVkQ4a2RtUVFzOS1RNkViMjdGV1Zob1ZSRzRxbGYtX2tFeGtfUzhwRHlEaVdTb2dkVnZ0UlhScV80TlZwXzFfR3ZjNThSQ3ZlR05yZ2tzMEliWnd0c3FNQTlINkxMTkVjNWxvVkVObzI3SkU3UWJPODk5TUJCdTFKcW1Kc3haMF9yWmdKcXlDc0ZYdExid2pLVnNhX3FOSzhPLUhYWHFUVzNybUhzdld4M3pIemtKcXl0QWVCRkRYNWFwVTF6ckHSAeMBQVVfeXFMTjJFMVJwMjlqZjh3eXFXRk1xR3BKaEI2ampDRE9CeFByNklEaEc4T295TWpxbVgyd2paSkFXb3lETkEtQzkzdGtjdi1NUE1QcFlfSTYyVy1rcWs0ekZfMnpFOTQxZ0JKOXRoNEgyYmZ2djViOWZWSGZoeXVPRHlpZUhxQnNqdURpSWdDMjBOOGo2RVE5eUFPNTZubkRpTHF4T1NsdUx6TjM2amlrdlBBdFNWaHdXQ2dtTEs1OWlkbGdVVmYtWEhULVlHcC1SYS1uLXBpTEtmSDh5QVR4dzM3dnNMcW8?oc=5",
+       "publishedAt": "2026-12-11T08:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US House votes again to end war on Iran, with support of four Republicans",
+     "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CBS News",
+      "CNBC",
+      "CNN",
+      "The Economic Times",
+      "The Guardian",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-11T09:46+05:30",
+     "score": 8.5,
+     "summary": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "US House votes again to end war on Iran, with support of four Republicans",
+       "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+       "publishedAt": "2026-12-11T09:46+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "US House backs resolution to end Iran war",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-representatives-back-resolution-seeking-to-end-to-conflict-with-tehran/articleshow/136641831.cms",
+       "publishedAt": "2026-12-11T09:13+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "US House backs resolution to end Iran war, four Republicans break ranks",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZWlWZUlkRkNhN2t3Q3ZxQ1VKaUNyclJha2owQ04tQVZ2LVVuVWMwNm42cFlVei1tUW0wcHJ1NE9kN25INlpZeU9POEMxMVBfRHQ1MXZ2b3pQdGM3Y0FwSEdGalplT2N3RDVFbVU4SFNUQkNNbEVicjFUTGs0V1Z3QTJRaW81dnV1NGVvWWsySldnREpadE9XSmNDSjI5VUFqUUFMaVV2THF5YXRRRVNQZnVEU2VzNHIyYjF2aGdaRXhqamZ5dm9tZ3JHTzZ3WkhjcFZWUklkWTM?oc=5",
+       "publishedAt": "2026-12-11T07:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The New York Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-11T09:52+05:30",
+     "score": 8.27,
+     "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-11T09:52+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+       "publishedAt": "2026-12-11T06:49+05:30"
+      }
+     ]
+    },
+    {
+     "title": "OYO IPO: Rs 3,350-crore issue opens shortly for subscription; should you apply? 5 key factors to know",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi0?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "ETCFO.com",
+      "Inc42",
+      "Moneycontrol.com",
+      "Rediff MoneyWiz",
+      "Value Research"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-11T09:14+05:30",
+     "score": 8.17,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "OYO IPO: Rs 3,350-crore issue opens shortly for subscription; should you apply? 5 key factors to know",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2p1eVVMZWZQbk9sb28yNy0yY29QdmdzT21NaUw2X0cwdHZQR1dDckhmOFRxQnJTV2Q0TUFMckxvQ2hxa3lDLUpIRUNzVk9yczdQUFpLRnpzVnRMUG9Qd2NjT1hPdDktYXNiT2dhNHNYZVBpendyQkYtNVhmRGREckROQzFWak1QTGdUU0E3ZEw0aUM3bHJ3N3dDY04ydkJIRmtYZFJtYkZKczZYR3VoTkhwWDRxWVhqUFVtVWpubHN0ZEtEUWZaNWllRndhTWpEUWY3SnY3RmV2MzlSaS1oUEx5ZDVUa2hvUThjM0hhNi0?oc=5",
+       "publishedAt": "2026-12-11T09:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+     "link": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Fortune India",
+      "Scroll.in",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-11T09:26+05:30",
+     "score": 8.07,
+     "summary": "The LoP in Lok Sabha also said that stunningly, corporate India sits and watches in silence, like \"lambs to the slaughter\"",
+     "image": "https://th-i.thgim.com/public/incoming/je3alv/article71802673.ece/alternates/LANDSCAPE_1200/RAHUL%20GANDHI%20PC%20DELHI%2019.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+       "link": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece",
+       "publishedAt": "2026-12-11T09:26+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Rahul Gandhi warns India Inc over 'forced' Tata Sons listing",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/youre-next-guys-rahul-gandhi-warns-india-inc-over-forced-tata-sons-listing/articleshow/136641365.cms",
+       "publishedAt": "2026-12-11T08:40+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Rahul Gandhi calls Tata's IPO a 'forced' listing",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/tata-sons-forced-listing-a-coerced-transfer-of-control-rahul-gandhi-says-india-inc-watches-like-lambs-to-the-slaughter/articleshow/136640884.cms",
+       "publishedAt": "2026-12-11T08:30+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-10T16:00+05:30",
    "generatedAt": "2026-12-10T16:43+05:30",
@@ -29242,189 +29422,6 @@
        "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlBlUVVSNU1nbWg4WEdBTHZpM19hSUJVcE1MVHFWcExiNV83ZFVnM0l6QTNBUTc4OGlocFA4a2FHMFA2XzBROU5BNFJ5NGZzT2VKcjN1VG12aFg4czZzYkVNS2NNaU9MYzdoTFg0aERNMHI1YU1kVkwzcjNBdFl2bVg5blFUZDhWLTVUVDFyWTNWOGZoaVdSWk02VEFyLTBzRjFGRE1qdG95YmRFcm5odDNNblRzR0o4a2F1RzdEdmlKd2MzMkpZOFF0QdIB3AFBVV95cUxOUnBIZzYxSy1TbTM0OXhZOTF2OEpDNk5HY1BXZGpaVEZvdEkxR0gzcHZlTE4xWnkta2hFTndlS3JSMHYtWUxiWUZiOGVsXzdBeVNIR2lHQVpBRGZtZE0xdENyaThJaEF5YUJMSGRkZldyQXJ5REJLTzdUcDd0UTdwYUpnUTRZbjZia3lOdVp5eDZkeVNmVWx3QklQMHhPUjJpekZWSlNLTGFJUVZMbVYyX251MFk1dHNrcFVGUEFhZS00TUNtcU1iTTY5aTBVNjVKZlNNTWFRd1luYmVB?oc=5",
        "publishedAt": "2026-11-29T14:52+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T16:00+05:30",
-   "generatedAt": "2026-11-29T16:22+05:30",
-   "feeds": 16,
-   "headlines": 265,
-   "stories": [
-    {
-     "title": "Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The News Minute",
-      "The Quint",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T15:58+05:30",
-     "score": 9.44,
-     "summary": "Stalin rejects Rahul’s overture; DMK’s Kanimozhi meets Kharge to convey that the party is committed to support the delimitation Bill",
-     "image": "https://th-i.thgim.com/public/incoming/jwh0ta/article71757138.ece/alternates/LANDSCAPE_1200/2085_4_11_2026_21_17_6_5_DSC_0764.JPG",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-       "publishedAt": "2026-11-29T15:58+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
-       "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
-       "publishedAt": "2026-11-29T12:35+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Expansion to 850 seats will finish democracy’: Rahul Gandhi, INDIA bloc leaders set to meet ‘Brother Stalin’ over delimitation bill",
-       "link": "https://www.hindustantimes.com/india-news/expansion-to-850-seats-will-finish-democracy-rahul-gandhi-india-bloc-sonia-mamata-kharge-set-to-meet-brother-mk-stalin-over-delimitation-bill-101795933702513.html",
-       "publishedAt": "2026-11-29T12:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Cyber Monday Apple deals 2026: Shop AirPods, MacBooks, Apple Watch",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDBqOG9qbHMtOEdReUFvd1RMY1g1bTJyMUtqMER5RFlaVzBOUTVBUmNtRFJzc2sxRkR6M1JnYmtfYklfZUhXOWM3ZEx0S3MwZlpUUWdIaW9WTW1GM2NnMzl0eEFLUFU5TGJLdg?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "GSMArena.com",
-      "HuffPost",
-      "Mashable",
-      "Neowin",
-      "NewsOne",
-      "PC Gamer",
-      "Popular Science",
-      "WIRED"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T13:30+05:30",
-     "score": 8.63,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Cyber Monday Apple deals 2026: Shop AirPods, MacBooks, Apple Watch",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDBqOG9qbHMtOEdReUFvd1RMY1g1bTJyMUtqMER5RFlaVzBOUTVBUmNtRFJzc2sxRkR6M1JnYmtfYklfZUhXOWM3ZEx0S3MwZlpUUWdIaW9WTW1GM2NnMzl0eEFLUFU5TGJLdg?oc=5",
-       "publishedAt": "2026-11-29T13:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Nari shakti suffers when party interest comes 1st': PM Modi to oppn on delimitation",
-     "link": "https://timesofindia.indiatimes.com/india/nari-shakti-suffers-when-party-interest-comes-1st-pm-modis-message-to-opposition-amid-delimitation-debate/articleshow/136263453.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "PM India",
-      "Scroll.in",
-      "Telegraph India",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T14:47+05:30",
-     "score": 8.24,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136263568,imgsize-61240.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Nari shakti suffers when party interest comes 1st': PM Modi to oppn on delimitation",
-       "link": "https://timesofindia.indiatimes.com/india/nari-shakti-suffers-when-party-interest-comes-1st-pm-modis-message-to-opposition-amid-delimitation-debate/articleshow/136263453.cms",
-       "publishedAt": "2026-11-29T14:47+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Nari shakti suffers when party interest comes 1st': PM Modi's message to opposition amid delimitation de",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeVJVYmhKRklfSWFlZEpfVk5FVkswNDF0ZlZXSzBta1p5TTExeV9zX05kTDd5NFpidXNZOFNlZ2ZuWVc0dWxnMG5RUGFQenZJRzB1RVNsQjJGY3NnOUVxUVo3SFBUbENhdU1wSWE4cEZKczJZR0lpbGFyVm9ZS1d6V2d2N1h2eGNBa3NmU3VTaHh2QmVVZ1I4QWVvUTVmMG5vZjM0NVJ6VVlGZk1tdXdQSEFobURrblRnSzBHWl85NXNqVVk0V0FIRTdZbnN4NWRzbkY4dDdCcHlDOGdvWnpBdS1DdDQ5TndOUjA4VEUxUWE4VTkxOW1FUDhCcTd4YktPd0dB?oc=5",
-       "publishedAt": "2026-11-29T14:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "Arab News",
-      "Dawn",
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T15:49+05:30",
-     "score": 7.21,
-     "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
-     "image": "https://c.ndtvimg.com/2026-11/vblnqz6rc_houthis_625x300_29_November_26.jpeg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-       "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-       "publishedAt": "2026-11-29T15:49+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
-       "link": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
-       "publishedAt": "2026-11-29T14:06+05:30"
-      },
-      {
-       "source": "AP News",
-       "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
-       "publishedAt": "2026-11-29T13:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "CAIR",
-      "NDTV",
-      "The Guardian",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T12:43+05:30",
-     "score": 6.77,
-     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-     "image": "https://static.toiimg.com/photo/msid-136260580,imgsize-77830.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-       "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-       "publishedAt": "2026-11-29T12:43+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
-       "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
-       "publishedAt": "2026-11-29T11:17+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbWFNN0lsZTZpSXk5dFhqRXFTN05Cd2NpNEp1Wkx3d2VRbEQwZXJJcEJLMkpHYkV4Z0RCczRwb0hKOWZXQmM5YnFzTzRQdzJDbmFzWEZ6YU0wMGM3bE1VX1RqVlVBd1BVMHZuVFMzMGRtVTVTY0l4NUVDOWIxZ3NTNFdUeWJXcjc0bFdjU0EyYjJ4Ui1JUzVPQ0JOY0pDUldTT0lISzB2Z3pYQ0RoQTVRWjlsUVdua3ItS3czMmtjTHhYSFF5Y0ZQNDlhc19MOVFDWU9BMmdQNGNjcDJXWXNuR2toeFdSbkJN?oc=5",
-       "publishedAt": "2026-11-29T11:17+05:30"
       }
      ]
     }
