@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-13T11:24+05:30",
+ "updated": "2026-12-14T02:48+05:30",
  "hours": [
+  {
+   "hour": "2026-12-14T02:00+05:30",
+   "generatedAt": "2026-12-14T02:48+05:30",
+   "feeds": 16,
+   "headlines": 211,
+   "stories": [
+    {
+     "title": "PM Modi four-nation tour LIVE: PM Modi lands in Miami for G20 summit",
+     "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "CGTN",
+      "Hindustan Times",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-14T02:45+05:30",
+     "score": 10.49,
+     "summary": "PM Modi will spend the next two days in Miami attending the 21st G20 summit",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/ANI-20261212021-0_1797176251535_Kiey_1797176263307_z6GP_5a8f4ca4-d55c-4f57-bcbd-46580b4b806d_coGj.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "PM Modi four-nation tour LIVE: PM Modi lands in Miami for G20 summit",
+       "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+       "publishedAt": "2026-12-14T02:45+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Key bilateral talks, meetings with top global CEOs: PM Modi’s agenda for G20 Summit in Miami",
+       "link": "https://www.hindustantimes.com/india-news/key-bilateral-talks-meetings-with-top-global-ceos-pm-modi-s-agenda-for-g20-summit-in-miami-101797176214635.html",
+       "publishedAt": "2026-12-13T21:45+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "What to expect from this week's G20 summit",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+       "publishedAt": "2026-12-13T22:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Idupu Kayitham Box Office Collection Day 3",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY19qWjRvYmd1WXRPMnNnejd1Y1NrS19qNjVVbHJjd2dvaUdWU1B6U2t1bF9xaDV1R1hWS2tua3ZEdDhvdk9tSUNFX1NVZjdPbjVUbG5kczVuVXZVMHRUSm5GMGVDMmxJckNrZnFGcUREVzNJR2ZzNkswaVJpRHN5RFNmYmlvT3N3?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "AP7AM",
+      "Baradwaj Rangan",
+      "Deccan Chronicle",
+      "FlipItMoney",
+      "NDTV",
+      "NDTV Profit",
+      "Sacnilk",
+      "THE WEEK",
+      "The Hindu"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-14T00:11+05:30",
+     "score": 9.65,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Idupu Kayitham Box Office Collection Day 3",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY19qWjRvYmd1WXRPMnNnejd1Y1NrS19qNjVVbHJjd2dvaUdWU1B6U2t1bF9xaDV1R1hWS2tua3ZEdDhvdk9tSUNFX1NVZjdPbjVUbG5kczVuVXZVMHRUSm5GMGVDMmxJckNrZnFGcUREVzNJR2ZzNkswaVJpRHN5RFNmYmlvT3N3?oc=5",
+       "publishedAt": "2026-12-14T00:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+     "link": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-14T00:17+05:30",
+     "score": 8.08,
+     "summary": "The police, ECL's specialized Mines Rescue Team, and multiple fire tenders rushed to the spot after receiving information.",
+     "image": "https://c.ndtvimg.com/2026-12/fzc2rjn84_asansol-coal-mine-blast_625x300_13_December_26.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Worker Killed, 60 Others Feared Trapped After Coal Mine Blast In Bengal",
+       "link": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848#publisher=newsstand",
+       "publishedAt": "2026-12-14T00:17+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "One dead, several feared trapped after explosion in coal mine in West Bengal",
+       "link": "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
+       "publishedAt": "2026-12-13T22:15+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "West Bengal coal mine blast kills one, around 48 workers feared trapped",
+       "link": "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+       "publishedAt": "2026-12-13T22:10+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "35 workers feared trapped after coal mine blast in West Bengal’s Asansol",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1NXNmlaZ2R4SlBodEJWcUdiT3NiVXZ6MVJ0UjB5V05zZjcwelB0eXVLd0c2WTdETGtrdHY5NkFrN0xtekdkYkJpSWVMcVRfaUQxajhUMWFfd1VfbmJVZWxOM3g5N1dySU5jX2hzUU5HeHVaam1mRWpOOHY3eXRHUlR5eTVtX0pwWE9sdDlURHdCSWljTHdzb2dXM0ZReUl1eTJKYVJ1U3ZvNEpNWnhLbDIwWmxnZ21fb2s4SUJNWW5MbkhybVZJT1lPa1hxUnQ0aXfSAdgBQVVfeXFMTm9CM3BnTHR4ZXotNlY2cWN5YTBJeU9jbG5oa1lUdHdaNjhPZnFZWWdPbWgwY0hwY24yeGlsZEotMVpkUzA1M3drSklpbWJLRDdDclZMSEw0aGRFU0ZySHdHMEJQSUZHVmZ3bHJVQ05uRG5LckFZNlRMUWttZWlzSE5jR0o2eHlJcDNlLVdiUjFqU3BFNF8zUmM5cUR0ZVFqbnBhUUlxQWpJUU1FZlU4OEFmb1hPVWFCNlJCQThTLU9kX05IWU8wanhUNVM4OEVObFB1d0Zvd0xI?oc=5",
+       "publishedAt": "2026-12-13T22:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "BBC News",
+      "CGTN",
+      "Reuters",
+      "The Guardian"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-14T02:29+05:30",
+     "score": 7.7,
+     "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+       "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-14T02:29+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+       "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+       "publishedAt": "2026-12-13T21:29+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Serbia mourns as factory explosions death toll rises to 13",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkxGdXQzYWRwenF3d3pCNEVESDE3d25ZSFhUczZyOGJtYzlGc0RPWE9VZElFNTR0SDViWDcwaVprNjlGcDNyM0Q4U1U4VVkwbGN1OHlVRGwyV3VaeDgtZ3Z3TlQ0SURDS202WWZhYUtMQ0xaZkpvdm0zeUdibnVGd3BRYl83cVNJdjB4LU95RVIzTlNpaDhYc0ZwVEFMSktTcnfSAacBQVVfeXFMT1lBMXNXWm9wYnZpQThBQWtMZmcwNFo4cGphSUtsTDl0ZDZfTGJUNUVMaW5RaXF4SDEtTEVQUDJxUmlmRUg4blg4ZWNNZWN0VDREMXgwcGJ5OE1XVDYwVlJZWnplZWlwc0VScWtzcExPNkxGQTJudzZBdVBEaDVxNWRkSlBaSzd1T1lEczQ2OHBOT3BVeEtwUExrZzlxT1dfWkp3dUIwZHc?oc=5",
+       "publishedAt": "2026-12-13T23:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Price of Modi’s Canadian welcome’: Congress raises questions over PM’s diaspora event",
+     "link": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "The Statesman",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-13T23:40+05:30",
+     "score": 6.6,
+     "summary": "Congress' media and publicity department head Pawan Khera asked what the ‘price of Modi's Canadian welcome’ and said it was ‘India's family jewels’",
+     "image": "https://th-i.thgim.com/public/incoming/wqfhpa/article71811766.ece/alternates/LANDSCAPE_1200/20261205387L.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "‘Price of Modi’s Canadian welcome’: Congress raises questions over PM’s diaspora event",
+       "link": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
+       "publishedAt": "2026-12-13T23:40+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "‘What did India have to lose?’: Congress questions PM Modi's Canada diaspora event",
+       "link": "https://timesofindia.indiatimes.com/india/what-did-india-have-to-lose-congress-questions-modis-canada-diaspora-event/articleshow/136705662.cms",
+       "publishedAt": "2026-12-13T22:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘What did India have to lose?’: Congress questions PM Modi's Canada diaspora event",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcW16RDY4WWxrMl9IVHFTZ01EQWl3SnhiMXNOVU95UlRhTHZuTzlHY0pSaXZXRENtei1IWEZCSGk0aGRYM3lWYVVpRnczQlQwdlJ2RzZvNkJjR2VtNUU3VHZjeW1mcVlSTU5CN29qT1hnQVpYUVFrN1YxTEd3SmEwRk12akV3XzZvakpueXN0LXd5VWV2N1ZnTVJJWEhKWERFT0x0RjVUQnh1UmpWMlFqTkl5REVrejBIbWNRajE4Q1VwMzBuZF80OGMxazdETXVPYlFTeFF0eGhZZw?oc=5",
+       "publishedAt": "2026-12-13T22:20+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-13T11:00+05:30",
    "generatedAt": "2026-12-13T11:24+05:30",
@@ -29268,182 +29466,6 @@
      "sourceCount": 6,
      "publishedAt": "2026-11-29T20:09+05:30",
      "score": 6.87,
-     "summary": "Following the PM’s meeting several Union ministers hosted lawmakers from different states for dinner to discuss and prepare for the upcoming session",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Union-ministers-Rajnath-Singh--Amit-Shah-and-JP-Na_1795961721563_czqh.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi meets BJP parliamentary panel ahead of special session",
-       "link": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
-       "publishedAt": "2026-11-29T19:45+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill",
-       "link": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
-       "publishedAt": "2026-11-29T19:39+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill Live Updates: PM Modi Meets BJP MPs Ahead Of Mega Delimitation Push In Parliament",
-       "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-       "publishedAt": "2026-11-29T18:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T20:00+05:30",
-   "generatedAt": "2026-11-29T20:20+05:30",
-   "feeds": 16,
-   "headlines": 272,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 10",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "IMDb",
-      "Koimoi",
-      "NDTV Profit",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T17:43+05:30",
-     "score": 8.64,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 10",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
-       "publishedAt": "2026-11-29T17:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Mohammed Shami meets BJP chief Nitin Nabin, fuels speculation of possible political debut",
-     "link": "https://www.hindustantimes.com/india-news/mohammed-shami-meets-bjp-chief-nitin-nabin-fuels-speculation-of-possible-political-debut-101795951772249.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "ETV Bharat",
-      "Hindustan Times",
-      "Inshorts",
-      "THE WEEK",
-      "The News Mill",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T17:39+05:30",
-     "score": 7.62,
-     "summary": "BJP Minority Morcha President Kunwar Basit Ali was also present at the meeting.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/kiuiujhik_1795952928677_iHTI_1795952937006_sNkM_3fb8a2cb-186f-48ce-bc7d-27b1a5ac693b_g1da.png",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Mohammed Shami meets BJP chief Nitin Nabin, fuels speculation of possible political debut",
-       "link": "https://www.hindustantimes.com/india-news/mohammed-shami-meets-bjp-chief-nitin-nabin-fuels-speculation-of-possible-political-debut-101795951772249.html",
-       "publishedAt": "2026-11-29T17:39+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Mohammed Shami meets BJP's Nitin Nabin, sparks political debut buzz",
-       "link": "https://timesofindia.indiatimes.com/india/mohammed-shami-meets-bjps-nitin-nabin-minority-morcha-chief-basit-ali-sparks-political-debut-buzz/articleshow/136265043.cms",
-       "publishedAt": "2026-11-29T16:39+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Cricketer Mohammed Shami meets BJP's Nitin Nabin, minority morcha chief Basit Ali, sparks political debut",
-       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdHJpZ0phS2dKSjV1S01SdnRNd1Z6MHJqT1dIeXBRZTNmaVFKTEdjaWl6NGpKV05ad01sQ04yTjRvblVyUXV0TE9nZXkzdHk2SW12cS1aZHE5TEdoQ3l3Z29oeWtxeWJPUWJXYnc0Z1N4aXpOWW9Ec1ZJRnNWZEZvSHp2VDJkUWd1VktGSHRuWVVSM3pUNlZRVFo2YThSQVRlanB3eWFIRFZBVGlHbjFIellsa2Ewa29NQUk2RG50RDMtT2FPVVZEQnJLWm9UMUtDdTYxMWh6X3BaZ1lXS2F0bW12MzFlMWlYYm9jWWlGZDdzYjBWUF9YQQ?oc=5",
-       "publishedAt": "2026-11-29T16:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-     "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Arabiya English",
-      "Al Jazeera",
-      "Reuters",
-      "The Hindu",
-      "The New York Times"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T19:40+05:30",
-     "score": 7.39,
-     "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-       "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-       "publishedAt": "2026-11-29T15:49+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Pakistan deploys troops in Saudi Arabia, army says",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-       "publishedAt": "2026-11-29T14:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
-     "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "ThePrint"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T19:07+05:30",
-     "score": 7.3,
-     "summary": "The development comes amid the party's opposition to the proposed increase in Lok Sabha seats linked to the delimitation exercise.",
-     "image": "https://th-i.thgim.com/public/incoming/7qgl4o/article71757628.ece/alternates/LANDSCAPE_1200/PTI10_11_2026_000436B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
-       "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
-       "publishedAt": "2026-11-29T19:07+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "SP issues three-line whip, says all Lok Sabha MPs will vote against Delimitation Bills",
-       "link": "https://www.hindustantimes.com/india-news/sp-issues-three-line-whip-says-all-lok-sabha-mps-will-vote-against-delimitation-bills-101795952367155.html",
-       "publishedAt": "2026-11-29T17:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "PM Modi meets BJP parliamentary panel ahead of special session",
-     "link": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "ANI News",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T20:09+05:30",
-     "score": 7.27,
      "summary": "Following the PM’s meeting several Union ministers hosted lawmakers from different states for dinner to discuss and prepare for the upcoming session",
      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Union-ministers-Rajnath-Singh--Amit-Shah-and-JP-Na_1795961721563_czqh.jpg",
      "articles": [
