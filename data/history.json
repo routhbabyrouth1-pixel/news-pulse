@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-12T20:08+05:30",
+ "updated": "2026-12-13T11:24+05:30",
  "hours": [
+  {
+   "hour": "2026-12-13T11:00+05:30",
+   "generatedAt": "2026-12-13T11:24+05:30",
+   "feeds": 16,
+   "headlines": 198,
+   "stories": [
+    {
+     "title": "New OTT Releases (December 11, 2026 – December 13, 2026): What To Watch This Week?",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb1FpekxZRmVJOGF4T0E4bG9RQUFDNm1wQ25RUlZ4b3dqeWhwOVF5c1E5dW9wSDRwVmhIWVRaeW1kMWNUeklnbXJMdmxxZHlfcUhzSXBJYjU1MkZLWEMzYm1wTDN5VHMwMzZTQnlORDBYTVpFa09Ic2RuU2NvU1A2dDhKZTVNd0JtTUNGSEpwMEpWZy1sZHZsV2llSE9TNDMwb0duNFFCTGtEMG80VlM2U1RuS1hFQ2ZzclJIanN1bWZjZXE2TjdFX2Q1cFM1OC1iUHBjUzBQMVpINEtfMmZIddIB5gFBVV95cUxPY0JBRVZJTDhuUE9CcTdUbzhfMndwVjZCS19VOHpQWnZDWGpEY3lDeWhmV3I1aEZFZmtxLUdxcXNWbzBQSnZnU0xYcHVwRzcxQ2VYak1keElaZWhqemZtdzFfRTZxeGdBSGxuZF9SMkxzN3gzWHl5dkJpZTNsdmdMV0NsSlhFRms3aG9HWjVad1RPR1JrZHB1VTlMYWZGM2JackRiX3o3eEtMNzBldnhBcjRvQm44aTRBOVJQeENPWHd2dTVObmJQT2lJdkxVbG5EUGJhU2ppSTdrRlFPdk9aYldEckR4Zw?oc=5",
+     "source": "News18",
+     "sources": [
+      "Deccan Herald",
+      "GQ India",
+      "Hindustan Times",
+      "India Today",
+      "News18",
+      "Rediff.com",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India",
+      "Vogue India",
+      "Yahoo",
+      "theopenpress.in"
+     ],
+     "sourceCount": 13,
+     "publishedAt": "2026-12-13T10:20+05:30",
+     "score": 13.97,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "News18",
+       "title": "New OTT Releases (December 11, 2026 – December 13, 2026): What To Watch This Week?",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb1FpekxZRmVJOGF4T0E4bG9RQUFDNm1wQ25RUlZ4b3dqeWhwOVF5c1E5dW9wSDRwVmhIWVRaeW1kMWNUeklnbXJMdmxxZHlfcUhzSXBJYjU1MkZLWEMzYm1wTDN5VHMwMzZTQnlORDBYTVpFa09Ic2RuU2NvU1A2dDhKZTVNd0JtTUNGSEpwMEpWZy1sZHZsV2llSE9TNDMwb0duNFFCTGtEMG80VlM2U1RuS1hFQ2ZzclJIanN1bWZjZXE2TjdFX2Q1cFM1OC1iUHBjUzBQMVpINEtfMmZIddIB5gFBVV95cUxPY0JBRVZJTDhuUE9CcTdUbzhfMndwVjZCS19VOHpQWnZDWGpEY3lDeWhmV3I1aEZFZmtxLUdxcXNWbzBQSnZnU0xYcHVwRzcxQ2VYak1keElaZWhqemZtdzFfRTZxeGdBSGxuZF9SMkxzN3gzWHl5dkJpZTNsdmdMV0NsSlhFRms3aG9HWjVad1RPR1JrZHB1VTlMYWZGM2JackRiX3o3eEtMNzBldnhBcjRvQm44aTRBOVJQeENPWHd2dTVObmJQT2lJdkxVbG5EUGJhU2ppSTdrRlFPdk9aYldEckR4Zw?oc=5",
+       "publishedAt": "2026-12-13T10:20+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Aries Horoscope Today: December 13, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WVEhXeEIyX1lLaUFsaWN0N3QwWWxrN3BsaWF0TFFEUVRnQVlIdC1ub1lncnpfWmVtbERMZk5uay11dEQ4WTFXQVE2WEZBQXF1NVU0X3RjdlBycmg1MXQ1c3RiMVpZMkVheU51Zml3SEhncUpDVWc?oc=5",
+       "publishedAt": "2026-12-13T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Escaped Vandalur tiger recaptured after eight-day search",
+     "link": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Daily Thanthi",
+      "Dinamani",
+      "Hindustan Times",
+      "NDTV",
+      "Nakkheeran",
+      "Thanthi TV",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-13T10:34+05:30",
+     "score": 10.24,
+     "summary": "The Minister thanked residents of Vandalur, Kelambakkam and surrounding areas for their patience and cooperation during the operation.",
+     "image": "https://th-i.thgim.com/public/news/national/mtcd4/article71809937.ece/alternates/LANDSCAPE_1200/7bbd3c85-7f8e-4709-a616-1e9a8b97c9a3.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Escaped Vandalur tiger recaptured after eight-day search",
+       "link": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+       "publishedAt": "2026-12-13T10:34+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Video shows escaped Vandalur tiger being recaptured after massive nine-day search operation",
+       "link": "https://www.hindustantimes.com/india-news/escaped-vandalur-tiger-being-recaptured-after-massive-nine-day-search-operation-forest-department-nsg-police-crpf-101797133938431.html",
+       "publishedAt": "2026-12-13T09:32+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Vandalur Zoo tiger recaptured alive after 8 days",
+       "link": "https://economictimes.indiatimes.com/news/new-updates/vandalur-zoo-tiger-12-year-old-bengal-tiger-recaptured-alive-after-eight-day-search-operation-involving-350-personnel-nsg-commandos-drones-and-trained-elephants-in-chennai/articleshow/136693204.cms",
+       "publishedAt": "2026-12-13T09:00+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Man-Eating Tiger That Escaped From Vandalur Zoo \"Safely Recaptured Alive\"",
+       "link": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272#publisher=newsstand",
+       "publishedAt": "2026-12-13T07:13+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Escaped man-eating tiger recaptured alive at Tamil Nadu’s Vandalur zoo",
+       "link": "https://timesofindia.indiatimes.com/india/escaped-man-eating-tiger-recaptured-alive-at-tamil-nadus-vandalur-zoo/articleshow/136692099.cms",
+       "publishedAt": "2026-12-13T05:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Maatrubhumi and Eetha box office collection day 9 LIVE: Shraddha Kapoor’s film leads Salman Khan-starrer by Rs 40.50 cr net in India",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLUNmNHcyMzY2UFV4bHc5aGd6bzR0ZkNCemh3WnVkb2ZjOWVQUmdfbFg5ZFJsWEUzWTZpVFk4c1NNWlVadVFnVUNvVzEzYXpJNFp3VHNGVzl1c2c4V0FqZzVzX2I0UXctN21KdjFGVWVNdFcwV0FwdG5KbjVhVS01M2xLRmNGUHloOUxRbFFmQTlfR2l2N0JHN2lFeGlQZzUxSm1jR2ZseWVadzNDX253c3ozTl9sYzRDR21DaGx6b2tUN3RfTVRqQjFCZXluYmM1TV9DVHBHLXZNZ9IB4AFBVV95cUxQdHI5cHhUanFhNGc0V0d0SnppeG9rUHFJemxZSXVEaVBJZ01udTU0RmJCaTZMTXRkWTVPZVhwdVBRU1RGQ3pjWldranRYZ2pacmoweWNsUXhreVBSd0NlSVZUSU83akFEOEFjQTFJLXg4aDF2TTM5OUJqMkFMR0I5bEJRVXZQaHY1Q0Zvd0I1YTRET3RzeFY0QWM5SHhBTnVVbUd0dDdFbjc3SW5qZ2g4anpBQVZ0NjVwZDhWV2JLNkZaU2hHdnFSLThXdDZTR2hsZEtsMzRsWDRPNWs3SHY5Nw?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "Bollywood Bubble",
+      "Himal Southasian",
+      "NDTV",
+      "NDTV Profit",
+      "News18",
+      "Sacnilk",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-13T11:20+05:30",
+     "score": 9.1,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Maatrubhumi and Eetha box office collection day 9 LIVE: Shraddha Kapoor’s film leads Salman Khan-starrer by Rs 40.50 cr net in India",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLUNmNHcyMzY2UFV4bHc5aGd6bzR0ZkNCemh3WnVkb2ZjOWVQUmdfbFg5ZFJsWEUzWTZpVFk4c1NNWlVadVFnVUNvVzEzYXpJNFp3VHNGVzl1c2c4V0FqZzVzX2I0UXctN21KdjFGVWVNdFcwV0FwdG5KbjVhVS01M2xLRmNGUHloOUxRbFFmQTlfR2l2N0JHN2lFeGlQZzUxSm1jR2ZseWVadzNDX253c3ozTl9sYzRDR21DaGx6b2tUN3RfTVRqQjFCZXluYmM1TV9DVHBHLXZNZ9IB4AFBVV95cUxQdHI5cHhUanFhNGc0V0d0SnppeG9rUHFJemxZSXVEaVBJZ01udTU0RmJCaTZMTXRkWTVPZVhwdVBRU1RGQ3pjWldranRYZ2pacmoweWNsUXhreVBSd0NlSVZUSU83akFEOEFjQTFJLXg4aDF2TTM5OUJqMkFMR0I5bEJRVXZQaHY1Q0Zvd0I1YTRET3RzeFY0QWM5SHhBTnVVbUd0dDdFbjc3SW5qZ2g4anpBQVZ0NjVwZDhWV2JLNkZaU2hHdnFSLThXdDZTR2hsZEtsMzRsWDRPNWs3SHY5Nw?oc=5",
+       "publishedAt": "2026-12-13T11:20+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Ramayana Box Office Collection Day 39",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcjFQVzRPSUh4OUFGcll6TjFFMmZ4amp1OEVTTTROUk0xTWhqZmhNSHV2VU1Zc3BlcUlBcDJHNnBWRTdvZzJ2UExQc1BBanJ4V3pkN2FqeDJERWJnUXpFYzkycGRMSC1PdC0ydkpxUUpGbU5PWFdNOWozQlQ1RnVXY0xnVE05amVXZWpj?oc=5",
+       "publishedAt": "2026-12-13T10:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Escaped tiger in India captured alive after search involving drones and elephants",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pLeVRCZ3ByRFo1RHFFR19kWU5QNC1sU0N4X29DMmxqelAtaVhoY1lPOWg5TWtDQ2d5NmFIdnEydjE0WjNQWjJ1YXYzRGRaWTVjNlRfU0VKZmk3cVlIVHFXM0lRVko2aVpWSlVTVVdXX0s3SHYtdEJFY0RVX09jVUpqT0RuSzBZaXpGeEJfMGJvZkU1dmJkT3h1aDhXU3Zub2FFV0RFSTVfcEhkN3NKMG1hcXFRNUJZNnd1d0c3QWlFaUVDZ0E?oc=5",
+     "source": "The Guardian",
+     "sources": [
+      "BBC",
+      "Hindustan Times",
+      "India Today",
+      "Scroll.in",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-13T10:02+05:30",
+     "score": 8.52,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Escaped tiger in India captured alive after search involving drones and elephants",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pLeVRCZ3ByRFo1RHFFR19kWU5QNC1sU0N4X29DMmxqelAtaVhoY1lPOWg5TWtDQ2d5NmFIdnEydjE0WjNQWjJ1YXYzRGRaWTVjNlRfU0VKZmk3cVlIVHFXM0lRVko2aVpWSlVTVVdXX0s3SHYtdEJFY0RVX09jVUpqT0RuSzBZaXpGeEJfMGJvZkU1dmJkT3h1aDhXU3Zub2FFV0RFSTVfcEhkN3NKMG1hcXFRNUJZNnd1d0c3QWlFaUVDZ0E?oc=5",
+       "publishedAt": "2026-12-13T10:02+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Escaped tiger recaptured alive in India after a week on loose",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYWtDQTBuX042RjNGenA1WlFpb29aYjJPcUs5bDY0VjRhQUl2dDNxUThTYm9kakpoY005YllaLWFXZW5oaGtpZXFQVHZVdllkYmZ6dmZsMFZRVUU?oc=5",
+       "publishedAt": "2026-12-13T07:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Huge setback for Lucknow Super Giants! Mitchell Marsh pulls out of IPL 2027",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/huge-setback-for-lucknow-super-giants-mitchell-marsh-pulls-out-of-ipl-2027/articleshow/136693860.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "India Today",
+      "Inshorts",
+      "Sportstar",
+      "Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-13T09:59+05:30",
+     "score": 7.51,
+     "summary": "Mitchell Marsh has reportedly withdrawn from the upcoming IPL 2027 season due to family reasons. Marsh was among the most successful batters in IPL 2026, finishing as the fifth-highest run-scorer.",
+     "image": "https://static.toiimg.com/photo/msid-136693893,imgsize-35984.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Huge setback for Lucknow Super Giants! Mitchell Marsh pulls out of IPL 2027",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/huge-setback-for-lucknow-super-giants-mitchell-marsh-pulls-out-of-ipl-2027/articleshow/136693860.cms",
+       "publishedAt": "2026-12-13T09:59+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Mitchell Marsh to skip IPL 2027",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
+       "publishedAt": "2026-12-13T09:47+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-12T20:00+05:30",
    "generatedAt": "2026-12-12T20:08+05:30",
@@ -29266,175 +29464,6 @@
        "title": "Delimitation Bill Live Updates: PM Modi Meets BJP MPs Ahead Of Mega Delimitation Push In Parliament",
        "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
        "publishedAt": "2026-11-29T18:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T19:00+05:30",
-   "generatedAt": "2026-11-29T19:33+05:30",
-   "feeds": 10,
-   "headlines": 276,
-   "stories": [
-    {
-     "title": "Modi meets BJP parliamentary panel ahead of Constitution Amendment Bill tabling",
-     "link": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-11-29T19:21+05:30",
-     "score": 3.97,
-     "summary": "Government sources say they have an assurance of at least 371 votes in favour of the bill and are confident of its passage",
-     "image": "https://th-i.thgim.com/public/incoming/bcbqwo/article71757737.ece/alternates/LANDSCAPE_1200/PM-HAZARIKA_GIPGJSGS2B7O.3.jpg.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Modi meets BJP parliamentary panel ahead of Constitution Amendment Bill tabling",
-       "link": "https://www.thehindu.com/news/national/top-union-ministers-bjp-mps-from-lok-sabha-rajya-sabha-meet-pm-modi/article71757704.ece",
-       "publishedAt": "2026-11-29T19:21+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi meets BJP parliamentary panel ahead of special Parliament sitting, party issues 3-line whip to MPs",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-meets-bjp-panel-ahead-of-parliament-sitting-three-line-whip-delimitation-women-reservation-101795956676062.html",
-       "publishedAt": "2026-11-29T19:00+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill Live Updates: PM Modi Meets BJP MPs Ahead Of Mega Delimitation Push In Parliament",
-       "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-       "publishedAt": "2026-11-29T18:15+05:30"
-      }
-     ]
-    },
-    {
-     "title": "The Pawar Who Disagrees: Rohit's Anti-Delimitation Appeal To Supriya Sule",
-     "link": "https://www.ndtv.com/india-news/the-pawar-who-disagrees-rohits-anti-delimitation-appeal-to-supriya-sule-12392941#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Times of India"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-11-29T19:07+05:30",
-     "score": 3.93,
-     "summary": "Rohit Pawar signed off not as an elected representative or an office-bearer of the NCP(SP), but as a \"citizen of the country\" and a worker from \"self-respecting Maharashtra.\"",
-     "image": "https://c.ndtvimg.com/2019-10/vn3025gg_rohitpawarsharadpawarfacebook_625x300_15_October_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "The Pawar Who Disagrees: Rohit's Anti-Delimitation Appeal To Supriya Sule",
-       "link": "https://www.ndtv.com/india-news/the-pawar-who-disagrees-rohits-anti-delimitation-appeal-to-supriya-sule-12392941#publisher=newsstand",
-       "publishedAt": "2026-11-29T19:07+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Rohit Pawar breaks ranks, urges Sule, NCP (SP) MPs to oppose delimitation Bill",
-       "link": "https://timesofindia.indiatimes.com/city/mumbai/abandoning-progressive-ideology-rohit-pawar-breaks-ranks-asks-supriya-sule-to-ensure-ncp-mps-vote-against-delimitation-bill/articleshow/136267342.cms",
-       "publishedAt": "2026-11-29T18:09+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Vote against delimitation bill’: NCP-SP's Rohit Pawar challenges party line, appeals to Supriya Sule",
-       "link": "https://www.hindustantimes.com/india-news/ncps-rohit-pawar-challenges-party-line-appeals-to-supriya-sule-to-vote-against-delimitation-bill-101795953940241.html",
-       "publishedAt": "2026-11-29T17:49+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Sought To Bridge Differences': Eisenkot, Netanyahu Parties After Unity Talks",
-     "link": "https://www.ndtv.com/world-news/sought-to-bridge-differences-eisenkot-netanyahu-parties-after-unity-talks-12392905#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "NDTV",
-      "The Guardian"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-11-29T18:58+05:30",
-     "score": 3.9,
-     "summary": "The discussions took on new urgency after Netanyahu announced Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
-     "image": "https://c.ndtvimg.com/2026-11/p8p4rg1k_netanyahu-eisenkot_625x300_23_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "'Sought To Bridge Differences': Eisenkot, Netanyahu Parties After Unity Talks",
-       "link": "https://www.ndtv.com/world-news/sought-to-bridge-differences-eisenkot-netanyahu-parties-after-unity-talks-12392905#publisher=newsstand",
-       "publishedAt": "2026-11-29T18:58+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-       "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-       "publishedAt": "2026-11-29T18:56+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-       "publishedAt": "2026-11-29T17:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Thiruparankundram Deepam row: SC-appointed receivers say no Muslim resistance to lamp lighting: ‘Issue politicised’",
-     "link": "https://www.livemint.com/news/india/thiruparankundram-deepam-row-sc-appointed-receivers-say-no-muslim-resistance-to-lamp-lighting-issue-policised-11795956577737.html",
-     "source": "Mint",
-     "sources": [
-      "Mint",
-      "The Hindu"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-11-29T19:16+05:30",
-     "score": 2.95,
-     "summary": "Supreme Court-appointed receivers described the lighting of the Karthigai Deepam at Tirupparankundram hill as historic and memorable. One said the court’s order had been complied with and that no Muslim community members opposed the ritual, adding that the issue had been politicised.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/Untitled_Design_1795959198513_nSee_1795959202533_KXrg_0af739b7-e2b2-4a72-9a5a-628d873f8681_iFeX.png",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Thiruparankundram Deepam row: SC-appointed receivers say no Muslim resistance to lamp lighting: ‘Issue politicised’",
-       "link": "https://www.livemint.com/news/india/thiruparankundram-deepam-row-sc-appointed-receivers-say-no-muslim-resistance-to-lamp-lighting-issue-policised-11795956577737.html",
-       "publishedAt": "2026-11-29T19:16+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "The Thiruparankundram row: the lamp on the hill",
-       "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
-       "publishedAt": "2026-11-29T15:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
-     "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "The Hindu"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-11-29T19:07+05:30",
-     "score": 2.93,
-     "summary": "The development comes amid the party's opposition to the proposed increase in Lok Sabha seats linked to the delimitation exercise.",
-     "image": "https://th-i.thgim.com/public/incoming/7qgl4o/article71757628.ece/alternates/LANDSCAPE_1200/PTI10_11_2026_000436B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "AAP issues Whip asking MPs to be present in Lok Sabha from November 30 to December 4",
-       "link": "https://www.thehindu.com/news/national/aap-issues-3-line-whip-to-lok-sabha-mps-ahead-of-key-parliamentary-business/article71757422.ece",
-       "publishedAt": "2026-11-29T19:07+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "SP issues three-line whip, says all Lok Sabha MPs will vote against Delimitation Bills",
-       "link": "https://www.hindustantimes.com/india-news/sp-issues-three-line-whip-says-all-lok-sabha-mps-will-vote-against-delimitation-bills-101795952367155.html",
-       "publishedAt": "2026-11-29T17:09+05:30"
       }
      ]
     }
