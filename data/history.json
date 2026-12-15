@@ -1,6 +1,221 @@
 {
- "updated": "2026-12-14T15:27+05:30",
+ "updated": "2026-12-15T13:01+05:30",
  "hours": [
+  {
+   "hour": "2026-12-15T13:00+05:30",
+   "generatedAt": "2026-12-15T13:01+05:30",
+   "feeds": 15,
+   "headlines": 321,
+   "stories": [
+    {
+     "title": "US signs trade deals with Vietnam and India at G20",
+     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "Bloomberg",
+      "BusinessLine",
+      "Hindustan Times",
+      "NDTV",
+      "Reuters",
+      "The Economic Times",
+      "The Hindu",
+      "The Washington Post",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-15T09:58+05:30",
+     "score": 12.24,
+     "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "US signs trade deals with Vietnam and India at G20",
+       "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-15T09:35+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "G20 Summit LIVE Updates: \"10 Trade Deals In 4.5 Years Opened Up $60 Trillion Market\": Piyush Goyal",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWk93NG5oUVB2SnhzSXE5UUVEdTVuSTc1V2YxSjkyVFdQT09mcEZRWmdQbHV6SW1JV3NjOTRqSFA3YjRWd1hsZFRwYnQwSmRiVFliT1NxWFZUaVRFLWxDaWxiZ0hHY3JyRjc2MWVReEpvUVIwY0h6dkh4R1MxeG1fX3NiS2JVc0wwd05DQTQ2TWJmYnpPeTdwYmJYVU9QLUg1aXppdWNQTW5IaTJWSExpX3hmUVFjS2MyQlJqUUgxcm9kMktyanhmYkNXRzFvNzgybjJEblZUUVdiMWFxNGtlZWhLTXhLQVc4MXdpd3JYWGloS2lGSXBmMy1tMWY4eDBSejNuT19IaTJ5VFFqU0FIdnVBZw?oc=5",
+       "publishedAt": "2026-12-15T09:58+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "US signs trade deals with Vietnam and India at G20",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ?oc=5",
+       "publishedAt": "2026-12-15T09:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Pivotal moment’: India Inc hails interim trade deal with US, eyes investment",
+     "link": "https://www.hindustantimes.com/india-news/pivotal-moment-india-inc-hails-interim-trade-deal-with-us-eyes-investment-101797318506123.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Al Jazeera",
+      "ET Government",
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-15T12:38+05:30",
+     "score": 10.44,
+     "summary": "Goyal said the US deal fully protects the India’s sensitivities and interests, including those of farmers and the dairy sector, while creating new opportunities for fishermen, artisans, workers and startups",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/President-Donald-Trump-and-Prime-Minister-Narendra_1797318498376_YfER.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "‘Pivotal moment’: India Inc hails interim trade deal with US, eyes investment",
+       "link": "https://www.hindustantimes.com/india-news/pivotal-moment-india-inc-hails-interim-trade-deal-with-us-eyes-investment-101797318506123.html",
+       "publishedAt": "2026-12-15T12:38+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "India-US trade deal: 20 key takeaways",
+       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-20-key-takeaways-on-tariffs-farm-protections-export-opportunities-jobs-and-investment/articleshow/136746547.cms",
+       "publishedAt": "2026-12-15T11:06+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "India and US sign $500bn trade deal",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+       "publishedAt": "2026-12-15T10:28+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Why does the interim India-US trade deal matter? 12 key FAQs answered",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms",
+       "publishedAt": "2026-12-15T09:49+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
+       "link": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+       "publishedAt": "2026-12-15T09:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pune-Bengaluru Flight Carrying Union Minister Murlidhar Mohol Makes Emergency Landing",
+     "link": "https://www.ndtv.com/india-news/pune-bengaluru-flight-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-12465646#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "News18",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-15T12:16+05:30",
+     "score": 9.09,
+     "summary": "Pune-Bengaluru flight with Union Minister Murlidhar Mohol makes emergency landing at Kolhapur Airport.",
+     "image": "https://c.ndtvimg.com/2019-11/0i533eh8_murlidhar-mohol-_625x300_23_November_19.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Pune-Bengaluru Flight Carrying Union Minister Murlidhar Mohol Makes Emergency Landing",
+       "link": "https://www.ndtv.com/india-news/pune-bengaluru-flight-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-12465646#publisher=newsstand",
+       "publishedAt": "2026-12-15T12:16+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Plane carrying Union Minister Murlidhar Mohol makes emergency landing in Kolhapur after glitch",
+       "link": "https://www.thehindu.com/news/national/maharashtra/plane-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-in-kolhapur-after-glitch/article71816886.ece",
+       "publishedAt": "2026-12-15T12:15+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Aircraft carrying MoS civil aviation Murlidhar Mohol makes emergency landing at Maharashtra’s Kolhapur airport",
+       "link": "https://www.hindustantimes.com/india-news/aircraft-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-at-maharashtra-s-kolhapur-airport-101797315704164.html",
+       "publishedAt": "2026-12-15T11:56+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Union minister's plane makes emergency landing in Kolhapur",
+       "link": "https://timesofindia.indiatimes.com/city/kolhapur/mos-civil-aviation-murlidhar-mohols-pune-bengaluru-plane-makes-emergency-landing-in-kolhapur-after-system-overheats/articleshow/136748325.cms",
+       "publishedAt": "2026-12-15T11:45+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "MoS civil aviation Murlidhar Mohol's Pune-Bengaluru plane makes emergency landing in Kolhapur after syste",
+       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM0c2TkxJZ3JjZjdqLWc0MEhnTFJMTERJVlphb3NFYVY2N1BnOUNUWXlmS3M3OC14Wm9PMEVLeWJRTGZwUlp4dVZJUWhOemVWdHVaRnppNHJ5VVBNNUZpU3RYX19LaWNlb0tnZUFqdGFKOVlYNFFaYTc1WGp4cnhvMUdZWGhrRWpyMTdRSzhXUWFmSkFKTHB1ZVhQLUtRNUtiYm9iT1VBTTFISVg3dmZGODRFSElOR2tQRm95LXNyME5FWC1IMXowX24tS1hoanc5RlF4QmtIbHZVdkVKZjM0d01BcjRqYTdCVGpVRHNVZWZnd2dmb2l2Q2ZScFFvOTk3M21VMDZDRXM2R1g1cWFnRk1ieFcxV1o2dmFv0gGgAkFVX3lxTE8tVGN1MHpNN1VqNWVoQ2pNUTRKMEtRTHpWMTlRWGpraFI5dlJyT1VKR003QTVFcS01ejhhVEo2dmxNOE9fWVRkVmlGTXBkV3VpTC1CY0NJZVFHQU5TTHRzNVZ3c2tub21yT0YtTzZmT3puVXo1dWY0N2t1ZU9BWWRQcTRnVWJ3RktHa25qak1VSm9FNzdrY25XTTNadHRIaXpOaFI1MHpodktEUnZ2dThVb3JJS1NDR2RzQVNNYllZRlRpY01OLUU0dDBTRWZ2Ukd0aFhTRTBaYlJadHpUVFpPSGZzbGVNOHFzNnBQLWtfbXRBdU5vOS1UaXRXdWxTU0d0d3hNUGp0Q0E5aTdIZWo4V0VQdU5fNE9wZW1ob1gzNQ?oc=5",
+       "publishedAt": "2026-12-15T11:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Supreme Court To Hear Plea Challenging Delimitation Law On Jan 6, Says 'Judicial Review Over Constitution ...",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUtWZmRsTjJ3SDV3aVNSMmFDV2lMMm1KNkJ5aVgybS1GMlc3aXRDMkZKN0hJaWp3RjNScXpiaXlyaDdyODNFTUxpWXhkNmpaZXczQmxWNXQ5NlhDX3Y4QXczekw3aDFYUWdTa3BlMmROaFhLUEFUZ3RUdGc3OE1Ld2JJc09JYlRQYmFqTnRLN0twZWw0QklsN0dMYXhRY2R1MjkzNVhlZkRoSGlZZUxGajU2aURKOVlHVTRRRWtmNVZabVkyeUlvSlFrei1mSm84TFhVdFQyRFFGbWc4M2xJZ2cydTFySUVNVElYa1lhMk1FOEhOMjFRTWdn0gH_AUFVX3lxTE01RF9nV01HZ3g2bFRlalVZWjM5enRPZXB6VHZPaFRwTzBhYU5lV3MyX3ZzVXVBNlRvQldBQzhuS2haNmpIVWFIMTJhSURwT2NOZHVzU3MwZ2w4UEtFMWlGYS00ZWY5MEFXLUlBM0dPb2sxaVlRZE9VSHRiamU3WmhfX204R09HZGhjN05ZMVdmU3pLY1dxRHR6cWRETnR4QUszeXlSczZWOEZrV0hub3ZYcnBkV0xWV1lodHNKWTg0dHJDQ1FYdGExLVhhNXp4N2JUQ292dm94SFBsX1ZjN3BxbUFHYmxYR0RKU0J1dDFBbFVOWXFQTUdDdVppRGJINA?oc=5",
+     "source": "Live Law",
+     "sources": [
+      "Live Law",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The News Minute",
+      "TheWire.in"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-15T11:09+05:30",
+     "score": 8.06,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Live Law",
+       "title": "Supreme Court To Hear Plea Challenging Delimitation Law On Jan 6, Says 'Judicial Review Over Constitution ...",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUtWZmRsTjJ3SDV3aVNSMmFDV2lMMm1KNkJ5aVgybS1GMlc3aXRDMkZKN0hJaWp3RjNScXpiaXlyaDdyODNFTUxpWXhkNmpaZXczQmxWNXQ5NlhDX3Y4QXczekw3aDFYUWdTa3BlMmROaFhLUEFUZ3RUdGc3OE1Ld2JJc09JYlRQYmFqTnRLN0twZWw0QklsN0dMYXhRY2R1MjkzNVhlZkRoSGlZZUxGajU2aURKOVlHVTRRRWtmNVZabVkyeUlvSlFrei1mSm84TFhVdFQyRFFGbWc4M2xJZ2cydTFySUVNVElYa1lhMk1FOEhOMjFRTWdn0gH_AUFVX3lxTE01RF9nV01HZ3g2bFRlalVZWjM5enRPZXB6VHZPaFRwTzBhYU5lV3MyX3ZzVXVBNlRvQldBQzhuS2haNmpIVWFIMTJhSURwT2NOZHVzU3MwZ2w4UEtFMWlGYS00ZWY5MEFXLUlBM0dPb2sxaVlRZE9VSHRiamU3WmhfX204R09HZGhjN05ZMVdmU3pLY1dxRHR6cWRETnR4QUszeXlSczZWOEZrV0hub3ZYcnBkV0xWV1lodHNKWTg0dHJDQ1FYdGExLVhhNXp4N2JUQ292dm94SFBsX1ZjN3BxbUFHYmxYR0RKU0J1dDFBbFVOWXFQTUdDdVppRGJINA?oc=5",
+       "publishedAt": "2026-12-15T11:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "At G20 dinner, Trump's 'don't respect in the slightest' remark for fellow leaders",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHdEejRtZEliNUhzTm9QU2FFRHhXU3lqQWJXU3BQOS12UVhiMi1JT21fNjFzUmZwWEQtMzNpT0FHUG5zUUItOTNMdk1kNEpjWkNpdVpma3FySXhUUFhiczNjNXVZZ0QyTmpSbHRTbjhfLW5udk5PaDY4VkdPSDgwZkVrMm5uTjliSUhyRDE4RzhIbmJEckZpS2NsSlJ4bmtpaHBmdlhKYlFvTTJqMXc0S2d0YklfaFB4RllzUS1PdEZuNWVuUnfSAcsBQVVfeXFMTTJlaEtDVE5raWhHdG1nTVAzVWNTbnJwQ2t5QnREci1Yazk1ZkpHV3lLMzRFMjJWTE9aNWJiUWthV21LSnVEVFc2LXpMeW0tM0xIZHNDRC1MZUdqNXQ5OEpQeU5aamhUTllLR3RfQy1DdjcwQzdmc3p4T1BxNFBrcUVTZFVvTlgzbXIwZEdzam01eEw1ekVCYU93RllnM2tZX3JRRnY3Z01iSWtNMTRaOWxUR2tHTEt3dXBYZzBCMnYxZXRBSDNrYW1pOGc?oc=5",
+     "source": "India Today",
+     "sources": [
+      "CTV News",
+      "Forbes Middle East",
+      "India Today",
+      "NDTV",
+      "Rediff.com",
+      "South China Morning Post",
+      "The Daily Beast"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-15T10:43+05:30",
+     "score": 7.77,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "India Today",
+       "title": "At G20 dinner, Trump's 'don't respect in the slightest' remark for fellow leaders",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHdEejRtZEliNUhzTm9QU2FFRHhXU3lqQWJXU3BQOS12UVhiMi1JT21fNjFzUmZwWEQtMzNpT0FHUG5zUUItOTNMdk1kNEpjWkNpdVpma3FySXhUUFhiczNjNXVZZ0QyTmpSbHRTbjhfLW5udk5PaDY4VkdPSDgwZkVrMm5uTjliSUhyRDE4RzhIbmJEckZpS2NsSlJ4bmtpaHBmdlhKYlFvTTJqMXc0S2d0YklfaFB4RllzUS1PdEZuNWVuUnfSAcsBQVVfeXFMTTJlaEtDVE5raWhHdG1nTVAzVWNTbnJwQ2t5QnREci1Yazk1ZkpHV3lLMzRFMjJWTE9aNWJiUWthV21LSnVEVFc2LXpMeW0tM0xIZHNDRC1MZUdqNXQ5OEpQeU5aamhUTllLR3RfQy1DdjcwQzdmc3p4T1BxNFBrcUVTZFVvTlgzbXIwZEdzam01eEw1ekVCYU93RllnM2tZX3JRRnY3Z01iSWtNMTRaOWxUR2tHTEt3dXBYZzBCMnYxZXRBSDNrYW1pOGc?oc=5",
+       "publishedAt": "2026-12-15T10:43+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "No free water at Trump's dinner",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1Vva1hxbmt5dG42VnFVOHp3SE00WFFsVVIxQTRNU2RLNDRpRW5PenVyMzQ5RXZ3OEJRektaMjFvcy1jcEVCeENHUmlpRVg2RWJJWU9jUWZ4YzNMcG56d3pZWlYwZHVwU2RKNlNmYXNBNm1vTWNCck9qbUVLRkFYOU81MDRaM3NBZU9GUlU4b2RMU0xneUdGV1MxVEdrYVpMTGtVdVF3Z1ozVkhHS1lxZExn?oc=5",
+       "publishedAt": "2026-12-15T07:44+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-14T15:00+05:30",
    "generatedAt": "2026-12-14T15:27+05:30",
@@ -29313,175 +29528,6 @@
        "title": "India News Highlights, 29 November 2026: BJP issues three-line whip to MPs ahead of parliament session",
        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxON3lRR2JlVDJDb2MwV0V4bGtmR0REVmNrQ1NpQkczdC1mUkZuTkdsWGdNdVZBN1ZtNE1PX1NHeXU1UzloX0otS0d5dlVadjFMbzVmRVFJNFRRM1dDemUzd3ByV2NaaUdGWkMwd1c4WlJvUVJlWlJ1bHpEOFJqcmJ3c016cGVTelJPdHJIR0NWNWlNMGlZMjZXMnRGZldaTVlQTG9HaDQxM1RpYW0xSU5ESG00RklkR2tuRGxyeEtrczY0VkNlZzNEeE1Celg2MkZtU2x0V2wza3AzbGJpWVE5MjI5allhSGFyaGJlWXNjZXQxOV85cENJQ1hWVkZZZTJXQUpYZ1NkbWF0OTdrb2ZV0gGWAkFVX3lxTFB6NnhZN3g3dHVFRXRXUjRSVGtSSElvN0E3dHdYWEFwN01YcnBRWVgtWHYxUlZ4bmcyZUwwcXktR0puR1ZzT2lJYmp4RWhpakNOeG9WUy1STVJnbGlPVDBsRnB3S3dTbTBKN0xIWFBvUlhpTm05UVNOMld3bld3ejZ2WU94Ti1VY1VoQkdISENSY1VSalR0QWd6c0oxSGxSSmx3QXBRNXhzSjk0WElvdWVSMUFXMlNNdWwyY1JpNW9IRmxFRk81bkpQdU5leFlKV2ZoYl8xVVVaM3BqOWFkY0pHRU1HSG1naWx1R0JSYjIzbTNQVHdhdk5jeGJONDg4cXo1ckJtWkx2UEN0LS1teEQ3WHUxNUh3?oc=5",
        "publishedAt": "2026-11-29T18:35+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-29T22:00+05:30",
-   "generatedAt": "2026-11-29T22:16+05:30",
-   "feeds": 16,
-   "headlines": 251,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 10",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "IMDb",
-      "Koimoi",
-      "NDTV Profit",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-29T20:53+05:30",
-     "score": 8.84,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 10",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2w2MnllWGxvb2ZXWnZOU0FQY2kyYVQwSWFhbDBESlJRWm14TXQyaW13OUxGeEhjVWdPRHppLVlMdGVZTlVTZXJMdU0tWFRrd1BUcl93dGNnLUdnclBtanJQV0czS0twaWZUdXhaVUtDUlhuZWZWV3J4NGhZODVYX2J2SU50RUMtSGVPWkNyZnBjZw?oc=5",
-       "publishedAt": "2026-11-29T20:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
-     "link": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "The Hindu",
-      "The Indian Express",
-      "The News Minute",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T21:55+05:30",
-     "score": 8.69,
-     "summary": "Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026",
-     "image": "https://th-i.thgim.com/public/incoming/9pej59/article71758397.ece/alternates/LANDSCAPE_1200/20261129515L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
-       "link": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
-       "publishedAt": "2026-11-29T21:55+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "HT Evening News Brief November 29: INDIA bloc rushes to meet Stalin over delimitation bill, Hasina's audio address and more",
-       "link": "https://www.hindustantimes.com/india-news/ht-evening-news-brief-november-29-india-bloc-leaders-meet-mk-stalin-over-delimitation-bill-sheikh-hasina-bangladesh-return-ramayana-dhruv-jurel-101795954953729.html",
-       "publishedAt": "2026-11-29T18:15+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Delimitation bill: Cong defends decision to support TVK as INDIA bloc leaders meet Stalin",
-       "link": "https://timesofindia.indiatimes.com/india/congress-defends-decision-to-support-tvk-amid-india-bloc-outreach-to-stalin-over-delimitation-bill/articleshow/136264840.cms",
-       "publishedAt": "2026-11-29T16:49+05:30"
-      },
-      {
-       "source": "The News Minute",
-       "title": "Stalin says no change in DMK’s delimitation stance after meet with INDIA bloc leaders",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
-       "publishedAt": "2026-11-29T18:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "News On AIR",
-      "Reuters",
-      "The Guardian",
-      "The Times of Israel"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T21:27+05:30",
-     "score": 8.36,
-     "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential…",
-     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-       "publishedAt": "2026-11-29T20:28+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-       "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-       "publishedAt": "2026-11-29T18:56+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-       "publishedAt": "2026-11-29T21:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
-     "link": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
-     "source": "The Hindu",
-     "sources": [
-      "The Hindu",
-      "The Indian Express",
-      "The News Minute",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T21:39+05:30",
-     "score": 7.4,
-     "summary": "Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill",
-     "image": "https://th-i.thgim.com/public/incoming/x4rjvx/article71757913.ece/alternates/LANDSCAPE_1200/20261129411L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
-       "link": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
-       "publishedAt": "2026-11-29T21:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-     "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Bloomberg",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-29T20:20+05:30",
-     "score": 7.18,
-     "summary": "The Parliament of India will hold a special session on November 30 to discuss the government's new proposal.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-       "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
-       "publishedAt": "2026-11-29T20:18+05:30"
       }
      ]
     }
