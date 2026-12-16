@@ -1,6 +1,211 @@
 {
- "updated": "2026-12-16T09:08+05:30",
+ "updated": "2026-12-16T20:45+05:30",
  "hours": [
+  {
+   "hour": "2026-12-16T20:00+05:30",
+   "generatedAt": "2026-12-16T20:45+05:30",
+   "feeds": 13,
+   "headlines": 286,
+   "stories": [
+    {
+     "title": "L&T chairman emeritus AM Naik passes away in Mumbai",
+     "link": "https://www.hindustantimes.com/india-news/lt-chairman-emeritus-am-naik-passes-away-in-mumbai-101797431612933.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "BusinessLine",
+      "ET Auto",
+      "Hindustan Times",
+      "Moneycontrol.com",
+      "NDTV",
+      "NDTV Profit",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-16T20:03+05:30",
+     "score": 10.63,
+     "summary": "AM Naik, a Padma Vibhushan awardee, was unwell for the last few days and was admitted to a private hospital in central Mumbai.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/naik_1797431903412_Fkg7_1797431903739_AsdB_a621f281-4e80-4ef1-96cb-844f61b2222e_mMHX.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "L&T chairman emeritus AM Naik passes away in Mumbai",
+       "link": "https://www.hindustantimes.com/india-news/lt-chairman-emeritus-am-naik-passes-away-in-mumbai-101797431612933.html",
+       "publishedAt": "2026-12-16T20:03+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "L&T chairman emeritus AM Naik dies at 84 in Mumbai",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/lt-chairman-emeritus-am-naik-dies-at-84-in-mumbai/articleshow/136794244.cms",
+       "publishedAt": "2026-12-16T19:57+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "AM Naik, Chairman Emeritus Of Larsen & Toubro, Dies At 84 In Mumbai",
+       "link": "https://www.ndtv.com/india-news/am-naik-chairman-emeritus-of-larsen-toubro-dies-at-84-in-mumbai-12473733#publisher=newsstand",
+       "publishedAt": "2026-12-16T19:56+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "L&T's chairman emeritus AM Naik dies aged 84",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVQxQXdUMW0yalMyM3h1ZjFyNk1KeTRkSF9QWU45TVZLU0RMdmRkQnJ4VTVLTERlRFRvQkhzY1FjemxEUjJHMWRRZ01xLW9INWM2YVRnUFJna0lfMmVfRDREd3BsSGw1WXJKeDFJbjdPZWMxQ2NsS1FPRjRqNkJXbWZ1RjNuY3NXbERhYm9fTnFsLXBUeUxkZXJjNDgzZTJXX21hN2dqZEwzMDM0ckh0U9IBtgFBVV95cUxNY0tjYVlBN1lkN0tuV2FHRTc4dmFDSVpFMTJ1ZHFvTUMxQWM1XzJzRlc2Q2pReFA2eUxEM255WU5JM3J6S2FvZUhvY0tLUEdOSnVnbDFFeVdBS1VFa0JUQnJOLXcxZmM2dmtVWDlQZ21jSWNoYmw0VmNxeG9XZE1nYWpkbTJCcWM0bjZXZndBOXhzazVGWDlIdmZkTUNteDBHZTZ5ZTFoRnlwbmpoNDdLUjYtU2FaQQ?oc=5",
+       "publishedAt": "2026-12-16T19:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
+     "link": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "Mint",
+      "Moneycontrol.com",
+      "NDTV",
+      "Scroll.in",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-16T20:05+05:30",
+     "score": 9.39,
+     "summary": "Kamal Kishore Sharma, the Congress district president for Mohali, was attacked near PGI Chowk in Sector 15, one of the high profile areas of Chandigarh, around 100-200 metres from the Punjab Congress Bhawan, shortly after leaving a party meeting.",
+     "image": "https://c.ndtvimg.com/2026-12/ck6bnntna_kamal-kishore_650x400_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
+       "link": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
+       "publishedAt": "2026-12-16T20:05+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Who was Kamal Kishore Sharma? Mohali Congress President shot dead outside party office in Chandigarh; know what happened",
+       "link": "https://www.livemint.com/news/india/who-was-kamal-kishore-sharma-mohali-congress-president-shot-dead-outside-party-office-in-chandigarh-know-what-happened-11797419797810.html",
+       "publishedAt": "2026-12-16T17:10+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Kamal Kishore shot dead: Congress blames Mann govt, AAP says 'Chandigarh governed by BJP'",
+       "link": "https://timesofindia.indiatimes.com/india/police-alerted-family-for-4-days-congress-leader-kamal-kishore-shot-dead-near-party-office/articleshow/136788397.cms",
+       "publishedAt": "2026-12-16T16:47+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Congress leader Kamal Kishore Sharma shot dead outside party office in Punjab",
+       "link": "https://www.hindustantimes.com/india-news/kamal-kishore-sharma-dies-after-being-shot-at-outside-punjab-congress-office-chandigarh-101797419106640.html",
+       "publishedAt": "2026-12-16T16:42+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Punjab Congress leader shot dead in Chandigarh",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR05fbGdWdHZzcjlITHBEeXhoVWRqYm1JQ0hLQ0lPUXVZM3Y5WHdYaWJSVHdoVlp0OW51UFltV0xrN2dfZko4SlItcGVZZmZaSmtsMV9Hb2lZVHRqSlBIUTdGSEFIQmRscGxPajhFN2NCbXlHQlRWSXhrWmJMTTRoUDBoUEhRR1NNMGdXbjZVdUpjUlM1SUZ6TWxHZUU5QzlSTDBLcHE1UVpMME00LU1WMWtR?oc=5",
+       "publishedAt": "2026-12-16T17:04+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+     "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "ETV Bharat",
+      "Hindustan Times",
+      "LawBeat",
+      "Scroll.in",
+      "The Asian Age",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-16T19:31+05:30",
+     "score": 7.88,
+     "summary": "On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail",
+     "image": "https://th-i.thgim.com/public/incoming/3cibuy/article71490807.ece/alternates/LANDSCAPE_1200/PTI05_22_2026_000097B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+       "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece",
+       "publishedAt": "2026-12-16T19:31+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Supreme Court says it will hear bail pleas of Sharjeel Imam, Umar Khalid on January 8",
+       "link": "https://www.hindustantimes.com/india-news/supreme-court-says-it-will-hear-bail-pleas-of-sharjeel-imam-umar-khalid-on-january-8-delhi-riots-2020-101797413274218.html",
+       "publishedAt": "2026-12-16T15:19+05:30"
+      },
+      {
+       "source": "Bar and Bench",
+       "title": "Will hear and try to pass order on Umar Khalid, Sharjeel Imam bail pleas on January 11: Supreme Court",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOExZRUt4UmZsZzM4VVk3aW5oel80THZTQWw4OWZKbmlscUc0c1dRMS00ZlNFUzE5cnBPbmxXZzdERlVqSWh6UmNsOTJSSXhDRjVGLVV2dDdJU3p1UnRydkpUcHdRekF2VFBjT3RWMnVQUmU4WU9lQnItemRqV1I1QzFhZnRTcXFWNmJJNnRMaUZUY0RzbFBlNm13dVo0cDV5LVBuQTRfaU9FTF9ZM1RFSXV1WGRjN0gtcjVNZG9DQnRRX25tZVM3R2I4dWbSAdoBQVVfeXFMUDB6Ri1xc2hGZnM1QTMzYW9aMW5XeUdmRHpFRHc4NUw5akUtYldKS2gyTm9VX1VmRUdTbzRJaHNYNXR3VHB0RUpGQmJuWnpxQ0tfZ3NKNFFmdnlsNGYwb25fenVJQzJ1MENLemowYW1wMGdnSGRzWF9idGNwUFFtTnBiYzIxcW1TbXMzZFFpUGp1QUowQTJWc0xOeUpmSy1CUlpsNzFma2NWVEZlTVlXYncwbjJRd1poUHhvM0pId042bEtubGFiZmJnaWUwLUZoSnNPWVZqNkplSnc?oc=5",
+       "publishedAt": "2026-12-16T14:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "Rediff.com",
+      "Reuters",
+      "Telegraph India",
+      "The New Indian Express",
+      "TheWire.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-16T15:43+05:30",
+     "score": 7.66,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+       "publishedAt": "2026-12-16T15:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Laxmi Prasad Palaypu-led Cow Group to submit formal takeover interest for troubled SpiceJet by December 18",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPLU8yWEhUT1ZqUnBoR1hBSzlLN0NBRC1WSl9mckNUVEdxVHltRmJFRXptUmxWMjRNSFZSbGdiT09oSnN4Q2dLV0JEd1BNRlQyVTJXRy1RVHBqWG1IYkxIeU54VWdWd1k1QTd6WWpia1FHSXVOXzIyTW9XLUo0Z1VGN0MxRjJqcmtWcEk0czQ4TEZfQllNSDk3WXFKOXRaZDFSV0VlbEFFaWpXbnAwaDEzWkFZYnlJSFBGWGJhMF92YmhLeWF1U0RBWGxQZk1vRlZEdjhna3VJWGZVM1hMbkdKTmY3SGNVWDdLa2hZNVgzTU9hajBkYldKOGJVdDZJd2JrcDVMYXpJUDREbUQ3aGVsVE80MkdPOUQ3d1Bvd3p6TnVnUFdYVzBZYzdMeGzSAbICQVVfeXFMT0FLUnhEVmFNLUdzS0txRXoyTlVlek50ZjE0N0FyNXZzRjR1bTZaeFBKX2MtZWtWTW5pcFlaR29qWTlWQk9mUXk0VzdvZFRlYWlweV9BTjJoRDAzaUNDYlZqTWZDRWxBYmNPU0UxUmJhMFZEQ0psQ3Fkcm5RRGZXWWRfNm5CS1NkN0pnbTMwX0xlaEdzU1dSRURUeXozeG5HX0ZQQ01sTW41T3NjTDJLVFVzbkJVY2s4Vm9qeXBYakt2Umthb0dpdksyaDRoRUxyc2tqdGpuTlRZU2RmdjhZNWZycFhZYkgtSUttSUlXZUppdktPWjJGQlNRNXBqakdjMXRNZFFEUTdKLUx4NXpTcWZtSXdfQWZoTjJJWGZvMlZIRlc5d0tDNkp5NWIxMFdndmR3?oc=5",
+     "source": "The Economic Times",
+     "sources": [
+      "India Today",
+      "LinkedIn",
+      "Moneycontrol.com",
+      "NDTV Profit",
+      "THE WEEK",
+      "The Economic Times",
+      "YourStory.com"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-16T17:03+05:30",
+     "score": 7.57,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Laxmi Prasad Palaypu-led Cow Group to submit formal takeover interest for troubled SpiceJet by December 18",
+       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPLU8yWEhUT1ZqUnBoR1hBSzlLN0NBRC1WSl9mckNUVEdxVHltRmJFRXptUmxWMjRNSFZSbGdiT09oSnN4Q2dLV0JEd1BNRlQyVTJXRy1RVHBqWG1IYkxIeU54VWdWd1k1QTd6WWpia1FHSXVOXzIyTW9XLUo0Z1VGN0MxRjJqcmtWcEk0czQ4TEZfQllNSDk3WXFKOXRaZDFSV0VlbEFFaWpXbnAwaDEzWkFZYnlJSFBGWGJhMF92YmhLeWF1U0RBWGxQZk1vRlZEdjhna3VJWGZVM1hMbkdKTmY3SGNVWDdLa2hZNVgzTU9hajBkYldKOGJVdDZJd2JrcDVMYXpJUDREbUQ3aGVsVE80MkdPOUQ3d1Bvd3p6TnVnUFdYVzBZYzdMeGzSAbICQVVfeXFMT0FLUnhEVmFNLUdzS0txRXoyTlVlek50ZjE0N0FyNXZzRjR1bTZaeFBKX2MtZWtWTW5pcFlaR29qWTlWQk9mUXk0VzdvZFRlYWlweV9BTjJoRDAzaUNDYlZqTWZDRWxBYmNPU0UxUmJhMFZEQ0psQ3Fkcm5RRGZXWWRfNm5CS1NkN0pnbTMwX0xlaEdzU1dSRURUeXozeG5HX0ZQQ01sTW41T3NjTDJLVFVzbkJVY2s4Vm9qeXBYakt2Umthb0dpdksyaDRoRUxyc2tqdGpuTlRZU2RmdjhZNWZycFhZYkgtSUttSUlXZUppdktPWjJGQlNRNXBqakdjMXRNZFFEUTdKLUx4NXpTcWZtSXdfQWZoTjJJWGZvMlZIRlc5d0tDNkp5NWIxMFdndmR3?oc=5",
+       "publishedAt": "2026-12-16T17:03+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Cow Group to submit formal expression of interest for SpiceJet by December 18",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMmN0UUdxMTlYaUlzYUc5aExGQ3dEY1RHd0ZCOFpWeW5BVTNmSFYxaVZNb1JKM1R0YnhybnNHa0pCcHhhQ3RxbUxJdldqLXlMT0k1NjdZeVh0MHlPQW44OGFacVdoYklyNV82dC05TXJVdDMyQm9VU0tOcW1FMzMtUXpXLUN2U0lTWnI4dk9uNldPMGJuaXBtZERTZkk2MlB3UVY4WTM0ai1mSG1ESmJBQWVwZU1HaHRKbXo5YmJOZVM2MS04cVowLUp6Z1dMQ1ZYUzk3T3pYNzJhNzJU0gHiAUFVX3lxTE9pS1NKeXZlNlBIemJzNFNzYTZGaGFrdy1MNnJ4eTRPd2JDS19EM1M0U2gzTHdiZ0xfOWdnSTZMSG13OWpDc0hsMFBzc1ZqREhWSkZZaHpoYmp4aHlLTjE2VTlkN3h5TmMxSDhKQ2VNVUl1cjRVaVk4Y2hnQjVOcWp2T1VsT1pUMnVrVnFEZjBxLVNwU3BQOTJJQ2Z6eVZDOTdRaE5YelNYSnE1ajBpcnBUWjQ4b00wTFNKM0o2OTlTbXExbVprdkxqRWlmTDdVdy1KeVhHUGlrOC1zY1d0Tmlha1E?oc=5",
+       "publishedAt": "2026-12-16T16:21+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-16T09:00+05:30",
    "generatedAt": "2026-12-16T09:08+05:30",
@@ -29333,204 +29538,6 @@
        "title": "Myanmar air raids kill at least 70 civilians, including children",
        "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
        "publishedAt": "2026-11-29T23:02+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T00:00+05:30",
-   "generatedAt": "2026-11-30T00:20+05:30",
-   "feeds": 16,
-   "headlines": 266,
-   "stories": [
-    {
-     "title": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film ends first weekend on decent note, collects ₹14 crore | Bollywood",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWlo3SFFyNnhLaFRsQ1g1NER2ZElxLVpEd2M3VkdsSjdQZWZKeVFhZXktZEs1SWJFajhkd1VMZVpRWU1HSUJoSWF2Wm03MXRpNEJ1MExlX05rOTVuYnhwSG0yMjgyYS1ELW9rcE9MQTZnNXEwUjhvSzNoRjhRdzJLMDhKRWhJSEFKODhvMlRCd0dFZUJENjBJeVQyUU5HZExXMUpwZkpoWEZQZWxIZEpIVko3YjhubGwxT3pwbHZabG1xWDY2QU8yY1RUNFVmZVlSSTFmZXFoN29DYlFIOVJWYTY4WlBxc3AxUU54NUVyVE5mZmlXY3kwRlZSR0ZSSzdybE1lbTlKeXJkdHBRYWZweUg2SmRfcFdacDZVUnUtaTlqVG5ycndIdnZ6LVFvNXYx0gG2AkFVX3lxTE9ITnA0LWNISjJDZEZhZktsdGZZZkFOa2E5Q2gwVGgyZ25DUHF3VXdPcXQ1NS1iUFZCb1p6dFRzd3hKY201NnVjbVpUQVBqX3VCR0N4NkRIS2o1TUpFTDhGZEdyUzlPTklId3N3d0FEZWJRYkpkYk9VRElBdWZ4SnFDN01NN2Y4NVlrVVhWNzg5Z2g1NzRSVU1SaTFtZVhFb0dHcGtLNmN6ZGpmdWg0TzUtekYwSmluYkNkNWh1X05ZSU5sckxNT2dQSWpidmx1VWhJS0FmQ2FsYWpLdktsQnBUMUxLRDBMZmd6NXhRcTdGc2xDNVN2M0tYR2xGNXZsb1FzWFN5NHRYVVBJUTh3TEN0b3ZncUtONjllaXNyaGVVR1ZicTVwNThOX3F2MEtDSF9uMkNSRXc?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "Deccan Chronicle",
-      "Gulte",
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "Sacnilk",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-29T22:13+05:30",
-     "score": 9.95,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film ends first weekend on decent note, collects ₹14 crore | Bollywood",
-       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWlo3SFFyNnhLaFRsQ1g1NER2ZElxLVpEd2M3VkdsSjdQZWZKeVFhZXktZEs1SWJFajhkd1VMZVpRWU1HSUJoSWF2Wm03MXRpNEJ1MExlX05rOTVuYnhwSG0yMjgyYS1ELW9rcE9MQTZnNXEwUjhvSzNoRjhRdzJLMDhKRWhJSEFKODhvMlRCd0dFZUJENjBJeVQyUU5HZExXMUpwZkpoWEZQZWxIZEpIVko3YjhubGwxT3pwbHZabG1xWDY2QU8yY1RUNFVmZVlSSTFmZXFoN29DYlFIOVJWYTY4WlBxc3AxUU54NUVyVE5mZmlXY3kwRlZSR0ZSSzdybE1lbTlKeXJkdHBRYWZweUg2SmRfcFdacDZVUnUtaTlqVG5ycndIdnZ6LVFvNXYx0gG2AkFVX3lxTE9ITnA0LWNISjJDZEZhZktsdGZZZkFOa2E5Q2gwVGgyZ25DUHF3VXdPcXQ1NS1iUFZCb1p6dFRzd3hKY201NnVjbVpUQVBqX3VCR0N4NkRIS2o1TUpFTDhGZEdyUzlPTklId3N3d0FEZWJRYkpkYk9VRElBdWZ4SnFDN01NN2Y4NVlrVVhWNzg5Z2g1NzRSVU1SaTFtZVhFb0dHcGtLNmN6ZGpmdWg0TzUtekYwSmluYkNkNWh1X05ZSU5sckxNT2dQSWpidmx1VWhJS0FmQ2FsYWpLdktsQnBUMUxLRDBMZmd6NXhRcTdGc2xDNVN2M0tYR2xGNXZsb1FzWFN5NHRYVVBJUTh3TEN0b3ZncUtONjllaXNyaGVVR1ZicTVwNThOX3F2MEtDSF9uMkNSRXc?oc=5",
-       "publishedAt": "2026-11-29T22:13+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 10",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
-       "publishedAt": "2026-11-29T20:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill Live updates: The fight is on, Rahul Gandhi says after INDIA bloc leaders meet Sharad Pawar in Mumbai",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-     "source": "The Hindu",
-     "sources": [
-      "India Today",
-      "NDTV",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The News Minute",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-30T00:11+05:30",
-     "score": 9.22,
-     "summary": "The NCP (SP) chief said he would discuss the matter, a Maharashtra Congress leader said; Supriya Sule was absent when the delegation was in the hospital",
-     "image": "https://static.toiimg.com/photo/msid-136274034,imgsize-1489133.cms",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill Live updates: The fight is on, Rahul Gandhi says after INDIA bloc leaders meet Sharad Pawar in Mumbai",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-       "publishedAt": "2026-11-30T00:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "‘The fight is on’: Rahul meets Sharad Pawar at Mumbai hospital over delimitation bill",
-       "link": "https://timesofindia.indiatimes.com/india/the-fight-is-on-rahul-meets-sharad-pawar-at-mumbai-hospital-over-delimitation-bill/articleshow/136273978.cms",
-       "publishedAt": "2026-11-29T23:52+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill Live Updates: After Failing To Convince DMK, Rahul Gandhi And Team In Mumbai To Meet Sharad Pawar",
-       "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-       "publishedAt": "2026-11-29T21:53+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "After Stalin, RaGa in Mumbai to meet Pawar",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-india-bloc-leaders-arrive-in-mumbai-to-meet-sharad-pawar/articleshow/136270960.cms",
-       "publishedAt": "2026-11-29T21:26+05:30"
-      },
-      {
-       "source": "The News Minute",
-       "title": "Stalin says no change in DMK’s delimitation stance after meet with INDIA bloc leaders",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
-       "publishedAt": "2026-11-29T18:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
-     "link": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms",
-     "source": "Times of India",
-     "sources": [
-      "CNBC",
-      "Crude Oil Prices Today | OilPrice.com",
-      "Reuters",
-      "The Economic Times",
-      "The Washington Post",
-      "Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-29T23:28+05:30",
-     "score": 7.97,
-     "summary": "Opec+ has decided to postpone the evaluation of its members' oil production capacities amid disagreements, particularly from Iraq and Kazakhstan. The organization aims to finalize output targets for 2027 by June, contingent on market conditions. Current output targets will remain unchanged through the first quarter of 2027. Oil prices continue to be influenced by geopolitical issues and the fluctuating supply…",
-     "image": "https://static.toiimg.com/photo/msid-136273505,imgsize-55028.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
-       "link": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms",
-       "publishedAt": "2026-11-29T23:28+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "OPEC+ set to keep oil output unchanged",
-       "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136271728.cms",
-       "publishedAt": "2026-11-29T22:08+05:30"
-      },
-      {
-       "source": "WSJ",
-       "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
-       "publishedAt": "2026-11-29T23:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "News On AIR",
-      "The Economist",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T20:28+05:30",
-     "score": 7.86,
-     "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential…",
-     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-       "publishedAt": "2026-11-29T20:28+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-       "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-       "publishedAt": "2026-11-29T18:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Syed Modi: Treesa-Gayatri surrender title after collapse, Tanvi also loses final",
-     "link": "https://timesofindia.indiatimes.com/sports/badminton/syed-modi-india-international-treesa-gayatri-surrender-title-after-collapse-tanvi-sharma-also-loses-final/articleshow/136268363.cms",
-     "source": "Times of India",
-     "sources": [
-      "Olympics",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-29T19:07+05:30",
-     "score": 7.63,
-     "summary": "India's hopes of clinching two titles at the Syed Modi India International Super 300 tournament came to a disheartening halt. Treesa Jolly and Gayatri Gopichand fell short in the women's doubles final after losing a game advantage to an Indonesian duo. Similarly, Tanvi Sharma was unable to grab the title in women's singles, falling to Thailand's Supanida Katethong.",
-     "image": "https://static.toiimg.com/photo/msid-136268528,imgsize-832733.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Syed Modi: Treesa-Gayatri surrender title after collapse, Tanvi also loses final",
-       "link": "https://timesofindia.indiatimes.com/sports/badminton/syed-modi-india-international-treesa-gayatri-surrender-title-after-collapse-tanvi-sharma-also-loses-final/articleshow/136268363.cms",
-       "publishedAt": "2026-11-29T19:07+05:30"
-      },
-      {
-       "source": "Olympics",
-       "title": "Syed Modi India International 2026 badminton: Tanvi Sharma, Treesa Jolly-Gayatri Gopichand suffer final heartbreak",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVliRVJnUV8zMERJQnJ0bDVRaGVjeUJtekRIRWx6dm5qYjlKOXlMS0VXRW5ucHU5Mkd0NWpaTFBIZzBrNEZiX0t1RDRuX0ktNEU5VXpMck81cG5Eekh0WGs3Ulp6bnkxMjNQUm9zRGVDSXZIbndtMzhOQndWUUE1S29xT2VUbWFJU2IxR05NT2NqMHNyZi1GdGR6Y1R6eXc?oc=5",
-       "publishedAt": "2026-11-29T19:05+05:30"
       }
      ]
     }
