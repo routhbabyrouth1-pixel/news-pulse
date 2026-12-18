@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-19T01:08+05:30",
+ "updated": "2026-12-19T05:02+05:30",
  "hours": [
+  {
+   "hour": "2026-12-19T05:00+05:30",
+   "generatedAt": "2026-12-19T05:02+05:30",
+   "feeds": 16,
+   "headlines": 208,
+   "stories": [
+    {
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNN",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The Indian Express",
+      "The New York Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-19T04:11+05:30",
+     "score": 11.99,
+     "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-19T04:11+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Luigi Mangione Sentenced To 35 Years In Jail For Killing Health Insurance CEO",
+       "link": "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
+       "publishedAt": "2026-12-19T03:46+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+       "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+       "publishedAt": "2026-12-19T03:30+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO",
+       "link": "https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms",
+       "publishedAt": "2026-12-19T03:11+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+       "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+       "publishedAt": "2026-12-19T03:08+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing UnitedHealthcare CEO",
+       "link": "https://indianexpress.com/article/world/us-news/luigi-mangione-sentencing-unitedhealthcare-ceo-brian-thompson-manhattan-11011900/",
+       "publishedAt": "2026-12-19T03:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRFhmY3lWbUs1Q1NmSEpZV3NZdTIxR2F6U3lMajRORGhMbWdISEtJOExDVjdfWHFPLU8xRnhKVUdhRVdlbzIxOW9QX3YwelBDc1oyamtrTmZobEtHeTRlMVNiblBzZC0zQTd1MHZpVklJUmdiSTJEbUlFVkFCQXNDR1BaRFhYMkdDUmU1bjF4TlNqdmxpSERZRWhFcjAyZ0FEUEJVRGVqUU40c29oc2xJUGFheUNDbGZOSUZ5ZVFYQUttSGxvbU1yVDh4RURhZk9EaWtDeHJNYlNxSEJ2UTI2RTlma0JGR0kwQ2ZzTw?oc=5",
+       "publishedAt": "2026-12-19T03:11+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mangione Says He Is ‘So Sorry’ for Shooting Brian Thompson",
+     "link": "https://www.livemint.com/news/us-news/mangione-says-he-is-so-sorry-for-shooting-brian-thompson-11797629370509.html",
+     "source": "Mint",
+     "sources": [
+      "BBC",
+      "CNN",
+      "Mint",
+      "The New York Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-19T02:59+05:30",
+     "score": 7.41,
+     "summary": "Luigi Mangione told a Manhattan court that he is “so sorry” for fatally shooting UnitedHealth Group Inc. executive Brian Thompson two years ago outside an investor conference.",
+     "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news2_1733464197434_1733464227231.jpg",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Mangione Says He Is ‘So Sorry’ for Shooting Brian Thompson",
+       "link": "https://www.livemint.com/news/us-news/mangione-says-he-is-so-sorry-for-shooting-brian-thompson-11797629370509.html",
+       "publishedAt": "2026-12-19T02:59+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Brian Thompson's son writes emotional letter to judge ahead of Luigi Mangione sentencing",
+       "link": "https://timesofindia.indiatimes.com/world/us/brian-thompsons-son-writes-emotional-letter-to-judge-ahead-of-luigi-mangione-sentencing-i-think-of-my-dad-every-day/articleshow/136860680.cms",
+       "publishedAt": "2026-12-18T23:28+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Brian Thompson's son writes emotional letter to judge ahead of Luigi Mangione sentencing: ‘I think of my",
+       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUENFal9QQ0t3TEhxRmxaVlBMYlNKTWxUb09kUUM3ckJsNm9wNG1uMEZxcWo0aFJxY2V3U1V6VktYT3NKN2ZjS3MzWEhyUUx0ZFpGNEdpMTA3YjFLV1hHdVFyS2pZSnltX3Y0NGxOTVo3cmg5YWxSQlBKVVdDajhEVTA5Z1FQYzJSSGlEc1ZDb2JYMVEyNDVhR2o2N3JIQklfWnh2RkVFZzVPZTV6cTlKU2tOSnBfREpsWnc1V0ExUW9uQVNXOGlWSHhXU2lzZGZtMGxnbWIzUnVIa3RESENfaVJLWFRnZ1VsU0NFMFp6eWRrRURNM0ljdU5Eb1hxcmVQYkt5UjlJVDlRSGo4VU5IOHhzWTE?oc=5",
+       "publishedAt": "2026-12-18T23:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "36-hour India-Mauritius joint operation on the Indian Ocean ends with  ₹1,050 crore drug bust",
+     "link": "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Herald",
+      "Firstpost",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-19T01:41+05:30",
+     "score": 7.19,
+     "summary": "A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/6ABC720D-09AF-4FB2-9C31-B1AE4B938D6D_1797623670778_Gyie_1797623678407_pB1e_74ec8db1-938d-4668-9663-59782c64dfd4_aO4X.jpeg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "36-hour India-Mauritius joint operation on the Indian Ocean ends with  ₹1,050 crore drug bust",
+       "link": "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html",
+       "publishedAt": "2026-12-19T01:41+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat",
+       "link": "https://www.ndtv.com/india-news/indian-navy-mauritius-seize-drugs-worth-rs-1-050-crore-in-record-sea-haul-12484941#publisher=newsstand",
+       "publishedAt": "2026-12-18T23:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Frontline Magazine",
+      "NDTV",
+      "NarendraModi.in",
+      "The Hindu",
+      "TheWire.in"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-19T02:21+05:30",
+     "score": 7.05,
+     "summary": "Bodies of six more miners located, toll goes up to 42 as search and rescue operations continue",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+       "publishedAt": "2026-12-19T02:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report",
+     "link": "https://www.ndtv.com/world-news/us-planning-military-operation-in-cuba-pentagon-held-secret-meetings-report-12484995#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "AP News",
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T23:56+05:30",
+     "score": 6.65,
+     "summary": "Regarding the operation, a Pentagon official said, \"Due to operations security, we do not speculate on hypothetical situations or future operations.\"",
+     "image": "https://c.ndtvimg.com/2026-08/f4m9g72k_us-army_625x300_05_August_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report",
+       "link": "https://www.ndtv.com/world-news/us-planning-military-operation-in-cuba-pentagon-held-secret-meetings-report-12484995#publisher=newsstand",
+       "publishedAt": "2026-12-18T23:56+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-19T01:00+05:30",
    "generatedAt": "2026-12-19T01:08+05:30",
@@ -29346,215 +29541,6 @@
        "title": "Not Inclined To Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be...",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU5wTlNjM3p5eUpWTEZhVHFsUUFSQUhrX3lBSExUekhyUWwwWFJpbTJUdnQtYVRLenBvanlfQ2xqQkVUUXEwTkhXNzVqaVIxR2Zac2ZKYkFjazM1SlVXbHR2NFZRLVo4NHpLenJiQm5BNjlIOGxiTGxWY0RWWG5SUnVwRE4xM1BpbW9IZVhnVjFWZUo4azVfNzg0ZTZMU0VCc3VSbUNQbXVsaDVOclpqUGZYRmVkSjlGNlg5c2RLVmpRNnpUNWFF0gHMAUFVX3lxTE9SMFJVMWwtb3B6emZOcHUyQ1pXMEMyNmV4bXA1NnJ5Nm1VZDg3R2hkWmZXVnlfeE01NlIzSnZEWW81YjFVU3FBNGZQZmY3QmVOZGpwNC0zbGQ5QmlyVkFsV0trRmZYWXpOWjYwUkEtZnI4bUc1WUhWaUhzRXo5dGlXcmlFZkpKZ2dQeElQWTYtUDhQQWVOWlRDcy16d2R0a3JHeDhkZzFhdE13eWhzbEJacGdGRnhEZHhEd2dTMEpXQUU5QkRtOGttSWFfaQ?oc=5",
        "publishedAt": "2026-11-30T11:22+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T14:00+05:30",
-   "generatedAt": "2026-11-30T14:14+05:30",
-   "feeds": 16,
-   "headlines": 316,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "ETV Bharat",
-      "FlipItMoney",
-      "Open Magazine",
-      "Pinkvilla",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-30T13:33+05:30",
-     "score": 10.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-       "publishedAt": "2026-11-30T13:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "5.5 Magnitude Earthquake Strikes Leh District In Ladakh",
-     "link": "https://www.ndtv.com/india-news/leh-earthquake-5-5-magnitude-earthquake-strikes-leh-district-in-ladakh-12394970#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BusinessLine",
-      "CNN",
-      "Hindustan Times",
-      "KING5.com",
-      "NDTV",
-      "Reuters",
-      "Telegraph India",
-      "The Economic Times",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-11-30T11:24+05:30",
-     "score": 10.9,
-     "summary": "Leh Earthquake: According to the seismic data released by the agency, the epicentre was located at latitude 35.395 degrees north and longitude 76.486 degrees east in Leh, Ladakh.",
-     "image": "https://c.ndtvimg.com/2024-09/g85nb8t_leh-generic_625x300_02_September_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "5.5 Magnitude Earthquake Strikes Leh District In Ladakh",
-       "link": "https://www.ndtv.com/india-news/leh-earthquake-5-5-magnitude-earthquake-strikes-leh-district-in-ladakh-12394970#publisher=newsstand",
-       "publishedAt": "2026-11-30T11:24+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "5.5-magnitude earthquake jolts Leh, Ladakh",
-       "link": "https://www.hindustantimes.com/india-news/magnitude-5-5-earthquake-hits-leh-ladakh-101796008318185.html",
-       "publishedAt": "2026-11-30T08:45+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Earthquake of magnitude 5.5 hits Leh, Ladakh",
-       "link": "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-5-5-hits-leh-ladakh/articleshow/136280212.cms",
-       "publishedAt": "2026-11-30T08:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
-     "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T12:49+05:30",
-     "score": 8.51,
-     "summary": "The Bench said the court would wait for a response from the government on the challenge, followed by a detailed hearing on the issue",
-     "image": "https://th-i.thgim.com/public/incoming/txugze/article71348581.ece/alternates/LANDSCAPE_1200/Vande%20mataram.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
-       "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
-       "publishedAt": "2026-11-30T12:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "SC refuses to stay Centre's notification on singing all stanzas of Vande Mataram",
-       "link": "https://timesofindia.indiatimes.com/india/sc-refuses-to-stay-centres-notification-on-singing-all-stanzas-of-vande-mataram/articleshow/136284780.cms",
-       "publishedAt": "2026-11-30T12:09+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Can't stay notification on singing of six stanzas of Vande Mataram at interim stage: SC",
-       "link": "https://www.hindustantimes.com/india-news/cant-stay-notification-on-singing-of-six-stanzas-of-vande-mataram-at-interim-stage-sc-101796018960447.html",
-       "publishedAt": "2026-11-30T11:39+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Not Inclined To Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be...",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU5wTlNjM3p5eUpWTEZhVHFsUUFSQUhrX3lBSExUekhyUWwwWFJpbTJUdnQtYVRLenBvanlfQ2xqQkVUUXEwTkhXNzVqaVIxR2Zac2ZKYkFjazM1SlVXbHR2NFZRLVo4NHpLenJiQm5BNjlIOGxiTGxWY0RWWG5SUnVwRE4xM1BpbW9IZVhnVjFWZUo4azVfNzg0ZTZMU0VCc3VSbUNQbXVsaDVOclpqUGZYRmVkSjlGNlg5c2RLVmpRNnpUNWFF0gHMAUFVX3lxTE9SMFJVMWwtb3B6emZOcHUyQ1pXMEMyNmV4bXA1NnJ5Nm1VZDg3R2hkWmZXVnlfeE01NlIzSnZEWW81YjFVU3FBNGZQZmY3QmVOZGpwNC0zbGQ5QmlyVkFsV0trRmZYWXpOWjYwUkEtZnI4bUc1WUhWaUhzRXo5dGlXcmlFZkpKZ2dQeElQWTYtUDhQQWVOWlRDcy16d2R0a3JHeDhkZzFhdE13eWhzbEJacGdGRnhEZHhEd2dTMEpXQUU5QkRtOGttSWFfaQ?oc=5",
-       "publishedAt": "2026-11-30T11:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "South Africa's Marco Jansen retires from IPL",
-     "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Sportstar",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T13:45+05:30",
-     "score": 8.42,
-     "summary": "South African all-rounder Marco Jansen has announced his retirement from the Indian Premier League (IPL) with immediate effect, citing the growing difficulty of balancing international cricket commitments with the demands of the cash-rich league.",
-     "image": "https://static.toiimg.com/photo/msid-136287017,imgsize-29006.cms",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "South Africa's Marco Jansen retires from IPL",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
-       "publishedAt": "2026-11-30T13:45+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Marco Jansen announces retirement from IPL with immediate effect",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/marco-jansen-announces-retirement-from-ipl-with-immediate-effect/articleshow/136286607.cms",
-       "publishedAt": "2026-11-30T13:25+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Marco Jansen retires from IPL with 'immediate effect'",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHhIbkFibHJZN01jSlZfY1ljampkTHZScW56dk0zSXg1OXM5UnRKbWxreHJCbUFJelBMQ1lNbnBJenRYUlpWdnBEaUdxdV9lUkFsX29RazZyXzVVYzRyV29mcmFreFRpUUp4U2VOMFk5Vk9FYktCVWY2RENVT1FjYmhQLWRhZy1uUm1USm90dUhqMW1veEhMZ29uQ2dMSG9VbFNHa1k4M1luZ1p3WjRSbnZWSzLSAcYBQVVfeXFMT3pjcFE5YmhTbndQdDJibW9iVlpWTUplX1JQSU5mSnpCSExKU1M5enRjQnJBaHdnaUVaQ0tFcWVOYVEyN09jdEFmT1lrYzh0NE16UEFPczdXWndEX1dmLWdhRzM4dmdQQ2hnMEwxU0ZWYlRiUFM2eXU2U1NwNFBRWlFCOVZOYlBHSnlwLUVUUThfTmczQU10RDBLcmhfc1BWa2NtVlkxeWViMDJ5enY2bWZ3c185WGxPcUxmcHhIbVFUa2JLY3VB?oc=5",
-       "publishedAt": "2026-11-30T13:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
-     "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T13:52+05:30",
-     "score": 8.24,
-     "summary": "The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official",
-     "image": "https://th-i.thgim.com/public/news/national/1ygq5y/article71760308.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-30%20134410.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
-       "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
-       "publishedAt": "2026-11-30T13:52+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "26 killed as bus, dumper collide head-on in Madhya Pradesh’s Satna: Police",
-       "link": "https://www.hindustantimes.com/india-news/at-least-8-killed-7-injured-as-dumper-overturns-on-bus-after-head-on-collision-in-mp-rescue-ops-on-101796023554148.html",
-       "publishedAt": "2026-11-30T13:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "26 killed after dumper truck overturns onto bus after collision in MP's Satna",
-       "link": "https://timesofindia.indiatimes.com/city/bhopal/several-feared-dead-as-dumper-overturns-onto-bus-after-collision-in-madhya-pradesh/articleshow/136286414.cms",
-       "publishedAt": "2026-11-30T13:08+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "At least 26 dead as dumper overturns onto bus after collision in MP's Satna",
-       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjBXT09heE1wQVRJVlN0Qk9lZ1ktWFVZamUyd0xxNUp4NEJHbk1McmxWYzlBb25QT2R2T0FSQVhDRWkzZGJaRWNEdjNURkNwU2dlQVlvWFpFNF92Rng1MUpSbzNYRmRrZ1E0Y1VGc05lbFpaekVfOGIwVGYzSS1FQzhjTC1LWGR6WDlYWGlBYXdnVUtVT1NoUkh3VThsbjlDN1RuS01VcFJFZ3R1bUFkd1ZSWXhzb3lCSWwwUi1QcWtreUJZQ2R1aERXZ2hxT0lYWWhQemx0X09qWjM1bl9LWXo1dnVHX29lcVdMZA?oc=5",
-       "publishedAt": "2026-11-30T13:08+05:30"
       }
      ]
     }
