@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-18T03:27+05:30",
+ "updated": "2026-12-18T06:52+05:30",
  "hours": [
+  {
+   "hour": "2026-12-18T06:00+05:30",
+   "generatedAt": "2026-12-18T06:52+05:30",
+   "feeds": 16,
+   "headlines": 118,
+   "stories": [
+    {
+     "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandQeFRuQ256d2xRbUY3RjRTYTNVNHdUOE9TeWp0SG14dU5zRXg5cnBTd0s1anJiY3FxVW1NV1dPTjJIbjhoZFdIU3g2MHNvRG5OY2pzYVZ5dWg4Z3RlTVBrT1czMUxKTjJ6MVVKMHI3TjF6OXgzZUFXSS04a3M5OVV0M2MxcHJXOWNRX2dfeDIxeHpPc0JsNTF4RUg4Y05IQTM2cWNzY0JBYTRQR01iRDNBUnZKbzZyUjBsRVJsbnpESEczWmctNERDekpiV2pvTkZjbWJqZw?oc=5",
+     "source": "FXEmpire",
+     "sources": [
+      "FXEmpire",
+      "FXStreet",
+      "Reuters",
+      "TradingView",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T06:03+05:30",
+     "score": 5.98,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "FXEmpire",
+       "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandQeFRuQ256d2xRbUY3RjRTYTNVNHdUOE9TeWp0SG14dU5zRXg5cnBTd0s1anJiY3FxVW1NV1dPTjJIbjhoZFdIU3g2MHNvRG5OY2pzYVZ5dWg4Z3RlTVBrT1czMUxKTjJ6MVVKMHI3TjF6OXgzZUFXSS04a3M5OVV0M2MxcHJXOWNRX2dfeDIxeHpPc0JsNTF4RUg4Y05IQTM2cWNzY0JBYTRQR01iRDNBUnZKbzZyUjBsRVJsbnpESEczWmctNERDekpiV2pvTkZjbWJqZw?oc=5",
+       "publishedAt": "2026-12-18T06:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Republicans defy Trump and override veto to release Epstein files",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "Mint",
+      "NDTV",
+      "Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T06:31+05:30",
+     "score": 5.94,
+     "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Capitol_Clash__Epstein_Files_Override_1797532494047_QvMh_1797532501530_bNeC_6904fe5c-4932-49a4-a27f-520620a00e4e_tdgJ.png",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Republicans defy Trump and override veto to release Epstein files",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+       "publishedAt": "2026-12-18T06:31+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "US House defies Trump with 415-5 vote to override his Epstein files bill veto: What happens next?",
+       "link": "https://www.livemint.com/news/world/us-house-defies-trump-with-415-5-vote-to-override-his-epstein-files-bill-veto-what-happens-next-11797531873650.html",
+       "publishedAt": "2026-12-18T06:02+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-18T05:27+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Trump says he has 'nothing to hide' as US Congress overturns his Epstein files veto",
+       "link": "https://timesofindia.indiatimes.com/world/us/trump-says-he-has-nothing-to-hide-as-us-congress-overturns-his-epstein-files-veto/articleshow/136836051.cms",
+       "publishedAt": "2026-12-18T05:16+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "US Congress Overrides Epstein Files Veto, Trump Says \"Nothing To Hide\"",
+       "link": "https://www.ndtv.com/world-news/trump-epstein-files-on-releasing-more-epstein-files-us-house-votes-415-5-to-override-trumps-veto-12479662#publisher=newsstand",
+       "publishedAt": "2026-12-18T01:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
+     "source": "Investopedia",
+     "sources": [
+      "CNBC",
+      "FXEmpire",
+      "Financial Times",
+      "Investopedia",
+      "Reuters"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T03:21+05:30",
+     "score": 5.91,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investopedia",
+       "title": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
+       "publishedAt": "2026-12-18T03:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Aishwarya Rai and Abhishek Bachchan's sweet family moment with Aaradhya at her star-studded school functi",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONld6dGxyQ1hvdHBMNkFRSlluSnI0MTRBZGlOZE1sdkZkRms0UlFPYnM1YklWaDcwNnNZbVJGbDBla3JKcWhuTUVBTkpwRGozMDF4cGlVVTNvcGVkTmtLR19hVVlNNmkyVGE2bm15SlAtRVA0Y0JKZ3ltel9QRXotclJlS3ZfN1FBSW1FY3dhazcwNW5pNUplcER3bXhYX1Rwd0I1MS03M2ZwbXBObzJadHZ2YUFOSE5idUc5Q2QwS1hBS0dJQzlsUkU5WU1kcWdsS2xkWUVUNERIV05iZWdRdHNncGxJTndsalpwSXNMYjkxa1lwbDhQd2UwRGtydWJzVWpabjlYbWpBT0ppMVVhU3ZzOThSWmQ2cDBjdWNCWEZDTEZwdUJGcG12dFl3amE0Q3E4OTJZM01HSy1JLXZB?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "ANI News",
+      "Hindustan Times",
+      "Moneycontrol.com",
+      "NewsBytes",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T04:55+05:30",
+     "score": 5.82,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "Aishwarya Rai and Abhishek Bachchan's sweet family moment with Aaradhya at her star-studded school functi",
+       "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONld6dGxyQ1hvdHBMNkFRSlluSnI0MTRBZGlOZE1sdkZkRms0UlFPYnM1YklWaDcwNnNZbVJGbDBla3JKcWhuTUVBTkpwRGozMDF4cGlVVTNvcGVkTmtLR19hVVlNNmkyVGE2bm15SlAtRVA0Y0JKZ3ltel9QRXotclJlS3ZfN1FBSW1FY3dhazcwNW5pNUplcER3bXhYX1Rwd0I1MS03M2ZwbXBObzJadHZ2YUFOSE5idUc5Q2QwS1hBS0dJQzlsUkU5WU1kcWdsS2xkWUVUNERIV05iZWdRdHNncGxJTndsalpwSXNMYjkxa1lwbDhQd2UwRGtydWJzVWpabjlYbWpBT0ppMVVhU3ZzOThSWmQ2cDBjdWNCWEZDTEZwdUJGcG12dFl3amE0Q3E4OTJZM01HSy1JLXZB?oc=5",
+       "publishedAt": "2026-12-18T04:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files - GSMArena.com news",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FBbTRFM05wU2MtWVRQU3lNcldPNEJVdVJvRWQ0VldzTXRCR21PYTZIRUFHcTFoVlI3V2hFVDNQX2FlQnN2ejZhRXl4RDEtbTJ6OHZtY2lYVWZsNWZwVExkS0JzYmhqVzZlamd0SEdQRDBabXNQelNSZE85WUVlRW5Jekh5cllyMkZXMHA0LWxuQnFtdUpzVjhJU0U4c3NxMDk0NmgxYTFEYnBtdHl1bTlVLVZzdnNELWfSAbYBQVVfeXFMTTZtVGVtU0hvNTh4MkM1cGhicERYV0Fmcmo2MkRTZm9rSG5vdS1wTjdYUTdEODE5SE5jYUxKU3Q1eGxVSDM2YVN2NHY2aW9GWnlTdzNQbW5CVFNsZ25RemNKX2FCY215bURtd3lwdnF1RmwwSTlkNGNKMklTRTgyQ1FIUFRsc0h5YUhudXBpYUlZMGtqNmE4V0w3UEFnX21uaWhyZENXS2ZRRjFsNW1OQXh6eG1kZVE?oc=5",
+     "source": "GSMArena.com",
+     "sources": [
+      "GSMArena.com",
+      "Mashable",
+      "PhoneArena",
+      "SamMobile",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-18T05:01+05:30",
+     "score": 5.77,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "GSMArena.com",
+       "title": "Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files - GSMArena.com news",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FBbTRFM05wU2MtWVRQU3lNcldPNEJVdVJvRWQ0VldzTXRCR21PYTZIRUFHcTFoVlI3V2hFVDNQX2FlQnN2ejZhRXl4RDEtbTJ6OHZtY2lYVWZsNWZwVExkS0JzYmhqVzZlamd0SEdQRDBabXNQelNSZE85WUVlRW5Jekh5cllyMkZXMHA0LWxuQnFtdUpzVjhJU0U4c3NxMDk0NmgxYTFEYnBtdHl1bTlVLVZzdnNELWfSAbYBQVVfeXFMTTZtVGVtU0hvNTh4MkM1cGhicERYV0Fmcmo2MkRTZm9rSG5vdS1wTjdYUTdEODE5SE5jYUxKU3Q1eGxVSDM2YVN2NHY2aW9GWnlTdzNQbW5CVFNsZ25RemNKX2FCY215bURtd3lwdnF1RmwwSTlkNGNKMklTRTgyQ1FIUFRsc0h5YUhudXBpYUlZMGtqNmE4V0w3UEFnX21uaWhyZENXS2ZRRjFsNW1OQXh6eG1kZVE?oc=5",
+       "publishedAt": "2026-12-18T05:01+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-18T03:00+05:30",
    "generatedAt": "2026-12-18T03:27+05:30",
@@ -29386,160 +29543,6 @@
        "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzdYd0J6SWJHNjRRZW90bVdJZUVmVlhIcUttV3hIaWZ2MnM0dk14SExYc1V6UnppaXFjNlNvX2dpaVBrMUpyVDlVMlpkLVdSVXdVMG5DdEVCNGtXTUdudzNqdEp4Z1dzNnlRZXZ6MDZfX0U3cUVqSm8zbUszWmE2UGdteVNqcGEzN3EycHJIQnlTQnJTVWJNWE92VEdPdHJ2OTFXR1ZyMThKcl9qS29WTDJ4RmROS01CMWNrOFEwSFdaeTJhRDIwRTd2a3VtLWFi?oc=5",
        "publishedAt": "2026-11-30T04:56+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T06:00+05:30",
-   "generatedAt": "2026-11-30T06:41+05:30",
-   "feeds": 15,
-   "headlines": 147,
-   "stories": [
-    {
-     "title": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWlo3SFFyNnhLaFRsQ1g1NER2ZElxLVpEd2M3VkdsSjdQZWZKeVFhZXktZEs1SWJFajhkd1VMZVpRWU1HSUJoSWF2Wm03MXRpNEJ1MExlX05rOTVuYnhwSG0yMjgyYS1ELW9rcE9MQTZnNXEwUjhvSzNoRjhRdzJLMDhKRWhJSEFKODhvMlRCd0dFZUJENjBJeVQyUU5HZExXMUpwZkpoWEZQZWxIZEpIVko3YjhubGwxT3pwbHZabG1xWDY2QU8yY1RUNFVmZVlSSTFmZXFoN29DYlFIOVJWYTY4WlBxc3AxUU54NUVyVE5mZmlXY3kwRlZSR0ZSSzdybE1lbTlKeXJkdHBRYWZweUg2SmRfcFdacDZVUnUtaTlqVG5ycndIdnZ6LVFvNXYx0gG2AkFVX3lxTE9ITnA0LWNISjJDZEZhZktsdGZZZkFOa2E5Q2gwVGgyZ25DUHF3VXdPcXQ1NS1iUFZCb1p6dFRzd3hKY201NnVjbVpUQVBqX3VCR0N4NkRIS2o1TUpFTDhGZEdyUzlPTklId3N3d0FEZWJRYkpkYk9VRElBdWZ4SnFDN01NN2Y4NVlrVVhWNzg5Z2g1NzRSVU1SaTFtZVhFb0dHcGtLNmN6ZGpmdWg0TzUtekYwSmluYkNkNWh1X05ZSU5sckxNT2dQSWpidmx1VWhJS0FmQ2FsYWpLdktsQnBUMUxLRDBMZmd6NXhRcTdGc2xDNVN2M0tYR2xGNXZsb1FzWFN5NHRYVVBJUTh3TEN0b3ZncUtONjllaXNyaGVVR1ZicTVwNThOX3F2MEtDSF9uMkNSRXc?oc=5",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "Sacnilk",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T06:20+05:30",
-     "score": 8.24,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood",
-       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWlo3SFFyNnhLaFRsQ1g1NER2ZElxLVpEd2M3VkdsSjdQZWZKeVFhZXktZEs1SWJFajhkd1VMZVpRWU1HSUJoSWF2Wm03MXRpNEJ1MExlX05rOTVuYnhwSG0yMjgyYS1ELW9rcE9MQTZnNXEwUjhvSzNoRjhRdzJLMDhKRWhJSEFKODhvMlRCd0dFZUJENjBJeVQyUU5HZExXMUpwZkpoWEZQZWxIZEpIVko3YjhubGwxT3pwbHZabG1xWDY2QU8yY1RUNFVmZVlSSTFmZXFoN29DYlFIOVJWYTY4WlBxc3AxUU54NUVyVE5mZmlXY3kwRlZSR0ZSSzdybE1lbTlKeXJkdHBRYWZweUg2SmRfcFdacDZVUnUtaTlqVG5ycndIdnZ6LVFvNXYx0gG2AkFVX3lxTE9ITnA0LWNISjJDZEZhZktsdGZZZkFOa2E5Q2gwVGgyZ25DUHF3VXdPcXQ1NS1iUFZCb1p6dFRzd3hKY201NnVjbVpUQVBqX3VCR0N4NkRIS2o1TUpFTDhGZEdyUzlPTklId3N3d0FEZWJRYkpkYk9VRElBdWZ4SnFDN01NN2Y4NVlrVVhWNzg5Z2g1NzRSVU1SaTFtZVhFb0dHcGtLNmN6ZGpmdWg0TzUtekYwSmluYkNkNWh1X05ZSU5sckxNT2dQSWpidmx1VWhJS0FmQ2FsYWpLdktsQnBUMUxLRDBMZmd6NXhRcTdGc2xDNVN2M0tYR2xGNXZsb1FzWFN5NHRYVVBJUTh3TEN0b3ZncUtONjllaXNyaGVVR1ZicTVwNThOX3F2MEtDSF9uMkNSRXc?oc=5",
-       "publishedAt": "2026-11-30T06:20+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Bhogi Box Office Collection Day 3",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uVDE5elBzTU1PMHMtVFpzYzlSLVFQM0x5M0I4U2kzdm1FbTFrdWFJcGN0NW94OHV4cXMxcDVyQm1JWU4xNjRLT2NfdUxkaFF6Zkd3bGpHenZqNE5hUWx0UmVYRzRkYk04WlNzWGYyeFhkM09NTkVFX1RUTTg?oc=5",
-       "publishedAt": "2026-11-30T00:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Shapoor Mistry rejects Noel Tata's capital reduction plan",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/shapoor-mistry-rejects-noel-tatas-capital-reduction-plan/articleshow/136276013.cms",
-     "source": "Times of India",
-     "sources": [
-      "BusinessLine",
-      "Fortune India",
-      "Livemint",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T03:28+05:30",
-     "score": 7.21,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136276026,imgsize-964477.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Shapoor Mistry rejects Noel Tata's capital reduction plan",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/shapoor-mistry-rejects-noel-tatas-capital-reduction-plan/articleshow/136276013.cms",
-       "publishedAt": "2026-11-30T03:28+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Shapoor Mistry rejects Noel Tata's capital reduction plan",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUzdNZUFNMWhBaFVLaGhibmhxbXpocGNNblBHM1M1QzRNUWZ3TXd5RGFsdDY5UFNlOFlwaUFoZW56bnRIY0lzV3RVNnZ5a1dnbmxOYkd1TDZMaDVYYWpzQTFmd2hBYk9JNHN6OFp2U0tkWk5OSnV2VHBwbHZINUZKLS0zM2RxOFUyUWQ2aGlPQ1JpdFBPbUVDUk5oSlU2OWRFWm9EWmhYcVdoQS12WktuUFh2M1BCa19ZZDF1NEtUU0pINDZmVFA3VXRpakdicXl5bW8wNzVaUjRsQQ?oc=5",
-       "publishedAt": "2026-11-30T03:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pedro Sanchez concedes defeat in Spanish election",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-30T05:27+05:30",
-     "score": 6.55,
-     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Pedro Sanchez concedes defeat in Spanish election",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-       "publishedAt": "2026-11-30T05:27+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Spain PM Pedro Sánchez concedes defeat as right-wing parties head for majority",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWZKQVRMNTh0ODJBdjhBTUdRNzkxOHdrT2NIRmtnT0F6NFhkOVlpODZMclM5LTlhQVZvSVZmbGs3d1NDaVdqTWFlNERMamlGeDEtWERhS1dlcVQydHRXVDc1elFFaXhjTDFKVF9PNjNRejJQb0o0RzZYczdqcjd0endBZVhRNVZXNWxsMW15WXFXVlZpSUh0V180MGwzYU5Za0gtak5MZXdRU3lLMGtNN2ZIVHp4eHJNZ1Bqb3EwOXVtX0M1bXpBcENZUTJYSHJNQVFvdGhFQ0JxMzdQM2VYXzAwU1NSV2s?oc=5",
-       "publishedAt": "2026-11-30T04:15+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh loses game 5 as Sindarov takes lead in World Chess Championship",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
-     "source": "ESPN India",
-     "sources": [
-      "Chess News | ChessBase",
-      "ESPN India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-30T04:58+05:30",
-     "score": 6.47,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ESPN India",
-       "title": "Gukesh loses game 5 as Sindarov takes lead in World Chess Championship",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
-       "publishedAt": "2026-11-30T04:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
-     "source": "The Washington Post",
-     "sources": [
-      "CNBC",
-      "Crude Oil Prices Today | OilPrice.com",
-      "The Times of India",
-      "The Washington Post",
-      "WSJ"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-30T06:31+05:30",
-     "score": 6.11,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Washington Post",
-       "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
-       "publishedAt": "2026-11-30T06:31+05:30"
       }
      ]
     }
