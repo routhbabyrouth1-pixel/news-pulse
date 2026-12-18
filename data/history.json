@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-18T06:52+05:30",
+ "updated": "2026-12-18T13:29+05:30",
  "hours": [
+  {
+   "hour": "2026-12-18T13:00+05:30",
+   "generatedAt": "2026-12-18T13:29+05:30",
+   "feeds": 16,
+   "headlines": 332,
+   "stories": [
+    {
+     "title": "Asansol coal mine blast and rescue: Day-by-day update",
+     "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ET Government",
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Reuters",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-18T12:29+05:30",
+     "score": 10.33,
+     "summary": "Death toll climbs to 42 on Day 6 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress",
+     "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Asansol coal mine blast and rescue: Day-by-day update",
+       "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+       "publishedAt": "2026-12-18T12:29+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "PM Modi chairs meeting on Asansol coal mine rescue",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-chairs-meeting-on-asansol-coal-mine-rescue-after-landing-in-delhi/articleshow/136838109.cms",
+       "publishedAt": "2026-12-18T08:32+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi reviews Asansol coal mine rescue situation on landing in Delhi after 4-nation visit: 'Retrieve bodies with dignity'",
+       "link": "https://www.hindustantimes.com/india-news/pm-modi-reviews-asansol-coal-mine-rescue-situation-on-landing-in-delhi-after-4-country-visit-101797561670182.html",
+       "publishedAt": "2026-12-18T08:13+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+       "publishedAt": "2026-12-18T11:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Supreme Court asks trial court to examine Sambhal mosque sruvey report, hear objections",
+     "link": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Bar and Bench",
+      "Deccan Herald",
+      "Hindustan Times",
+      "Live Law",
+      "NDTV",
+      "Scroll.in",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-18T12:52+05:30",
+     "score": 9.2,
+     "summary": "The challenge to maintainability of civil suit filed by Hindu plaintiffs to be heard by trial court without being influence by High Court judgment",
+     "image": "https://th-i.thgim.com/public/incoming/qeki56/article71830044.ece/alternates/LANDSCAPE_1200/PTI05_19_2025_000155B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Supreme Court asks trial court to examine Sambhal mosque sruvey report, hear objections",
+       "link": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
+       "publishedAt": "2026-12-18T12:52+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Supreme Court Refuses To Interfere With Sambhal Mosque Survey Order",
+       "link": "https://www.ndtv.com/india-news/supreme-court-refuses-to-interfere-with-sambhal-mosque-survey-order-12481655#publisher=newsstand",
+       "publishedAt": "2026-12-18T12:12+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "SC asks Sambhal court to decide objections to mosque survey, maintainability of Hindu suit",
+       "link": "https://www.hindustantimes.com/india-news/sc-asks-sambhal-court-to-decide-objections-to-mosque-survey-maintainability-of-hindu-suit-shahi-jama-masjid-101797572341110.html",
+       "publishedAt": "2026-12-18T11:21+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "BREAKING| Sambhal Mosque Dispute : Supreme Court Asks Trial Court To Hear Objections To Commissioner's...",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYWgtejVYUGRHbVZEOUlWQU1ZNXBKZjBjUEFBcmdEcEJrQlFzZkNZY1JVWmp6UlA5RUlpVDFZdFhDNjh5UV9vaTlWVmVxMk9ISWxvTXpJcE53VlRBYlZ6dmxqNGp1OUpVdWdkcWwzUlRDcU5tMnVpWnMtblBieEdSOVlVZjJ5ZnJ6YlN4QWo2czJvMlNHSFY5SnBEUXljNzZ0UXFGZzljRDRpbnJTc2ZMN2dSeThtLTFtc01qaHpMaFlIZHhfeVZQcGQ3MjRWTGhVRFV0VFAtT1JNUWZwczZwWVlFRW5Lel9JNVh1MkxHclJmWHRCUjRHbTdfRdIBgAJBVV95cUxOY2pZS0NmUWFwY29LSWE4TW9mdVR3UFB3aGZFVm5pMjFqVkRYaWEzeVVMNU1GUXdPclBnS0VyWndmS1V3bWRXYV80eEYtT0dqWGJ1b19ndlhzQzdyM05QU1YtREhDbVk2bGRNLVJqVFpIZUd4REh5U2tnMVZGRktjNnNvUzFMLTdrZWVQVTl0aGY4ZWc0cUE4MEN5OEJOMHpLM0hiUmtPdlVyd3I3NWppQXpqTHJVWkhvUlgwcnhuNm5MSTJIUU9wUXpGUjhwOHpTcE9sTnB3T1RiYlN4T0J3Vm5JRzI2cDlwVFZrQzVWZFYyUmpKRFluY1RWNjVaUGZi?oc=5",
+       "publishedAt": "2026-12-18T10:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Maatrubhumi Box Office Collection Day 15",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUXlWRkN6LU5COU9RMjdRd0ZUWXdZeGVLNHdoSzN1c0pyVUtURldvNkRNOUlNV2JWRmloOHlwSl9WRE81Y2V4NEhzYndOU1cyRkdTTEs1RDdhUlRiTW02cGxTVUowdl9KZlFreVRsSmYxbjFLQjVwTmdkcV96WkJYZnBTeTJIeXgxQlpCLQ?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Deadline",
+      "Inshorts",
+      "Pinkvilla",
+      "Sacnilk",
+      "Scroll.in",
+      "Telegraph India",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-18T12:48+05:30",
+     "score": 9.05,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Maatrubhumi Box Office Collection Day 15",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUXlWRkN6LU5COU9RMjdRd0ZUWXdZeGVLNHdoSzN1c0pyVUtURldvNkRNOUlNV2JWRmloOHlwSl9WRE81Y2V4NEhzYndOU1cyRkdTTEs1RDdhUlRiTW02cGxTVUowdl9KZlFreVRsSmYxbjFLQjVwTmdkcV96WkJYZnBTeTJIeXgxQlpCLQ?oc=5",
+       "publishedAt": "2026-12-18T12:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Atomberg shares jump 31% in market debut; should you buy, sell or hold?",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd1AzVDVIN2ZsMmhPWTV4S01VRXNoMWRWeC1sRHBMajdPVFgySEpNaUNQSVR0TTJzdERKTUNfWHBsQ3lpZTZ6SFZVaDlISllUSWs3SnkwN0xpcnlmN0wxelBsaER2X3RVMzNDODJVRjZqeTZnaGkxaVFpdnVvRlVXZGh3Q1hoYS1rMVVoZGZuaURwcG05M0Q4QWxmVW9YV055QmdHY2pkb2JjME52aXpvOWpmeHJfQWZuVjJtSWlwUzhkSnBDclBVOTdrbXA2TWRHUzlBc3NHaDF0blRBMEtmUktYRWc4ODZHVWlkWVVKRHBvQzUxTlJkUGlnQ2x1MEZsVkHSAYcCQVVfeXFMTlltcWN4Qkw1NElrNEVkWkJKZDBWWGV1SkV5b1NHMUtacVczNE5vWmExWDE1S0JpTmRNc2NUb0tyajdiOXgwRkFmS215ZldlTHRrSE50dHktRU1DMVRZT2V5dG16REJiSVF1VnJvQnJnTHdYVEgyTmYzeDRydDI3ZmkyT0lHWVNDOEllZkNHLVdrS1Q3UTFWOGZ1Um11NEJJNjNrMDRfWkVqMWV3QWt4U0thRkJnc0lXa1J4MTByTmF1WW9uZlExVnNRWDlUWEhzb0xaZWZlZWFKS1RUWUtScFZucUJoczdSc2lObHRwWlQxZFF4NzlsNldwTVBSYkNjT2Ftb0ZRSDg?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "Livemint",
+      "Moneycontrol.com",
+      "The Economic Times",
+      "The Times of India",
+      "VCCircle",
+      "cfo.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-18T10:01+05:30",
+     "score": 8.8,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "Atomberg shares jump 31% in market debut; should you buy, sell or hold?",
+       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd1AzVDVIN2ZsMmhPWTV4S01VRXNoMWRWeC1sRHBMajdPVFgySEpNaUNQSVR0TTJzdERKTUNfWHBsQ3lpZTZ6SFZVaDlISllUSWs3SnkwN0xpcnlmN0wxelBsaER2X3RVMzNDODJVRjZqeTZnaGkxaVFpdnVvRlVXZGh3Q1hoYS1rMVVoZGZuaURwcG05M0Q4QWxmVW9YV055QmdHY2pkb2JjME52aXpvOWpmeHJfQWZuVjJtSWlwUzhkSnBDclBVOTdrbXA2TWRHUzlBc3NHaDF0blRBMEtmUktYRWc4ODZHVWlkWVVKRHBvQzUxTlJkUGlnQ2x1MEZsVkHSAYcCQVVfeXFMTlltcWN4Qkw1NElrNEVkWkJKZDBWWGV1SkV5b1NHMUtacVczNE5vWmExWDE1S0JpTmRNc2NUb0tyajdiOXgwRkFmS215ZldlTHRrSE50dHktRU1DMVRZT2V5dG16REJiSVF1VnJvQnJnTHdYVEgyTmYzeDRydDI3ZmkyT0lHWVNDOEllZkNHLVdrS1Q3UTFWOGZ1Um11NEJJNjNrMDRfWkVqMWV3QWt4U0thRkJnc0lXa1J4MTByTmF1WW9uZlExVnNRWDlUWEhzb0xaZWZlZWFKS1RUWUtScFZucUJoczdSc2lObHRwWlQxZFF4NzlsNldwTVBSYkNjT2Ftb0ZRSDg?oc=5",
+       "publishedAt": "2026-12-18T10:01+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bilkis Bano case: Supreme Court dismisses convict Chandana’s review petition against conviction",
+     "link": "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Gujarat Samachar",
+      "Hindustan Times",
+      "Live Law",
+      "The Hindu",
+      "The New Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-18T13:25+05:30",
+     "score": 8.49,
+     "summary": "The court held that the plea was barred by an inordinate delay of 1,431 days, and that no case for review had been made out on merits either",
+     "image": "https://th-i.thgim.com/public/incoming/drzx3/article71830297.ece/alternates/LANDSCAPE_1200/01_SUPREME_COURT_BILKIS_BANO_08_01_DELHI.JPG",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Bilkis Bano case: Supreme Court dismisses convict Chandana’s review petition against conviction",
+       "link": "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece",
+       "publishedAt": "2026-12-18T13:25+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Bilkis Bano case: SC dismisses convict Chandana's review petition against conviction",
+       "link": "https://www.hindustantimes.com/india-news/bilkis-bano-case-sc-dismisses-convict-chandana-s-review-petition-against-conviction-101797577737957.html",
+       "publishedAt": "2026-12-18T12:38+05:30"
+      },
+      {
+       "source": "Live Law",
+       "title": "Bilkis Bano Case: Supreme Court Dismisses Convict's Review Petition Against 2022 Order Upholding...",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHh5Q0IwS3lfalRRZlJITnVYMnNUcDdQa0hIRnI2R3JqVnV0U0F0UUFoNy1sV0gxYWFTdUhwYWRmd0xhb3VTZU10TGx5TjBOaGdHX2VaQTRtUHAwa095aXByRTRlRDdYQmFtN09xSXM3d0hFTGRLeU1USWNCZElONW1pMzdySFM1b3Q0Sl9FWTNMczJNbkQ3RVEtY2FMYjBmaXl5UlR4V1lwaEE1Z2E0YzY4SVJrSnRKZF9vNkxBU3pKbVh3b3ZaMWJNR1lVcGU1aF91ZjVKc0dvZlZVQmVBQdIB5gFBVV95cUxPVFpWSUFtaVpVYm1lUUp2ZHpsZVE3ZGw2aFFIcXRZaXF0ZzBSZEJjc3pBSnlrdWFoSXpESllXLURaTjdtYTh4b2dFRHB5Nmk3dE9LaHZPY3NTVUotb3htYTFyNEd0ZjAxeUkzM2F3LThybGFjdnhuR0xhUERSQl9rbWh3NmtVQmJaZzl5NEw1Z3VLUUlUMktTbC1xN2c5OHlua2p2NHpRUEkxN015ZXlWM0wzY0JjOVNFTzJDTnp2Z1hFWDU4UWJ1dG1La0VqeDdPNEpzSG14emRGdHFmZC05SkdtM3pidw?oc=5",
+       "publishedAt": "2026-12-18T11:55+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-18T06:00+05:30",
    "generatedAt": "2026-12-18T06:52+05:30",
@@ -29339,209 +29534,6 @@
        "source": "Times of India",
        "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
        "link": "https://timesofindia.indiatimes.com/india/im-a-big-modi-fan-trump-calls-pm-a-great-man-praises-indias-economy/articleshow/136277892.cms",
-       "publishedAt": "2026-11-30T04:56+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T08:00+05:30",
-   "generatedAt": "2026-11-30T08:28+05:30",
-   "feeds": 16,
-   "headlines": 141,
-   "stories": [
-    {
-     "title": "Pedro Sanchez concedes defeat in Spanish election",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "CNN",
-      "DW.com",
-      "NDTV",
-      "Reuters",
-      "The Guardian",
-      "The Hindu",
-      "The New York Times"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-30T05:27+05:30",
-     "score": 11.0,
-     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Pedro Sanchez concedes defeat in Spanish election",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-       "publishedAt": "2026-11-30T05:27+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Spain election results: Europe loses its loudest left-wing leader as Pedro Sanchez defeated",
-       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGhfVHJfRWVQamF4RWQ2MHJLd0FpMmdvUEpKRk9zNUtlSEVQNlYxeUJsWnBnYW41WlF1NEkyUUN2YTVweVNFOG5CZDJxYmluNTY4U2VXLUw4dERHNXJLVVBkYk10NWVha01rZlYtU1MyMlhnT04td1l0V2FhTUNPRzl0UlFNNjZtbEFScGVHbTh2UDM3WUJscnJzUTVNWGFMQTVwbjBRZzk4Zl9SZHZyekEyVmZXbENSbWdrX0NZaHQ1cERCNDctSWFlaFhlbFhmYzdGMVVEbzJGaVNORDVsNUpDS0hvYk9jZ1E?oc=5",
-       "publishedAt": "2026-11-30T04:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kim Jong Un to visit China, says state media",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "CGTN",
-      "CNN",
-      "Reuters",
-      "The Economic Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-30T08:11+05:30",
-     "score": 9.05,
-     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Kim Jong Un to visit China, says state media",
-       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-30T08:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Kim Jong Un to visit China at Xi Jinping’s invitation amid push to strengthen ties",
-       "link": "https://timesofindia.indiatimes.com/world/china/kim-jong-un-to-visit-china-at-xi-jinpings-invitation-amid-push-to-strengthen-bilateral-ties/articleshow/136279231.cms",
-       "publishedAt": "2026-11-30T07:38+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Korea's Kim Jong Un to visit China at Xi's invite",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/north-korea-leader-kim-jong-un-to-visit-china-at-xi-jinpings-invitation/articleshow/136278786.cms",
-       "publishedAt": "2026-11-30T07:04+05:30"
-      },
-      {
-       "source": "CNN",
-       "title": "Kim Jong Un to visit China at invitation of Xi Jinping, state media says",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT3Vta29MaHA0NWwwbThXMTJsTlNSOUdhN3dSc3FoZ3dFaEJlVEo0MFdSNV9zbjVEcXVYMlpJMjlnbzg1ZmNCVzhfTmpNbGFoV3ZZZHVGbXJhUm1nQ0FmeXFHa0w2bzZuek5WZmRhYkFrNGVqcDlFTEhYNkt6SFBVdTJJZmhTSkZuandEWXp4bE1EempOZm0wWV9lY3hyZw?oc=5",
-       "publishedAt": "2026-11-30T07:31+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
-     "link": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
-     "source": "Mint",
-     "sources": [
-      "Forbes",
-      "Mint",
-      "NVIDIA Newsroom",
-      "Rediff.com",
-      "The Guardian",
-      "The New York Times",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T07:55+05:30",
-     "score": 8.21,
-     "summary": "US lawmakers will question Nvidia CEO Jensen Huang this week over allegations that advanced AI chips were smuggled into China, with concerns mounting over his knowledge of the alleged operation and its national security implications.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/Huang_Khanna_1796005260402_kVOQ_1796005268754_kxZV_3361929e-4fdc-48b0-b70d-f4829a60340c_JzEK.png",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
-       "link": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
-       "publishedAt": "2026-11-30T07:55+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Jensen Huang’s foundation gains $2.3 billion after Nvidia CEO’s return as CEO",
-       "link": "https://timesofindia.indiatimes.com/technology/tech-news/jensen-huang-and-his-wifes-foundation-donated-millions-to-vanderbilt-university-and-compute-rentals-it-gained-2-3-billion-in-less-than-24-hours-after-nvidia-founders-return-as-ceo/articleshow/136275775.cms",
-       "publishedAt": "2026-11-30T02:50+05:30"
-      },
-      {
-       "source": "Rediff.com",
-       "title": "LIVE! Without Jensen...: Trump on Nvidia CEO",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kc0JCbG1DR0x6T0ZOMlVYSDVHME5mSHBpQnlQeDhRbkF6WnEzSHI0NWNwM2tfR2t4SmNSSEJPVUh4SDFJSnp3Y0t3cFVQVDJZZTl5NDIyM043X0l2cGs5bFJHVlIzU05QeWNHd1BrRXY2Zw?oc=5",
-       "publishedAt": "2026-11-30T06:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Parliament special session LIVE: Lok Sabha to take up delimitation bill today",
-     "link": "https://www.hindustantimes.com/india-news/parliament-special-session-live-updates-delimitation-bill-women-reservation-bill-lok-sabha-rajya-sabha-rahul-gandhi-101796000693739.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Al Jazeera",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-30T08:06+05:30",
-     "score": 7.44,
-     "summary": "Parliament special session LIVE: The government is set to make a fresh attempt to push its delimitation and women's reservation proposals in Parliament on Monday, seven months after the Constitution (131st Amendment) Bill was defeated in the Lok Sabha. The special sitting begins at 11am.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/ANI-20260202483-0_1770097944505_1770097993205_1796003048865_W9QA_e639497c-e5fe-48a5-919a-68a956d78842_jiK7.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Parliament special session LIVE: Lok Sabha to take up delimitation bill today",
-       "link": "https://www.hindustantimes.com/india-news/parliament-special-session-live-updates-delimitation-bill-women-reservation-bill-lok-sabha-rajya-sabha-rahul-gandhi-101796000693739.html",
-       "publishedAt": "2026-11-30T07:20+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
-       "publishedAt": "2026-11-30T07:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Big Fan': Trump Praises PM Modi, Says He Did 'Fantastic' Job With Economy",
-     "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "RTV English",
-      "The Hindu",
-      "The Times of India",
-      "Times of India",
-      "Udayavani"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T06:57+05:30",
-     "score": 7.12,
-     "summary": "The US leader's remarks come weeks ahead of Prime Minister Modi's likely visit to the US for the G20 Summit, on the sidelines of which he and Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact.",
-     "image": "https://c.ndtvimg.com/2026-06/v4mcqjas_trump-modi_625x300_17_June_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "'Big Fan': Trump Praises PM Modi, Says He Did 'Fantastic' Job With Economy",
-       "link": "https://www.ndtv.com/world-news/big-fan-trump-praises-pm-modi-says-he-did-fantastic-job-with-economy-12394334#publisher=newsstand",
-       "publishedAt": "2026-11-30T06:57+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "India’s economy is good; I'm a big Modi fan: Trump",
-       "link": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
-       "publishedAt": "2026-11-30T05:00+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
-       "link": "https://timesofindia.indiatimes.com/india/im-a-big-modi-fan-trump-calls-pm-a-great-man-praises-indias-economy/articleshow/136277892.cms",
-       "publishedAt": "2026-11-30T04:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'I'm a big Modi fan': Trump calls PM a 'great man', praises India's economy",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzdYd0J6SWJHNjRRZW90bVdJZUVmVlhIcUttV3hIaWZ2MnM0dk14SExYc1V6UnppaXFjNlNvX2dpaVBrMUpyVDlVMlpkLVdSVXdVMG5DdEVCNGtXTUdudzNqdEp4Z1dzNnlRZXZ6MDZfX0U3cUVqSm8zbUszWmE2UGdteVNqcGEzN3EycHJIQnlTQnJTVWJNWE92VEdPdHJ2OTFXR1ZyMThKcl9qS29WTDJ4RmROS01CMWNrOFEwSFdaeTJhRDIwRTd2a3VtLWFi?oc=5",
        "publishedAt": "2026-11-30T04:56+05:30"
       }
      ]
