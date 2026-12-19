@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-19T16:07+05:30",
+ "updated": "2026-12-19T21:18+05:30",
  "hours": [
+  {
+   "hour": "2026-12-19T21:00+05:30",
+   "generatedAt": "2026-12-19T21:18+05:30",
+   "feeds": 17,
+   "headlines": 320,
+   "stories": [
+    {
+     "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Cricbuzz",
+      "ESPN India",
+      "NDTV Sports",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-19T18:28+05:30",
+     "score": 8.62,
+     "summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+     "image": "https://images.indianexpress.com/2026/12/Marco-Jansen.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+       "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+       "publishedAt": "2026-12-19T18:28+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "‘Marco Jansen left us in the lurch a bit’: Punjab Kings coach Ricky Ponting",
+       "link": "https://indianexpress.com/article/sports/cricket/ricky-ponting-marco-jansen-in-lurch-punjab-kings-ipl-retirement-11012881/",
+       "publishedAt": "2026-12-19T17:28+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Left us in the lurch': PBKS coach Ponting on Jansen's last-minute IPL withdrawal",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/left-us-in-the-lurch-pbks-coach-ricky-ponting-on-marco-jansens-last-minute-ipl-withdrawal/articleshow/136874647.cms",
+       "publishedAt": "2026-12-19T17:14+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Left us in the lurch': PBKS coach Ricky Ponting on Marco Jansen's last-minute IPL withdrawal",
+       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcDVPTFcyeEJ6TXhFWjdxcEcyY09FTWtNMklwMVQwa1hFS3B1VE5pS29FdHk3ZmRDNnBhakFOMjJzdUhCOHBodlR1Nm1rcDd5bVhLZDJtaGsxX1hKYVlWZ2xyaDZyWk5JeEY2Y0xteDBoR1N2bVlaLXJIdThfQlF0SS0yN3FMcC01QW5xUi0ySXBHMTd5UXBaNm9EUnVWX2dJeE5LNFVzd3VHZzBCdWx4dWo3dWN6dTdOVVZvQ0oxWWVlcXR4M2dZZTlWVk81LVQ5ZzM3Z1JlNmN3WUNZTWlzcldLRnVZWmFvbUpCNEczLW1NUFNNWm1YQmNVUUYtb3Z6UUtOcGJLSTJDUjA?oc=5",
+       "publishedAt": "2026-12-19T17:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US Senate to probe Trump’s decision to go to war with Iran, lawmaker says",
+     "link": "https://timesofindia.indiatimes.com/world/us/us-senate-to-probe-trumps-decision-to-go-to-war-with-iran-lawmaker-says/articleshow/136879293.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bay to Bay News",
+      "Delawareonline.com",
+      "Firstpost",
+      "Reuters",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T20:09+05:30",
+     "score": 7.86,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136879344,imgsize-56432.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "US Senate to probe Trump’s decision to go to war with Iran, lawmaker says",
+       "link": "https://timesofindia.indiatimes.com/world/us/us-senate-to-probe-trumps-decision-to-go-to-war-with-iran-lawmaker-says/articleshow/136879293.cms",
+       "publishedAt": "2026-12-19T20:09+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "US Senate to probe how Trump took US to war in Iran",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms",
+       "publishedAt": "2026-12-19T16:51+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+       "publishedAt": "2026-12-19T17:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IPL 2027 Auction: Ranking All 5 RCB Buys from Best to Worst",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFREZE5vRUlMZlpNMlJRc05sc09tYnVDekNZN2RFWVlYREZQZ3ZnbWN4cThUckhrWnhxc3VvaDVxUnpOWjc3ZGRqOThmRnJDN3Q5dWttVEl5Vzk0RE4ydTNiaF9id3h4eE5JSnhlODVac2VwbzlXX2Ytb1M4azNRRlFHenVpa3A5aFlTMXJMSjBhbVo1czg4XzEzQlgzbzBoblFpeE13Zk7SAbABQVVfeXFMTnhPT3hFLXVEZkVxU0JhUnkwOFhoNGxSNVhfMFRVSEVoc091T1pGOTdqVUd1YThIRHZVY1FrZXpKdTNWa1pDekNxV0Q1Q05RUHVDQnUtcE1MX0Z0UWMyLURub3Z0ZGFlTzV1ZXVDV3lScnh5SFBjM0kzdWJXUmxqU3VxbkctUEZVOWwzT1ljWUo2bXpPaFJWa0hIWHREN1hRY3l1ekZjN2F2MVVSTGtiM0I?oc=5",
+     "source": "CricTracker",
+     "sources": [
+      "CricTracker",
+      "Cricbuzz",
+      "Cricinfo",
+      "India Today",
+      "Inshorts",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T18:52+05:30",
+     "score": 7.7,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "CricTracker",
+       "title": "IPL 2027 Auction: Ranking All 5 RCB Buys from Best to Worst",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFREZE5vRUlMZlpNMlJRc05sc09tYnVDekNZN2RFWVlYREZQZ3ZnbWN4cThUckhrWnhxc3VvaDVxUnpOWjc3ZGRqOThmRnJDN3Q5dWttVEl5Vzk0RE4ydTNiaF9id3h4eE5JSnhlODVac2VwbzlXX2Ytb1M4azNRRlFHenVpa3A5aFlTMXJMSjBhbVo1czg4XzEzQlgzbzBoblFpeE13Zk7SAbABQVVfeXFMTnhPT3hFLXVEZkVxU0JhUnkwOFhoNGxSNVhfMFRVSEVoc091T1pGOTdqVUd1YThIRHZVY1FrZXpKdTNWa1pDekNxV0Q1Q05RUHVDQnUtcE1MX0Z0UWMyLURub3Z0ZGFlTzV1ZXVDV3lScnh5SFBjM0kzdWJXUmxqU3VxbkctUEZVOWwzT1ljWUo2bXpPaFJWa0hIWHREN1hRY3l1ekZjN2F2MVVSTGtiM0I?oc=5",
+       "publishedAt": "2026-12-19T18:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Uddhav Thackeray signals NCP (SP) exit from MVA",
+     "link": "https://economictimes.indiatimes.com/news/politics-and-nation/there-is-a-demand-not-to-have-any-ties-uddhav-thackeray-signals-ncp-sp-exit-from-mva-asks-congress-to-decide-on-alliance/articleshow/136877928.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "India Today",
+      "Telegraph India",
+      "The Economic Times",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T18:55+05:30",
+     "score": 7.68,
+     "summary": "The MVA was formed in 2019 after Pawar and Thackeray decided to join forces and then invited Congress to be part of the same",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Thackeray-s-indication-that-he-may-sever-ties-with_1797676476637_QORF.jpg",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Uddhav Thackeray signals NCP (SP) exit from MVA",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/there-is-a-demand-not-to-have-any-ties-uddhav-thackeray-signals-ncp-sp-exit-from-mva-asks-congress-to-decide-on-alliance/articleshow/136877928.cms",
+       "publishedAt": "2026-12-19T18:55+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Uddhav Thackeray hints at ending alliance with NCP-SP over delimitation bills",
+       "link": "https://www.hindustantimes.com/india-news/uddhav-thackeray-hints-at-ending-alliance-with-ncp-sp-over-delimitation-bills-101797676485282.html",
+       "publishedAt": "2026-12-19T16:04+05:30"
+      },
+      {
+       "source": "Deccan Herald",
+       "title": "Uddhav Thackeray drops hints at ending alliance with NCP (SP) over support to Delimitation Bill",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb2ZmNllSRDVUVS1NM1YtODJMTWh6YWNubENiTlZWQ0hDN0tWY3VieVlXdHg5WDVJUVBpZS16Y2tvbmJVbmFMSTdsSWYzbThMVXNlOWhMdlJlWWpoZk9UdThva2NTaDZ0bXJtSnNscG95Y2NXa2JXTTFIbWhMZ211d1FvcHBkaEtlbEV2YlhuSXJOd1ZtSHlwSWh3UFlQZjFHaEdjNFAzUDNqTGtJcnROTlRKeHZ0Zy1VbjFCN0RLM1UtUGJUWjkyZS1aZ1lvZjdfdWRlSEh2aWhfQlA2blBKanNR?oc=5",
+       "publishedAt": "2026-12-19T17:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Avengers may return, but these things won’t’: PM Modi's Marvel-themed post takes aim at naxalism, terrorism",
+     "link": "https://www.hindustantimes.com/india-news/avengers-may-return-but-these-things-won-t-pm-modis-marvel-themed-post-takes-aim-at-naxalism-terrorism-101797680863185.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "ANI News",
+      "Hindustan Times",
+      "India Today",
+      "Inshorts",
+      "NDTV",
+      "NDTV Profit",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T18:07+05:30",
+     "score": 7.66,
+     "summary": "The post mentions economic and social issues, referring to the traditional cooking methods or “chulha economy”, which PM Modi said was “reduced to ashes.”",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/modi_1797682088225_FHrm_1797682144837_rfyE_90a71ee6-a539-49c8-b0fe-fa70a61ee624_wopw.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "‘Avengers may return, but these things won’t’: PM Modi's Marvel-themed post takes aim at naxalism, terrorism",
+       "link": "https://www.hindustantimes.com/india-news/avengers-may-return-but-these-things-won-t-pm-modis-marvel-themed-post-takes-aim-at-naxalism-terrorism-101797680863185.html",
+       "publishedAt": "2026-12-19T18:07+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram",
+       "link": "https://www.ndtv.com/india-news/pm-narendra-modis-avengers-themed-post-on-instagram-endgame-for-12487258#publisher=newsstand",
+       "publishedAt": "2026-12-19T17:23+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Avengers may return, but these 11 things won't': PM Modi's Marvel-themed BJP pitch",
+       "link": "https://timesofindia.indiatimes.com/india/avengers-may-return-but-these-11-things-wont-pm-modis-marvel-themed-bjp-pitch/articleshow/136874676.cms",
+       "publishedAt": "2026-12-19T16:31+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-19T16:00+05:30",
    "generatedAt": "2026-12-19T16:07+05:30",
@@ -29317,191 +29515,6 @@
        "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
        "publishedAt": "2026-11-30T20:15+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T18:00+05:30",
-   "generatedAt": "2026-11-30T18:44+05:30",
-   "feeds": 16,
-   "headlines": 345,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "Koimoi",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-30T17:52+05:30",
-     "score": 8.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-       "publishedAt": "2026-11-30T17:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-     "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "CNN",
-      "Reuters",
-      "The Conversation",
-      "The Guardian",
-      "The Hindu",
-      "The New York Times"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T17:33+05:30",
-     "score": 8.3,
-     "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. The 81-year-old, who oversaw a campaign of police and vigilante…",
-     "image": "https://i.guim.co.uk/img/media/79e0a52bb9047e0845a924f1e8acc48f1199cf73/1638_230_4457_3567/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=dc277d3eae84c811fac73e96c2dd41e7",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-       "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-       "publishedAt": "2026-11-30T17:33+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-       "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-       "publishedAt": "2026-11-30T15:24+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Duterte ICC trial live: Former Philippines leader pleads not guilty over drug war killings",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdTR2FoUWNiN0U3WEVlMDBQa3VDX1VMRldDSHRTbHI3LTdtams0dHNuOE56NlF6Y3ZVcVc4YVJTZDJIbWNPdjdJVWVrdWlidGFNXzRQX3VkZlNJUmlNd3hocVltLWhGZUU0cDhwSG5jbGhWOVlqdXBqSlIwa0hoTmdvUTh2Z1VqWUFxVU9aVjNDUkVpUDFmMHJCYnpFLTVNZlJ2WW1SaXBHZmtJNEpsaU9R?oc=5",
-       "publishedAt": "2026-11-30T17:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
-     "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Drishti IAS",
-      "NDTV",
-      "NarendraModi.in",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T17:23+05:30",
-     "score": 8.28,
-     "summary": "Prime Minister Narendra Modi said women's reservation was a necessary reform that had to happen and that there was no question of him allowing it to be stalled",
-     "image": "https://c.ndtvimg.com/2026-11/5htrjjmr2_narendra-modi-women-mp_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
-       "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
-       "publishedAt": "2026-11-30T17:23+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: PM hosts lunch for women MPs; Kanimozhi, Sule present amid delimitation showdown",
-       "link": "https://timesofindia.indiatimes.com/india/good-food-good-conversations-on-menu-amid-delimitation-showdown-in-lok-sabha-pm-modi-hosts-lunch-for-women-mps/articleshow/136289364.cms",
-       "publishedAt": "2026-11-30T14:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "PM Modi hails India's 7.9% Q2 GDP growth",
-     "link": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "BusinessLine",
-      "NDTV",
-      "Reuters",
-      "Telegraph India",
-      "The Economic Times",
-      "The Times of India",
-      "www.pib.gov.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T17:10+05:30",
-     "score": 8.24,
-     "summary": "India's strong GDP growth has reinforced the country's position as the world's fastest-growing major economy.",
-     "image": "https://i.ndtvimg.com/i/2017-12/economy_650x400_61513152967.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "PM Modi hails India's 7.9% Q2 GDP growth",
-       "link": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms",
-       "publishedAt": "2026-11-30T17:00+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "India Records 7.9% GDP Growth In July-September Quarter, Beats Estimates",
-       "link": "https://www.ndtv.com/india-news/india-records-7-9-gdp-growth-in-july-september-quarter-beats-estimates-12396434#publisher=newsstand",
-       "publishedAt": "2026-11-30T16:43+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "India's GDP growth beats forecasts as consumers keep spending",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
-       "publishedAt": "2026-11-30T17:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Big loss for IPL': Dale Steyn reacts to Marco Jansen's shock retirement at 26",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/big-loss-for-ipl-huge-gain-for-sa-dale-steyn-reacts-to-marco-jansens-shock-retirement-at-26/articleshow/136290740.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Sportstar",
-      "Telegraph India",
-      "The Economic Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T15:44+05:30",
-     "score": 8.0,
-     "summary": "Marco Jansen has decided to retire from the Indian Premier League to prioritise his international career and personal well-being. Esteemed cricket figure Dale Steyn sees this decision as a potentially beneficial move for South African cricket. Jansen candidly shared with his fans the hurdles of balancing IPL commitments with national obligations. Additionally, former Indian cricketer Ravichandran Ashwin raised…",
-     "image": "https://static.toiimg.com/photo/msid-136290955,imgsize-687151.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Big loss for IPL': Dale Steyn reacts to Marco Jansen's shock retirement at 26",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/big-loss-for-ipl-huge-gain-for-sa-dale-steyn-reacts-to-marco-jansens-shock-retirement-at-26/articleshow/136290740.cms",
-       "publishedAt": "2026-11-30T15:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "South Africa's Marco Jansen retires from IPL",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
-       "publishedAt": "2026-11-30T13:45+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Marco Jansen retires from IPL with 'immediate effect'",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHhIbkFibHJZN01jSlZfY1ljampkTHZScW56dk0zSXg1OXM5UnRKbWxreHJCbUFJelBMQ1lNbnBJenRYUlpWdnBEaUdxdV9lUkFsX29RazZyXzVVYzRyV29mcmFreFRpUUp4U2VOMFk5Vk9FYktCVWY2RENVT1FjYmhQLWRhZy1uUm1USm90dUhqMW1veEhMZ29uQ2dMSG9VbFNHa1k4M1luZ1p3WjRSbnZWSzLSAcYBQVVfeXFMT3pjcFE5YmhTbndQdDJibW9iVlpWTUplX1JQSU5mSnpCSExKU1M5enRjQnJBaHdnaUVaQ0tFcWVOYVEyN09jdEFmT1lrYzh0NE16UEFPczdXWndEX1dmLWdhRzM4dmdQQ2hnMEwxU0ZWYlRiUFM2eXU2U1NwNFBRWlFCOVZOYlBHSnlwLUVUUThfTmczQU10RDBLcmhfc1BWa2NtVlkxeWViMDJ5enY2bWZ3c185WGxPcUxmcHhIbVFUa2JLY3VB?oc=5",
-       "publishedAt": "2026-11-30T13:59+05:30"
       }
      ]
     }
