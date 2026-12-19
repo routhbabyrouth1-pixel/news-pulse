@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-20T01:13+05:30",
+ "updated": "2026-12-20T04:25+05:30",
  "hours": [
+  {
+   "hour": "2026-12-20T04:00+05:30",
+   "generatedAt": "2026-12-20T04:25+05:30",
+   "feeds": 16,
+   "headlines": 172,
+   "stories": [
+    {
+     "title": "Vrushakarma Box Office Collection Day 16",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDBYcWhUZzVCdXlSV3JmdWdWVHk5bDBuN3BzRWoyY1dmRHFMS292bHMwdVdIQlVPYUdkQVR4X0ZPZ19hZ0dtZzNGZmNwWXFOUXdka200dmJzNVR4R3Fwb0FvZG1TclQ3NEJjWVNYaWQtY3ZZZ05nWkp4WFNIQVhNX0JCT2FSZw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Cinema Express",
+      "India News Network",
+      "Koimoi",
+      "Lensmen Reviews",
+      "Pinkvilla",
+      "Sacnilk",
+      "Telugu Cinema",
+      "TeluguOne",
+      "The Times of India",
+      "Tupaki English"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-20T01:30+05:30",
+     "score": 10.59,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Vrushakarma Box Office Collection Day 16",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDBYcWhUZzVCdXlSV3JmdWdWVHk5bDBuN3BzRWoyY1dmRHFMS292bHMwdVdIQlVPYUdkQVR4X0ZPZ19hZ0dtZzNGZmNwWXFOUXdka200dmJzNVR4R3Fwb0FvZG1TclQ3NEJjWVNYaWQtY3ZZZ05nWkp4WFNIQVhNX0JCT2FSZw?oc=5",
+       "publishedAt": "2026-12-20T01:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1hHUE5xaTFuYjBOR1FQY3ZEV201dkd2cUdYemFCVDlzTFUwRTEtTkFpdHREVjJaS1RiX3dkem5EcEJIRDdZTUc1N0NWOVBMSTlfUER3VUpNd3RGdmVJZms5RzdmdXJ0QmplNmctWjBfbnlsNzhhQ1QyNUxGZllGTWhKamxfN0RDN0FWQURkd1AxNHVkSUZQV1V4WmFhQThlck5WMl9wNlFEdm9r0gG-AUFVX3lxTE9yWWlCR29ZemFyZjJxd2FZX3VZcG45dUl0Zm54OG5ZSDF4dGMyRHAwdmQxcGZjeFpGalVGaXhSWGotT2ZFS3I1dTgzdThmYVdRakViZXQ3dFRiNnZ4LS15WDlPTHUwbmwwd3NCeWt0MDlfT2tUUzBzRGllQnU5aFFCZVZHaHdrX3BPYy1nOUdwV2lmM21KemhTNTBTcmtYWVVoNlQza0tzbDFSUDlMZ3FReXhOMVNhZjFSQjFwdGc?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "ICC",
+      "Rediff.com",
+      "Sky Sports",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T23:44+05:30",
+     "score": 7.72,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1hHUE5xaTFuYjBOR1FQY3ZEV201dkd2cUdYemFCVDlzTFUwRTEtTkFpdHREVjJaS1RiX3dkem5EcEJIRDdZTUc1N0NWOVBMSTlfUER3VUpNd3RGdmVJZms5RzdmdXJ0QmplNmctWjBfbnlsNzhhQ1QyNUxGZllGTWhKamxfN0RDN0FWQURkd1AxNHVkSUZQV1V4WmFhQThlck5WMl9wNlFEdm9r0gG-AUFVX3lxTE9yWWlCR29ZemFyZjJxd2FZX3VZcG45dUl0Zm54OG5ZSDF4dGMyRHAwdmQxcGZjeFpGalVGaXhSWGotT2ZFS3I1dTgzdThmYVdRakViZXQ3dFRiNnZ4LS15WDlPTHUwbmwwd3NCeWt0MDlfT2tUUzBzRGllQnU5aFFCZVZHaHdrX3BPYy1nOUdwV2lmM21KemhTNTBTcmtYWVVoNlQza0tzbDFSUDlMZ3FReXhOMVNhZjFSQjFwdGc?oc=5",
+       "publishedAt": "2026-12-19T23:44+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Down To Earth",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-19T23:41+05:30",
+     "score": 6.71,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+       "publishedAt": "2026-12-19T23:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+     "link": "https://www.ndtv.com/india-news/false-and-baseless-india-border-force-rebuffs-paks-civilian-killed-claim-12488444#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-19T23:19+05:30",
+     "score": 6.52,
+     "summary": "According to the BSF, around 4 am, using the darkness and dense fog for cover, the Pakistani intruder had crossed the International Boundary into Indian territory and fired on a patrol. This lead the troops to return fire and neutralise him.",
+     "image": "https://i.ndtvimg.com/i/2015-09/india-pak-international-border_650x400_71443515327.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+       "link": "https://www.ndtv.com/india-news/false-and-baseless-india-border-force-rebuffs-paks-civilian-killed-claim-12488444#publisher=newsstand",
+       "publishedAt": "2026-12-19T23:19+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "‘Intruder opened fire’: India rejects Pak’s claim over ‘civilian killing’ at border",
+       "link": "https://timesofindia.indiatimes.com/india/intruder-opened-fire-india-rejects-pakistans-claim-over-civilian-killing-at-border/articleshow/136882605.cms",
+       "publishedAt": "2026-12-19T23:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘One game at a time’: Player of the Series Rohit Sharma keen to stay in the present",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/one-game-at-a-time-player-of-the-series-rohit-sharma-keen-to-stay-in-the-present/articleshow/136881910.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Herald",
+      "Rediff.com",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-19T22:40+05:30",
+     "score": 6.42,
+     "summary": "Rohit Sharma said he would take each match as it came after India won their three-game ODI series. He scored 320 runs, including two consecutive centuries, and claimed Player of the Series. He said cricket had taught him about the game, himself and life. India rebounded after Sri Lanka chased 340 in the opener, winning the next two, while Gill and Kohli’s unbeaten stand secured the finale.",
+     "image": "https://static.toiimg.com/photo/msid-136882006,imgsize-38623.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘One game at a time’: Player of the Series Rohit Sharma keen to stay in the present",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/one-game-at-a-time-player-of-the-series-rohit-sharma-keen-to-stay-in-the-present/articleshow/136881910.cms",
+       "publishedAt": "2026-12-19T22:40+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘One game at a time’: Player of the Series Rohit Sharma keen to stay in the present",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWFhmRXlFbnVEWWFQVDlzQ0pBREhuNGhVUi1xUmppMzZ2ZmU4NjhGdUlMYUx2Tm45ZWlQVXZoYVJyTGJNdkRRNlc3N0d2TThHcUhRX19fSUx2azJfc3BxYmxQU3lDMFpUZ1lsSVo3RWEzcGZVT3JiWmF5Z3d6YmhYMkxtWlF1T25JdHlnZHRkejZSeVliN1FkWHlUdTJQaDZ4S3loYzFOLTVoMlR3czdJTnM4QTJJX0lWMW1VMGlGS0VDT2dpdmd0Rjk2MkVEd2U4b0lHM3VIZ09ranZQUDJxNXB5VEZjLW5mUEdvQ0U2aWR5eUx2VnlBcHFjbHhIQThBcl9nVnZFdw?oc=5",
+       "publishedAt": "2026-12-19T22:40+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-20T01:00+05:30",
    "generatedAt": "2026-12-20T01:13+05:30",
@@ -29314,191 +29468,6 @@
        "title": "Earthquake Magnitude 6.7 Strikes Southern Mexico",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0Y0bWVVWW1QR0Q2cThPNE5FcVFVSTZoNi1ibUV0Q244SnN1em1ZQ21BUEVGd3otUTNqWDhIOFBTWFZKaWZwdnJJNjV3SlA2MTZSekJPV2ctLWd5bklYbXdMaHFDZXNFTlNQQkpPQzh5TnJBTFB1VER2Y2N0R1FoOEJCQUx4NUtWOWtQY3BkZk5MZnPSAZgBQVVfeXFMUGowNWRVbFloRVE4TDhjTld6Q3B0LV81QXh6MkZtb2duTzhIclNDYjBoZmxDZy1Jd1JLVUZGdHhCOElheE9VNTNtZEVxZWR5cDNnM0NlN09fbUljZjJGUzNxeTdMZk9jSGcxOGdmajRWc19BUkJtTl9LYUhJeFZUMHFxV1dkYjAwSmtFbGktcTZCQV9BdV90SVc?oc=5",
        "publishedAt": "2026-11-30T19:21+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T21:00+05:30",
-   "generatedAt": "2026-11-30T21:35+05:30",
-   "feeds": 16,
-   "headlines": 320,
-   "stories": [
-    {
-     "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-     "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Business Insider",
-      "Gizmodo",
-      "Mashable",
-      "NBC News",
-      "PC Guide",
-      "PhoneArena",
-      "The Economic Times",
-      "Tom's Guide",
-      "WIRED"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-30T19:42+05:30",
-     "score": 9.78,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-       "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-       "publishedAt": "2026-11-30T18:25+05:30"
-      },
-      {
-       "source": "WIRED",
-       "title": "The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMWdjWU5uMnpraVZUeGExUTE2RFRFN2hOLWJ2MkpLS3dHYVNLQ2Y1UU9EczNDN3FqcEdvNHRMVGpiREF2WlhVTl83QlFHeDJMdmJQc1VxeFhxMUxfeThraW5QU216RFVvSGZzWTczdTN0Tzkt?oc=5",
-       "publishedAt": "2026-11-30T19:42+05:30"
-      },
-      {
-       "source": "Business Insider",
-       "title": "The best Cyber Monday headphones and earbuds deals include up to 50% off Sony, Bose, and Beats",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNiTWgzVU94SXpST1phZGs2T3Bvb0ZnbFF2czhCaGQ0VDR5b2I4bmNwZThIRFJHZzZIak1KaDBtSW5IMk9wZUlvV0JXVzNuQVVwaTFqQTFkODY5UFBKS3M1Q1JHNTdjOUFIYnJMMEJyMXZxVEVKUDJpdjdrU3lOVVZLMTM2Q2MyZkJqUGNqR3NNdmNs?oc=5",
-       "publishedAt": "2026-11-30T18:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzBMQ2FySXgwekx2Z2w3THY5bHJYb3RJd0pnR2RIcUtjR2RfcVNzMUM2b3FrbVBiRzFPYXpmcWRVdmNQbllxMFVzbU1VOEU3ZlEwSUp1eUJVLWtTblFlMG80ejdFcV8tVHFRUmJyZk4xbG9pb2pVZWgwa0pkUW42UnA4LTFsUm96V0JxdncwMHdJcklTdlJuc0ZLOXIzT3h1TExCZW0tTHlYazM5SHfSAbMBQVVfeXFMTjJfSmlQS04yYi1JN085bWZjYnBZUmpyVWEyajNYdWlQNENIZjB2NzM3VVltUkI5cmpNMEhHcGlUWkViaHo3MDNOTzQ3NUVjcXNkdGhnVkxPSF9qT3pqQldadmFKZ0NFZVl6dlIyUzlIeUlpUnFidmV4T2k1V2lRUkRJNmh4Mmx1RG1LbjNhNWlXNHg4UEZIU3lQdzZLcmxUZWRjVzBzTW5IdzVWWU93MHJLakk?oc=5",
-     "source": "CNBC",
-     "sources": [
-      "CNBC",
-      "Crude Oil Prices Today | OilPrice.com",
-      "Forex Factory",
-      "Reuters",
-      "The Hindu",
-      "The National",
-      "The Times of India",
-      "WSJ"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-30T17:47+05:30",
-     "score": 8.47,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "CNBC",
-       "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzBMQ2FySXgwekx2Z2w3THY5bHJYb3RJd0pnR2RIcUtjR2RfcVNzMUM2b3FrbVBiRzFPYXpmcWRVdmNQbllxMFVzbU1VOEU3ZlEwSUp1eUJVLWtTblFlMG80ejdFcV8tVHFRUmJyZk4xbG9pb2pVZWgwa0pkUW42UnA4LTFsUm96V0JxdncwMHdJcklTdlJuc0ZLOXIzT3h1TExCZW0tTHlYazM5SHfSAbMBQVVfeXFMTjJfSmlQS04yYi1JN085bWZjYnBZUmpyVWEyajNYdWlQNENIZjB2NzM3VVltUkI5cmpNMEhHcGlUWkViaHo3MDNOTzQ3NUVjcXNkdGhnVkxPSF9qT3pqQldadmFKZ0NFZVl6dlIyUzlIeUlpUnFidmV4T2k1V2lRUkRJNmh4Mmx1RG1LbjNhNWlXNHg4UEZIU3lQdzZLcmxUZWRjVzBzTW5IdzVWWU93MHJLakk?oc=5",
-       "publishedAt": "2026-11-30T17:47+05:30"
-      },
-      {
-       "source": "Forex Factory",
-       "title": "Reuters: Three sources said Iraq is considering suspending its OPEC membership due to disagreements with Saudi Arabia over production capacity",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWM3MDBJLXd6ZmFUOGQtRHY0d0RUaU9yNC1lQzZBRy1wUFpWeHFJZUZ6NWtkTVdCTnB6eE52ZVNQLWg4el9HSFJEQzczVkhCMFRKLW5SOTZpMl9tWTJJRmFCUUNrLW5LOFlBMzl0YTZwOGJWamFvM05jRlJIRzVwRkZZLW9qTFVJenc3Z2c1RDNuLW05aWl6M0Z2WHg1Z3FO0gGmAUFVX3lxTE8zS1JLR09ISXFvU0tCeWFiQnZ3bmFRRFRpbE9lREJaQXZxUXUtbWp3c05ZX1lkZUctVERPNXVzeXhQd3ZPcTNVNzVyU3BlUENsS3J6MFpYNTN0aEpmTWdTdW5HWUxPSGptRmw3eDRaS0Q3dU5lTUdJSlpzWXRoMUttZzhWY0ttM0RNbGNSUEJoQXpRd1EtLVV6cXk2Wkd4a1I2eUVmS0E?oc=5",
-       "publishedAt": "2026-11-30T17:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection",
-     "link": "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Business Standard",
-      "ET Retail",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T21:24+05:30",
-     "score": 8.47,
-     "summary": "The decision at Monday's board meeting is the clearest indication yet that Tata Sons is preparing to move ahead with a possible public listing, an issue that has become a point of disagreement within the group's leadership.",
-     "image": "https://c.ndtvimg.com/2026-09/0inir30c_tatas_625x300_17_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection",
-       "link": "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640#publisher=newsstand",
-       "publishedAt": "2026-11-30T19:55+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Despite Noel's dissent, Tata Sons board approves RBI listing plan",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/despite-noel-tatas-dissent-tata-sons-board-approves-plan-for-stock-market-listing-as-per-rbi-mandate/articleshow/136285169.cms",
-       "publishedAt": "2026-11-30T18:35+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Tata Son's IPO plan clears board hurdle, but Noel resists",
-       "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms",
-       "publishedAt": "2026-11-30T15:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Boycott': Malaysia threatens to pull out of 2028 Thomas & Uber Cup in India",
-     "link": "https://timesofindia.indiatimes.com/sports/badminton/prepared-to-boycott-malaysia-threatens-to-pull-out-of-2028-thomas-and-uber-cup-in-india-over-bwf-format-change/articleshow/136295574.cms",
-     "source": "Times of India",
-     "sources": [
-      "BWF",
-      "Rediff.com",
-      "Sportstar",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T17:56+05:30",
-     "score": 6.89,
-     "summary": "Malaysia has expressed strong concern over the Badminton World Federation's decision to change match formats in upcoming championships. If the BWF does not reconsider, Malaysia may boycott the 2028 Thomas and Uber Cups planned in New Delhi. Badminton Association of Malaysia president Tengku Zafrul Aziz criticised the lack of consultation regarding the new format. The revised format reduces the number of matches from…",
-     "image": "https://static.toiimg.com/photo/msid-136295799,imgsize-553049.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Boycott': Malaysia threatens to pull out of 2028 Thomas & Uber Cup in India",
-       "link": "https://timesofindia.indiatimes.com/sports/badminton/prepared-to-boycott-malaysia-threatens-to-pull-out-of-2028-thomas-and-uber-cup-in-india-over-bwf-format-change/articleshow/136295574.cms",
-       "publishedAt": "2026-11-30T17:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Prepared to boycott': Malaysia threatens to pull out of 2028 Thomas and Uber Cup in India over BWF forma",
-       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSUY0ZWgxV0x0NHF5cmVZS3A1SVdkS2NFdGliVy1kUW1Yc0pzUFB0QWp1aHBSb0Jna0cyRWhQTTRQdmtwY2xhWkhha1RsanZWMlBwaVJnSy05U2NaVTEwU2RwRHFWcHo5Z0xGa3V6ZFpTaVBWb1pFcmhVcVJBc3Z0Y3pNVXBhTldIRVExcTVxQmJPR0R4TFUzVFA2Ul8zekg1WFFwUV9Bemp6WW5MTXhBaWZTVFJ3U3o3bFV0bTFOZmdMVXAxSklndVJVcHJBNVczcko2R1hYcEdBaEFEdzdhNm0yMllTZllDV1dYWEE0a3kyQmZQenhuT1FfQ2Q4d2dyb1o3eHZIVXlSamhXandFVTdHM2x1Q29p?oc=5",
-       "publishedAt": "2026-11-30T17:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Premier League: Man City furious after VAR controversy in dramatic Arsenal draw",
-     "link": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/we-need-to-wait-for-the-apology-man-city-furious-after-var-controversy-in-dramatic-arsenal-draw/articleshow/136298029.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "ESPN India",
-      "Premier League",
-      "Sky Sports",
-      "The Guardian",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T19:18+05:30",
-     "score": 6.83,
-     "summary": "Manchester City faced controversy following their 2-2 draw against Arsenal, leading to demands for explanations from Pro Ref. City players protested against decisions, particularly a late handball appeal that was deemed not a violation. Additionally, the validity of Arsenal's equaliser and a missed red card for hair-pulling were questioned. Manager Enzo Maresca expressed frustration over recent officiating trends…",
-     "image": "https://static.toiimg.com/photo/msid-136298187,imgsize-508711.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Premier League: Man City furious after VAR controversy in dramatic Arsenal draw",
-       "link": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/we-need-to-wait-for-the-apology-man-city-furious-after-var-controversy-in-dramatic-arsenal-draw/articleshow/136298029.cms",
-       "publishedAt": "2026-11-30T19:18+05:30"
-      },
-      {
-       "source": "ESPN India",
-       "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0M4SE9pQW9VcEFHbDdjSG1WSnBLVU40a3dIaUZTSXgyZW5XZUxJZk1YMzJWYkNFZUpqU1RRRDZib09NMGZqRHBBeGlYUVZlbzJsVXhDSVpvcDRJQnk1UXFWaFVtaEtkekVXZVoxT0RPVGFaQkFBczktT0lWN3Jha1ZHVW54WFV6V2VwSVQxZFVEeXd1Rmh0ME9qaDdmZlBmSmc?oc=5",
-       "publishedAt": "2026-11-30T17:03+05:30"
       }
      ]
     }
