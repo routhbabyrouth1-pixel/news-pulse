@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-19T21:18+05:30",
+ "updated": "2026-12-20T01:13+05:30",
  "hours": [
+  {
+   "hour": "2026-12-20T01:00+05:30",
+   "generatedAt": "2026-12-20T01:13+05:30",
+   "feeds": 10,
+   "headlines": 231,
+   "stories": [
+    {
+     "title": "Sonia Gandhi voter list case: FIR over alleged electoral registration in 1980 before acquiring Indian citizenship",
+     "link": "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
+     "source": "Mint",
+     "sources": [
+      "Mint",
+      "NDTV",
+      "The Hindu"
+     ],
+     "sourceCount": 3,
+     "publishedAt": "2026-12-20T00:22+05:30",
+     "score": 3.86,
+     "summary": "The Congress accused the Narendra Modi government of attempting to defame Sonia Gandhi and described the development as political vendetta.",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/PTI12-10-2026-000098B-0_1797706068893_liVV_1797706087009_bb6o_a7d93222-33f7-414b-9add-ccd9e8421a1a_NEBL.jpg",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Sonia Gandhi voter list case: FIR over alleged electoral registration in 1980 before acquiring Indian citizenship",
+       "link": "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
+       "publishedAt": "2026-12-20T00:22+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "What's In FIR On Sonia Gandhi: 'Serial No. 388 On A 1980 Voter Roll', And A Forgery Charge",
+       "link": "https://www.ndtv.com/india-news/what-fir-against-sonia-gandhi-says-serial-number-388-on-a-1980-voter-roll-and-a-forgery-charge-12487921#publisher=newsstand",
+       "publishedAt": "2026-12-20T00:04+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
+       "link": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
+       "publishedAt": "2026-12-19T23:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Air India aircraft parts worth  ₹2.5 crore stolen, Delhi Police registers FIR",
+     "link": "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "The Economic Times",
+      "Times of India"
+     ],
+     "sourceCount": 3,
+     "publishedAt": "2026-12-19T22:49+05:30",
+     "score": 3.6,
+     "summary": "The FIR came after Air India's complaint regarding theft and unauthorised sale of their valuable aircraft engineering components.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/PTI01-31-2023-000300A-0_1676532118965_1676532118965_1797697246650_Hcig_9f3efc8f-8c15-4373-930b-d7bb2f5360cf_fd2f.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Air India aircraft parts worth  ₹2.5 crore stolen, Delhi Police registers FIR",
+       "link": "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153.html",
+       "publishedAt": "2026-12-19T22:49+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "AI files FIR over alleged theft of aircraft parts",
+       "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms",
+       "publishedAt": "2026-12-19T20:38+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Air India files police complaint over theft of aircraft parts worth Rs 2.5 crore",
+       "link": "https://timesofindia.indiatimes.com/india/air-india-files-police-complaint-over-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-against-15/articleshow/136879328.cms",
+       "publishedAt": "2026-12-19T20:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra;  BCCI, State scheme accounts hit",
+     "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "The Hindu"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-20T00:16+05:30",
+     "score": 2.84,
+     "summary": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+     "image": "https://th-i.thgim.com/public/news/national/kerala/1zstkb/article71830387.ece/alternates/LANDSCAPE_1200/cyber%20attack%20-%20reuters.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra;  BCCI, State scheme accounts hit",
+       "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+       "publishedAt": "2026-12-20T00:16+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Bank of Maharashtra faces cyberattack;  ₹92 cr siphoned, BCCI, govt scheme accounts compromised",
+       "link": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-reports-cybersecurity-incident-says-details-assessment-underway-101797690085610.html",
+       "publishedAt": "2026-12-19T19:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
+     "link": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-20T00:12+05:30",
+     "score": 2.83,
+     "summary": "Two divers were sent into the flooded section of the mine on Saturday evening to assist the operation, as efforts to install pumping equipment inside the underground passages remained challenging.",
+     "image": "https://c.ndtvimg.com/2026-12/by2ai8am3_asansol-mine-blast-ians_625x300_19_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
+       "link": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
+       "publishedAt": "2026-12-20T00:12+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday",
+       "link": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
+       "publishedAt": "2026-12-19T21:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+     "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+     "source": "The Guardian",
+     "sources": [
+      "BBC News",
+      "The Guardian"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-20T00:03+05:30",
+     "score": 2.81,
+     "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday. The Security Service of Ukraine, known as the SBU, said in a statement that the suspect had planted the…",
+     "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=140&quality=85&auto=format&fit=max&s=ff46933fec483c516366f87eb4096883",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+       "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+       "publishedAt": "2026-12-20T00:03+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-19T21:29+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-19T21:00+05:30",
    "generatedAt": "2026-12-19T21:18+05:30",
@@ -29337,184 +29499,6 @@
        "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0M4SE9pQW9VcEFHbDdjSG1WSnBLVU40a3dIaUZTSXgyZW5XZUxJZk1YMzJWYkNFZUpqU1RRRDZib09NMGZqRHBBeGlYUVZlbzJsVXhDSVpvcDRJQnk1UXFWaFVtaEtkekVXZVoxT0RPVGFaQkFBczktT0lWN3Jha1ZHVW54WFV6V2VwSVQxZFVEeXd1Rmh0ME9qaDdmZlBmSmc?oc=5",
        "publishedAt": "2026-11-30T17:03+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T20:00+05:30",
-   "generatedAt": "2026-11-30T20:33+05:30",
-   "feeds": 15,
-   "headlines": 343,
-   "stories": [
-    {
-     "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-     "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "AppleMagazine",
-      "GSMArena.com",
-      "Gizmodo",
-      "Lifehacker",
-      "Mashable",
-      "Men's Health",
-      "NBC News",
-      "PC Guide",
-      "PCMag",
-      "PhoneArena",
-      "TechRadar",
-      "The Economic Times"
-     ],
-     "sourceCount": 13,
-     "publishedAt": "2026-11-30T19:46+05:30",
-     "score": 14.05,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-       "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-       "publishedAt": "2026-11-30T18:25+05:30"
-      },
-      {
-       "source": "WIRED",
-       "title": "Save Up to 57% on the Best Cyber Monday Headphone Deals",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
-       "publishedAt": "2026-11-30T19:46+05:30"
-      },
-      {
-       "source": "Men's Health",
-       "title": "Apple Cyber Monday Deals Are Nearly Over. We Found the Real Savings on AirPods, Apple Watches and More",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUVMVmtFcU15eXFXamg5V1NFTGVISG9FbEZwX3N3UVFrVGU3aUQ5dVY2dTBSV3NHUFRQWkh2U2Q2VE95QW1BRnI4MTh3eHFUNFFEdzJzczd2Sl9QMzg1cUdkN2ItSGNDWDZvVXU2ekRQajRoWHc5WlljVDltLUVQMmV4VU56UQ?oc=5",
-       "publishedAt": "2026-11-30T18:15+05:30"
-      }
-     ]
-    },
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "Koimoi",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-11-30T18:58+05:30",
-     "score": 8.81,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-       "publishedAt": "2026-11-30T18:58+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
-     "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Reuters",
-      "The Economist",
-      "The Guardian",
-      "The Hindu",
-      "The New York Times",
-      "| International Criminal Court"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T19:03+05:30",
-     "score": 8.5,
-     "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
-     "image": "https://i.guim.co.uk/img/media/79e0a52bb9047e0845a924f1e8acc48f1199cf73/1638_230_4457_3567/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=dc277d3eae84c811fac73e96c2dd41e7",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
-       "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
-       "publishedAt": "2026-11-30T19:03+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-       "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-       "publishedAt": "2026-11-30T17:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
-     "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Deccan Herald",
-      "Drishti IAS",
-      "NDTV",
-      "NarendraModi.in",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T17:23+05:30",
-     "score": 8.22,
-     "summary": "Prime Minister Narendra Modi said women's reservation was a necessary reform that had to happen and that there was no question of him allowing it to be stalled",
-     "image": "https://c.ndtvimg.com/2026-11/5htrjjmr2_narendra-modi-women-mp_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
-       "link": "https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand",
-       "publishedAt": "2026-11-30T17:23+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: PM hosts lunch for women MPs; Kanimozhi, Sule present amid delimitation showdown",
-       "link": "https://timesofindia.indiatimes.com/india/good-food-good-conversations-on-menu-amid-delimitation-showdown-in-lok-sabha-pm-modi-hosts-lunch-for-women-mps/articleshow/136289364.cms",
-       "publishedAt": "2026-11-30T14:58+05:30"
-      },
-      {
-       "source": "Deccan Herald",
-       "title": "PM Modi meets around 25 women MPs, including Supriya Sule, Kanimozhi, over lunch",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelZTRVdzUjVmcTJ2cXpQQmRYd3Z4MFlrTk9seEFVNUdoUW9vbTg2dnhxOXZ1dXpmS0ExaEUzYnVfQVJUSGV6Z2lURnlfNkNBaU5SZWlmU0lUNi1mUUctb0t1ZVRWR28zcjByVDNwZUJtUW8xSDJPeDVNQ0drRWkxcVVlem1Ea2dmNVpEWG9FNTM?oc=5",
-       "publishedAt": "2026-11-30T15:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
-     "source": "Mashable",
-     "sources": [
-      "Apple",
-      "India Today",
-      "Mashable",
-      "Quartz",
-      "The Times of India",
-      "Traders Union"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T20:15+05:30",
-     "score": 7.45,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mashable",
-       "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
-       "publishedAt": "2026-11-30T20:15+05:30"
       }
      ]
     }
