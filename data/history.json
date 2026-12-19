@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-19T05:02+05:30",
+ "updated": "2026-12-19T10:24+05:30",
  "hours": [
+  {
+   "hour": "2026-12-19T10:00+05:30",
+   "generatedAt": "2026-12-19T10:24+05:30",
+   "feeds": 16,
+   "headlines": 186,
+   "stories": [
+    {
+     "title": "Gemini Horoscope Today: December 19, 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54c0J2MlJ0RFYxeEZMMVN4dVVSNGZ0R2JBVEc2SDlQYmM2czZjUHpZcGNUaVRNaEo2Z2xKdUhhYjdwYXVoNnlnUmJwWlZSakYxOEc1MVd2Y3NldXpTMVdBVHhiRDdUeUtJdTRSWWgxektwYVR5X3FV?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "Odisha TV",
+      "The Economic Times",
+      "The Times of India",
+      "Vogue India",
+      "YourTango",
+      "iDiva"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-19T05:50+05:30",
+     "score": 8.43,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Gemini Horoscope Today: December 19, 2026",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54c0J2MlJ0RFYxeEZMMVN4dVVSNGZ0R2JBVEc2SDlQYmM2czZjUHpZcGNUaVRNaEo2Z2xKdUhhYjdwYXVoNnlnUmJwWlZSakYxOEc1MVd2Y3NldXpTMVdBVHhiRDdUeUtJdTRSWWgxektwYVR5X3FV?oc=5",
+       "publishedAt": "2026-12-19T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US targets India-based firms in major Iran oil sanctions sweep across seven countries",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/us-targets-india-based-firms-in-major-iran-oil-sanctions-sweep-across-seven-countries/articleshow/136866745.cms",
+     "source": "Times of India",
+     "sources": [
+      "Arab News",
+      "Gulf News",
+      "News18",
+      "The Hindu",
+      "The Statesman",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T08:13+05:30",
+     "score": 8.39,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136866757,imgsize-87262.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "US targets India-based firms in major Iran oil sanctions sweep across seven countries",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/us-targets-india-based-firms-in-major-iran-oil-sanctions-sweep-across-seven-countries/articleshow/136866745.cms",
+       "publishedAt": "2026-12-19T07:08+05:30"
+      },
+      {
+       "source": "News18",
+       "title": "US Sanctions 2 Indian Firms, 3 Executives Over Iran Oil Trade In Major Seven-Country Crackdown",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3QzVEo2NE43XzBSZHhtUjBnVXh4ZDZYLXN6amVManp3TU5lY3ZsNk1MR2VfcDFtV0w4SDlfS1laZ1N0OWRRNFBTZnhhV1g0SG5VdGFPSk13dWI5UTZGTW0wWFNqTkowQmRxYXFaVDg5a1VRbDZTQXRZZ1l1YjZTRzltbWkzOWRSMkVyNXNjeGZzaWNYcmxtNEE1NjFhRzBNOTJCMmdwOF9JZ0JyNkJhQmYzTHFHUU4wNDU5Y01MRkY5SFFGTWJqWWpoX2JyUE5DTW16dkV0RnfSAd4BQVVfeXFMUFUtbVhhNVdXcUhKSVNvOFQ1LXlPa0hhMHNTQTVyY1MtQ0NuVkItSTJnYmhGSlV3RXhUY1A5RHI2RGE3SXVDalpuQ3lnUmFYVG12ci1EV0VuYVBLckhlbGo5N0tFQ3RQamVIMHZYeUtfTExaVnkzLWN5akc5dkxfZEdZblo4N2RFNFdLajN2VXRJUFJLLTZOU3RwQlhtbGx3MnJLUlplcXZaMUhiYVQwSkJVTnBDdl9LbE03SDFmSTZrUU1OVGdCUU1xbzBMQW1pbFl0LUpoaWtZZ2tlZ3Rn?oc=5",
+       "publishedAt": "2026-12-19T08:13+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "US targets India-based firms in major Iran oil sanctions sweep across seven countries",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV?oc=5",
+       "publishedAt": "2026-12-19T07:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump says he will meet Kim Jong Un next year",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/articleshow/136867408.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "K-VIBE",
+      "NDTV",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-19T08:19+05:30",
+     "score": 8.15,
+     "summary": "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about that. They make a lot of money. They can pay us.\"",
+     "image": "https://c.ndtvimg.com/2026-08/d8lobgo4_donald-trump-kim-jong-un-meeting_625x300_19_August_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Trump says he will meet Kim Jong Un next year",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/articleshow/136867408.cms",
+       "publishedAt": "2026-12-19T08:19+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Trump Says He'll Meet Next Year With Kim Jong Un",
+       "link": "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
+       "publishedAt": "2026-12-19T05:42+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
+       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGx6S2dVdUpiZVkycXQ0aDlYMFo5eG1hM1phdWZXa1pZREJQZkxTRXJRUVNZU3AzVXhMVkxhVW9TYWpYRXdKQUJ6c284MGR5VDdUTXpuTENtc0VuU1Q2eU9vbV93eXduNTZ5SWh0NHVEWXpHdTFPTzJ1d2RqRTd3UDVGd0dkVjM5NGI1Q2J2cE5fdDg3SVI0Y3ppR29EcEJYMGo5NnFkeUxMZldFZG9Makx6Z29HYkxEXzVmZTBMOFZIb1RMTml5WkV3WGozdGZXX0pWVGZfdnNaZU5NdG8yLU0wOWJTTVVGNFBPeUx4anRvS3RLaEE?oc=5",
+       "publishedAt": "2026-12-19T07:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+     "link": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+     "source": "The Hindu",
+     "sources": [
+      "BusinessLine",
+      "Moneylife",
+      "Telegraph India",
+      "The Hindu",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-19T09:52+05:30",
+     "score": 7.41,
+     "summary": "Congress calls it ‘prelude to privatisation’; party to oppose banking Bill, raise the issue of Chhattisgarh tribal protests, SIR, and inflation during the Winter Session that starts on Monday; govt. to table six other Bills",
+     "image": "https://th-i.thgim.com/public/incoming/dgd3yz/article71832493.ece/alternates/LANDSCAPE_1200/2103.i105.032_isometric_investment_horizontal_illustration.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+       "link": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+       "publishedAt": "2026-12-19T09:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Virat Kohli Gets Rs 462 Crore Offer To Play In PSL: \"Entire Amount Upfront\"",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNVdmSEdfOVd1QkNzYkdNZkVhLTF1bmE2YmhPMmNNR0k3YW5sNkVIMEE0dHAzRVBTNlFMRlNvNDYyTW1kUHlTUWlpVEw1d0I1M3dGeVJWVWx2cW5GSW0ya1RDbUc3eUl5VVVRTHhDank0WDhFcE5XQ01GZTZGdXJrWEpoWVJ2VEo4Q3ppb3NHaU10aVRfRkFHd0o0bUE5dTlkNXhkNzI1UHlILXB2TVZ4bS1Zd292M2owSE4zcGJR?oc=5",
+     "source": "NDTV Sports",
+     "sources": [
+      "Gujarat Samachar",
+      "Hindustan Times",
+      "NDTV Profit",
+      "NDTV Sports",
+      "Rediff.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-19T07:26+05:30",
+     "score": 7.01,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "NDTV Sports",
+       "title": "Virat Kohli Gets Rs 462 Crore Offer To Play In PSL: \"Entire Amount Upfront\"",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNVdmSEdfOVd1QkNzYkdNZkVhLTF1bmE2YmhPMmNNR0k3YW5sNkVIMEE0dHAzRVBTNlFMRlNvNDYyTW1kUHlTUWlpVEw1d0I1M3dGeVJWVWx2cW5GSW0ya1RDbUc3eUl5VVVRTHhDank0WDhFcE5XQ01GZTZGdXJrWEpoWVJ2VEo4Q3ppb3NHaU10aVRfRkFHd0o0bUE5dTlkNXhkNzI1UHlILXB2TVZ4bS1Zd292M2owSE4zcGJR?oc=5",
+       "publishedAt": "2026-12-19T07:26+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-19T05:00+05:30",
    "generatedAt": "2026-12-19T05:02+05:30",
@@ -29337,210 +29501,6 @@
        "title": "TVS family feud: Madras High Court grants Lakshmi Venu leave to sue brother Sudarshan Venu",
        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzhhYWlaT01iMy1qVE9uQm1lcEJGamwtMDg0ZnpoWjNqOHFsSG9xSGJTZDR3LXFmNG8xa2dKU01nVGVKeWpqN1N2aXVYenlRU1FlOU4yLXhza01NMWNZSk9LZlZwQXpQTGxaUjJzUnQ2VTVPdXJOZHY3RHJRWnVrZkpmRlJUa0tFVEFxTVlNOTM2b3FiOWE0cnhOZWVRWndzVVFwWDhkd0kxLTFlM0NYV2FEVXhHWmhEcDR0WE1CYk1RMkVQUTR5UTRsNWNRTTRsam5TR2VnQ3JoWW5zN1A4?oc=5",
        "publishedAt": "2026-11-30T11:37+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T15:00+05:30",
-   "generatedAt": "2026-11-30T15:51+05:30",
-   "feeds": 16,
-   "headlines": 345,
-   "stories": [
-    {
-     "title": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
-     "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ETLegalWorld",
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "Rising Kashmir",
-      "The Hindu",
-      "The Leaflet",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-30T15:44+05:30",
-     "score": 11.48,
-     "summary": "Samajwadi Party chief says his party is not opposed to delimitation but questions the government’s intent",
-     "image": "https://th-i.thgim.com/public/incoming/6m931n/article71760625.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000213B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
-       "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
-       "publishedAt": "2026-11-30T15:36+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Delimitation Bill LIVE updates: Akhilesh Yadav says govt's ‘goal is delimitation, not women’s reservation’ | Hindustan Times",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQzVFZTB4SFcyZldxXzFCakQ1N1h2V0NVeU0wQmQ4aUJLV3dRbmJqTHZzZG5URGQ3RXZJQVdQamplUlcxYWw5ZVBKU3QyZkZGWkZhNlRlY2FoSE1HTXNfWjFDS0Zhclp1NmpGVkVpUUIwTlNocDdMRXZDc1hWNUVQRHo3dV96NnJTYVdkdGktVnpJZ1pwS21oZHlUSVNGeFFOazRnWUt1a0tCWVUxZ2RLbFRGVFdJTnBOdUtlVXhtVWhqcjFQUHNkOG81Wk1mQVZqbEJCZ2dDRjZqZlRaWTI0OFk3NnhJVDBnTnRZX0V6VzBYMGJWZVI3YU9fSTlNTGhTOFdnd3B5THNWd9IBjwJBVV95cUxQeDNENm5YV1ZjZHM5SWpEb2ZMTGtKMEtzTURDS3pta1lweHFDOVdRLTFEd09YajUtZjA3cVRtd1I3SnJyZGVDODlXRVpJQUQ1RDN1UVFCLURkMW9uWEVxVmhLVk9TSnlpa0ZXM0VSanFYQzV5ODg3UGFWQjJjZTBZVzdpT0k4ejJiaTVhYTkyRTJkcmRpT0EwWEg0RTA0cEQwWERna3gyM3cxdTZfcGhuelZjMGJzWG5HRXF2b1NJX0pfUndITkpUbkdfaTExakhNeVJYamZ1dkFPZ0F0azlKaGdfTFJkY293ME94ajI3elVHVkI0Q21OVjNkUHFUZVU3YmJEaFdOdmhJS0JoV1M0?oc=5",
-       "publishedAt": "2026-11-30T15:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
-     "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Arab News",
-      "Hindustan Times",
-      "NDTV",
-      "PM India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T15:21+05:30",
-     "score": 8.42,
-     "summary": "Prime Minister Narendra Modi announced an ex gratia of ₹2 lakh each for the kin of the deceased and ₹50,000 each for the injured",
-     "image": "https://th-i.thgim.com/public/incoming/u4dre/article71760584.ece/alternates/LANDSCAPE_1200/20261130252L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
-       "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
-       "publishedAt": "2026-11-30T15:21+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "26 killed as bus, dumper collide head-on in Madhya Pradesh’s Satna: Police",
-       "link": "https://www.hindustantimes.com/india-news/at-least-8-killed-7-injured-as-dumper-overturns-on-bus-after-head-on-collision-in-mp-rescue-ops-on-101796023554148.html",
-       "publishedAt": "2026-11-30T13:11+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "26 killed after dumper truck overturns onto bus after collision in MP's Satna",
-       "link": "https://timesofindia.indiatimes.com/city/bhopal/several-feared-dead-as-dumper-overturns-onto-bus-after-collision-in-madhya-pradesh/articleshow/136286414.cms",
-       "publishedAt": "2026-11-30T13:08+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "At least 26 dead as dumper overturns onto bus after collision in MP's Satna",
-       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjBXT09heE1wQVRJVlN0Qk9lZ1ktWFVZamUyd0xxNUp4NEJHbk1McmxWYzlBb25QT2R2T0FSQVhDRWkzZGJaRWNEdjNURkNwU2dlQVlvWFpFNF92Rng1MUpSbzNYRmRrZ1E0Y1VGc05lbFpaekVfOGIwVGYzSS1FQzhjTC1LWGR6WDlYWGlBYXdnVUtVT1NoUkh3VThsbjlDN1RuS01VcFJFZ3R1bUFkd1ZSWXhzb3lCSWwwUi1QcWtreUJZQ2R1aERXZ2hxT0lYWWhQemx0X09qWjM1bl9LWXo1dnVHX29lcVdMZA?oc=5",
-       "publishedAt": "2026-11-30T13:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "South Africa's Marco Jansen retires from IPL",
-     "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Sportstar",
-      "Telegraph India",
-      "The Economic Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T13:45+05:30",
-     "score": 8.15,
-     "summary": "South African all-rounder Marco Jansen has announced his retirement from the Indian Premier League (IPL) with immediate effect, citing the growing difficulty of balancing international cricket commitments with the demands of the cash-rich league.",
-     "image": "https://static.toiimg.com/photo/msid-136287017,imgsize-29006.cms",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "South Africa's Marco Jansen retires from IPL",
-       "link": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms",
-       "publishedAt": "2026-11-30T13:45+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Marco Jansen announces retirement from IPL with immediate effect",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/marco-jansen-announces-retirement-from-ipl-with-immediate-effect/articleshow/136286607.cms",
-       "publishedAt": "2026-11-30T13:25+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Marco Jansen retires from IPL with 'immediate effect'",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHhIbkFibHJZN01jSlZfY1ljampkTHZScW56dk0zSXg1OXM5UnRKbWxreHJCbUFJelBMQ1lNbnBJenRYUlpWdnBEaUdxdV9lUkFsX29RazZyXzVVYzRyV29mcmFreFRpUUp4U2VOMFk5Vk9FYktCVWY2RENVT1FjYmhQLWRhZy1uUm1USm90dUhqMW1veEhMZ29uQ2dMSG9VbFNHa1k4M1luZ1p3WjRSbnZWSzLSAcYBQVVfeXFMT3pjcFE5YmhTbndQdDJibW9iVlpWTUplX1JQSU5mSnpCSExKU1M5enRjQnJBaHdnaUVaQ0tFcWVOYVEyN09jdEFmT1lrYzh0NE16UEFPczdXWndEX1dmLWdhRzM4dmdQQ2hnMEwxU0ZWYlRiUFM2eXU2U1NwNFBRWlFCOVZOYlBHSnlwLUVUUThfTmczQU10RDBLcmhfc1BWa2NtVlkxeWViMDJ5enY2bWZ3c185WGxPcUxmcHhIbVFUa2JLY3VB?oc=5",
-       "publishedAt": "2026-11-30T13:45+05:30"
-      }
-     ]
-    },
-    {
-     "title": "TVS Family Feud: Lakshmi Venu Gets Court Approval To Sue Brother Sudarshan",
-     "link": "https://www.ndtv.com/business-news/tvs-family-feud-lakshmi-venu-gets-madras-high-court-approval-to-sue-brother-sudarshan-12395715#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Business Standard",
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "Moneycontrol.com",
-      "NDTV",
-      "The News Minute",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T13:44+05:30",
-     "score": 8.15,
-     "summary": "Lakshmi has maintained that the allocation of businesses between her and her brother does not amount to a final division of the family's assets.",
-     "image": "https://c.ndtvimg.com/2026-11/tldt9dp_tvs_625x300_27_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "TVS Family Feud: Lakshmi Venu Gets Court Approval To Sue Brother Sudarshan",
-       "link": "https://www.ndtv.com/business-news/tvs-family-feud-lakshmi-venu-gets-madras-high-court-approval-to-sue-brother-sudarshan-12395715#publisher=newsstand",
-       "publishedAt": "2026-11-30T13:44+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Madras High Court allows Lakshmi Venu to sue Singapore-based brother in TVS family partition dispute",
-       "link": "https://www.hindustantimes.com/india-news/madras-high-court-allows-lakshmi-venu-to-sue-singapore-based-brother-in-tvs-family-partition-dispute-101796025041788.html",
-       "publishedAt": "2026-11-30T13:20+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "TVS family feud: Madras High Court grants Lakshmi Venu leave to sue brother Sudarshan Venu",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzhhYWlaT01iMy1qVE9uQm1lcEJGamwtMDg0ZnpoWjNqOHFsSG9xSGJTZDR3LXFmNG8xa2dKU01nVGVKeWpqN1N2aXVYenlRU1FlOU4yLXhza01NMWNZSk9LZlZwQXpQTGxaUjJzUnQ2VTVPdXJOZHY3RHJRWnVrZkpmRlJUa0tFVEFxTVlNOTM2b3FiOWE0cnhOZWVRWndzVVFwWDhkd0kxLTFlM0NYV2FEVXhHWmhEcDR0WE1CYk1RMkVQUTR5UTRsNWNRTTRsam5TR2VnQ3JoWW5zN1A4?oc=5",
-       "publishedAt": "2026-11-30T11:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
-     "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "Scroll.in",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T12:49+05:30",
-     "score": 7.25,
-     "summary": "The Bench said the court would wait for a response from the government on the challenge, followed by a detailed hearing on the issue",
-     "image": "https://th-i.thgim.com/public/incoming/txugze/article71348581.ece/alternates/LANDSCAPE_1200/Vande%20mataram.png",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
-       "link": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
-       "publishedAt": "2026-11-30T12:49+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Can't stay notification on singing of six stanzas of Vande Mataram at interim stage: SC",
-       "link": "https://www.hindustantimes.com/india-news/cant-stay-notification-on-singing-of-six-stanzas-of-vande-mataram-at-interim-stage-sc-101796018960447.html",
-       "publishedAt": "2026-11-30T11:39+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Not Inclined To Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be...",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU5wTlNjM3p5eUpWTEZhVHFsUUFSQUhrX3lBSExUekhyUWwwWFJpbTJUdnQtYVRLenBvanlfQ2xqQkVUUXEwTkhXNzVqaVIxR2Zac2ZKYkFjazM1SlVXbHR2NFZRLVo4NHpLenJiQm5BNjlIOGxiTGxWY0RWWG5SUnVwRE4xM1BpbW9IZVhnVjFWZUo4azVfNzg0ZTZMU0VCc3VSbUNQbXVsaDVOclpqUGZYRmVkSjlGNlg5c2RLVmpRNnpUNWFF0gHMAUFVX3lxTE9SMFJVMWwtb3B6emZOcHUyQ1pXMEMyNmV4bXA1NnJ5Nm1VZDg3R2hkWmZXVnlfeE01NlIzSnZEWW81YjFVU3FBNGZQZmY3QmVOZGpwNC0zbGQ5QmlyVkFsV0trRmZYWXpOWjYwUkEtZnI4bUc1WUhWaUhzRXo5dGlXcmlFZkpKZ2dQeElQWTYtUDhQQWVOWlRDcy16d2R0a3JHeDhkZzFhdE13eWhzbEJacGdGRnhEZHhEd2dTMEpXQUU5QkRtOGttSWFfaQ?oc=5",
-       "publishedAt": "2026-11-30T11:22+05:30"
       }
      ]
     }
