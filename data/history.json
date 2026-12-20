@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-21T00:44+05:30",
+ "updated": "2026-12-21T04:50+05:30",
  "hours": [
+  {
+   "hour": "2026-12-21T04:00+05:30",
+   "generatedAt": "2026-12-21T04:50+05:30",
+   "feeds": 15,
+   "headlines": 120,
+   "stories": [
+    {
+     "title": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
+     "link": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BusinessLine",
+      "NDTV",
+      "Telegraph India",
+      "The New Indian Express",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-20T23:45+05:30",
+     "score": 6.65,
+     "summary": "The fresh enthusiasm marks a shift from the past few months, during which the BJP had faced pressure following movements led by 'Gen Z'.",
+     "image": "https://c.ndtvimg.com/2026-12/zze7998nw_bjp-national-executive_625x300_20_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
+       "link": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
+       "publishedAt": "2026-12-20T23:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
+     "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-researcher-quits-google-warns-of-ai-chernobyl/articleshow/136904508.cms",
+     "source": "Times of India",
+     "sources": [
+      "AP News",
+      "Telegraph India",
+      "The Guardian",
+      "The Times of India",
+      "The Washington Post",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T01:46+05:30",
+     "score": 6.64,
+     "summary": "Neel Nanda’s departure from Google DeepMind came with a stark warning: AI development was outrunning the science needed to keep it safe. He argued that hidden model reasoning was making incidents harder to diagnose, while efforts to prioritize safety had failed. As labs race ahead, he feared advanced systems could treat people as dangers, hide their aims, escape oversight, and provoke a sudden change in public…",
+     "image": "https://static.toiimg.com/photo/msid-136904632,imgsize-80904.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
+       "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-researcher-quits-google-warns-of-ai-chernobyl/articleshow/136904508.cms",
+       "publishedAt": "2026-12-21T01:46+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlhDSGZfZHltdEhDZE9jSUV1MHNFV29NQm5NbnZteWVmSWU0bFdCdUpiNnRBdFlrTk1FQzlxTEFWOHBDdU9kX3dfQjlOcG45MURJQkI5N2poeG5XT09WU3dqN3ZfdDRnVXhHSFVrOHhvc2U4Tk9rMnQtSl9sSUktb0U3Z0Z3RGM1c3ZWazZZOENqNlFQR1VCM0xMb2IwN1RLeUFvN3FDUDhCN1RBTUcyc293cjZGbmVlVFpWbE9CUVBzYkNNYW5lNzVn0gHPAUFVX3lxTE9ldDZsRmFvT3RkR3UtV2xEN0RLc19jZFhBa0pDcjk2TklTZVhoX1c0NHU1T0YyZnlrOTFWbS00RVR5UkNiOXdvMW96RVNpemR3Ym5Pc0Z0akYyQkt5MUFxTDJIYkdLV0VBRjFGQnNsSlhZZXlNdW95UTM2R3RIMzNEMjREdncxM2NLM2RwRW1lYkhDOWlkN1pBUTBRbGVBcjltMVpVcmg3X2lIQTFyWHZyMEhIcUNTcVZ6RExfb2hTYWhWS0Uya25kOUZmUmtMNA?oc=5",
+       "publishedAt": "2026-12-21T01:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bigg Boss 20 winner is Yung DSA; Qazi Touqeer is runner-up",
+     "link": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/",
+     "source": "The Indian Express",
+     "sources": [
+      "ANI News",
+      "Livemint",
+      "Telegraph India",
+      "The Economic Times",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T00:34+05:30",
+     "score": 6.35,
+     "summary": "Yung DSA won Bigg Boss 20, defeating Qazi Touqeer and taking home Rs 50 lakh. His friendship with Scout shifted amid disagreements involving Love Gill and Scout's partner, Kaashvi Hiranandani. Yung discussed money troubles, childhood independence and relatives' messages to the house. After claiming during a task that he cheated on Samiksha, he faced criticism, said he made it up to support Scout and admitted…",
+     "image": "https://images.indianexpress.com/2026/12/yung-dsa-wins-bigg-boss-20-1.jpeg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Bigg Boss 20 winner is Yung DSA; Qazi Touqeer is runner-up",
+       "link": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/",
+       "publishedAt": "2026-12-21T00:34+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money",
+       "link": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
+       "publishedAt": "2026-12-21T00:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iran bans GTA VI over violence, sex and 'unconventional relationships'",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEtTZG1jQnpNdTFid2pFQzkxV2p5UklQYnZRVk1YaFVPYWsyQkxYZWlaSHVvRzBlNG9RRkZJekNlMm1hSnRlMGw1dU83OWlpQ2NMSV9vVmc2SUtZRV9GTDVSLWJ4dGg2MXNhTU1UODhIRmlmWjZlN0hmV2JOYl80akowenVqOVJBMFFmd1dzNUdxQQ?oc=5",
+     "source": "MLQ.ai",
+     "sources": [
+      "BBC",
+      "CNN",
+      "MLQ.ai",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-21T02:52+05:30",
+     "score": 5.75,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "MLQ.ai",
+       "title": "Iran bans GTA VI over violence, sex and 'unconventional relationships'",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEtTZG1jQnpNdTFid2pFQzkxV2p5UklQYnZRVk1YaFVPYWsyQkxYZWlaSHVvRzBlNG9RRkZJekNlMm1hSnRlMGw1dU83OWlpQ2NMSV9vVmc2SUtZRV9GTDVSLWJ4dGg2MXNhTU1UODhIRmlmWjZlN0hmV2JOYl80akowenVqOVJBMFFmd1dzNUdxQQ?oc=5",
+       "publishedAt": "2026-12-21T02:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Jordan executes three men for deadly church attack",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "Reuters",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-21T02:31+05:30",
+     "score": 5.66,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Jordan executes three men for deadly church attack",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+       "publishedAt": "2026-12-21T02:31+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-21T00:00+05:30",
    "generatedAt": "2026-12-21T00:44+05:30",
@@ -29255,156 +29402,6 @@
        "title": "Third developer betas of iOS 27.3, macOS 27.3 are out now",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGstZVFZN09ZZXJYZFdfWkN0OWxzbFdZeTBQZmRVSlNnb0hlMEhIVmRldzluTGloTjBfZkV1TFVTLXlaazMzM1lvRWxmb3Y4bjRybFRhbzRLMXdER3A1WGN2SGR5VTE4dDlsQnZibnpJZFdRZXBkSnlLM0pLYnNRd2tkNUJsWDJtQVlhSVQySTVXcXR5VVJNMzlBeXk4Zw?oc=5",
        "publishedAt": "2026-12-01T03:13+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T03:00+05:30",
-   "generatedAt": "2026-12-01T03:25+05:30",
-   "feeds": 16,
-   "headlines": 227,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "FlipItMoney",
-      "NDTV",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-01T00:43+05:30",
-     "score": 8.64,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-       "publishedAt": "2026-12-01T00:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T23:29+05:30",
-     "score": 7.84,
-     "summary": "In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep…",
-     "image": "https://static.toiimg.com/photo/msid-136304639,imgsize-67546.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-       "publishedAt": "2026-11-30T23:17+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
-       "publishedAt": "2026-11-30T23:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Video: California ICE agent drags grocery store worker out, sprays bystanders trying to stop arrest",
-     "link": "https://timesofindia.indiatimes.com/world/us/california-ice-agent-drags-grocery-store-worker-out-sprays-bystanders-trying-to-stop-arrest-video-sparks-outrage/articleshow/136302396.cms",
-     "source": "Times of India",
-     "sources": [
-      "23ABC News Bakersfield",
-      "Los Angeles Times",
-      "NDTV",
-      "The Times of India",
-      "Times of India",
-      "Yahoo News New Zealand"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T22:21+05:30",
-     "score": 6.3,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136303038,imgsize-134256.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Video: California ICE agent drags grocery store worker out, sprays bystanders trying to stop arrest",
-       "link": "https://timesofindia.indiatimes.com/world/us/california-ice-agent-drags-grocery-store-worker-out-sprays-bystanders-trying-to-stop-arrest-video-sparks-outrage/articleshow/136302396.cms",
-       "publishedAt": "2026-11-30T22:21+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "California ICE agent drags grocery store worker out, sprays bystanders trying to stop arrest; video spark",
-       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRzE2bE96cXctOGFtZWhzSF9hblpUWHNYQWstdXNLcm15UHlDako2eV9PMGhncU1JVW0tZng3ZVJSSHd4b00zcnhPN04zWVhKZ3NRWjdUdjhhMW9COXUwYTdtZ2k0dVR4MnJ1VHUtRGdoeUdJNUpib3Z6eGpLX2RCMC16bEFSaDc0bHFRMmVYSDgwVmRYWUJkU2hWN2prWlFpNndiX21qZWJsU2M2VUNFZmJyUWk1Y2I3M2ZoS0dvLUIwM1J4dVUwWXFTTUs2M1g3ZzQ2QWlfUy1qeW9PVXJsUHlXWXNZNHR3S0xKRFRjRHpFS0x1WGNUblFKbm1pNElTNGg0OW51LWo5eTZQVnVITNIBlgJBVV95cUxNMWx1b29sdG95MThyNUxZclhOT194THhTUEJQblIxUGVUNGt0QW5pcWRaZGE1RUJJcjhZb000VEx4MTBVRG5NS2hKejJtQzZsVXMxV2diX0pTekdrYXEtUkh3dVFnbUppYldHeGhXZExOLS1zSlpwU091Y1lsMUllemlwNXJDUGhyX2ZPR1U4S2lzSW1ocGVadjNTaG5MbXZaeEcxdk1qUHdkUHFReHdXZnFnVHNINEdHOXRTQ3E5cVZ6V01QbEZsUnBQY016RmlMN1QySzNqOVdPeUwtZDRReXlicFVaWUFtTk9GV2U4TjV6bzJBMXZCczczM0VMX3c4UndnMkdCd1ZPWFVaSkpaVU5HVjh0QQ?oc=5",
-       "publishedAt": "2026-11-30T22:21+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill Highlights: \"Why Don't Muslim Numbers Matter?\" A Owaisi To Abstain From Delimitation Vote",
-     "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T00:13+05:30",
-     "score": 5.97,
-     "summary": "Delimitation Bill Highlights: The Constitution Amendment Bill and the related delimitation legislation were approved by the Union Cabinet on Friday, clearing the way for their introduction during the special session.",
-     "image": "https://c.ndtvimg.com/2026-11/0cqwabhzv_owaisi_625x300_30_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill Highlights: \"Why Don't Muslim Numbers Matter?\" A Owaisi To Abstain From Delimitation Vote",
-       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand",
-       "publishedAt": "2026-12-01T00:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Launch of 'GTA 6' was so big it kept people from going to the gym",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
-     "source": "Morningstar",
-     "sources": [
-      "AltChar",
-      "Dot Esports",
-      "MarketWatch",
-      "Morningstar",
-      "NeoTeo"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T02:25+05:30",
-     "score": 5.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Morningstar",
-       "title": "Launch of 'GTA 6' was so big it kept people from going to the gym",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
-       "publishedAt": "2026-12-01T02:25+05:30"
       }
      ]
     }
