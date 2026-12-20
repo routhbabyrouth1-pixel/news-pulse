@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-20T04:25+05:30",
+ "updated": "2026-12-20T07:17+05:30",
  "hours": [
+  {
+   "hour": "2026-12-20T07:00+05:30",
+   "generatedAt": "2026-12-20T07:17+05:30",
+   "feeds": 17,
+   "headlines": 99,
+   "stories": [
+    {
+     "title": "Ramayana Box Office Collection Day 46",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXFrbWh2SUx5UmFZNXV4UE9Cb09yTFRRM2pNbFZfbmIwcUtEenBCbzhsX19wckljTmpwdXoxMGJwdWp0MXdRRmF5aXFYNVlRRG9nTnlPaTRMa1lMTkxKNlg5bFcxZ0ljWm9OSUJFMHlDUGRBWDNyYWpQc0JMXzNVaS1sWDVVZ2FSV0xF?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "India News Network",
+      "Koimoi",
+      "MissMalini",
+      "NDTV",
+      "Pinkvilla",
+      "Sacnilk",
+      "Telugu Cinema",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-20T04:36+05:30",
+     "score": 8.65,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Ramayana Box Office Collection Day 46",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXFrbWh2SUx5UmFZNXV4UE9Cb09yTFRRM2pNbFZfbmIwcUtEenBCbzhsX19wckljTmpwdXoxMGJwdWp0MXdRRmF5aXFYNVlRRG9nTnlPaTRMa1lMTkxKNlg5bFcxZ0ljWm9OSUJFMHlDUGRBWDNyYWpQc0JMXzNVaS1sWDVVZ2FSV0xF?oc=5",
+       "publishedAt": "2026-12-20T04:36+05:30"
+      }
+     ]
+    },
+    {
+     "title": "ADKR vs GG, Final, International League T20 2026 - Commentary",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1dnaFFsR2tDb2V0NmpyMWRZX29vbF95Vmd3X3hMRUhQVG1ld3FWNVF3dGlzSTgyVzdpdjRudUZxVHQza0FodDZEOGZvNHJyNHBkQkVleTZZaGhpcTl4T2VzTUF3LUEtLS1FQnpzbnBaaUdCSjdhNFhvUm1iQ0YyYU9waC1JbG9waUhKZjhBbzVSUmtvQ0dwXy1nU1NYMk0?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Betfair",
+      "CricTracker",
+      "Cricbuzz",
+      "Cricket World",
+      "Khaleej Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-20T05:52+05:30",
+     "score": 5.98,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "ADKR vs GG, Final, International League T20 2026 - Commentary",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1dnaFFsR2tDb2V0NmpyMWRZX29vbF95Vmd3X3hMRUhQVG1ld3FWNVF3dGlzSTgyVzdpdjRudUZxVHQza0FodDZEOGZvNHJyNHBkQkVleTZZaGhpcTl4T2VzTUF3LUEtLS1FQnpzbnBaaUdCSjdhNFhvUm1iQ0YyYU9waC1JbG9waUhKZjhBbzVSUmtvQ0dwXy1nU1NYMk0?oc=5",
+       "publishedAt": "2026-12-20T05:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google Search sign-in requirement and limited results",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlJZUEN2bi1VbFRwY1pINHloRlRlT0p6TUpyLVllbUJ0UV9KSUx6RHhDVDVJWjJLQUxzLWpHTUdyM2tfZ1pUWWJrYnM1UDZWbjRIUzVxMEUzckl6ZVVWQnA4WWhBZkJPNlE3VGtFX21uUDhpNndHM2t4T3BUX1g3NjFNeHdoNTNvX19pbXR0QmxaZTNLd2l6bmdBUFNGb0JPRmpJa2MwSTdPSnNVUS1YNV83S3BrUkg0c01DdHd3?oc=5",
+     "source": "KarloBag.eu",
+     "sources": [
+      "Android Authority",
+      "KarloBag.eu",
+      "Search Engine Journal",
+      "Search Engine Roundtable",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-20T05:38+05:30",
+     "score": 5.8,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "KarloBag.eu",
+       "title": "Google Search sign-in requirement and limited results",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlJZUEN2bi1VbFRwY1pINHloRlRlT0p6TUpyLVllbUJ0UV9KSUx6RHhDVDVJWjJLQUxzLWpHTUdyM2tfZ1pUWWJrYnM1UDZWbjRIUzVxMEUzckl6ZVVWQnA4WWhBZkJPNlE3VGtFX21uUDhpNndHM2t4T3BUX1g3NjFNeHdoNTNvX19pbXR0QmxaZTNLd2l6bmdBUFNGb0JPRmpJa2MwSTdPSnNVUS1YNV83S3BrUkg0c01DdHd3?oc=5",
+       "publishedAt": "2026-12-20T05:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Maharashtra won’t probe 1,200-acre lease to Supriya Sule’s son-in-law’s firm",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1VLV0hvN3Z0Z2FhQlE3MGRqb05BNXR1RFpucWpDS0NOMS1NMU9TSWpudHc1RWMyaXR1bWtIQnpIWEYyTzR0ZjllSFhocWRJUG9qbURuaUxSU0puTGVXcVQ0YTVLV2hFeDlmQWp0MjF2bWY4X0FvMkhIcjBoSThXVG90ZkNkUUVWWlk0LUtNam9oRFpsbHV6bDNnSU1zbXFXd1Q4aE5OLVJWVE9lVURJZDhPcDdtc0I3RFZYdtIBwwFBVV95cUxPOFBpZm00X3lVaHd1elZIMldMd1d6WERFMElybHNSc2pHQ2pfY2tqM0lwUnBMZG5Ubmpza29DRUhMdWxVY0NoblJpMHdGcnlodmJyRkctdmVZWE1jWktKZkliOEtBZFJwRzBhTVViZWNhUlNFYngzVU1fYVdRSkh5MmVndGV0dzVsZ19tanVYcnBaRnlILXVZUnpJSDhOVWRDbXhqc1kwbTFxQlF2M3U5M2U3aDhLYkZxdWFRSnc3REM5dUk?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "CNBC TV18",
+      "NewsGram",
+      "PropNewsTime",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-20T04:46+05:30",
+     "score": 5.62,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Maharashtra won’t probe 1,200-acre lease to Supriya Sule’s son-in-law’s firm",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1VLV0hvN3Z0Z2FhQlE3MGRqb05BNXR1RFpucWpDS0NOMS1NMU9TSWpudHc1RWMyaXR1bWtIQnpIWEYyTzR0ZjllSFhocWRJUG9qbURuaUxSU0puTGVXcVQ0YTVLV2hFeDlmQWp0MjF2bWY4X0FvMkhIcjBoSThXVG90ZkNkUUVWWlk0LUtNam9oRFpsbHV6bDNnSU1zbXFXd1Q4aE5OLVJWVE9lVURJZDhPcDdtc0I3RFZYdtIBwwFBVV95cUxPOFBpZm00X3lVaHd1elZIMldMd1d6WERFMElybHNSc2pHQ2pfY2tqM0lwUnBMZG5Ubmpza29DRUhMdWxVY0NoblJpMHdGcnlodmJyRkctdmVZWE1jWktKZkliOEtBZFJwRzBhTVViZWNhUlNFYngzVU1fYVdRSkh5MmVndGV0dzVsZ19tanVYcnBaRnlILXVZUnpJSDhOVWRDbXhqc1kwbTFxQlF2M3U5M2U3aDhLYkZxdWFRSnc3REM5dUk?oc=5",
+       "publishedAt": "2026-12-20T04:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Arab News",
+      "Crude Oil Prices Today | OilPrice.com",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-20T02:39+05:30",
+     "score": 5.36,
+     "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+       "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+       "publishedAt": "2026-12-20T01:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-20T04:00+05:30",
    "generatedAt": "2026-12-20T04:25+05:30",
@@ -29258,216 +29394,6 @@
        "title": "California ICE agent drags grocery store worker out, sprays bystanders trying to stop arrest; video spark",
        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRzE2bE96cXctOGFtZWhzSF9hblpUWHNYQWstdXNLcm15UHlDako2eV9PMGhncU1JVW0tZng3ZVJSSHd4b00zcnhPN04zWVhKZ3NRWjdUdjhhMW9COXUwYTdtZ2k0dVR4MnJ1VHUtRGdoeUdJNUpib3Z6eGpLX2RCMC16bEFSaDc0bHFRMmVYSDgwVmRYWUJkU2hWN2prWlFpNndiX21qZWJsU2M2VUNFZmJyUWk1Y2I3M2ZoS0dvLUIwM1J4dVUwWXFTTUs2M1g3ZzQ2QWlfUy1qeW9PVXJsUHlXWXNZNHR3S0xKRFRjRHpFS0x1WGNUblFKbm1pNElTNGg0OW51LWo5eTZQVnVITNIBlgJBVV95cUxNMWx1b29sdG95MThyNUxZclhOT194THhTUEJQblIxUGVUNGt0QW5pcWRaZGE1RUJJcjhZb000VEx4MTBVRG5NS2hKejJtQzZsVXMxV2diX0pTekdrYXEtUkh3dVFnbUppYldHeGhXZExOLS1zSlpwU091Y1lsMUllemlwNXJDUGhyX2ZPR1U4S2lzSW1ocGVadjNTaG5MbXZaeEcxdk1qUHdkUHFReHdXZnFnVHNINEdHOXRTQ3E5cVZ6V01QbEZsUnBQY016RmlMN1QySzNqOVdPeUwtZDRReXlicFVaWUFtTk9GV2U4TjV6bzJBMXZCczczM0VMX3c4UndnMkdCd1ZPWFVaSkpaVU5HVjh0QQ?oc=5",
        "publishedAt": "2026-11-30T22:21+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-11-30T22:00+05:30",
-   "generatedAt": "2026-11-30T22:37+05:30",
-   "feeds": 16,
-   "headlines": 304,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "IMDb",
-      "Koimoi",
-      "NDTV",
-      "Pinkvilla",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-11-30T22:11+05:30",
-     "score": 13.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-       "publishedAt": "2026-11-30T22:11+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Gunmaaster G9 Box Office Day 2: Grows By 19% On Saturday, Becomes Highest-Grossing Collaboration Between Emraan Hashmi & Aditya Datt",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZMGpNcW1zNVFlSU5PZEluZGlWU1lrYTRZdDNGd2wzMk9jNVByN2UzMExfQk9FLVBKQTlzbFEwc1Q2Q3lSYlIzMWxSa19EWmN1TU9NTzZPMG90TC1ndkVOeDhn?oc=5",
-       "publishedAt": "2026-11-30T21:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-     "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Gizmodo",
-      "Lifehacker",
-      "Mashable",
-      "NBC News",
-      "PC Guide",
-      "The Economic Times",
-      "Ubergizmo",
-      "WIRED",
-      "شبكة تواصل الإخبارية"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-11-30T19:42+05:30",
-     "score": 9.59,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Using AI for Cyber Monday? Don't fall for fake deals",
-       "link": "https://economictimes.indiatimes.com/world/us/more-than-half-of-shoppers-are-using-ai-for-cyber-monday-how-to-make-it-find-real-deals-not-fake-ones/articleshow/136296088.cms",
-       "publishedAt": "2026-11-30T18:25+05:30"
-      },
-      {
-       "source": "WIRED",
-       "title": "The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMWdjWU5uMnpraVZUeGExUTE2RFRFN2hOLWJ2MkpLS3dHYVNLQ2Y1UU9EczNDN3FqcEdvNHRMVGpiREF2WlhVTl83QlFHeDJMdmJQc1VxeFhxMUxfeThraW5QU216RFVvSGZzWTczdTN0Tzkt?oc=5",
-       "publishedAt": "2026-11-30T19:42+05:30"
-      },
-      {
-       "source": "شبكة تواصل الإخبارية",
-       "title": "Cyber Monday ends soon: 5 headphone deals worth grabbing before the sale is over",
-       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jYjNaeGhWVGxHSTZMYnBoUGxaMzZDWkRIdUlhU2hGeW5pejk0MUVySjhIdTloV0tnc1k1M1pxejVrQnZjdnNDZVdpTWVGcC1UdDNV?oc=5",
-       "publishedAt": "2026-11-30T17:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Tata Sons Board Meeting Highlights: Tata Sons Board Backs Listing Plan Despite Noel Tata's Dissent",
-     "link": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Business Standard",
-      "ET Retail",
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T21:25+05:30",
-     "score": 9.3,
-     "summary": "The decision at Monday's board meeting is the clearest indication yet that Tata Sons is preparing to move ahead with a possible public listing.",
-     "image": "https://c.ndtvimg.com/2026-11/9dw18qnae_tata_625x300_30_November_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Tata Sons Board Meeting Highlights: Tata Sons Board Backs Listing Plan Despite Noel Tata's Dissent",
-       "link": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434#publisher=newsstand",
-       "publishedAt": "2026-11-30T21:25+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Despite Noel's dissent, Tata Sons board approves RBI listing plan",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/despite-noel-tatas-dissent-tata-sons-board-approves-plan-for-stock-market-listing-as-per-rbi-mandate/articleshow/136285169.cms",
-       "publishedAt": "2026-11-30T18:35+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Tata Sons’ board approves proposal to list company despite Noel Tata's opposition: Report",
-       "link": "https://www.hindustantimes.com/india-news/tata-sons-board-votes-in-favour-of-ipo-tata-trusts-noel-tata-101796036140213.html",
-       "publishedAt": "2026-11-30T16:56+05:30"
-      },
-      {
-       "source": "Business Standard",
-       "title": "Tata Sons board backs listing; Noel opposes resolution in marathon meeting",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0Y3VXhKRk1Cc1pCVDdDTjUxOU0wQkxYelZhRG9fYm04MkJzU1I4XzlELXkzWFR1dlZXSnJ2czc3ZWtXVC1RMVFMMDAyLWQ3RmJlX2FfUUdVTG81ZC0yQkQyUFNtY0l6eGhnbkZ2TTJudTVPV0lrVHd4VF96TFR3dnZjY0pUdE55VFdwQWlNbmJqYzNYdG90c2dBQkNEd29WYUhxTmdyNU5aYVh4aWg3aloxV2hHY25ROGI1VlFSWUlYeFJkT0UzWFdoakJTUdIB0wFBVV95cUxNN1hTSFcxMklqS0lzY0hVQ0lSNUxiZzJLc2tKSFhtSEVBaUVuR0dKbWpZdzhQZUZrVnZBa2RXZzZDRURqREpBSTVkUGg3TVJ4Y3RXU2dqU0VWYjIwZXlkYS01NWpna08tYTZ0bGxiZjBEeFRreXpRSGVTZHgyeDF6QUwtdjRyTG5oX1FEMzZoSUFJcWhMVGRzdERVdDA3RHZRR252UFFhS0VMYlpZLTI3OG8tZUFIVFJ2TmxWS3MyVHFUalg2QWJiSWFXbm9LZ2NuUjhB?oc=5",
-       "publishedAt": "2026-11-30T16:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-     "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "CNN",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T21:12+05:30",
-     "score": 7.81,
-     "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-       "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-30T21:12+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "French Court Upholds Ex-President Sarkozy's 5-Year Sentence In Libya Funding Case",
-       "link": "https://www.ndtv.com/world-news/french-court-upholds-ex-president-nicolas-sarkozys-5-year-sentence-in-libya-funding-case-12397448#publisher=newsstand",
-       "publishedAt": "2026-11-30T20:12+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-       "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-       "publishedAt": "2026-11-30T19:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "6.8 Magnitude Earthquake Hits Southern Mexico, No Damage Reported",
-     "link": "https://www.ndtv.com/world-news/6-8-magnitude-earthquake-hits-southern-mexico-no-damage-reported-12397911#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "CGTN",
-      "CNN",
-      "Forex Factory",
-      "NDTV",
-      "Reuters",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-11-30T20:43+05:30",
-     "score": 7.75,
-     "summary": "The quake was strongly felt in the city of San Cristobal de las Casas in Chiapas, an AFP journalist reported.",
-     "image": "https://c.ndtvimg.com/2026-11/d8cebqudx_mexico_625x300_30_November_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "6.8 Magnitude Earthquake Hits Southern Mexico, No Damage Reported",
-       "link": "https://www.ndtv.com/world-news/6-8-magnitude-earthquake-hits-southern-mexico-no-damage-reported-12397911#publisher=newsstand",
-       "publishedAt": "2026-11-30T20:43+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Watch: Panic spreads as 6.8 magnitude earthquake strikes Mexico",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-panic-spreads-as-6-8-magnitude-earthquake-strikes-mexico/articleshow/136299484.cms",
-       "publishedAt": "2026-11-30T20:06+05:30"
-      },
-      {
-       "source": "Forex Factory",
-       "title": "Earthquake Magnitude 6.7 Strikes Southern Mexico",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0Y0bWVVWW1QR0Q2cThPNE5FcVFVSTZoNi1ibUV0Q244SnN1em1ZQ21BUEVGd3otUTNqWDhIOFBTWFZKaWZwdnJJNjV3SlA2MTZSekJPV2ctLWd5bklYbXdMaHFDZXNFTlNQQkpPQzh5TnJBTFB1VER2Y2N0R1FoOEJCQUx4NUtWOWtQY3BkZk5MZnPSAZgBQVVfeXFMUGowNWRVbFloRVE4TDhjTld6Q3B0LV81QXh6MkZtb2duTzhIclNDYjBoZmxDZy1Jd1JLVUZGdHhCOElheE9VNTNtZEVxZWR5cDNnM0NlN09fbUljZjJGUzNxeTdMZk9jSGcxOGdmajRWc19BUkJtTl9LYUhJeFZUMHFxV1dkYjAwSmtFbGktcTZCQV9BdV90SVc?oc=5",
-       "publishedAt": "2026-11-30T19:21+05:30"
       }
      ]
     }
