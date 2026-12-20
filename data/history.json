@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-20T19:50+05:30",
+ "updated": "2026-12-21T00:44+05:30",
  "hours": [
+  {
+   "hour": "2026-12-21T00:00+05:30",
+   "generatedAt": "2026-12-21T00:44+05:30",
+   "feeds": 16,
+   "headlines": 247,
+   "stories": [
+    {
+     "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
+     "source": "Variety",
+     "sources": [
+      "CNN",
+      "Deadline",
+      "Telegraph India",
+      "The Guardian",
+      "The Hollywood Reporter",
+      "The Indian Express",
+      "The New York Times",
+      "Variety"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-20T22:53+05:30",
+     "score": 10.19,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Variety",
+       "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
+       "publishedAt": "2026-12-20T22:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bigg Boss 20 Winner LIVE Updates: Yung DSA is the winner of Salman Khan’s show; Qazi Touqeer is runner-up",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHdNYW1SWnFyak03Mng4dDhaN1hEa0xuaTJzY3ozNGI5eml2blplVENGanB5aTFBeV9UNU5YU3NSZGo2QWVyMlh2TVQtR3Fua0lndEVwMDlPa1RYc2NLYTVnZjFSRGlqZ2pCWm9HTGlYRXljYnRfWVMtLUtCanlENF8zTG5wakloMk1hVVljemxUNjhpQXJ0MUM5Z0R5QW9SSjdKS256X1Bub2dUeERya25aOUpGT2tiTEtNVjVwT2RoTWVsbDY1REJvZmlMd9IB1AFBVV95cUxOZVNnRHRFQ1R0TWhwYmRZeTRCSW9iU3V6dHRjQ1VLRWFIa2FJdThXVVg4cGNoLXNTY2ctT0FqaWM1U3pkNzRiTDRLNE9BM2gxTGNVRzlHWDhFQ0VWeUcxazFreFd3MVRCcGZIZjduSmNfSHV0TDlDVHFDbkdvdGJMMkprdk1zNVdSOU5rRTZLbjhTaWx6cU9SbFNhNV9LdUFJaGRsQ0hQQ09aYjJLakg2Mm1rU2Fma0pmQXZ1LV94U18yY2JEMlpzdU5yMFhtVVNWTTYzRA?oc=5",
+     "source": "The Indian Express",
+     "sources": [
+      "AP7AM",
+      "Herzindagi",
+      "India Today",
+      "Moneycontrol.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-21T00:23+05:30",
+     "score": 9.32,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Bigg Boss 20 Winner LIVE Updates: Yung DSA is the winner of Salman Khan’s show; Qazi Touqeer is runner-up",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHdNYW1SWnFyak03Mng4dDhaN1hEa0xuaTJzY3ozNGI5eml2blplVENGanB5aTFBeV9UNU5YU3NSZGo2QWVyMlh2TVQtR3Fua0lndEVwMDlPa1RYc2NLYTVnZjFSRGlqZ2pCWm9HTGlYRXljYnRfWVMtLUtCanlENF8zTG5wakloMk1hVVljemxUNjhpQXJ0MUM5Z0R5QW9SSjdKS256X1Bub2dUeERya25aOUpGT2tiTEtNVjVwT2RoTWVsbDY1REJvZmlMd9IB1AFBVV95cUxOZVNnRHRFQ1R0TWhwYmRZeTRCSW9iU3V6dHRjQ1VLRWFIa2FJdThXVVg4cGNoLXNTY2ctT0FqaWM1U3pkNzRiTDRLNE9BM2gxTGNVRzlHWDhFQ0VWeUcxazFreFd3MVRCcGZIZjduSmNfSHV0TDlDVHFDbkdvdGJMMkprdk1zNVdSOU5rRTZLbjhTaWx6cU9SbFNhNV9LdUFJaGRsQ0hQQ09aYjJLakg2Mm1rU2Fma0pmQXZ1LV94U18yY2JEMlpzdU5yMFhtVVNWTTYzRA?oc=5",
+       "publishedAt": "2026-12-21T00:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ramayana Box Office Collection Day 46",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXFrbWh2SUx5UmFZNXV4UE9Cb09yTFRRM2pNbFZfbmIwcUtEenBCbzhsX19wckljTmpwdXoxMGJwdWp0MXdRRmF5aXFYNVlRRG9nTnlPaTRMa1lMTkxKNlg5bFcxZ0ljWm9OSUJFMHlDUGRBWDNyYWpQc0JMXzNVaS1sWDVVZ2FSV0xF?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Cinema Express",
+      "MensXP",
+      "MissMalini",
+      "NDTV",
+      "NDTV Profit",
+      "News Today",
+      "Sacnilk",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-20T22:47+05:30",
+     "score": 8.72,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Ramayana Box Office Collection Day 46",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXFrbWh2SUx5UmFZNXV4UE9Cb09yTFRRM2pNbFZfbmIwcUtEenBCbzhsX19wckljTmpwdXoxMGJwdWp0MXdRRmF5aXFYNVlRRG9nTnlPaTRMa1lMTkxKNlg5bFcxZ0ljWm9OSUJFMHlDUGRBWDNyYWpQc0JMXzNVaS1sWDVVZ2FSV0xF?oc=5",
+       "publishedAt": "2026-12-20T22:47+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
+     "link": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
+     "source": "The Hindu",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-20T21:35+05:30",
+     "score": 7.98,
+     "summary": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
+     "image": "https://th-i.thgim.com/public/incoming/g7wp1q/article71838806.ece/alternates/LANDSCAPE_1200/AP09_29_2025_000045B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
+       "link": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
+       "publishedAt": "2026-12-20T20:58+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "India U19 women retain Asia Cup, snub Naqvi",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/india-u19-women-defend-asia-cup-title-refuse-trophy-from-acc-chief-mohsin-naqvi/articleshow/136898626.cms",
+       "publishedAt": "2026-12-20T20:19+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "India U19 women refuse trophy from Naqvi after winning Asia Cup",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS183U3prUHQzMnh1cWFjOGtXV3dYc01tWHdZRUs5dVBYWjZReXlUYV83ZDMxNTdKY1ZZa2V6SXRHQzNwa0RWbVVpNGNweHJfOGVCcmdtVDljUnNFaVJ4T2VlRWZjQ1RzeFlEYzhPUk1kbzBudDdPQjlFdGlTckF4eWs2NkZvM3JHQzZKVjE3a0k0ZDZ3VVBtOTFvbXl6cjhSR000UENFWUJjMk9O?oc=5",
+       "publishedAt": "2026-12-20T21:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India",
+     "link": "https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ET Government",
+      "Hindustan Times",
+      "NDTV",
+      "National Herald",
+      "Rediff.com",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-20T23:22+05:30",
+     "score": 7.52,
+     "summary": "\"The trade deals that have been made, for the youth of India, farmers... fishermen, labourers, artists... countless opportunities have been created,\" PM Modi said, speaking at the BJP National Executive meeting in Delhi.",
+     "image": "https://c.ndtvimg.com/2026-12/vlwsl093e_pm-modi-with-european-leaders-after-the-signing-of-the-indiaeu-fta-earlier-this-month_625x300_20_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India",
+       "link": "https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand",
+       "publishedAt": "2026-12-20T23:22+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+       "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+       "publishedAt": "2026-12-20T23:08+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+       "link": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+       "publishedAt": "2026-12-20T20:15+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-20T19:00+05:30",
    "generatedAt": "2026-12-20T19:50+05:30",
@@ -29237,171 +29405,6 @@
        "title": "Launch of 'GTA 6' was so big it kept people from going to the gym",
        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
        "publishedAt": "2026-12-01T02:25+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T02:00+05:30",
-   "generatedAt": "2026-12-01T02:22+05:30",
-   "feeds": 17,
-   "headlines": 269,
-   "stories": [
-    {
-     "title": "O.M Operation Mole Box Office Collection Day 11",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Open Magazine",
-      "Pinkvilla",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "Telugu360",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-12-01T00:43+05:30",
-     "score": 10.82,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "O.M Operation Mole Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHI1M3RZakswal9zNTIzQTRRM1ZqUDBNUEdmNGZDU1VRM3QzOXhYMmU3R1VYb1cxTXk3alJmQ2FaYnFNemhIVzl0aW5NNUNwT1ZDRHRVem1HQzhRYWxkYXp0MUl0cHpEZ0NncUV4OXgwT1g2VmswTU9sWHZ5WnlHc1VRWkwxNEw2YWozcktsa2Zidw?oc=5",
-       "publishedAt": "2026-12-01T00:43+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana box office Day 25 Live updates: Ranbir Kapoor-starrer maintains momentum, hits Rs 1,841 crore globally",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVI0TUM4Y2R4a09YaFhhbU1tM1NJNWZuM3Z3aFZnenRFRzVVcUM2bHliZHdoUmE5RWZXRGNXUU1KRmxqY0RhQ0xjSWFBYzdYMDZKQVlXZXBncHY3VkxfcHdyMGwwRFZZcEd4bGhvSkRfUVNycFR4dzNpck5HcGFMNWdZLUVsYXd6Z1M3cHRJejM4RVFKNm5jcWRNN3pmN1FlQndxTERCYTdKYmoxY09qbm5ZVGxyT1VPbHBGQkVIelBTRVVKYVB2bV83WEJFNlJSYmtZWTQ3OTRRbjAxeWtEdE5TTdIB6gFBVV95cUxOcGtJczE5X0V1aDVMNXVIR2lfdGQ0REgzSE1KeXByaS1nQmtfcW1wcFNwd1Vmbnk5NFAxcjBCcUxLaTFVNnNhWlNNTDJaSU41LTN6MHJmMWNkSVRjTDNCNTBvRFVaUm5sV0VYdEwyYW56X043OW0zaVZERmxRa1VKd1pWRUtSNzdxZkpSMWJVaDFJWG5obzV5RC1raDN2YXdFcnZGV3dTWF9jOVBBUkJLbTZva1hwQzNHQTM4akJKMGpsUlI1Rmh2VXp6UUdYS2FCTFZ1RTR5QkIyUU96X0tSWUphT3pTU19hSnc?oc=5",
-       "publishedAt": "2026-11-30T21:19+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Govt cuts windfall tax on diesel, jet fuel exports from 1 December",
-     "link": "https://www.livemint.com/news/india/centre-cuts-windfall-tax-diesel-jet-fuel-exports-1-december-export-duty-petrol-11796053262708.html",
-     "source": "Mint",
-     "sources": [
-      "BusinessLine",
-      "Mint",
-      "Moneycontrol.com",
-      "Reuters",
-      "Telegraph India",
-      "marketscreener.com"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T21:46+05:30",
-     "score": 6.73,
-     "summary": "Diesel export duty drops from ₹14 to ₹8 a litre and jet fuel from ₹12.5 to ₹7.5 a litre, while the petrol levy stays at zero.",
-     "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/Fuel_1796055273708_sOzy_1796055273922_XRck_6725fc9f-d45c-4d29-bd2b-dea697ace24c_ohgF.JPG",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Govt cuts windfall tax on diesel, jet fuel exports from 1 December",
-       "link": "https://www.livemint.com/news/india/centre-cuts-windfall-tax-diesel-jet-fuel-exports-1-december-export-duty-petrol-11796053262708.html",
-       "publishedAt": "2026-11-30T21:46+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "Govt cuts windfall tax on exports of diesel, ATF",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0J6VmZqbHZJQkNNbnV2a2Nqam5sdGtfX2JmaWpEZWEyQUkzM0x5VXVLenlGdW5EcGxYNEVoYXRPUHBEVHQxSjdELUpDLUgxNHpNbjNxU0RXYXZnbDIwV2VLYWJOMVR0NzZWLTdDM2ZOMmtXSGd2QUN3akFSYjFjbXZ1TTdIRXpkMTdsSm9LRU1ETTJSZl82d19Cb1JyQkdPTXV2bTFCU19KR1Fha1o0SVhB0gG3AUFVX3lxTFBqdzVONzl6QUlwcDJGTVF4NXQtcGtZNGZmMzc1UWtUdzBuYUpGWEhuaDJZLWM0a3g3WVJDbzlSUGRpNS1fVWNUUGxucnVjaGVmZEs5U09RNjgxM3lMRWYxM1kxdkJPbUdlTG51bmk4VEVwN2o5WlNQd0F4eHBGTXpCckxrWk8zaFhqdFZyRHJLV2l1RkhGNnd1Qkg2YzZuakRWeGZhcXVORmFuTDZLXy1GaGdKZmx5WQ?oc=5",
-       "publishedAt": "2026-11-30T21:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Why Trump wants Israel to hold off on Iran strikes — and what it means for Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHdSbjlfVEVCbUdEcnotV3QyZE1XaXRweWUzVVhWcHJBYzNtOVFFWWJqZzE0aHkwci0tUlVzcTlscXlZMXRiZHZrVThOZ0lWY0VNc3pIeVAtdzhXX1Uwbm1SZzY3RTRkZk83RDZ4NGV4SHBSbnhCWlRsa3hLWEZ2RXl3TjZUQnpXU2VuRFpHYi1tcGJTRTNOWWRQcnFiNlZFeGtpdWQwNnBnQUpwemd0T2tHc19qTGlaQWVLeC1rdnZ0blVJ0gHXAUFVX3lxTFBUSUF1eDBWbE9tOVp1cjdwanJkY29SUHNBNmdHdFFhQUVmWnlVQndQaEt3QzRnbHIzZVdwalFRNW5TcUJ4am5iN1pnUWhpUVdPVllRQmQxWHJLVHlkVWsyZ0lzajl1ZTEyaFpwRUhNaGdpU0VqLUxQdThYWmJybkVRU1JiUjNoLWkxUnJFU0RSeWhaUGw4VFBjNHh5RlJZZHR2WXR3TXRRazItQ09SQWVYT1djSmN2MTlvZFRjdVluV2ZzTDU0N3F0ZGMwREN3QTkxSHl6Umd3?oc=5",
-     "source": "Gulf News",
-     "sources": [
-      "Axios",
-      "CNN",
-      "Gulf News",
-      "The Times of Israel",
-      "Xinhua"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-11-30T21:25+05:30",
-     "score": 6.68,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Gulf News",
-       "title": "Why Trump wants Israel to hold off on Iran strikes — and what it means for Netanyahu",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHdSbjlfVEVCbUdEcnotV3QyZE1XaXRweWUzVVhWcHJBYzNtOVFFWWJqZzE0aHkwci0tUlVzcTlscXlZMXRiZHZrVThOZ0lWY0VNc3pIeVAtdzhXX1Uwbm1SZzY3RTRkZk83RDZ4NGV4SHBSbnhCWlRsa3hLWEZ2RXl3TjZUQnpXU2VuRFpHYi1tcGJTRTNOWWRQcnFiNlZFeGtpdWQwNnBnQUpwemd0T2tHc19qTGlaQWVLeC1rdnZ0blVJ0gHXAUFVX3lxTFBUSUF1eDBWbE9tOVp1cjdwanJkY29SUHNBNmdHdFFhQUVmWnlVQndQaEt3QzRnbHIzZVdwalFRNW5TcUJ4am5iN1pnUWhpUVdPVllRQmQxWHJLVHlkVWsyZ0lzajl1ZTEyaFpwRUhNaGdpU0VqLUxQdThYWmJybkVRU1JiUjNoLWkxUnJFU0RSeWhaUGw4VFBjNHh5RlJZZHR2WXR3TXRRazItQ09SQWVYT1djSmN2MTlvZFRjdVluV2ZzTDU0N3F0ZGMwREN3QTkxSHl6Umd3?oc=5",
-       "publishedAt": "2026-11-30T21:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-     "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC News",
-      "CNN",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T23:30+05:30",
-     "score": 6.57,
-     "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-       "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-11-30T21:12+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPekQ3NWtkbkJSQUdDSnVtbk11U2wzOWVTZW8wOGZlNEVjUWJmT0pUbXdRejNsZWdaVGhRb1V5WUtBMFVFMzVZeTVBeW1naHBsOVc3dzMwcXB5dXNhenowZVYzeWk4dnFzTUlLdFpLR0xhak9FamM0ZGZIX1NOb1VZZzVTT3JELXVydnV1OEduVmI4TGlVZE1aUjRCbjRQMmRiMERrRdIBqgFBVV95cUxObVY3Nk13VEJ6bGFPdWtCU0piMlM0S0FHR3VyZy1rRWdkYTNSdk15dTBwZk9LaFdSeVpQdzg5N1FTbDZTMUh6ZWh0NG1ZejdBUkp0N2RIR3BRUGhrZHlWSmhjaW54VTR0QmMwSUJwTmhiamhZUUJfaVlJendibmdUc3BlZC0wNVVFSDh3MWFXYURrN2FNQnUzakpaVGVQNGNwR21KS3RHb0NPQQ?oc=5",
-       "publishedAt": "2026-11-30T23:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T23:29+05:30",
-     "score": 6.57,
-     "summary": "In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep…",
-     "image": "https://static.toiimg.com/photo/msid-136304639,imgsize-67546.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-       "publishedAt": "2026-11-30T23:17+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
-       "publishedAt": "2026-11-30T23:29+05:30"
       }
      ]
     }
