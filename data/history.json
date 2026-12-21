@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-21T04:50+05:30",
+ "updated": "2026-12-21T10:44+05:30",
  "hours": [
+  {
+   "hour": "2026-12-21T10:00+05:30",
+   "generatedAt": "2026-12-21T10:44+05:30",
+   "feeds": 16,
+   "headlines": 235,
+   "stories": [
+    {
+     "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+     "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Malaysiakini",
+      "Reuters",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T10:04+05:30",
+     "score": 8.39,
+     "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+     "image": "https://static.toiimg.com/photo/msid-136908902,imgsize-76806.cms",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+       "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+       "publishedAt": "2026-12-21T10:04+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, pulls support",
+       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/malaysia-headed-for-snap-polls-key-ally-loses-confidence-in-pm-anwar-withdraws-support-days-after-his-claim-of-plot-to-topple-govt/articleshow/136908783.cms",
+       "publishedAt": "2026-12-21T08:19+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his",
+       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNa0UyeXgxU0FqYjduVEpLRnh3ZGVwaURGZ3lTN0l0WEpUR2JOWktZemFLeFV5N1RWd1drZ2RGcno2ZDdWMzY1blhBN1p0NmNHby1aZ2l2ckRBck9EVG1fWmdaLW1CT2RITFB6cDVmTFBqWnlCTldrMEY5OW1EUk1KdWRyUlFYN2xHSVNRRVE5TzB6RDRtN25DemRPVUwtUENUV1A4TnhyY1dNVGhuU0NqSHRhZ2Rpd1JETEVrbHBRRTNhTnZGcTFiNGJZTWIwcHBoa05FU0NjZktSZFpMVWVSOV9iQzFVaUc0SzNLbzJPMUl2N3hJYnlkeENQVVNic2VoU0FVbzlJVVpzN3JTOEhGamxxNTdpek1uQW5wR2s4ZVd0eE9aRjFGVFRkemxLQXNpdUFSaDI1TQ?oc=5",
+       "publishedAt": "2026-12-21T08:19+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Parliament Winter Session LIVE: Congress leaders, including Rahul Gandhi, demand discussion on rights of Scheduled Tribes communities",
+     "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+     "source": "The Hindu",
+     "sources": [
+      "NDTV",
+      "News On AIR",
+      "The Hindu",
+      "TheWire.in",
+      "cfo.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-21T10:41+05:30",
+     "score": 7.49,
+     "summary": "Opposition demands discussion on tribal rights, SIR; Government says Opposition raised over 50 issues during an all-party meeting but it would be impossible to accommodate all of them as the session was short and the government had also listed legislative business",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Parliament Winter Session LIVE: Congress leaders, including Rahul Gandhi, demand discussion on rights of Scheduled Tribes communities",
+       "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+       "publishedAt": "2026-12-21T10:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3hVdkhDSnhuQkFIazEtanZsVlZJSndhYjdheGJEbFN4WVFTRXdxdklvRHIzT2VoRTJtM2FkQTN3cy1zSF8tRGVOWUR2M0dDdFJsa3NkY015Ul94b2hWNERqOGptUEh3ME5OLVc1a3NuNHZqNlJBdER0V0gwQjFybE43NHlvXzF6QXRLMmJ2bTBJM2NiMEt6LVBMb0U0cVpONVdjWXEzSDBjT2hmWGEzeS0xRzNlNWozclVLcVNYSDBTT2ZHajJ6VEMxMzl3ZUdndEdXbXN0Q0V6Y2NvT2dGcTFVMWhvMlVXVDUyZFEtS2otbkJvN1HSAfsBQVVfeXFMUGRhVGp3dUxfUVhwV212algtcEtPN0xKNlB5ZzM5SWIzVXUtWm5ycTlOM3hTRTFYeDZVUEdwNGd3MlJZLVg5UTA4N2VFSUEyM2wxQ09jaXowdzlsZVpNVVpYUTRBQ3NlcUF6VjF2cTFnTnZIVHk4U01nOEd4VkZXZHd5QkVTR29ocTZSS3B0RW9SZ0pVdVRoMWpDSEhtVlFEQlBoSjh2WGFfbmo0NFA0YU5lYzJZUFJubjRfV3R6bTdJZGdFSDlINFZXQ1ZXd1A4a25BbEF2ZzJHcktfbGtaUHZrODVPU3ZBdDZ1VlY5UWtkMFZLaF9ZZS1RQ2c?oc=5",
+     "source": "Moneycontrol.com",
+     "sources": [
+      "Business Standard",
+      "CNBC TV18",
+      "ET Now",
+      "Moneycontrol.com",
+      "TradingView"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-21T09:48+05:30",
+     "score": 7.34,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Moneycontrol.com",
+       "title": "Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands",
+       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3hVdkhDSnhuQkFIazEtanZsVlZJSndhYjdheGJEbFN4WVFTRXdxdklvRHIzT2VoRTJtM2FkQTN3cy1zSF8tRGVOWUR2M0dDdFJsa3NkY015Ul94b2hWNERqOGptUEh3ME5OLVc1a3NuNHZqNlJBdER0V0gwQjFybE43NHlvXzF6QXRLMmJ2bTBJM2NiMEt6LVBMb0U0cVpONVdjWXEzSDBjT2hmWGEzeS0xRzNlNWozclVLcVNYSDBTT2ZHajJ6VEMxMzl3ZUdndEdXbXN0Q0V6Y2NvT2dGcTFVMWhvMlVXVDUyZFEtS2otbkJvN1HSAfsBQVVfeXFMUGRhVGp3dUxfUVhwV212algtcEtPN0xKNlB5ZzM5SWIzVXUtWm5ycTlOM3hTRTFYeDZVUEdwNGd3MlJZLVg5UTA4N2VFSUEyM2wxQ09jaXowdzlsZVpNVVpYUTRBQ3NlcUF6VjF2cTFnTnZIVHk4U01nOEd4VkZXZHd5QkVTR29ocTZSS3B0RW9SZ0pVdVRoMWpDSEhtVlFEQlBoSjh2WGFfbmo0NFA0YU5lYzJZUFJubjRfV3R6bTdJZGdFSDlINFZXQ1ZXd1A4a25BbEF2ZzJHcktfbGtaUHZrODVPU3ZBdDZ1VlY5UWtkMFZLaF9ZZS1RQ2c?oc=5",
+       "publishedAt": "2026-12-21T09:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+     "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "ABC News - Breaking News, Latest News and Videos",
+      "Al Jazeera",
+      "Business Insider",
+      "CNBC",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T08:41+05:30",
+     "score": 7.16,
+     "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+       "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+       "publishedAt": "2026-12-21T08:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Defying FBI heat: Lawrence Bishnoi gang strikes in California, threatens more bloodshed",
+     "link": "https://timesofindia.indiatimes.com/india/defying-fbi-heat-lawrence-bishnoi-gang-strikes-in-california-threatens-more-bloodshed/articleshow/136909586.cms",
+     "source": "Times of India",
+     "sources": [
+      "Firstpost",
+      "India Today",
+      "News18",
+      "The Times of India",
+      "Times Now",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T09:06+05:30",
+     "score": 6.87,
+     "summary": "The Lawrence Bishnoi group claimed responsibility for a shooting at businessman Gourav Pandit’s home in Selma, California. In a post, it accused Pandit of backing groups opposed to the gang, listed his Nelson Boulevard address, and called the shooting a “trailer,” threatening more violence unless he changed course. The message also threatened influencers Dharmender Hooda and Rohit Gadara over online comments…",
+     "image": "https://static.toiimg.com/photo/msid-136909611,imgsize-117146.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Defying FBI heat: Lawrence Bishnoi gang strikes in California, threatens more bloodshed",
+       "link": "https://timesofindia.indiatimes.com/india/defying-fbi-heat-lawrence-bishnoi-gang-strikes-in-california-threatens-more-bloodshed/articleshow/136909586.cms",
+       "publishedAt": "2026-12-21T09:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Defying FBI heat: Lawrence Bishnoi gang strikes in California, threatens more bloodshed",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaUZCbXQxV0kzdFdqZXVDanVDZVl4M0JLbWF2U2twcHVQeWJXV3FGLXdFcGRhS0dnWV94T1p0RFU5RkhWdDdYOWJmUGlkblF3RzFvdy10TDh4TWthQzRPbnBUTTFxSHJKVGc2amo3LWJ1bFNaazZibFZnZ2dtSGc2aHNuQjRqMjVSQUVPUEtucGtpVmNQYksxVlUwM3ViaWFwOG5kNV9KcmxYalQ1a0diQk1BRkRTQjZjelU1NzhCdTJvNDlDV09XajFhRDZTWU9XVlJtR0NaUVFXS1lwQXhtNmJFVWM1WVNP?oc=5",
+       "publishedAt": "2026-12-21T09:06+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-21T04:00+05:30",
    "generatedAt": "2026-12-21T04:50+05:30",
@@ -29240,168 +29394,6 @@
        "title": "5 Zodiac Signs Have The Most Motivating Horoscopes On Tuesday, December 1",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkNzZlJSRXJWTkUzcXZxYnpYMUt1ejRUaE9wZ3JjN3hlT0lQR2VmN2JKcm1rMlV4X2NBZ1VzZGFfUXV2Y2d4Y3NKZmZEUWkxeE5BbzduZHBCbW85QTRuQjZocTcyc2FRQnNLaXcyQS1DWExuWjFBS2ZPMEUzMWNGekVWaDY4LTZvMktsTmxCaVVKS1ZEUjZNUw?oc=5",
        "publishedAt": "2026-12-01T05:33+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T04:00+05:30",
-   "generatedAt": "2026-12-01T04:39+05:30",
-   "feeds": 16,
-   "headlines": 206,
-   "stories": [
-    {
-     "title": "'Ramayana' box office collection day 26 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 4: The Ranbir Kapo",
-     "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQb0V0NFpaME5QcGVWb0NfajBBTTRvV3FxUWtzX01PYlYxajJlTGlCbFpiVF9LTy13aVRPcFh6OVRuR1lzVHVtMU94SkVXdWZMVkRKQzIyc1BJcFo1ZW5IV3hSNHp6OGNvalVfT1YwOEFYLUVEU3VOZnpfdm1XRkJ5ajJXVzNJaW5rMEFwX1VOaG1zZWducllvWnY0NWhxRlhhalRwQlJTandBaVZHeGx3Y2s1dFJuWE5JS1U1MDNwdXlNc055RVdnZzh1elJ3WTk0NXU1YThlckM5WVJQUTdBVGdTcXF2VUx6cXBJSGJsc3EzVHBzRlE3YlU0U1VIY3RCalBiU0ljSkFWc0d4U1dPcGMwOGNxWlNvbWdVOFBHR1VPc3p0dUJzemQ2amZ1aEU4VlFsMGd2QzBCRTB3S3BsdTZrZzI4ME1BWXQ4MVVadEZoSWgwWFlKSERKd0llRFliOXc3aHIwcm9HVnNwOVhjX2lkRGFfNFVzc2cwUHVnWG1TMFJKWGRiMC1LWUo3R3dadVVGb0xNN09RYW1D?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "Telegraph India",
-      "Telugu360",
-      "The Hindu",
-      "The Times of India",
-      "iDiva"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-01T00:16+05:30",
-     "score": 9.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "'Ramayana' box office collection day 26 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 4: The Ranbir Kapo",
-       "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQb0V0NFpaME5QcGVWb0NfajBBTTRvV3FxUWtzX01PYlYxajJlTGlCbFpiVF9LTy13aVRPcFh6OVRuR1lzVHVtMU94SkVXdWZMVkRKQzIyc1BJcFo1ZW5IV3hSNHp6OGNvalVfT1YwOEFYLUVEU3VOZnpfdm1XRkJ5ajJXVzNJaW5rMEFwX1VOaG1zZWducllvWnY0NWhxRlhhalRwQlJTandBaVZHeGx3Y2s1dFJuWE5JS1U1MDNwdXlNc055RVdnZzh1elJ3WTk0NXU1YThlckM5WVJQUTdBVGdTcXF2VUx6cXBJSGJsc3EzVHBzRlE3YlU0U1VIY3RCalBiU0ljSkFWc0d4U1dPcGMwOGNxWlNvbWdVOFBHR1VPc3p0dUJzemQ2amZ1aEU4VlFsMGd2QzBCRTB3S3BsdTZrZzI4ME1BWXQ4MVVadEZoSWgwWFlKSERKd0llRFliOXc3aHIwcm9HVnNwOVhjX2lkRGFfNFVzc2cwUHVnWG1TMFJKWGRiMC1LWUo3R3dadVVGb0xNN09RYW1D?oc=5",
-       "publishedAt": "2026-12-01T00:16+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 11",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-       "publishedAt": "2026-11-30T23:57+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-     "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-     "source": "Times of India",
-     "sources": [
-      "Chess News | ChessBase",
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-11-30T23:29+05:30",
-     "score": 7.64,
-     "summary": "In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep…",
-     "image": "https://static.toiimg.com/photo/msid-136304639,imgsize-67546.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship",
-       "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-       "publishedAt": "2026-11-30T23:17+05:30"
-      },
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
-       "publishedAt": "2026-11-30T23:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC refuses to stay mandatory singing of full 'Vande' version",
-     "link": "https://timesofindia.indiatimes.com/india/supreme-court-refuses-to-stay-mandatory-singing-of-full-vande-mataram-version/articleshow/136307365.cms",
-     "source": "Times of India",
-     "sources": [
-      "Live Law",
-      "NDTV",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T01:48+05:30",
-     "score": 6.62,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136307377,imgsize-1794616.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "SC refuses to stay mandatory singing of full 'Vande' version",
-       "link": "https://timesofindia.indiatimes.com/india/supreme-court-refuses-to-stay-mandatory-singing-of-full-vande-mataram-version/articleshow/136307365.cms",
-       "publishedAt": "2026-12-01T01:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Supreme Court refuses to stay mandatory singing of full 'Vande Mataram' version",
-       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbnpoa1hUemVUUDA0eFFOekpPeFpHUDhEa2dnZzRpS3JTeGdoQjBtM3NTTm0xNlg0enM1dm5Ea2tiVHNIM2YtOEFaZXI0Sjl2TUZNdFVqT09SMzhoOUJWWklyajdoZllHanFpeXZhamw5NkRPUTZNNWNXR1VUdWd0N1VyM3VSMk9leHgxV3BaUDN3QWlacDU4WmpTbEVKM3Rpc1FzWkhNZDNRR3lnMFJtU0cwOVdlU2hILU9qVVJDZUhkYUhod2tGRWhUckZIVFFZdkZxelBEcFc4bk5RT1E?oc=5",
-       "publishedAt": "2026-12-01T01:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-     "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
-     "source": "Times of India",
-     "sources": [
-      "Drishti IAS",
-      "NDTV",
-      "NarendraModi.in",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T02:40+05:30",
-     "score": 6.42,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136307594,imgsize-1026894.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-       "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
-       "publishedAt": "2026-12-01T02:40+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmJZZnFnV2Nhd3JDZnhJNkVVekR0UGE4MFdsUWgyMzZOd2JuWng1MGhnMHpoOWFQSTJTMnltdTBMWnlxNkNaQ3VxSG8zN1RFWTlxQkhFSGZ4SUdnbjdhYnpqRmwwRFpDaHdSa1pPdXFabVhmU3F1bHpCVzZ2WHZyaHZoYnJaelpVS3A3V0xaQXVIT1VrYlBQdlBPRTlrcm94dE5lNFlzNzFDZGtrUVEzSWhsMXBCcDlUWjh0SzV4R3hmWFFNRXZBaFNjcTJ5ZFlPamtJ?oc=5",
-       "publishedAt": "2026-12-01T02:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Third developer betas of iOS 27.3, macOS 27.3 are out now",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGstZVFZN09ZZXJYZFdfWkN0OWxzbFdZeTBQZmRVSlNnb0hlMEhIVmRldzluTGloTjBfZkV1TFVTLXlaazMzM1lvRWxmb3Y4bjRybFRhbzRLMXdER3A1WGN2SGR5VTE4dDlsQnZibnpJZFdRZXBkSnlLM0pLYnNRd2tkNUJsWDJtQVlhSVQySTVXcXR5VVJNMzlBeXk4Zw?oc=5",
-     "source": "AppleInsider",
-     "sources": [
-      "AppleInsider",
-      "Cult of Mac",
-      "Engadget",
-      "Forbes",
-      "Gadget Review"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T03:13+05:30",
-     "score": 5.91,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "AppleInsider",
-       "title": "Third developer betas of iOS 27.3, macOS 27.3 are out now",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGstZVFZN09ZZXJYZFdfWkN0OWxzbFdZeTBQZmRVSlNnb0hlMEhIVmRldzluTGloTjBfZkV1TFVTLXlaazMzM1lvRWxmb3Y4bjRybFRhbzRLMXdER3A1WGN2SGR5VTE4dDlsQnZibnpJZFdRZXBkSnlLM0pLYnNRd2tkNUJsWDJtQVlhSVQySTVXcXR5VVJNMzlBeXk4Zw?oc=5",
-       "publishedAt": "2026-12-01T03:13+05:30"
       }
      ]
     }
