@@ -1,6 +1,199 @@
 {
- "updated": "2026-12-21T10:44+05:30",
+ "updated": "2026-12-21T20:23+05:30",
  "hours": [
+  {
+   "hour": "2026-12-21T20:00+05:30",
+   "generatedAt": "2026-12-21T20:23+05:30",
+   "feeds": 16,
+   "headlines": 348,
+   "stories": [
+    {
+     "title": "Parliament Winter Session Day 1: GST amendment bills introduced; both Houses adjourned amid Opposition uproar",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkU0UW9HRG1zTnhqWGxpQ0xQaUZjWWN5WHdfY05FT1BXdEFmRHB6ajdBdWVDSmFrYWFCcnpnbG4xMjhSY3hyWkRWQ1FkbGMxS3pYUzFhUlFqa09jTEI2NkVUQmxmV1FfM3c0bXFWU0dqQ29FWWJ5UDN1VlVaR0wzbzdqVGs1dkphR2tGZjdYandtd2FzaTR1UjQ4aGF6SFRReE5pR052Mk1aZEYzT25NQ1JKOXlWWXVEYlZsQm02WEtpUk9QMUhjc2REVFJJRFBIWFkxeFpPRmNyT3Rs0gHqAUFVX3lxTE5ybm1vVzdHbDRPTFNrMC1KaEV6UFJlNHBrZ09ZdUNwN2RMbGNPSTJYbjE2NVp1TmdicDZMLUNUbFlhd29HQUxvcENhRHRZc2l4eTlDQ0lYQS1zVHVjbHl4SDIwZ3hHcWZxdWt0NUMyWDZ3VzR1YlNCLUVQbzM2cWxweDVzaDVMLVBEQ1V5QkxhenR6MkVRMnFNRWxDbDZ0djQ3Uk5kamN6dGhocXRsenVPYTdhMWxrajVOellFWmNDX1BVRHRkMS1OM2REMkVMYjUtbEw0amtxZE93amRpU3JWQndzNEhYVzBmZw?oc=5",
+     "source": "The New Indian Express",
+     "sources": [
+      "Business Standard",
+      "CNBC",
+      "Inshorts",
+      "NDTV",
+      "NarendraModi.in",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express",
+      "ThePrint",
+      "cfo.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 11,
+     "publishedAt": "2026-12-21T16:55+05:30",
+     "score": 12.17,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The New Indian Express",
+       "title": "Parliament Winter Session Day 1: GST amendment bills introduced; both Houses adjourned amid Opposition uproar",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkU0UW9HRG1zTnhqWGxpQ0xQaUZjWWN5WHdfY05FT1BXdEFmRHB6ajdBdWVDSmFrYWFCcnpnbG4xMjhSY3hyWkRWQ1FkbGMxS3pYUzFhUlFqa09jTEI2NkVUQmxmV1FfM3c0bXFWU0dqQ29FWWJ5UDN1VlVaR0wzbzdqVGs1dkphR2tGZjdYandtd2FzaTR1UjQ4aGF6SFRReE5pR052Mk1aZEYzT25NQ1JKOXlWWXVEYlZsQm02WEtpUk9QMUhjc2REVFJJRFBIWFkxeFpPRmNyT3Rs0gHqAUFVX3lxTE5ybm1vVzdHbDRPTFNrMC1KaEV6UFJlNHBrZ09ZdUNwN2RMbGNPSTJYbjE2NVp1TmdicDZMLUNUbFlhd29HQUxvcENhRHRZc2l4eTlDQ0lYQS1zVHVjbHl4SDIwZ3hHcWZxdWt0NUMyWDZ3VzR1YlNCLUVQbzM2cWxweDVzaDVMLVBEQ1V5QkxhenR6MkVRMnFNRWxDbDZ0djQ3Uk5kamN6dGhocXRsenVPYTdhMWxrajVOellFWmNDX1BVRHRkMS1OM2REMkVMYjUtbEw0amtxZE93amRpU3JWQndzNEhYVzBmZw?oc=5",
+       "publishedAt": "2026-12-21T16:55+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Parliament Winter Session highlights: Both Houses adjourned for the day amid Opposition disruptions",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGEzcTVyNWZNOWd2U1JOalM1QzZRdDRZSlljVXpzdEN0QmpVMGdIUkJFcC0xelY3ZGFlcy1LbGQ4cDVCZG9WWXN1YlM1X0EzTTY4VC1QcDBrMldGNVI5dUIwcmRRME40RWt4cVFTUWVXaEtia3RTMnBNV091Zk5DTkpKeVhubE94YVl0YTRULW1XdzhYUFY1anQwNG5KVC0ySnoyTHJldVdmb2lfeDZucmZuWThSVS1KOWRiR3luMnJXZWRabS1maFBzUE5VWlZRUDRRT19OSlNMcU1MNk94enJyTW50Qnl1QVFWZHdRSTY?oc=5",
+       "publishedAt": "2026-12-21T16:44+05:30"
+      }
+     ]
+    },
+    {
+     "title": "8 Dead, Over 30 Injured As DTC Bus Runs Over Pedestrians In Delhi",
+     "link": "https://www.ndtv.com/delhi-news/dtc-bus-runs-over-people-in-south-delhis-sangam-vihar-many-injured-12493480#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ET Government",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-21T19:22+05:30",
+     "score": 8.58,
+     "summary": "The bus, operating on route No. 440 and proceeding towards Lado Sarai, crashed into a wall at a Delhi Metro construction site after losing control",
+     "image": "https://c.ndtvimg.com/2026-12/mywvnpq9b_sangam-vihar-bus-accident-ians_650x400_21_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "8 Dead, Over 30 Injured As DTC Bus Runs Over Pedestrians In Delhi",
+       "link": "https://www.ndtv.com/delhi-news/dtc-bus-runs-over-people-in-south-delhis-sangam-vihar-many-injured-12493480#publisher=newsstand",
+       "publishedAt": "2026-12-21T19:22+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "6 killed, 30 injured as bus runs over people in Delhi",
+       "link": "https://economictimes.indiatimes.com/news/india/dtc-bus-runs-over-several-people-in-delhis-sangam-vihar-injured-rushed-to-aiims/articleshow/136916262.cms",
+       "publishedAt": "2026-12-21T14:26+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "At least six killed, over 30 injured as DTC bus runs over people, crashes into vehicles in south Delhi",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXJ5RWFTTExFVWFyQTYtSmk3TTlfTG94aG9IdlhPRS1hQnd5V043OFRTdjdJeHVGa1dqSHVjQjZzenBxNHZoSlpKTkRCR3MxQUsyMUVIZWtwOUJsS25yWlV3eGFoSnEycmV5S3E1ZlNGQUNPM3M0dWMtQ2NrRHBKQ1JIcFIyU2IyUjFZM1MxNHdsV1U5eC1abkc0bktTS0t0V0x4Wkx0NVBYcE5lWkxuNVdFdkZyY29iYTJIV19DVTd5MC1sa3lvR9IBzwFBVV95cUxPVHQwU3BlbnRNdEpEMElvMmtZeU5hb3h6cldZRG44d3FDa19YT1o1TVl6NE80MzRzS0dsNGxHc0doeFEwc25BdURudXRab1lIRTZTMkRZazlEOU1xVE5GdGdaR0l1d3ZiSF9kQjVtVFpMdkRTSUg4XzNPNDNwS004RUFJNjBxdTlNeXBzZzNXa245bGNDblo0ZUdNTHpTTW5WR3hlQ01OT2o3UTl2ZlNxbTFQaXpoWWcwWnhrMkpXQmVTa0llR3lxemdHc2ZRWm8?oc=5",
+       "publishedAt": "2026-12-21T14:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Air India Crash Report To Be Made Public, Centre Tells Parliament",
+     "link": "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "THE WEEK",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-21T19:28+05:30",
+     "score": 8.1,
+     "summary": "This comes amid judicial scrutiny of the investigation, with the Supreme Court having ordered the submission of a sealed copy of the AAIB's final report and fixed January 2027 as the deadline for completion of the investigation.",
+     "image": "https://c.ndtvimg.com/2026-11/qrh1dn5o_air-india-crash_625x300_18_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Air India Crash Report To Be Made Public, Centre Tells Parliament",
+       "link": "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand",
+       "publishedAt": "2026-12-21T19:28+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Air India crash report will be made public once probe is complete, says civil aviation ministry",
+       "link": "https://www.hindustantimes.com/india-news/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-101797852506721.html",
+       "publishedAt": "2026-12-21T17:11+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Air India crash report to be public after probe ends",
+       "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says/articleshow/136920024.cms",
+       "publishedAt": "2026-12-21T16:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "\"Korbo, lorbo, jeetbo\": Ben Stokes to captain KKR",
+     "link": "https://economictimes.indiatimes.com/news/sports/cricket/korbo-lorbo-jeetbo-ben-stokes-to-captain-kkr-eyes-fourth-ipl-crown/articleshow/136925563.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Sportstar",
+      "The Economic Times",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T19:59+05:30",
+     "score": 7.43,
+     "summary": "Kolkata Knight Riders have appointed Ben Stokes captain for the 2027 IPL season after securing him for Rs 14 crore at auction. Stokes said he would lead with commitment and hopes to guide the team to another title. Venky Mysore welcomed his experience and inspirational leadership. KKR also signed Dan Lawrence, Nehal Wadhera and five others, as Stokes targets a fourth championship after titles in 2012, 2014 and 2024.",
+     "image": "https://static.toiimg.com/photo/msid-136925581,imgsize-532772.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "\"Korbo, lorbo, jeetbo\": Ben Stokes to captain KKR",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/korbo-lorbo-jeetbo-ben-stokes-to-captain-kkr-eyes-fourth-ipl-crown/articleshow/136925563.cms",
+       "publishedAt": "2026-12-21T19:59+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Ben Stokes named KKR captain: 'We can bring that fourth IPL trophy to Kolkata'",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ben-stokes-named-kolkata-knight-riders-captain-for-ipl-2027-we-can-bring-that-fourth-trophy-to-kolkata/articleshow/136925495.cms",
+       "publishedAt": "2026-12-21T19:55+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Ben Stokes to lead KKR in IPL 2027",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
+       "publishedAt": "2026-12-21T19:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'It must be crucial for you, for me': Shreyas Iyer hits back over ODI form, SL series",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/it-must-be-crucial-for-you-for-me-shreyas-iyer-hits-back-over-odi-form-sri-lanka-series/articleshow/136923997.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricbuzz",
+      "Cricket World",
+      "Rediff.com",
+      "The Hindu",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-21T19:45+05:30",
+     "score": 7.19,
+     "summary": "Shreyas Iyer said his ODI omission would not distract him before India’s Sri Lanka T20I series. He understood selectors were seeking a team combination and vowed to seize future chances. After scoring 286 runs in 13 ODI innings in 2026, averaging 23.83, he accepted selection was beyond his control, praised Sanju Samson and urged attention to all players, not just Vaibhav Sooryavanshi, as India sought a year-ending…",
+     "image": "https://static.toiimg.com/photo/msid-136924231,imgsize-590352.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'It must be crucial for you, for me': Shreyas Iyer hits back over ODI form, SL series",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/it-must-be-crucial-for-you-for-me-shreyas-iyer-hits-back-over-odi-form-sri-lanka-series/articleshow/136923997.cms",
+       "publishedAt": "2026-12-21T19:02+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Shreyas Iyer: 'In my mind, I've not been dropped off the (ODI) team'",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHZyVXJEODlPZ2Z0MzlTVUt3SjVwQkxtNkcySXgwSjNKTHM2d1o4dU1mZ281a2piWnNDWEtsZWRQS1RQSk81cnYxcE85V2pWOWdZcXgxZ0pmdGNmREViWE42ejhGYlZiSlp2Y1R1Zm1KM3FTTUxzajk4akRQcXFZZTIzdFMyU2EySzEtYVFpSmNFdnl2VlZnME1aa3Znal96MHJ0SGhmOU9YUQ?oc=5",
+       "publishedAt": "2026-12-21T19:45+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-21T10:00+05:30",
    "generatedAt": "2026-12-21T10:44+05:30",
@@ -29247,153 +29440,6 @@
        "title": "LPG Price Shock: Commercial Cylinders Get Costlier From December 1. Check Rates In Your City",
        "link": "https://www.ndtv.com/business-news/lpg-price-shock-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city-12399279#publisher=newsstand",
        "publishedAt": "2026-12-01T07:06+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T07:00+05:30",
-   "generatedAt": "2026-12-01T07:06+05:30",
-   "feeds": 16,
-   "headlines": 146,
-   "stories": [
-    {
-     "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-     "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "Drishti IAS",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T02:40+05:30",
-     "score": 7.01,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136307594,imgsize-1026894.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-       "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
-       "publishedAt": "2026-12-01T02:40+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmJZZnFnV2Nhd3JDZnhJNkVVekR0UGE4MFdsUWgyMzZOd2JuWng1MGhnMHpoOWFQSTJTMnltdTBMWnlxNkNaQ3VxSG8zN1RFWTlxQkhFSGZ4SUdnbjdhYnpqRmwwRFpDaHdSa1pPdXFabVhmU3F1bHpCVzZ2WHZyaHZoYnJaelpVS3A3V0xaQXVIT1VrYlBQdlBPRTlrcm94dE5lNFlzNzFDZGtrUVEzSWhsMXBCcDlUWjh0SzV4R3hmWFFNRXZBaFNjcTJ5ZFlPamtJ?oc=5",
-       "publishedAt": "2026-12-01T02:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nintendo Switch 2 Zelda bundle at its lowest price in today's Cyber Monday sales",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWDdRUlRvRjFQQ2ZZbi1sbHR5ZDNWWXVvNlN6UnJ1RUttc25xaFA0WlprVTdNSnFlalNBeXZGbWFpQnpzTjZXQWhJSVNyNDlTR0ZWbW1NOUJTTWNGX3FKYTVHTzBDb3BCaDkyOTJVYldFSFZyajNOUlptamgtM1BFSw?oc=5",
-     "source": "Radio Times",
-     "sources": [
-      "Android Authority",
-      "Mashable",
-      "NBC News",
-      "Radio Times",
-      "anmosugoi.com"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T02:02+05:30",
-     "score": 6.65,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Radio Times",
-       "title": "Nintendo Switch 2 Zelda bundle at its lowest price in today's Cyber Monday sales",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWDdRUlRvRjFQQ2ZZbi1sbHR5ZDNWWXVvNlN6UnJ1RUttc25xaFA0WlprVTdNSnFlalNBeXZGbWFpQnpzTjZXQWhJSVNyNDlTR0ZWbW1NOUJTTWNGX3FKYTVHTzBDb3BCaDkyOTJVYldFSFZyajNOUlptamgtM1BFSw?oc=5",
-       "publishedAt": "2026-12-01T02:02+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Every vote counts: From haldi ceremony and hospital, MPs rush to Delhi to vote",
-     "link": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India",
-      "theopenpress.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T02:56+05:30",
-     "score": 6.4,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136307672,imgsize-1420112.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Every vote counts: From haldi ceremony and hospital, MPs rush to Delhi to vote",
-       "link": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms",
-       "publishedAt": "2026-12-01T02:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Every vote counts: From haldi ceremonies and hospitals, MPs rush to Delhi to vote on delimitation Bills",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGFQMkNMVTdBSjZjVXdMa3lMd0gwYnZmNmxxYm05NnVYU3JmT3NUd3UxUXNkNWNjRjZOTktMQV9oeUt2X3hjTnUxZmFYLUtWVHctMDNrcy1UTHlUUXRYc1lWX244ekpybkdFU1RKdlEwd1pLcWVFVzZHR29aNWlxQUhQOXRuZkpOOEN6SWRXb1NITGlwcGpMelZLUVVEVDRhblg0dnpqV3pZYmZ0UlpuXzVUb1BfNTdhd3J1bnZHTjc0NDk1ellvbklvdC1sYkQ1dmlyTDJyQU9STTg3?oc=5",
-       "publishedAt": "2026-12-01T02:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "World At AI \"Tipping Point\", Warns UK PM",
-     "link": "https://www.ndtv.com/world-news/world-at-ai-tipping-point-warns-uk-pm-andy-burnham-12399115#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "Daily Sabah",
-      "GOV.UK",
-      "NDTV",
-      "The Guardian"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T04:48+05:30",
-     "score": 6.36,
-     "summary": "Prime Minister Andy Burnham said Monday the world was at a \"tipping point\" with artificial intelligence, after confirming a cyberattack last week targeting a UK government ministry was \"enabled using AI tools\".",
-     "image": "https://c.ndtvimg.com/2026-07/t8lrkpqc_andy-burnham_625x300_20_July_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "World At AI \"Tipping Point\", Warns UK PM",
-       "link": "https://www.ndtv.com/world-news/world-at-ai-tipping-point-warns-uk-pm-andy-burnham-12399115#publisher=newsstand",
-       "publishedAt": "2026-12-01T04:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "5 Zodiac Signs Have The Most Motivating Horoscopes On Tuesday, December 1",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkNzZlJSRXJWTkUzcXZxYnpYMUt1ejRUaE9wZ3JjN3hlT0lQR2VmN2JKcm1rMlV4X2NBZ1VzZGFfUXV2Y2d4Y3NKZmZEUWkxeE5BbzduZHBCbW85QTRuQjZocTcyc2FRQnNLaXcyQS1DWExuWjFBS2ZPMEUzMWNGekVWaDY4LTZvMktsTmxCaVVKS1ZEUjZNUw?oc=5",
-     "source": "YourTango",
-     "sources": [
-      "The Economic Times",
-      "The Times of India",
-      "Vogue India",
-      "YourTango",
-      "iDiva"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T05:33+05:30",
-     "score": 5.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "YourTango",
-       "title": "5 Zodiac Signs Have The Most Motivating Horoscopes On Tuesday, December 1",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkNzZlJSRXJWTkUzcXZxYnpYMUt1ejRUaE9wZ3JjN3hlT0lQR2VmN2JKcm1rMlV4X2NBZ1VzZGFfUXV2Y2d4Y3NKZmZEUWkxeE5BbzduZHBCbW85QTRuQjZocTcyc2FRQnNLaXcyQS1DWExuWjFBS2ZPMEUzMWNGekVWaDY4LTZvMktsTmxCaVVKS1ZEUjZNUw?oc=5",
-       "publishedAt": "2026-12-01T05:33+05:30"
       }
      ]
     }
