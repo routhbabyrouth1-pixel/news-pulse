@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-21T20:23+05:30",
+ "updated": "2026-12-22T03:59+05:30",
  "hours": [
+  {
+   "hour": "2026-12-22T03:00+05:30",
+   "generatedAt": "2026-12-22T03:59+05:30",
+   "feeds": 16,
+   "headlines": 206,
+   "stories": [
+    {
+     "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+     "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "DW.com",
+      "NDTV",
+      "Reuters",
+      "The Guardian",
+      "The New York Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T02:29+05:30",
+     "score": 6.81,
+     "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+       "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+       "publishedAt": "2026-12-22T02:29+05:30"
+      },
+      {
+       "source": "DW.com",
+       "title": "UK man gets life sentence for drugging, raping his wife",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlBtOTFQbklCR0hlT3Y2YkZvX3RqWjU4V01qMXdRQndSVGFxM0UzT0o2M0xtRW00ckJkcllmRFAxdnYxeDFXTGpEOGFETXhIblJDaEJlcjhaVW5KVGtFTWZwNXpfSDJkV0RCaTlvczlDUV9KSlU5QXZnUlJ2eC1VNkZySjk1YVk5TEw0SXdaQlTSAZABQVVfeXFMTUJ6T2dPTzdBSHFvVTVvVFlPTFlYNDk1T0lBZ3g1T0ozOGlOYmpBQ0s0aGQxdGdnSk1hOGVVVzVhZVctR0t2b3lLZzZ5MGtKMjJ1ZzlNeHpmVlFvelJhZ01nUnJyOWo1QVQtUW9MR0hJdE5tYlVkNVlxSzR0eUgyd0RPSlpkX203RXNJSzFBbmZV?oc=5",
+       "publishedAt": "2026-12-21T22:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Markets News, Dec. 21, 2026: Major Indexes Rise to Extend Winning Streak to Four Days; Anthropic Drops as Stock Is Added to Nasdaq 100",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1p3U0JTMDJVRktWUHdPNl9yejk3UnRmeFJmeG9zSnZqVFBWR29SUG9LUWdOYzBua05IOUt4Tk1nSURXNnpnUDdjdVhJdWloNldmbkY4NS1HT1ZxdnhPWVBZS0E2c25CVmRUMFFUQlluSUY4ZlpMeVR3SmNpMGFEcHVoRXVSR3lJc1NXd3FqcEtCRFBJOVcwdG5n?oc=5",
+     "source": "Investopedia",
+     "sources": [
+      "CNBC",
+      "Investopedia",
+      "Reuters",
+      "WSJ",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-22T03:55+05:30",
+     "score": 6.74,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investopedia",
+       "title": "Markets News, Dec. 21, 2026: Major Indexes Rise to Extend Winning Streak to Four Days; Anthropic Drops as Stock Is Added to Nasdaq 100",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1p3U0JTMDJVRktWUHdPNl9yejk3UnRmeFJmeG9zSnZqVFBWR29SUG9LUWdOYzBua05IOUt4Tk1nSURXNnpnUDdjdVhJdWloNldmbkY4NS1HT1ZxdnhPWVBZS0E2c25CVmRUMFFUQlluSUY4ZlpMeVR3SmNpMGFEcHVoRXVSR3lJc1NXd3FqcEtCRFBJOVcwdG5n?oc=5",
+       "publishedAt": "2026-12-22T03:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC News",
+      "CGTN",
+      "Daily Sabah",
+      "Reuters",
+      "The Times of Israel",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T01:28+05:30",
+     "score": 6.62,
+     "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+       "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-22T01:28+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnczV2Vla1hhdXlaNzQ3X0E4X2FoSV9pd180NVhvVDJfeEg4MG9jU19RVVlnZ1hBUE53X2w4SFBYNXk3RTVPY0lzZ0ZTUWI2eXVEZE14MHhfM3ZXY01QZjVaZTJkUzV5MHNYTzRnWGtURUJqSDBNX0FrUkQ3VWh0MHNmSnMyRUdnX1VCNnE3ZUZURnQ0MmRLUjRtdGxEMHZxRkR6ZUx1cFJwRWVHVEx0RlJaYy13Q25qYlRCcnNKYXAxbHBISDVacXg5N2FrN2c?oc=5",
+       "publishedAt": "2026-12-22T00:04+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Ben Stokes to lead KKR in IPL 2027",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "CricTracker",
+      "Cricbuzz",
+      "Cricinfo",
+      "Sportstar",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-22T00:25+05:30",
+     "score": 6.16,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "Ben Stokes to lead KKR in IPL 2027",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
+       "publishedAt": "2026-12-22T00:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Windows 11 26H1 now keeps Bluetooth LE Audio stereo during calls",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejlIQ2tHeXhzTkdFWVlLZEdaMVFFYnhfRmFHWFZLZDM2MnRSV3hCZXVkWnB5NWxJTkVxQk5Mb21rbFZ2MlVIbTFfdDhOZWpieTFuMXBDTFBTTFZpcS16RTFMaV8wOVRyTlhMbW9BaFhLenlTY29VR21kbW1WSEdubzRYNW9VUHhXaVBUZFNXUmg2TTZhZmltNGN0MjhBN19VSXVqLWlRbzdtbDF2WFE?oc=5",
+     "source": "Notebookcheck",
+     "sources": [
+      "Notebookcheck",
+      "The Register",
+      "Thurrott.com",
+      "Windows Central",
+      "Windows Forum"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-22T00:51+05:30",
+     "score": 5.85,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Notebookcheck",
+       "title": "Windows 11 26H1 now keeps Bluetooth LE Audio stereo during calls",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejlIQ2tHeXhzTkdFWVlLZEdaMVFFYnhfRmFHWFZLZDM2MnRSV3hCZXVkWnB5NWxJTkVxQk5Mb21rbFZ2MlVIbTFfdDhOZWpieTFuMXBDTFBTTFZpcS16RTFMaV8wOVRyTlhMbW9BaFhLenlTY29VR21kbW1WSEdubzRYNW9VUHhXaVBUZFNXUmg2TTZhZmltNGN0MjhBN19VSXVqLWlRbzdtbDF2WFE?oc=5",
+       "publishedAt": "2026-12-22T00:51+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-21T20:00+05:30",
    "generatedAt": "2026-12-21T20:23+05:30",
@@ -29256,190 +29403,6 @@
        "title": "Apple alleges OpenAI stole 481 secrets, calls out hardware chief",
        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlR0T2hUTGwzeGJUeERYRnZ6ZmZvZWV2OHVCTk9jXzR5LVJhWnVzSVR3czdCRmRnMnoxNFVOcld1OW5BX0l2RUZtOUVMakZGUVpYLTJWcU9KM1AxUG4zS3kxU1JmdFZWVUxuYUUwTFBEbUs1ei1ubFZVY2JNQ1JuWFROZU5CeGJrNmdhbkVKTFJBSWxucWcxNDU1ckhWMkpWOUgxRm1tdXo4WU9xbVhTWFJ6MllfY0VMMWtwZzhyRk5hajl2eHQ3NXRwcEVyTV9GWnhaUNIB2gFBVV95cUxQR3BNRmpzamoyci1ObHJBZEpSYjIzamkwVTdTSVpBbVhReFVncndkOUoyTzhQWVRXcVROLW5JXzcwbGRTX01feWdBR0lEcVRtdTlNSC1jQkNWMUdJZ3BOQlhHNkIwalF3OEplWEp1V1lvc2tZczZEYzZhcGVFZG55UXlSZnZNVXplNF91M1I0RjdGcHQ4VmFoZGZuYVJyck05TVVPbUtXM3VlNlAyY3U5VFkzN3lEczFVdkR6RjVrcWZBVzRVajIzUkR3blVYckQtc0ZzSnBMRGxiUQ?oc=5",
        "publishedAt": "2026-12-01T06:48+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T09:00+05:30",
-   "generatedAt": "2026-12-01T09:26+05:30",
-   "feeds": 16,
-   "headlines": 187,
-   "stories": [
-    {
-     "title": "5+ New Car Launches Happening In December 2026 - Toyota To VW",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5",
-     "source": "Gaadiwaadi.com",
-     "sources": [
-      "Autocar India",
-      "CarLelo",
-      "Cartoq",
-      "Condé Nast Traveler",
-      "Deccan Herald",
-      "ETV Bharat",
-      "Gaadiwaadi.com",
-      "HT Auto",
-      "Hindustan Times",
-      "India Today",
-      "News18",
-      "PureWow"
-     ],
-     "sourceCount": 16,
-     "publishedAt": "2026-12-01T06:26+05:30",
-     "score": 16.75,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Gaadiwaadi.com",
-       "title": "5+ New Car Launches Happening In December 2026 - Toyota To VW",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5",
-       "publishedAt": "2026-12-01T06:26+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Horoscope Today: December 1, 2026",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84YXd4RUFLNnMtVUxmQm5mTE5TeVJuV2U2aGViY3FxX3dmbEo1YkRnTVR5SVlveUpqNzRnS3g0MGZtUlpjUHI0OHNUU1BSQXl1S1ktSHg4OTJndXotNHJCTFRvaVZVM3VUdUZfQg?oc=5",
-       "publishedAt": "2026-12-01T06:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "2nd Test, India tour of New Zealand at Christchurch, Nov 27-Dec 1 2026",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWFWSVRxaG1RSzdSLTk0clp3WE1LRGREWHYxRmVQR2Y5MUFLSUhuQ2FuNVNjZHdVaDZHS1p0YWlYX1R3aEh2NEs3STF3cnR0bzdpZkNxQTlYczVNTUNxcFpHWU5vaTAtSHBrOHA3LWJiblhZXzBzVGNzcUNNNHNad3o4Vnp6NzJ0UmNyazZGNkNxNVk?oc=5",
-     "source": "ESPN India",
-     "sources": [
-      "Cricbuzz",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T09:14+05:30",
-     "score": 7.47,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "ESPN India",
-       "title": "2nd Test, India tour of New Zealand at Christchurch, Nov 27-Dec 1 2026",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWFWSVRxaG1RSzdSLTk0clp3WE1LRGREWHYxRmVQR2Y5MUFLSUhuQ2FuNVNjZHdVaDZHS1p0YWlYX1R3aEh2NEs3STF3cnR0bzdpZkNxQTlYczVNTUNxcFpHWU5vaTAtSHBrOHA3LWJiblhZXzBzVGNzcUNNNHNad3o4Vnp6NzJ0UmNyazZGNkNxNVk?oc=5",
-       "publishedAt": "2026-12-01T09:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bloomberg.com",
-      "NDTV",
-      "News On AIR",
-      "The Hindu",
-      "The Leaflet"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T09:05+05:30",
-     "score": 7.44,
-     "summary": "Lok Sabha is expected to vote on the 132nd Constitution Amendment Bill at 4 p.m. on Tuesday (December 1, 2026), after 14 hours were allotted for a discussion on the Bills",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-       "publishedAt": "2026-12-01T09:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Who was Abhijit Gangopadhyay? West Bengal BJP MP and former Calcutta HC judge dies at 64, CM Suvendu Adhikari ‘shocked’",
-     "link": "https://www.livemint.com/news/india/who-was-abhijit-gangopadhyay-west-bengal-bjp-mp-and-former-calcutta-hc-judge-dies-at-64-cm-suvendu-adhikari-shocked-11796095482524.html",
-     "source": "Mint",
-     "sources": [
-      "Hindustan Times",
-      "Mint",
-      "NDTV",
-      "The Economic Times",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T09:08+05:30",
-     "score": 6.95,
-     "summary": "BJP MP Abhijit Gangopadhyay had a career spanning judicial service and politics. He served as a judge of the Calcutta High Court before entering electoral politics in 2024.",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/PTI12-01-2026-000002B-0_1796095513247_ccTJ_1796095529920_ynrt_84d5ca86-3ebc-429a-a49c-33dc4a0d8a89_Fk2j.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Who was Abhijit Gangopadhyay? West Bengal BJP MP and former Calcutta HC judge dies at 64, CM Suvendu Adhikari ‘shocked’",
-       "link": "https://www.livemint.com/news/india/who-was-abhijit-gangopadhyay-west-bengal-bjp-mp-and-former-calcutta-hc-judge-dies-at-64-cm-suvendu-adhikari-shocked-11796095482524.html",
-       "publishedAt": "2026-12-01T09:08+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away",
-       "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-       "publishedAt": "2026-12-01T08:50+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "BJP Lok Sabha MP Abhijit Gangopadhyay Dies At 64",
-       "link": "https://www.ndtv.com/india-news/bjp-lok-sabha-mp-abhijit-gangopadhyay-dies-at-64-12399346#publisher=newsstand",
-       "publishedAt": "2026-12-01T08:44+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Bengal BJP MP and former Calcutta HC judge Abhijit Gangopadhyay dies at 64",
-       "link": "https://www.hindustantimes.com/india-news/abhijit-gangopadhyay-dies-bjp-mp-tamluk-former-calcutta-hc-judge-ganguly-west-bengal-101796086591098.html",
-       "publishedAt": "2026-12-01T08:15+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "BJP MP Abhijit Gangopadhyay passes away",
-       "link": "https://economictimes.indiatimes.com/news/india/bjp-mp-abhijit-gangopadhyay-passes-away-while-undergoing-treatment-dr-ram-manohar-lohia-rml-hospital/articleshow/136311471.cms",
-       "publishedAt": "2026-12-01T07:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "BJP MP and former Calcutta HC judge Abhijit Gangopadhyay passes away",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/bjp-mp-abhijit-gangopadhyay-dies-in-delhi-hospital/articleshow/136311339.cms",
-       "publishedAt": "2026-12-01T07:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Commercial LPG cylinders get costlier from today; check rates in your city",
-     "link": "https://timesofindia.indiatimes.com/business/india-business/lpg-price-today-19-kg-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city/articleshow/136311567.cms",
-     "source": "Times of India",
-     "sources": [
-      "INDToday",
-      "NDTV",
-      "Ratopati",
-      "The Economic Times",
-      "Times of India",
-      "tennews.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T08:06+05:30",
-     "score": 6.84,
-     "summary": "Starting December 1, commercial LPG cylinder prices have increased in multiple cities, notably reaching Rs 2,840 for a 19-kg cylinder in Delhi. While Kolkata and Chennai also experience price hikes, Mumbai’s rates remain stable. Interestingly, the price of domestic LPG cylinders has remained unchanged for six months, potentially creating financial pressures for sectors reliant on these commodities due to the…",
-     "image": "https://static.toiimg.com/photo/msid-136311692,imgsize-173788.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Commercial LPG cylinders get costlier from today; check rates in your city",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/lpg-price-today-19-kg-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city/articleshow/136311567.cms",
-       "publishedAt": "2026-12-01T08:06+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "LPG Price Shock: Commercial Cylinders Get Costlier From December 1. Check Rates In Your City",
-       "link": "https://www.ndtv.com/business-news/lpg-price-shock-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city-12399279#publisher=newsstand",
-       "publishedAt": "2026-12-01T07:06+05:30"
       }
      ]
     }
