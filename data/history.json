@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-22T03:59+05:30",
+ "updated": "2026-12-22T09:17+05:30",
  "hours": [
+  {
+   "hour": "2026-12-22T09:00+05:30",
+   "generatedAt": "2026-12-22T09:17+05:30",
+   "feeds": 16,
+   "headlines": 184,
+   "stories": [
+    {
+     "title": "India’s IPO market to end 2026 on a high with busiest December in 30 years",
+     "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-december-ipo-surge-27-companies-raise-rs-29661-crore-in-busiest-month-in-30-years/articleshow/136935733.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Astrosofa",
+      "Deccan Herald",
+      "Femina",
+      "Hindustan Times",
+      "India Today",
+      "Kalinga TV",
+      "Odisha TV",
+      "OrissaPOST",
+      "The Economic Times",
+      "The Times of India",
+      "Vogue India",
+      "iDiva"
+     ],
+     "sourceCount": 13,
+     "publishedAt": "2026-12-22T06:01+05:30",
+     "score": 13.71,
+     "summary": "Mumbai: India's primary market is ending 2026 on a high, with December logging the maximum number of initial public offerings (IPO) in 30 years and setting a fundraising record bettered this year only in September, when the National Stock Exchange went public. As many as 27 companies have so far launched their IPOs this month, with a combined issue size of ₹29,661 crore, data from Prime Database showed.\"The December…",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "India’s IPO market to end 2026 on a high with busiest December in 30 years",
+       "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-december-ipo-surge-27-companies-raise-rs-29661-crore-in-busiest-month-in-30-years/articleshow/136935733.cms",
+       "publishedAt": "2026-12-22T06:01+05:30"
+      },
+      {
+       "source": "Vogue India",
+       "title": "Aries Horoscope Today: December 22, 2026",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZTTF0OEphUXBqZ2x6cHV0T0JNN0Q4dEVhbzhSV0gwRWFhRTkzbThoMlg4Z0lCaVRRNVVtWE00WXhtM29YcXdQTHljRTc3MTRuODZFYlF0SHdVdnVNRU5KQ0J5eUhCcW02a0diczk2cTlWSlptbkE?oc=5",
+       "publishedAt": "2026-12-22T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iran claims strike on Patriot system in Kuwait",
+     "link": "https://economictimes.indiatimes.com/news/defence/iran-claims-strike-on-patriot-missile-system-at-us-air-base-in-kuwait/articleshow/136936730.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Reuters",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-22T07:56+05:30",
+     "score": 8.52,
+     "summary": "Iran claimed responsibility for a drone attack Monday on an air base in Kuwait used by the US military, the latest in a string of attacks against Gulf Arab nations allied with the United States since the US-Israel war against Iran began in February.",
+     "image": "https://static.toiimg.com/photo/msid-136936432,imgsize-184848.cms",
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Iran claims strike on Patriot system in Kuwait",
+       "link": "https://economictimes.indiatimes.com/news/defence/iran-claims-strike-on-patriot-missile-system-at-us-air-base-in-kuwait/articleshow/136936730.cms",
+       "publishedAt": "2026-12-22T07:56+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms",
+       "publishedAt": "2026-12-22T07:15+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+       "link": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand",
+       "publishedAt": "2026-12-22T05:55+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+       "publishedAt": "2026-12-22T06:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Arabiya English",
+      "Al Jazeera",
+      "CGTN",
+      "Tasnim",
+      "The Indian Express",
+      "Xinhua"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T08:39+05:30",
+     "score": 6.92,
+     "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+       "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+       "publishedAt": "2026-12-22T05:30+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "US-Iran War Live Updates: Iraq’s Kataib Hezbollah blames US, Israel for strike that killed four",
+       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUJvVDBYV2FoeTNmT19RWEd2YVoyZlpZWWlEMUR0WTdQVU9WRkNYMG8zNjhCYXNjSjFyeFZfTGg2dlpiQ2xEVHI1b1A1bFE3MXppMTV2ZndkV1hTdXhNZEd5RjhCWm9SbWVCSmRLVHVlbVJ2ckE0RXFLaGhiNkVaNzhqRXZpdnl2b211dEFYbzh0UnlVMEc5U04waUVNN2Q2X1VYRXJHQXhKQWcxZHoycWlLbm1BRkQ5VWItb0dlREFwRFprbkZsRXBxVl85aW5PZXFLbmgwRTN4ekVOWTdWT2hHSDdVOTZKYjI4VTNB0gH0AUFVX3lxTE5oVjNaVTJwRlR4RF9lSU9QcFlzTkxKMEY1dmI0TENRTVc5eGFzcWkzU183QWVxNjhTLTlFNXNMNGZnZXRvM2gxaXQ2V3gxUTUwOHBtSUplTmJjajl3LUNQOWJsNmxJTFdSMExnZXhiWnF0Z05MUS1jRmhnbTJ4QTFQOFRZOFlpMXNwUVM5dlZOQUFNVl91QldnYzBPaEVFU2VjR2w3eEVXNk5uRUxkSzR0ZHZXMHZobUpmZHp5aUR6VUtSUFFldXBBanhacGlrOWdzNlJnT3lVdXBtclp1czIxbFpPc3E1bHUtbUlYRnczVEw5T3Y?oc=5",
+       "publishedAt": "2026-12-22T08:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth",
+     "link": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-may-have-just-busted-biggest-ai-myth-as-she-tells-everyone-predicting-death-of-it-services-companies-says-ai-itself-doesnt-get-the-value-it-is-when-companies-actually-/articleshow/136936865.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bloomberg.com",
+      "Financial Express",
+      "Moneycontrol.com",
+      "NewsBytes",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T07:57+05:30",
+     "score": 6.8,
+     "summary": "Accenture introduced 22 AI agents to help engineers develop, test and maintain applications. Sweet said early deployments have already improved software development work by 50% to 60%. Clients are seeking enterprise AI architecture, agents, governance and operational support for business transformations. The company is also exploring AI-led reinvention across about 100 processes, emphasizing that value depends on…",
+     "image": "https://static.toiimg.com/photo/msid-136936873,imgsize-23864.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-may-have-just-busted-biggest-ai-myth-as-she-tells-everyone-predicting-death-of-it-services-companies-says-ai-itself-doesnt-get-the-value-it-is-when-companies-actually-/articleshow/136936865.cms",
+       "publishedAt": "2026-12-22T07:57+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth; as she tells everyone predicting 'death o",
+       "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxOUUVxTE11cHRObHpKd1Y2WGw0ODlBTlgwT1pUNDBRNjhzb2t1Z0xBUEo3MW1qcFhjbkZ2Y1M2VXpWRmJqMkkxbTdaMTNvTG1DamZGRVIzZ3hNRldqckt1MmVvNDlfWUxpMFhIUlFHTDZtOU9YY3MwMkpSdWZNdlNfUGFzaDBsUl9nMlpGNVIyQWJBeFp5SmhoM0pHdzFMei03eEVsZkJhZVl4N29SdF94ZXpCelZuMGlhS1kxWVR4aGxTS0hrM0JWS3lBWTFOUkplNU0yemI1QzgyU0Itak9DclpXOGkxMVc3cEpjN0t4R2htMmN2eHp6WkJrVjBtakg5amFfYWIxQXRwVXFOSnhya3BZYzlXaVllTk8yV05MV283TW8yZ0JoOXJBMS0wUVFpeXZzNjh1V2JRT2Z6S3N2Z1JXWTZaOVYxMlFlT1g1M2cyU1RCT0ZLdWxuYlppRjZOYUpUaFIxc21pdmVaOFBkdEc2U2V2S3BQUnBuMWJPbUhZc3FKaVg2end5cE3SAZIDQVVfeXFMTm8yakh3TVMzNHlBczU0UC1lMjhOb3NsT3BIa2VMdjRnXzlOVU91OE51aGtHek1xbG5GS3ljY3hHX3JuNnRKSUtLdUNKMGMwNHBzM1ExdEllOGRVY3hZUFVXZXpwWEhkYUw4UEl5UFM3Y01lX3hGWXkwQjA1WTdtM0t1MWxMbmZVczg5QnNXQzJQR1BvQVVzUDh3ZzVVc0NTeVg0Sl94eEpnc2VWRE10TnVpWW83TUpORFNNaWFTNHoycWxMOEgtOVZYczhBQXctbHlJbEg1MmJaQzJLUlRLYVNsbTA3NmlkS3VraXhIWVJCVDhKcVpEd25nbWVIQlJSa0tpN3FaSGVkaHhIMjVUN25zVUN5LUxxdU81Nk5Pc3h2c3VLRnBzWkVsczlEaVVCMmhCMlIzWGhNTTlxcDZ5b3BSUlFnZTBkTENxaks3Vm1Cbm1pRXZhTGJzYjBQcXdYQ1ZmVTNHZHUxdFRCVDBILThtMWxJenJQLVk3VWtwNEJvRnlfVk9zaVdNYTU4R1hqdkZR?oc=5",
+       "publishedAt": "2026-12-22T07:57+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tata Sons, legal experts split over Chandra’s directorship",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms",
+     "source": "Times of India",
+     "sources": [
+      "BusinessLine",
+      "ETLegalWorld",
+      "Telegraph India",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T03:18+05:30",
+     "score": 6.75,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136933619,imgsize-65316.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Tata Sons, legal experts split over Chandra’s directorship",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms",
+       "publishedAt": "2026-12-22T03:18+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Tata Sons, legal experts split over Chandra’s directorship",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMDdETDVSUzhuR0hkUmkxdUtqUVhGMnBvamluWnVabFBzQnNmemhPTzdqdHBGS1huT1dJanpIWkM5dnBWcW9mY1BZQmoydk4xWlZobXVlenVCTnIzUUZpZE5vMGV6cjlaX3hEWXozSkZrWkhNN1JMNU1BZzFqTkNva0Y3Q0tQUFE3WTBOVEZYMno2emx3WVczTXZWMFJRTnBJSTFsazZQYnlBODE0SkJkTFFyMjhFeTNHR3N4cWczU3JQUmU3Ynl2N3JqeXI4elMtNzNGNzBqcThxQQ?oc=5",
+       "publishedAt": "2026-12-22T03:18+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-22T03:00+05:30",
    "generatedAt": "2026-12-22T03:59+05:30",
@@ -29189,220 +29376,6 @@
        "title": "Who was Abhijit Gangopadhyay? West Bengal BJP MP and former Calcutta HC judge dies at 64, CM Suvendu Adhikari ‘shocked’",
        "link": "https://www.livemint.com/news/india/who-was-abhijit-gangopadhyay-west-bengal-bjp-mp-and-former-calcutta-hc-judge-dies-at-64-cm-suvendu-adhikari-shocked-11796095482524.html",
        "publishedAt": "2026-12-01T09:08+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T11:00+05:30",
-   "generatedAt": "2026-12-01T11:43+05:30",
-   "feeds": 16,
-   "headlines": 275,
-   "stories": [
-    {
-     "title": "5+ New Car Launches Happening In December 2026 - Toyota To VW",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5",
-     "source": "Gaadiwaadi.com",
-     "sources": [
-      "Astroyogi",
-      "Autocar India",
-      "CarLelo",
-      "Cartoq",
-      "Deccan Herald",
-      "ETV Bharat",
-      "Gaadiwaadi.com",
-      "HT Auto",
-      "Hindustan Times",
-      "India Today",
-      "News18",
-      "The Economic Times"
-     ],
-     "sourceCount": 16,
-     "publishedAt": "2026-12-01T06:26+05:30",
-     "score": 16.24,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Gaadiwaadi.com",
-       "title": "5+ New Car Launches Happening In December 2026 - Toyota To VW",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5",
-       "publishedAt": "2026-12-01T06:26+05:30"
-      },
-      {
-       "source": "Vogue India",
-       "title": "Horoscope Today: December 1, 2026",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84YXd4RUFLNnMtVUxmQm5mTE5TeVJuV2U2aGViY3FxX3dmbEo1YkRnTVR5SVlveUpqNzRnS3g0MGZtUlpjUHI0OHNUU1BSQXl1S1ktSHg4OTJndXotNHJCTFRvaVZVM3VUdUZfQg?oc=5",
-       "publishedAt": "2026-12-01T06:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-     "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Mint",
-      "NDTV",
-      "Press Trust of India",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-01T09:55+05:30",
-     "score": 9.45,
-     "summary": "Mr. Gangopadhyay attended the Parliament session on November 30, 2026",
-     "image": "https://th-i.thgim.com/public/news/national/7hb05b/article71763647.ece/alternates/LANDSCAPE_1200/Abhijit.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-       "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-       "publishedAt": "2026-12-01T09:55+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Who was Abhijit Gangopadhyay? West Bengal BJP MP and former Calcutta HC judge dies at 64, CM Suvendu Adhikari ‘shocked’",
-       "link": "https://www.livemint.com/news/india/who-was-abhijit-gangopadhyay-west-bengal-bjp-mp-and-former-calcutta-hc-judge-dies-at-64-cm-suvendu-adhikari-shocked-11796095482524.html",
-       "publishedAt": "2026-12-01T09:08+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Bengal BJP MP and former Calcutta HC judge Abhijit Gangopadhyay dies at 64",
-       "link": "https://www.hindustantimes.com/india-news/abhijit-gangopadhyay-dies-bjp-mp-tamluk-former-calcutta-hc-judge-ganguly-west-bengal-101796086591098.html",
-       "publishedAt": "2026-12-01T08:15+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "BJP MP Abhijit Gangopadhyay passes away",
-       "link": "https://economictimes.indiatimes.com/news/india/bjp-mp-abhijit-gangopadhyay-passes-away-while-undergoing-treatment-dr-ram-manohar-lohia-rml-hospital/articleshow/136311471.cms",
-       "publishedAt": "2026-12-01T07:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "BJP MP and former Calcutta HC judge Abhijit Gangopadhyay passes away",
-       "link": "https://timesofindia.indiatimes.com/city/delhi/bjp-mp-abhijit-gangopadhyay-dies-in-delhi-hospital/articleshow/136311339.cms",
-       "publishedAt": "2026-12-01T07:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "WTC Final: Can India qualify after 2nd Test against NZ ends in draw?",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/wtc-final-scenarios-can-india-qualify-after-2nd-test-against-new-zealand-ends-in-draw/articleshow/136312812.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "ICC",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T10:24+05:30",
-     "score": 8.28,
-     "summary": "India’s WTC 2025-27 final hopes have suffered a major setback after its second Test against New Zealand ended in a rain-hit draw, leaving the series 0-0. India remain fourth with a 48.71 points percentage and need a 5-0 series victory against Australia, along with favourable results in other teams’ matches, to stay in contention.",
-     "image": "https://static.toiimg.com/photo/msid-136313108,imgsize-87368.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "WTC Final: Can India qualify after 2nd Test against NZ ends in draw?",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/wtc-final-scenarios-can-india-qualify-after-2nd-test-against-new-zealand-ends-in-draw/articleshow/136312812.cms",
-       "publishedAt": "2026-12-01T09:18+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONEFGcldCOTk4RVllM2dUemd1VnliQ3FHNUg0di16Wmp2Zm9USElvVGJHUEk4amJHTU00aG9ZdTA3N0RJVjlHWXNfWGVPNmNqQ0ptQmU1QmwxREdUNDlieldocU4zTkRvOGNlTUM2andQTGFydXNPVFdmYjVUNWhzRFJtUWpHSlNzZnExS09aR2dVUEtPYWxLWEpGSEcwWFdsRl9nMV9FNDbSAa8BQVVfeXFMTk11TTZfMFRjT3RmekFWd2Mya1NQcXgzNF80d2JDYmU2TGVsZGxyVTRmekJHaG1aSW1aS0hjX3RKdEEwTWF0cXZsQmNoc2RRZy1OSjl1YkNuVkFIRy1WaDk4OXYtaW5ZaUdPSFpRSmx5Q0hxY05Sd09mZUlRUnAycEtRZzRJdGV4b1FOZjI1XzNxMnRHa1JEQWxMZWdMRUNsSHc5YjN5SF9NRFdEVzFiNA?oc=5",
-       "publishedAt": "2026-12-01T10:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Congress MP Prashant Padole, two others injured in car crash in Nagpur",
-     "link": "https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "TheWire.in",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T11:32+05:30",
-     "score": 8.15,
-     "summary": "‘Facing defeat again, the Union Home Minister is getting very desperate. He is preventing a Congress MP from leaving Nagpur,’ says Jairam Ramesh",
-     "image": "https://th-i.thgim.com/public/incoming/d31e3z/article71764022.ece/alternates/LANDSCAPE_1200/20260317480L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Congress MP Prashant Padole, two others injured in car crash in Nagpur",
-       "link": "https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece",
-       "publishedAt": "2026-12-01T11:32+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Congress MP Prashant Padole injured in road accident while heading to Nagpur airport",
-       "link": "https://timesofindia.indiatimes.com/india/congress-mp-prashant-padole-injured-in-road-accident-while-heading-to-nagpur-airport/articleshow/136314055.cms",
-       "publishedAt": "2026-12-01T10:11+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Congress MP Prashant Padole injured in road accident, might not be able to cast delimitation vote",
-       "link": "https://www.hindustantimes.com/india-news/congress-mp-prashant-padole-injured-in-road-accident-admitted-to-nagpur-hospital-hours-before-delimitation-vote-in-parliament-lok-sabha-101796098110261.html",
-       "publishedAt": "2026-12-01T09:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Congress MP Prashant Padole injured in road accident while heading to Nagpur airport",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbGJBZzBpanh2MUd1S2k5UFdxZkFBbGpFRWRQUGJfbVlva1FIUjNxa2VXaHI4aGZ2bUxGUXVKaFAzcVVqU3p6LXhxUzlrTWl2c25YNVdQYzZlS3pVZWJHM1dyTWpUQV9jWnZYa3RwMXV5eWRwYUNET3hjd1hsTkhzRGp3dXBSbmN1MXFnWlZtcFl5cWczSFhROGlzNnhpZnRpUXlwdVM2VXhQeGtuR0l4eXE0WktQLUE2T3lma1c5cDJYN3NraU9GMXhBX0Y1TmwwaTFoOHNMOThfUHpvUGZzYW5GQUs2elU?oc=5",
-       "publishedAt": "2026-12-01T10:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Apple Accuses OpenAI Of Stealing At Least 481 Trade Secrets",
-     "link": "https://www.ndtv.com/world-news/apple-accuses-openai-of-stealing-at-least-481-trade-secrets-calls-out-hardware-chief-tang-tan-12399545#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "Financial Times",
-      "Inc.com",
-      "Moneycontrol.com",
-      "NDTV",
-      "The Economic Times",
-      "electronics.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T08:56+05:30",
-     "score": 7.72,
-     "summary": "Many of the allegations are directed at Tang Tan, a veteran Apple executive who became OpenAI's chief hardware officer. He transferred tens of thousands of confidential files, along with his entire work email account",
-     "image": "https://c.ndtvimg.com/2026-12/6p527s0qo_openai_625x300_01_December_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Apple Accuses OpenAI Of Stealing At Least 481 Trade Secrets",
-       "link": "https://www.ndtv.com/world-news/apple-accuses-openai-of-stealing-at-least-481-trade-secrets-calls-out-hardware-chief-tang-tan-12399545#publisher=newsstand",
-       "publishedAt": "2026-12-01T08:56+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "481 secrets missing? Apple points at OpenAI’s new hire",
-       "link": "https://economictimes.indiatimes.com/news/international/business/apple-claims-openai-stole-481-trade-secrets-calls-out-hardware-chief/articleshow/136310753.cms",
-       "publishedAt": "2026-12-01T06:32+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "Apple alleges OpenAI stole 481 secrets, calls out hardware chief",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlR0T2hUTGwzeGJUeERYRnZ6ZmZvZWV2OHVCTk9jXzR5LVJhWnVzSVR3czdCRmRnMnoxNFVOcld1OW5BX0l2RUZtOUVMakZGUVpYLTJWcU9KM1AxUG4zS3kxU1JmdFZWVUxuYUUwTFBEbUs1ei1ubFZVY2JNQ1JuWFROZU5CeGJrNmdhbkVKTFJBSWxucWcxNDU1ckhWMkpWOUgxRm1tdXo4WU9xbVhTWFJ6MllfY0VMMWtwZzhyRk5hajl2eHQ3NXRwcEVyTV9GWnhaUNIB2gFBVV95cUxQR3BNRmpzamoyci1ObHJBZEpSYjIzamkwVTdTSVpBbVhReFVncndkOUoyTzhQWVRXcVROLW5JXzcwbGRTX01feWdBR0lEcVRtdTlNSC1jQkNWMUdJZ3BOQlhHNkIwalF3OEplWEp1V1lvc2tZczZEYzZhcGVFZG55UXlSZnZNVXplNF91M1I0RjdGcHQ4VmFoZGZuYVJyck05TVVPbUtXM3VlNlAyY3U5VFkzN3lEczFVdkR6RjVrcWZBVzRVajIzUkR3blVYckQtc0ZzSnBMRGxiUQ?oc=5",
-       "publishedAt": "2026-12-01T06:48+05:30"
       }
      ]
     }
