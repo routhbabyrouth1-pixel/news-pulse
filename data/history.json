@@ -1,6 +1,183 @@
 {
- "updated": "2026-12-22T09:17+05:30",
+ "updated": "2026-12-22T16:49+05:30",
  "hours": [
+  {
+   "hour": "2026-12-22T16:00+05:30",
+   "generatedAt": "2026-12-22T16:49+05:30",
+   "feeds": 16,
+   "headlines": 425,
+   "stories": [
+    {
+     "title": "Mallikarjun Kharge Call Rajya Sabha Chairman \"Volunteer Of RSS\". He Responds",
+     "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-call-rajya-sabha-chairman-volunteer-of-rss-he-responds-12498177#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Daily Excelsior",
+      "Deccan Herald",
+      "Hindusthan Samachar English",
+      "NDTV",
+      "Rediff.com",
+      "The New Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-22T15:07+05:30",
+     "score": 8.93,
+     "summary": "The ruling party members strongly objected to Mallikarjun Kharge's remarks and demanded that they be expunged.",
+     "image": "https://c.ndtvimg.com/2026-12/8imlhhbjg_rajya-sabha-chairman-cp-radhakrishnan-mallikarjun-kharge_625x300_22_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Mallikarjun Kharge Call Rajya Sabha Chairman \"Volunteer Of RSS\". He Responds",
+       "link": "https://www.ndtv.com/india-news/mallikarjun-kharge-call-rajya-sabha-chairman-volunteer-of-rss-he-responds-12498177#publisher=newsstand",
+       "publishedAt": "2026-12-22T15:07+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'RSS volunteer': Kharge's remark on Rajya Sabha Chairman Radhakrishnan triggers uproar",
+       "link": "https://timesofindia.indiatimes.com/india/rss-volunteer-mallikarjun-kharges-remark-on-rajya-sabha-chairman-cp-radhakrishnan-triggers-uproar/articleshow/136941627.cms",
+       "publishedAt": "2026-12-22T11:59+05:30"
+      },
+      {
+       "source": "Deccan Herald",
+       "title": "'RSS volunteer': Mallikarjun Kharge's remark on Rajya Sabha Chairman Radhakrishnan triggers uproar",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWlJIeWk3aG16ckFfTl9GbUlzdG9famxtU2F2bm5ab2lqWlBSREFJODdKSnd6TlVYSzF1eGJwRmhWUGxTVFJOQ0xoOS1hUjVaMmczTTZFQnhwNEhEaGl6NzY5ajFDell6dl8tMmIyaWs0NGFLNGIyOFo4SHFJMnZuUExPLTNsMElsRWZZUy1sYldMV1JxemVEQW52a2lnRC0yNUtQWmlTSUVzeVlwMmxmRHdfaDIyVHJFaU5vRk5JX2ZydUZTN2FUajYzSG1BckJvVjhv?oc=5",
+       "publishedAt": "2026-12-22T12:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian cybersecurity agency, CERT-In, issues 'warning' on Apple products; devices at 'risk'",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdEEzZUVKUnVwV2tQMXdTcEMyQVZOUTJLOEZScWRET01ldWJ4OTJxUEZrbzl2dW9tRUxOWGpKeHVzeThUSFRxVkdPTjFWdUJRdjBkRVUwMkNJclVBUkpJT0dLSUYwakdyTTlKdEw1Q1NwN3Rpc3NSWU1GQ2hGeUNNTENJTnpqM19CUkxGQlNrOFg2elpuWXluU2R6YTFmTm5IT3g0d3BpaWg2SmVIcW5SLUQ2Q19waDV1SlVQV1YxckpNbndCeHlFYmhWM09BOGZxSEdpWWYycXVGUTB2T1JMcHVJdnFraTRqVkpMU2E1Qkt5Vy1mZXYxMWV4NGU2ajZ4cFlTQnZaMy14UDFEWEgwWNIBlgJBVV95cUxOMGI1TEs3ZDNmVVRwOEh0dUk1WGttSkhhUHl4Qm0xY2JrZUNsQ3paMWNUcTMtMGJjcWJFSjhGRUlib0VfMXFqY3JFU2NzaWl2U1d6S1dKcUpSZVdidE04MzRzbmNhTEszLXhjN2JvVlE0QURJa2J1Y2pabXBEMU5FOXhhYmJRUkNoS0xpS2kzUEdoVGY3SkR1eGhoMEtudkFYMDVlZVRjOENoVDd4RU5iSWlGMGhpSnBDSWRBYzkwNXhJa2ZEWXYxdEdVTTBfLV9HMzZOUDdaWWo0dmoxaUZJbjlxN2tESVZ0RzBvaWFnSmQ1bGVyLVNCVXNNMGtnUVUxZ2xDdnRLZFpSNV9oSEJYakt3MzhVdw?oc=5",
+     "source": "The Times of India",
+     "sources": [
+      "Business Standard",
+      "India Today",
+      "Mathrubhumi English",
+      "NDTV Profit",
+      "NewsBytes",
+      "The Times of India",
+      "Times Now"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-22T14:15+05:30",
+     "score": 8.32,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Times of India",
+       "title": "Indian cybersecurity agency, CERT-In, issues 'warning' on Apple products; devices at 'risk'",
+       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdEEzZUVKUnVwV2tQMXdTcEMyQVZOUTJLOEZScWRET01ldWJ4OTJxUEZrbzl2dW9tRUxOWGpKeHVzeThUSFRxVkdPTjFWdUJRdjBkRVUwMkNJclVBUkpJT0dLSUYwakdyTTlKdEw1Q1NwN3Rpc3NSWU1GQ2hGeUNNTENJTnpqM19CUkxGQlNrOFg2elpuWXluU2R6YTFmTm5IT3g0d3BpaWg2SmVIcW5SLUQ2Q19waDV1SlVQV1YxckpNbndCeHlFYmhWM09BOGZxSEdpWWYycXVGUTB2T1JMcHVJdnFraTRqVkpMU2E1Qkt5Vy1mZXYxMWV4NGU2ajZ4cFlTQnZaMy14UDFEWEgwWNIBlgJBVV95cUxOMGI1TEs3ZDNmVVRwOEh0dUk1WGttSkhhUHl4Qm0xY2JrZUNsQ3paMWNUcTMtMGJjcWJFSjhGRUlib0VfMXFqY3JFU2NzaWl2U1d6S1dKcUpSZVdidE04MzRzbmNhTEszLXhjN2JvVlE0QURJa2J1Y2pabXBEMU5FOXhhYmJRUkNoS0xpS2kzUEdoVGY3SkR1eGhoMEtudkFYMDVlZVRjOENoVDd4RU5iSWlGMGhpSnBDSWRBYzkwNXhJa2ZEWXYxdEdVTTBfLV9HMzZOUDdaWWo0dmoxaUZJbjlxN2tESVZ0RzBvaWFnSmQ1bGVyLVNCVXNNMGtnUVUxZ2xDdnRLZFpSNV9oSEJYakt3MzhVdw?oc=5",
+       "publishedAt": "2026-12-22T14:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Parliament Winter Session 2026 LIVE Updates: Minister Piyush Goyal Briefs Lok Sabha On India's Trade Deals Today",
+     "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "NarendraModi.in",
+      "Telegraph India",
+      "The Economic Times",
+      "The Quint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-22T16:27+05:30",
+     "score": 8.01,
+     "summary": "Parliament Winter Session 2026 LIVE Updates: Union Commerce and Industry Minister Piyush Goyal highlighted that sensitive agricultural products, including dairy, wheat, rice and poultry, had been protected under the agreements.",
+     "image": "https://c.ndtvimg.com/2026-12/enzeqm31r_lok-sabha_625x300_22_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Parliament Winter Session 2026 LIVE Updates: Minister Piyush Goyal Briefs Lok Sabha On India's Trade Deals Today",
+       "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+       "publishedAt": "2026-12-22T15:23+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Goyal says trade deals will help those 'last in line'",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/piyush-goyal-in-lok-sabha-says-indias-trade-deals-will-benefit-those-last-in-the-line/articleshow/136946447.cms",
+       "publishedAt": "2026-12-22T15:20+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Parliament winter session LIVE: Piyush Goyal hails trade deals in LS, says interests of Indian farmers ‘fully protected' | Hindustan Times",
+       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOS3lIOHk4eWdtYU9UVVFhU2dfMnF2VGM1cmVTSU1HTDRYUVRUQklHX3BuS3dTY2tIQnN0X21GdzRzSHlBTG4zTkJXRmZPYUM3bDBfZEJQbDcxdWJIeWxsd2JVSWdNUW9sM2tISmVnaW1uNXhpRmNWYXJXM2JTYV9ZSEl3aGw1T1hHSnFGMzVYaDRsZEtxRWxGb3l6RjlSaU1YMWxfa1ppSWZ3N3M0T19ic0dYVFNDTVRCS3pQZG03ZjFZY0pFMVJMN0ZtYXhkMExFVnNFQ09ILW1SeGNXcVJ1Z05VLVNSZkRjR0YyX1BmY0JjWTFKN19mVEJaMHBpQWU0RjlNU3d1d0V6NVHSAZACQVVfeXFMTldKM2R5M0dkWDRUcFFKQWE4dEpOWVNLS3Y5RWVxYW9xMUpoVWpoUEhvRVlrOFRfVDNmaVdmZElXWFNnSkR0WmxoOXhOMkNqWFowUm1BMGJTcXV3ZGx5d052Q1J6N0trVlphWTJza0YzQ2h5YmV3SXVvTFpEYzZDNTVxcEJOblpOYmp6WEh3ZnlUOHlOS1dETEF6cDFPNzNpY3h3eHNlbjBtdE1pZkNobzFPcHFwQ2h5YzVsY0U0YTh3b2VDaTRpazAxTVhqYnpKbG9FX1AzcTBiNkU5dFptcThycVdqMDV6aUljTWdiS1VkbVJpeGVQUF9WSWl1MU13MnprcE91N00zUHFBSml4M2g?oc=5",
+       "publishedAt": "2026-12-22T16:27+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market Crash, Sensex Today: Sensex Closes 500 Points Lower Amid Mixed Global Cues",
+     "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Business Standard",
+      "BusinessLine",
+      "NDTV",
+      "The Hindu",
+      "bfsi.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-22T16:24+05:30",
+     "score": 7.43,
+     "summary": "Stock Market, Sensex, Share Market, Nifty Crash: Brent Crude Steady Near $82 As Middle East Ship Attacks, Trump-Eisenkot Meeting In Focus.",
+     "image": "https://c.ndtvimg.com/2026-09/5b2rlacc_sensex_625x300_30_September_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Stock Market Crash, Sensex Today: Sensex Closes 500 Points Lower Amid Mixed Global Cues",
+       "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand",
+       "publishedAt": "2026-12-22T15:50+05:30"
+      },
+      {
+       "source": "BusinessLine",
+       "title": "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmd2U0pZTzJFMzdVYWNESjlnZ3YyT2xpNktLeXpUSDlQNTc4S055NDY2MHNXZ202VW42d2NRQVltbGNpRkV0TnYxSmlUdWZZcTZPMFhFb2VTcFV2VVl6bnJKN25hcEQwMDFuYmxrYlYyN2NsY3JXVGRobzJKeHpfa2dUcDU4VC1NRlNHY1BXdzRGVUw5MDdfc0JMdWM0bmdOQUhnYXhrMVliRFVKZW1OcnlCQUFqeS1iZkVjZEM5NU9CM1FCSDlB?oc=5",
+       "publishedAt": "2026-12-22T16:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'His tears would not stop': PM Modi recalls UP CM's emotional speech in Parl as an MP",
+     "link": "https://timesofindia.indiatimes.com/india/his-tears-would-not-stop-pm-modi-recalls-up-cm-yogi-adityanaths-emotional-speech-in-parliament/articleshow/136944832.cms",
+     "source": "Times of India",
+     "sources": [
+      "ET Government",
+      "NDTV",
+      "NarendraModi.in",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T14:06+05:30",
+     "score": 7.3,
+     "summary": "PM Modi recalled Yogi Adityanath’s appeal in Parliament as children died from encephalitis in Uttar Pradesh. He said the disease had become history, crediting statewide healthcare and sanitation efforts. PM Modi cited an increase from 36 medical colleges in 2017 to 94 today, with seats nearly tripling. He blamed the Samajwadi Party government for obstructing schemes and healthcare expansion, and described Purvanchal…",
+     "image": "https://static.toiimg.com/photo/msid-136944890,imgsize-132874.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'His tears would not stop': PM Modi recalls UP CM's emotional speech in Parl as an MP",
+       "link": "https://timesofindia.indiatimes.com/india/his-tears-would-not-stop-pm-modi-recalls-up-cm-yogi-adityanaths-emotional-speech-in-parliament/articleshow/136944832.cms",
+       "publishedAt": "2026-12-22T14:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'His tears would not stop': PM Modi recalls UP CM Yogi Adityanath’s emotional speech in Parliament",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2ViU2d6R09oUjRGNGtHSWctRmFCcEFxQWQ2THpudS04dEpLY3VIQ2VPeFdjTDV0NlcxUEJJRk5tMGktZHdKUm9RYjRLMkQ0ZHlPNGJDMUYxTGxPLXRfV0NHVWZnS2NUUUJJMmVqY0Vkbm1ZNXUwX0JIT091MU5DSmJ5aU5wWnlaV2dXVVZrOVVnT2xuMEMzZjAzVVhFLXBnOXdMY0NzZkszSFRBRXRmV1N2REM2bm1XS2xjU255SlM5RkgyVkhfd3otVnNjVHBBelJHQ3RDcHJjNHpFZ1hJQm9EMTk0aWk3N0xvTm80bEY2YmZX?oc=5",
+       "publishedAt": "2026-12-22T14:06+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-22T09:00+05:30",
    "generatedAt": "2026-12-22T09:17+05:30",
@@ -29197,185 +29374,6 @@
        "title": "North Korea’s Kim Jong Un in China for first state visit",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
        "publishedAt": "2026-12-01T12:51+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T15:00+05:30",
-   "generatedAt": "2026-12-01T15:07+05:30",
-   "feeds": 16,
-   "headlines": 354,
-   "stories": [
-    {
-     "title": "Honda 2W Sales Nov 2026 - 5.94 Lakh Units, Exports Up 11.47%",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVExDUTl5Y256ZDI0eGZXdWhaZmVJamVUOURLNnY5Q1FuRVRWanBfd1NidEtjOTNMTGo0Y19jUmxlYmlSckFaelljbldPSWo1Mkc0VmFkbFNpaURaX09JbEdGU2N1RVRXeV9seHZtQmpMSlN2Tm1teU1iWDhzSUk5STN6dmFUU1YzQzhvRG5XQmZGemtrSjhlU2FNb9IBmwFBVV95cUxQVExDUTl5Y256ZDI0eGZXdWhaZmVJamVUOURLNnY5Q1FuRVRWanBfd1NidEtjOTNMTGo0Y19jUmxlYmlSckFaelljbldPSWo1Mkc0VmFkbFNpaURaX09JbEdGU2N1RVRXeV9seHZtQmpMSlN2Tm1teU1iWDhzSUk5STN6dmFUU1YzQzhvRG5XQmZGemtrSjhlU2FNbw?oc=5",
-     "source": "RushLane",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "CNBC TV18",
-      "ET Auto",
-      "Hindustan Times",
-      "Indian Television Dot Com",
-      "RushLane",
-      "marketscreener.com",
-      "www.marketscreener.com"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-01T12:54+05:30",
-     "score": 9.88,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "RushLane",
-       "title": "Honda 2W Sales Nov 2026 - 5.94 Lakh Units, Exports Up 11.47%",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVExDUTl5Y256ZDI0eGZXdWhaZmVJamVUOURLNnY5Q1FuRVRWanBfd1NidEtjOTNMTGo0Y19jUmxlYmlSckFaelljbldPSWo1Mkc0VmFkbFNpaURaX09JbEdGU2N1RVRXeV9seHZtQmpMSlN2Tm1teU1iWDhzSUk5STN6dmFUU1YzQzhvRG5XQmZGemtrSjhlU2FNb9IBmwFBVV95cUxQVExDUTl5Y256ZDI0eGZXdWhaZmVJamVUOURLNnY5Q1FuRVRWanBfd1NidEtjOTNMTGo0Y19jUmxlYmlSckFaelljbldPSWo1Mkc0VmFkbFNpaURaX09JbEdGU2N1RVRXeV9seHZtQmpMSlN2Tm1teU1iWDhzSUk5STN6dmFUU1YzQzhvRG5XQmZGemtrSjhlU2FNbw?oc=5",
-       "publishedAt": "2026-12-01T12:54+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ramayana box office Day 26 Live updates: Ranbir Kapoor-Yash film earns Rs 100 cr gross with Kannada dubbed version; makes Rs 1,854 cr worldwide",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVI0TUM4Y2R4a09YaFhhbU1tM1NJNWZuM3Z3aFZnenRFRzVVcUM2bHliZHdoUmE5RWZXRGNXUU1KRmxqY0RhQ0xjSWFBYzdYMDZKQVlXZXBncHY3VkxfcHdyMGwwRFZZcEd4bGhvSkRfUVNycFR4dzNpck5HcGFMNWdZLUVsYXd6Z1M3cHRJejM4RVFKNm5jcWRNN3pmN1FlQndxTERCYTdKYmoxY09qbm5ZVGxyT1VPbHBGQkVIelBTRVVKYVB2bV83WEJFNlJSYmtZWTQ3OTRRbjAxeWtEdE5TTdIB6gFBVV95cUxOcGtJczE5X0V1aDVMNXVIR2lfdGQ0REgzSE1KeXByaS1nQmtfcW1wcFNwd1Vmbnk5NFAxcjBCcUxLaTFVNnNhWlNNTDJaSU41LTN6MHJmMWNkSVRjTDNCNTBvRFVaUm5sV0VYdEwyYW56X043OW0zaVZERmxRa1VKd1pWRUtSNzdxZkpSMWJVaDFJWG5obzV5RC1raDN2YXdFcnZGV3dTWF9jOVBBUkJLbTZva1hwQzNHQTM4akJKMGpsUlI1Rmh2VXp6UUdYS2FCTFZ1RTR5QkIyUU96X0tSWUphT3pTU19hSnc?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "Telegraph India",
-      "Telugu360",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T14:39+05:30",
-     "score": 8.67,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Ramayana box office Day 26 Live updates: Ranbir Kapoor-Yash film earns Rs 100 cr gross with Kannada dubbed version; makes Rs 1,854 cr worldwide",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVI0TUM4Y2R4a09YaFhhbU1tM1NJNWZuM3Z3aFZnenRFRzVVcUM2bHliZHdoUmE5RWZXRGNXUU1KRmxqY0RhQ0xjSWFBYzdYMDZKQVlXZXBncHY3VkxfcHdyMGwwRFZZcEd4bGhvSkRfUVNycFR4dzNpck5HcGFMNWdZLUVsYXd6Z1M3cHRJejM4RVFKNm5jcWRNN3pmN1FlQndxTERCYTdKYmoxY09qbm5ZVGxyT1VPbHBGQkVIelBTRVVKYVB2bV83WEJFNlJSYmtZWTQ3OTRRbjAxeWtEdE5TTdIB6gFBVV95cUxOcGtJczE5X0V1aDVMNXVIR2lfdGQ0REgzSE1KeXByaS1nQmtfcW1wcFNwd1Vmbnk5NFAxcjBCcUxLaTFVNnNhWlNNTDJaSU41LTN6MHJmMWNkSVRjTDNCNTBvRFVaUm5sV0VYdEwyYW56X043OW0zaVZERmxRa1VKd1pWRUtSNzdxZkpSMWJVaDFJWG5obzV5RC1raDN2YXdFcnZGV3dTWF9jOVBBUkJLbTZva1hwQzNHQTM4akJKMGpsUlI1Rmh2VXp6UUdYS2FCTFZ1RTR5QkIyUU96X0tSWUphT3pTU19hSnc?oc=5",
-       "publishedAt": "2026-12-01T14:39+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 5",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlE5SEdBLW5JRmNHNE8xWENicUtEUWJDUzFLdEMzSi1YR21VRVAxV2ZTZDNxY0ZIaUR0Q3Fxc1p4QlVwbkxzRDBIZWtmLVpuUmNwakFaNFRELXlIVEszMFYzdmNSRk85YUNHZklFbUhVaEM1cWpKdkxoVXJtS0gza0tRVjUtaUU?oc=5",
-       "publishedAt": "2026-12-01T09:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-     "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Vajiram & Ravi"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T13:03+05:30",
-     "score": 8.16,
-     "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-       "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-01T13:03+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
-       "link": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
-       "publishedAt": "2026-12-01T11:39+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XYy1rQlloMVdXbks0bTBObUkxamMwNUo4QjZhV21nZWF0Y2JGbHJ6dXpMdGpUX0M4T3BYMU9QZENzb184RXppOHRaMmNKeHp0dlpmZGVaeVRyNlU?oc=5",
-       "publishedAt": "2026-12-01T13:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
-     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNN",
-      "The Guardian",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T12:48+05:30",
-     "score": 7.87,
-     "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with Kim to hold talks with Xi Jinping on ‘issues of common concern’ The North Korean leader, Kim Jong-un, arrived in Beijing on Tuesday on a surprise trip that reflects his deepening relationship with China. Kim arrived on his bulletproof train at around 2pm local time, having departed Pyongyang on Monday evening. An image released by North Korea’s…",
-     "image": "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/369_781_3056_2445/master/3056.jpg?width=140&quality=85&auto=format&fit=max&s=418478bb40c9b0782103bcc1fc3c7757",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
-       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-       "publishedAt": "2026-12-01T12:16+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "North Korea’s Kim Jong Un in China for first state visit",
-       "link": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-       "publishedAt": "2026-12-01T10:45+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Kim Jong Un's daughter flaunts Swiss ski luxury amid North Korea's food crisis",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-uns-daughter-flaunts-swiss-ski-luxury-amid-north-koreas-food-crisis/articleshow/136314382.cms",
-       "publishedAt": "2026-12-01T10:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-     "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Gujarat Samachar",
-      "Mint",
-      "Press Trust of India",
-      "Telegraph India",
-      "The Hindu",
-      "TheWire.in"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T14:24+05:30",
-     "score": 7.63,
-     "summary": "Mr. Gangopadhyay attended the Parliament session on November 30, 2026",
-     "image": "https://th-i.thgim.com/public/news/national/7hb05b/article71763647.ece/alternates/LANDSCAPE_1200/Abhijit.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-       "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-       "publishedAt": "2026-12-01T14:24+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Who was Abhijit Gangopadhyay? West Bengal BJP MP and former Calcutta HC judge dies at 64, CM Suvendu Adhikari ‘shocked’",
-       "link": "https://www.livemint.com/news/india/who-was-abhijit-gangopadhyay-west-bengal-bjp-mp-and-former-calcutta-hc-judge-dies-at-64-cm-suvendu-adhikari-shocked-11796095482524.html",
-       "publishedAt": "2026-12-01T09:08+05:30"
       }
      ]
     }
