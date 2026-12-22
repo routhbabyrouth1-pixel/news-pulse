@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-22T16:49+05:30",
+ "updated": "2026-12-23T00:37+05:30",
  "hours": [
+  {
+   "hour": "2026-12-23T00:00+05:30",
+   "generatedAt": "2026-12-23T00:37+05:30",
+   "feeds": 17,
+   "headlines": 341,
+   "stories": [
+    {
+     "title": "Maradona doctors given prison terms of up to 10 years over his death",
+     "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNN",
+      "ESPN India",
+      "Reuters",
+      "The Guardian",
+      "The Indian Express"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-22T22:13+05:30",
+     "score": 9.1,
+     "summary": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
+     "image": "https://images.indianexpress.com/2026/12/Maradona-3.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Maradona doctors given prison terms of up to 10 years over his death",
+       "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+       "publishedAt": "2026-12-22T22:10+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Argentine court sentences Maradona’s doctors and caregivers to 3-10 years in prison",
+       "link": "https://indianexpress.com/article/sports/football/diego-maradona-death-court-sentence-doctors-caregivers-prison-11017055/",
+       "publishedAt": "2026-12-22T21:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Parliament Winter Session 2026 Highlights: \"Punjab's Economy, Security Compromised,\" Says Niramala Sitharaman In Lok Sabha",
+     "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "NDTV",
+      "NarendraModi.in",
+      "Telegraph India",
+      "The Hindu",
+      "The Quint",
+      "The Times of India",
+      "TheWire.in"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T00:20+05:30",
+     "score": 8.45,
+     "summary": "Parliament Winter Session 2026 Highlights: Union Commerce and Industry Minister Piyush Goyal highlighted that sensitive agricultural products, including dairy, wheat, rice and poultry, had been protected under the agreements.",
+     "image": "https://c.ndtvimg.com/2026-12/eb2es9j91_nirmala-sitharaman_625x300_22_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Parliament Winter Session 2026 Highlights: \"Punjab's Economy, Security Compromised,\" Says Niramala Sitharaman In Lok Sabha",
+       "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+       "publishedAt": "2026-12-23T00:20+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day",
+       "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+       "publishedAt": "2026-12-22T23:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+     "link": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "NDTV Profit",
+      "Rediff.com",
+      "The Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-22T23:22+05:30",
+     "score": 8.09,
+     "summary": "The 33-year-old accused works as a Senior Associate Manager with Air India in Gurugram. His wife was 29 years old.",
+     "image": "https://c.ndtvimg.com/2026-12/zq5yys06b_delhi-bindapur-wife-murder-case_625x300_22_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+       "link": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816#publisher=newsstand",
+       "publishedAt": "2026-12-22T23:22+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Air India manager bludgeons wife to death in Southwest Delhi, surrenders to police",
+       "link": "https://indianexpress.com/article/cities/delhi/air-india-manager-bludgeons-wife-to-death-in-southwest-delhi-surrenders-to-police-11017026/",
+       "publishedAt": "2026-12-22T21:35+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Airline employee kills wife with hammer at Delhi home, calls police to confess",
+       "link": "https://www.hindustantimes.com/india-news/airline-employee-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-101797951922289.html",
+       "publishedAt": "2026-12-22T20:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Yusuf Pathan Files Defamation Case Against Mahua Moitra, Hearing Today",
+     "link": "https://www.ndtv.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-hearing-today-12501162#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Bar and Bench",
+      "Hindusthan Samachar English",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T00:19+05:30",
+     "score": 8.01,
+     "summary": "Yusuf Pathan had gone to the Delhi High Court after Moitra called him \"traitor\" at a public event. He has sought Rs 2 crore in damages.",
+     "image": "https://c.ndtvimg.com/2026-10/luu1ecjs_yusuf-pathan_625x300_24_October_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Yusuf Pathan Files Defamation Case Against Mahua Moitra, Hearing Today",
+       "link": "https://www.ndtv.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-hearing-today-12501162#publisher=newsstand",
+       "publishedAt": "2026-12-23T00:19+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Yusuf Pathan files defamation case against Mahua Moitra in Delhi High Court",
+       "link": "https://www.thehindu.com/news/national/west-bengal/yusuf-pathan-files-defamation-case-against-mahua-moitra-in-delhi-high-court/article71846401.ece",
+       "publishedAt": "2026-12-22T22:13+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Yusuf Pathan files Rs 2 cr defamation suit against Mahua over 'traitor' remark",
+       "link": "https://timesofindia.indiatimes.com/india/yusuf-pathan-files-rs-2-crore-defamation-suit-against-mahua-moitra-over-traitor-remark/articleshow/136952394.cms",
+       "publishedAt": "2026-12-22T19:29+05:30"
+      },
+      {
+       "source": "Bar and Bench",
+       "title": "Yusuf Pathan files defamation case before Delhi High Court against TMC MP Mahua Moitra",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVpuaUVQX3ZGNnJJUlVTUzJvdWJkeHgtMTA5WlZWNk5rRkRiZ2xPbWhFSkNibWlPWWJtMzNJRzVOV3RIUUJGU0ZXQUkzLW43czhmSFk5OUJWMndCSTlYMUU2UHNFNzFfamNKWTRNbDJmdGNCVFBiQzVud1oyVWRXaVRIZklXTjhaY3JLNkdxeGlKcUFNWmN2c1QwYnI0TzluUV9XUkRCMF82dk1xS25UMVRVSm5vWHVpWTdN0gHIAUFVX3lxTE9kdkhxMnY4QjZhUU1lT1ZmSGhIWEhMQ2h0clpGTWVlcVlZMDJBaWlEZWJqc0RTV1FORVhQUDhvMWt3S0NtaG1sRFkzWUJLVjQwcDBXcm5PMkRqS2doa2k3YjZGaWMzZ2UydzdMRDJ4ZTYwSFdDcTRRZmlDbFIyVGRqY0IydENieVdnMXhFNDVTZzJYTVA4SC1mZ01BREI0WTVPdU4zd0U3VUR6aVF3T0tkUEpfQ285c1BVUVBHck9HdE82SUdDN2Yw?oc=5",
+       "publishedAt": "2026-12-22T18:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Why is the US stock market crashing today?",
+     "link": "https://economictimes.indiatimes.com/world/business/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff/articleshow/136955771.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "CNBC",
+      "Financial Times",
+      "Investopedia",
+      "The Economic Times",
+      "The Hindu",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-22T23:38+05:30",
+     "score": 7.33,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Why is the US stock market crashing today?",
+       "link": "https://economictimes.indiatimes.com/world/business/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff/articleshow/136955771.cms",
+       "publishedAt": "2026-12-22T20:55+05:30"
+      },
+      {
+       "source": "Investopedia",
+       "title": "Stock Market Today: Nasdaq, S&P 500 Slide After 4 Days of Big Gains as Chip Stocks Plunge on Legislation to Curb Exports",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFURTNVSkx6MzBmTGktNl9wZ2FRc0VGbldBa0hab29aQUlWajRkdl9FVnpFM3hMakMwYXE2Q1hvaFY1cG5nMTNUZlRmM2hVRDIySkJ5NkRtQmhSaVlrck1RdHpMVWNaNzZGNHNXY3g2OEdtYjdMWWV6eTNfNlJVOGdXZ1M5SHc5cU8yUEs3d3ZxM0ZYbGlIaGFB?oc=5",
+       "publishedAt": "2026-12-22T23:38+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-22T16:00+05:30",
    "generatedAt": "2026-12-22T16:49+05:30",
@@ -29194,186 +29384,6 @@
        "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
        "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
        "publishedAt": "2026-12-01T17:37+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T17:00+05:30",
-   "generatedAt": "2026-12-01T17:40+05:30",
-   "feeds": 17,
-   "headlines": 485,
-   "stories": [
-    {
-     "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-     "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-     "source": "The Hindu",
-     "sources": [
-      "DD News",
-      "Hindusthan Samachar English",
-      "India Weekly",
-      "IndulgExpress",
-      "Mashable India",
-      "News On AIR",
-      "Northeast Live",
-      "Northeast Today",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-12-01T16:40+05:30",
-     "score": 10.97,
-     "summary": "Mr. Gangopadhyay attended the Parliament session on November 30, 2026",
-     "image": "https://th-i.thgim.com/public/news/national/7hb05b/article71763647.ece/alternates/LANDSCAPE_1200/Abhijit.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away while undergoing treatment in Delhi",
-       "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-       "publishedAt": "2026-12-01T14:24+05:30"
-      },
-      {
-       "source": "Northeast Live",
-       "title": "David Khamthin of Arunachal Passes Away in Delhi",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTVDMlBJeDRVRDRtSDRFSGk4TDVJRzYtQjZGZEg3STV2T1FLM21RT0xIVXRrUllka240NndwR0FPVGFQdmJEdDJIRHNWMm9yOTItYS1UYnRPRjdWbzZ6c3MwdEc1cDVYZC1iMElsdGI4b05KMFhicTZJeUJLQWRLZEJ2d093amtBRkpJU25NTTBEOFZ3aHEyNmdrUmd0c0kwYU5Qb2FHc2ExVmdfT0E?oc=5",
-       "publishedAt": "2026-12-01T16:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "November Auto Sales Live: Hero MotoCorp Sales Slip 7.8%, Ashok Leyland Sales Up 2%",
-     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU1k2cTZmYmduY3gyRWU0NXo0WUdhckh0WXJMM0s0VHlidXlROWtTS1QwbGZ3akdCbzBIQUR4VjNXdGF3cGwtYVFZbFZFV2lkODhwQjM0aWFGYlNTNkQwTGp0SDdFU0hlQlE0dWZVdWlhOGMyNjQ0czc0dnZGSVNMYVZKSGZOOWgzQldLbUVGMGJzSDZkR2FQYmEwZ0pPa2dHeWtROTJiNGdDTlVTVVN2LXk1TnJILW5MbE9hMURELUxKQnhCSVB4cHZDN1gtSS1EWWRDUXNUUlNGS0ZXT3pfcjZ2RFlacjBvYWlaVGhnaGpaQWxybUQ4Tk5TZ0VGS3VUclRzMHd4SHJWUXdnMlVNejZ4Mjgwa082TkVjMVVJdXbSAagCQVVfeXFMTlhtdXRqNnN2emc5dE9rZ1R3bW9tSDg3OWpYUkg2eUpmZU1HUWRFQ2JWNmFYcVdSQVhJb1dFeE1HMzFEd05WWXgwWlVWUE1qWUdiTkJJSHE3QkI1azRMdHByQmxxbHpDVWpFQ0QycnQtLV95djBidVVTcjNJVEJsQV8yNEpiQjFDNHhDVnotZmMwMnRnbGF1M3JoM21SQnB4a0pralZNYXBQZkM0WDNnZ09uUGRydGMzZGFtUjhYVHhvVGFaOWlqekJMZkZYMTBPRHJmbEF2ZFVUd2ZIZjY4eWpLTmEyUXJKd0l3Z2dBUUgzRzgtdFZDaTlpQnZiZlNCT05GakxJbl9RQWItb2RVRXdCcERpMXNFLTVfU3V2d1dIdFUwNzZuRms?oc=5",
-     "source": "NDTV Profit",
-     "sources": [
-      "Autopunditz",
-      "Business Standard",
-      "ET BrandEquity",
-      "Equitypandit",
-      "Gaadiwaadi.com",
-      "HT Auto",
-      "Moneycontrol.com",
-      "NDTV Profit",
-      "Upstox"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-01T17:29+05:30",
-     "score": 10.34,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV Profit",
-       "title": "November Auto Sales Live: Hero MotoCorp Sales Slip 7.8%, Ashok Leyland Sales Up 2%",
-       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU1k2cTZmYmduY3gyRWU0NXo0WUdhckh0WXJMM0s0VHlidXlROWtTS1QwbGZ3akdCbzBIQUR4VjNXdGF3cGwtYVFZbFZFV2lkODhwQjM0aWFGYlNTNkQwTGp0SDdFU0hlQlE0dWZVdWlhOGMyNjQ0czc0dnZGSVNMYVZKSGZOOWgzQldLbUVGMGJzSDZkR2FQYmEwZ0pPa2dHeWtROTJiNGdDTlVTVVN2LXk1TnJILW5MbE9hMURELUxKQnhCSVB4cHZDN1gtSS1EWWRDUXNUUlNGS0ZXT3pfcjZ2RFlacjBvYWlaVGhnaGpaQWxybUQ4Tk5TZ0VGS3VUclRzMHd4SHJWUXdnMlVNejZ4Mjgwa082TkVjMVVJdXbSAagCQVVfeXFMTlhtdXRqNnN2emc5dE9rZ1R3bW9tSDg3OWpYUkg2eUpmZU1HUWRFQ2JWNmFYcVdSQVhJb1dFeE1HMzFEd05WWXgwWlVWUE1qWUdiTkJJSHE3QkI1azRMdHByQmxxbHpDVWpFQ0QycnQtLV95djBidVVTcjNJVEJsQV8yNEpiQjFDNHhDVnotZmMwMnRnbGF1M3JoM21SQnB4a0pralZNYXBQZkM0WDNnZ09uUGRydGMzZGFtUjhYVHhvVGFaOWlqekJMZkZYMTBPRHJmbEF2ZFVUd2ZIZjY4eWpLTmEyUXJKd0l3Z2dBUUgzRzgtdFZDaTlpQnZiZlNCT05GakxJbl9RQWItb2RVRXdCcERpMXNFLTVfU3V2d1dIdFUwNzZuRms?oc=5",
-       "publishedAt": "2026-12-01T17:29+05:30"
-      },
-      {
-       "source": "Moneycontrol.com",
-       "title": "Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to 5%",
-       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdGtyWUduSHBuX21fV1liTEFBMFNLZVhld2xSWDdHVlhqYXJZN24xUDFVQTBidWZ6YTBIYVFaVjVha2tINlhDVS1qWGQyMTJfWWVVRHJnNl9iVXhNUzlZWm0zUjRlanFBV2JpODFQZUlxcGFxX0V4M3AxUXEtOXpaNE9sZ2ZFTDVERnRMQkE5LUZ2S2FVWGtBTmRSaFY1SmNtb0FmN3Mxamt3cWJnbXhaczZaZFNDbE5sQ2NkOWtMOE1aeUVRVzJ1ZF9rVjh3a3Mzb19tT2tlUmhsck02UHhVSFdNSDJVOGstZHFqa9IB8gFBVV95cUxPbnNBTkkzdW5NNFRRUERET3dPRjgzc3lwMnF3Qy1GMzBGNUozbk9fRHZWX2FvQ2ljM29zaWVIRjJjWXk1enN3ZlVIdXNUa21HUXRkTE4yQXlTdjhlX2J3UXhIVVl5MWJ4U3JwanNGdmlnVXJELTdFZWViMTVHdlBmVXZDbUxhaTk0NmxOaWw4c3VOWklDZWh1M0NTSU5IUzNXMWN3ZzRBVTNCa3dpRlBFbTJfNF90RGJkVl9wMVBJWUIzZjdpRjM3OElmeW1waEMtR2hHVnZyOXhYMldienBqTnNuTEE1cXNmUEppMTI4cGJhUQ?oc=5",
-       "publishedAt": "2026-12-01T13:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjBtN3RXa1JCU0NrYm5FWUdfRXZobVZqSzJxVzdRa09hdFpEdWdHNk9fMmZQOGV1ZXdhNjlWa0FBQl9mVEgyX2JadjVGS3BaakxtRDF2bXJ5OTFwUldUZ2Zjc2FibHlEOE1XOVNhZXZBMWxiMEI1RTA3NE1CMWg5OFNNeURtOXh1QnZwTUdTNVU4NWVMQkE1WE5NaVlWMkE4aE00WHh2Q0hCSVRUN2NwX3hZOWVOVWQtaGdnS2VzVUVMVHZDWHhHZkVLV0g4QndPWW5pMFFvc3h0RE1WQjNuUXdDblFFS2JKNjBNeHJYVGcxZw?oc=5",
-     "source": "The Hindu",
-     "sources": [
-      "Business Today",
-      "Dainik Jagran MP CG",
-      "India Today",
-      "NDTV",
-      "Rediff.com",
-      "Scroll.in",
-      "The Hindu",
-      "The Indian Express",
-      "The Tribune"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-01T17:32+05:30",
-     "score": 10.04,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation: We are against this delimitation because it is going in the hands of Gyanesh Kumar, says Venugopal",
-       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjBtN3RXa1JCU0NrYm5FWUdfRXZobVZqSzJxVzdRa09hdFpEdWdHNk9fMmZQOGV1ZXdhNjlWa0FBQl9mVEgyX2JadjVGS3BaakxtRDF2bXJ5OTFwUldUZ2Zjc2FibHlEOE1XOVNhZXZBMWxiMEI1RTA3NE1CMWg5OFNNeURtOXh1QnZwTUdTNVU4NWVMQkE1WE5NaVlWMkE4aE00WHh2Q0hCSVRUN2NwX3hZOWVOVWQtaGdnS2VzVUVMVHZDWHhHZkVLV0g4QndPWW5pMFFvc3h0RE1WQjNuUXdDblFFS2JKNjBNeHJYVGcxZw?oc=5",
-       "publishedAt": "2026-12-01T17:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Maatrubhumi Overall Advance Booking Report",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnUwaHlFTTRrQldKZklqelF3YmRfUG9BV0lZYzhaVFd4d0s1Uk1GbDc1dDVBZUhoM09LdGJVWWZabUk1RlNSTFFiV1pLdjY5NWljbjdMV2d0Rmx2R1pBU0RYOUd1akRST0pLLXFkS0Nld3kzUU1aY3NTUmU3TzNselJManRYa3RuTUhrWG9WTQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Bollywood Bubble",
-      "Dadasaheb Phalke International Film Festival | DPIFF",
-      "Deccan Herald",
-      "IMDb",
-      "Inshorts",
-      "NDTV",
-      "Sacnilk",
-      "peepingmoon.com"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-01T17:02+05:30",
-     "score": 9.08,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Maatrubhumi Overall Advance Booking Report",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnUwaHlFTTRrQldKZklqelF3YmRfUG9BV0lZYzhaVFd4d0s1Uk1GbDc1dDVBZUhoM09LdGJVWWZabUk1RlNSTFFiV1pLdjY5NWljbjdMV2d0Rmx2R1pBU0RYOUd1akRST0pLLXFkS0Nld3kzUU1aY3NTUmU3TzNselJManRYa3RuTUhrWG9WTQ?oc=5",
-       "publishedAt": "2026-12-01T17:02+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Eetha Box Office Day 1 Advance Booking (3 Days To Go): Shraddha Kapoor Starrer Sells 7.8K Tickets In Limited Shows",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXzdhY2JEYkozWTFidmtNbnJHczczVDIzOFgwNzEzSjE5U1ktbFgyak1obDhPVzdfY3V3UlRCY3hwTUNfY2ZiWWowTXVvU0FBdFVnOThEVVRJd2VCRkR1eDhn?oc=5",
-       "publishedAt": "2026-12-01T14:12+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
-     "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC",
-      "Bloomberg.com",
-      "NDTV",
-      "The Guardian"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T17:37+05:30",
-     "score": 8.49,
-     "summary": "Although the train, known as the Taeyangho or \"The Sun\", is slow, with a top speed of about 60 km/h because of its heavy armour and 10-15 carriages, it has continued a family travel tradition also used by Kim's grandfather and father.",
-     "image": "https://c.ndtvimg.com/2026-12/whhwy3yig_kim-jong-un-afp_625x300_01_December_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
-       "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
-       "publishedAt": "2026-12-01T17:37+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-       "publishedAt": "2026-12-01T16:28+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "North Korea’s Kim Jong Un in China for first state visit",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
-       "publishedAt": "2026-12-01T12:51+05:30"
       }
      ]
     }
