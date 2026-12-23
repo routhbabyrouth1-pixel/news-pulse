@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-23T12:33+05:30",
+ "updated": "2026-12-23T20:16+05:30",
  "hours": [
+  {
+   "hour": "2026-12-23T20:00+05:30",
+   "generatedAt": "2026-12-23T20:16+05:30",
+   "feeds": 14,
+   "headlines": 288,
+   "stories": [
+    {
+     "title": "Maatrubhumi Box Office Collection Day 20",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZUZkREVtRHpFdHY0OGRZaE13cnlCbERnaVJzTV95TUpzcmZvT2RrSEFEX3NJTUc3SUFaeThpaVN4d3BLREZnQWtJWkNUODE4ank5T0lreWxYN2E4M1RDZk5pN3VrbHJQNmZXRUNkemxXeGRFY0NlWGlrWTl6SVlmS2hDX1BSNFQxNU1TTw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "IndiaGlitz",
+      "Koimoi",
+      "News18",
+      "Sacnilk",
+      "Telugu Filmnagar",
+      "The Hans India",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-23T17:17+05:30",
+     "score": 8.64,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Maatrubhumi Box Office Collection Day 20",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZUZkREVtRHpFdHY0OGRZaE13cnlCbERnaVJzTV95TUpzcmZvT2RrSEFEX3NJTUc3SUFaeThpaVN4d3BLREZnQWtJWkNUODE4ank5T0lreWxYN2E4M1RDZk5pN3VrbHJQNmZXRUNkemxXeGRFY0NlWGlrWTl6SVlmS2hDX1BSNFQxNU1TTw?oc=5",
+       "publishedAt": "2026-12-23T17:17+05:30"
+      },
+      {
+       "source": "Koimoi",
+       "title": "Dada Box Office Day 1 Advance Booking (1 Day To Go): Beats Bhagavanth Kesari's Final Pre-Sales, Targets Nandamuri Balakrishna's 5th Biggest Opening",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ0tWSVNGV25EY2tLekFnMC00eDR1bk9CWmpXQm8yUHJNcDlVblJjaU1JUnhfNE1haGRLc1hfMHV2VGctQjZpQXhPbjVUUFNYbEc2Q21zZlVRUjd0cUZGMUlPeFhiMkxacVJXNVF1bWMwVEVLZ3M0S05KeDNJMnhxUzc3MzBSR1VLbGpFOUlrZml1VjdNLVE1Tlkxc1VwaC1GNVh6NkMxemZTOXV1MUZoZTd6MlR6MGFvRFhlczEyY0NqeHZKamZ2eWtBVXFpdTZfZjA2WC1lTk5vRUltYl92QXJpRmFVX0V5b0R3TG9YZDFqd0lwaDR3OU9tM0xtd0hJWm9aT2R3bw?oc=5",
+       "publishedAt": "2026-12-23T16:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+     "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "source": "The Guardian",
+     "sources": [
+      "Al Arabiya English",
+      "Al Jazeera",
+      "Arab News",
+      "BBC News",
+      "Daily Sabah",
+      "The Guardian",
+      "ThePrint"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T19:37+05:30",
+     "score": 7.92,
+     "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the countryhours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks…",
+     "image": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=5100db653e2727927c4015e8e430cd46",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+       "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+       "publishedAt": "2026-12-23T19:37+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-23T19:07+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israeli attacks kill at least five people in Gaza",
+       "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+       "publishedAt": "2026-12-23T16:09+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNN",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T16:39+05:30",
+     "score": 6.9,
+     "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+       "publishedAt": "2026-12-23T14:52+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "BusinessLine",
+      "Moneylife",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T15:59+05:30",
+     "score": 6.79,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+       "publishedAt": "2026-12-23T15:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Utterly asinine evil': Zelenskyy slams Russia over massive attack before Christmas truce",
+     "link": "https://timesofindia.indiatimes.com/world/europe/utterly-asinine-evil-zelenskyy-slams-russia-over-massive-attack-ahead-of-christmas-ceasefire/articleshow/136982258.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "CNN",
+      "Reuters",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-23T17:08+05:30",
+     "score": 6.78,
+     "summary": "Ukraine said Russia launched missiles and drones across regions before the ceasefire planned for Christmas. Zelenskyy reported deaths and damage to energy and logistics sites as attacks continued in several waves. He said Russia had fired nearly 30 missiles, drones and aerial bombs since Tuesday evening. Zelenskyy called on partners to respond while forces protected residents and crews began recovery work.",
+     "image": "https://static.toiimg.com/photo/msid-136982303,imgsize-51186.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Utterly asinine evil': Zelenskyy slams Russia over massive attack before Christmas truce",
+       "link": "https://timesofindia.indiatimes.com/world/europe/utterly-asinine-evil-zelenskyy-slams-russia-over-massive-attack-ahead-of-christmas-ceasefire/articleshow/136982258.cms",
+       "publishedAt": "2026-12-23T17:08+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Utterly asinine evil': Zelenskyy slams Russia over massive attack ahead of Christmas ceasefire",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM1FpUXAzZE96LXAyQ1ljUEZ6YkIxTFROdUNGWFdGYnVUZG1zRUNyWWF6aHZ3enBaVEdOUjJyd0FPTE5IdC11YU5oTUZTcUFGaEFqQ29XcWZ3Skk5RWFmOHczeVZ2TG9ZNjJzT0FvX2QyanBCbzFvR0d0aXBlUzROQlZaTy1mWHNtcmczNGhZYTFleHIwN0JkVVRTemxSNlgtWHRiUTFLYTB4OFhod29DbUVWMFgzQndrQVpHUng0VDdOOE1CU0dqZkhoeE1GM3dERzFUVGZnRTNaRFdUZFVPN3p4OWlXYXo2UDZhbTB0RnNyamxZdlk3eFhWUdIBgAJBVV95cUxNTXUtTnVadk1FLUh3dTN6bGNLX2hVZHNrMF9pWjlOaHc2M2lUUDBOYVZSXzMwdmxvVXZBTzRpdm9lSFdTMVZTYUpuMDF2VVJBNEFmTHFiNy12aXJ6STVwN3RHRHhzUWVWbEdxZmcxUkg1UG5pdHUtQ3BUbHQ4SUlTcElmU2R3RzdFQlJEbk1TTUROaGdRMjJORWhNbzVSeEtvdnkwRG1rNXF2YnlPVUwtd2FBNWpmWGhRaFg4aUdiR2RSTFRKQ2l1emtOakdobUhPcEVQdW4zbUY5OFl5MUFRZllXcEdueUpfLXZjT2d1UktxM1F3US1EZ3pPRGR1VnZl?oc=5",
+       "publishedAt": "2026-12-23T17:08+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-23T12:00+05:30",
    "generatedAt": "2026-12-23T12:33+05:30",
@@ -29133,208 +29296,6 @@
        "title": "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash",
        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmotcHAzbWt4T2F0NlRzWGNwRmFaWUFDcHRJOERRNnVRLTkyZmZtaUJvU0RsYUJ2cDRyR0tYYUxNNFJvMmpJbkxMY09xYjNzRjFva0d2MnZIRzlqSjVfRy1vd1VKSTh0WVREZVI0b3JsMVQ4UTFPVzFTcHNiSGlqVThPOUhuWjNtbzdXRFhHWDFEcmZ5aV80czVB?oc=5",
        "publishedAt": "2026-12-01T23:59+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T01:00+05:30",
-   "generatedAt": "2026-12-02T01:26+05:30",
-   "feeds": 17,
-   "headlines": 343,
-   "stories": [
-    {
-     "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-     "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Deadline",
-      "NDTV",
-      "Reuters",
-      "The Economic Times",
-      "The Guardian",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-01T23:01+05:30",
-     "score": 11.1,
-     "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
-     "image": "https://images.indianexpress.com/2026/12/micheal-caine.jpg.jpeg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-       "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-       "publishedAt": "2026-12-01T22:53+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Oscar-winning actor Michael Caine dies at 93",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/michael-caine-dies-at-93-oscar-winning-actor-who-played-alfred-in-batman-trilogy-appeared-in-around-160-films/articleshow/136342114.cms",
-       "publishedAt": "2026-12-01T22:52+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Michael Caine, the beloved Alfred in Batman franchise, dies at 93",
-       "link": "https://indianexpress.com/article/entertainment/veteran-british-actor-sir-michael-caine-dies-at-93-christopher-nolan-batman-alfred-10987266/",
-       "publishedAt": "2026-12-01T22:51+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Two-time Oscar winner actor Michael Caine dies at 93",
-       "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sir-michael-caine-aka-alfred-pennyworth-from-dark-knight-rises-passes-away-at-93-family-says-the-screen-legend-passed-away-peacefully-this-morning-as-he-would-have-wished-at-home-in-london/articleshow/136341711.cms",
-       "publishedAt": "2026-12-01T22:38+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Oscar-Winning Actor Michael Caine Dies At 93",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXJqdS1FM2hUZjljVG5wRGZYUXE3dnJya2FaanNSUmVpcUN1c2JuTEtXNi1JWWxwdlJ3Y1E3Tk5uNmE4a2ZlRUtnekFCUUZROWhpUGM4UlUxYkFCTGtpWHhGZlFPYXduWUR0NXlFdFpHRTV2dHBFZDlJNG1CYWtoc2FsYjZfX0lFc2ZDaGdBX1dXUdIBmgFBVV95cUxPYmh4MnllTURWYlZETGVMTkVkZjVpZkVyNDdOVXpibVJ2YkRSenJ0Q1NITGFocjNkSlY5TjFRU0dpS0FuSWFyTDFmM05kYndPOXJGMVRpcEliWEdfTmI0Ymc4U3RHX1dKZ3ZWblhUVVZaWkQ0cFJrSU9MUE5LdWVLV0gxd2VORXZldGdTeENlMGltTzQzZFpsM1hB?oc=5",
-       "publishedAt": "2026-12-01T23:01+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-02T00:54+05:30",
-     "score": 8.66,
-     "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
-     "image": "https://th-i.thgim.com/public/incoming/vml2kk/article71766702.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000473B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
-       "publishedAt": "2026-12-02T00:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Why Assam's 2023 Delimitation Is In Focus As Bill Clears Lok Sabha",
-       "link": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
-       "publishedAt": "2026-12-02T00:44+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "The real test of delimitation begins after the vote",
-       "link": "https://economictimes.indiatimes.com/opinion/et-editorial/redrawing-indias-map-demands-more-than-political-consensus/articleshow/136343112.cms",
-       "publishedAt": "2026-12-01T23:16+05:30"
-      },
-      {
-       "source": "Telegraph India",
-       "title": "Lok Sabha passes delimitation bill with 363 votes in favour, 166 against; one MP abstains",
-       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3hKbnNhQVhEbHlxai1kMEI1UlZheWNpcmN1ZXo5R0VyN21qcnhiZ1NoV1J4MEZpS19xUmNyWDR3WEY2M2xGSGdySzZQN0xWOWJhUXdEc3VnM09WMU9wcUNwTFBTSEl1Wm8wcjlyRHNFUnppSFB5eXJKSEVLSmJmaVV2a1JjZmF4ZzRmRnZZTlI1d2tmdTg5MUdOSTY4bUNCdEtZd2RGM21yeGk1NlRqOTVZLWc0Q01nYW9LQV9hVHBZQzRtRjd5TGRwZmJLaXRVakVhWFlYazROMDlfdW1saUR5TmlkRkdvaTRmQkgwZVY2dHFTVmxlUmpiMnY?oc=5",
-       "publishedAt": "2026-12-01T22:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-     "link": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-     "source": "The Indian Express",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "ETLegalWorld.com",
-      "Reuters",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T23:59+05:30",
-     "score": 7.51,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/12/tata-steel.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-       "link": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-       "publishedAt": "2026-12-01T20:43+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmotcHAzbWt4T2F0NlRzWGNwRmFaWUFDcHRJOERRNnVRLTkyZmZtaUJvU0RsYUJ2cDRyR0tYYUxNNFJvMmpJbkxMY09xYjNzRjFva0d2MnZIRzlqSjVfRy1vd1VKSTh0WVREZVI0b3JsMVQ4UTFPVzFTcHNiSGlqVThPOUhuWjNtbzdXRFhHWDFEcmZ5aV80czVB?oc=5",
-       "publishedAt": "2026-12-01T23:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Ramayana sets a new box-office record in the South",
-     "link": "https://economictimes.indiatimes.com/industry/media/entertainment/ramayana-sets-a-new-box-office-benchmark-for-hindi-films-in-the-south/articleshow/136345592.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Business Standard",
-      "IMDb",
-      "Telegraph India",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T00:38+05:30",
-     "score": 7.12,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Ramayana sets a new box-office record in the South",
-       "link": "https://economictimes.indiatimes.com/industry/media/entertainment/ramayana-sets-a-new-box-office-benchmark-for-hindi-films-in-the-south/articleshow/136345592.cms",
-       "publishedAt": "2026-12-02T00:38+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Ramayana Worldwide Box Office: After Striking Dhurandhar 2 As The 2nd Highest-Grossing Film Of Indian Cinema, Stands 193.27 Crore Away From Dangal!",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9USXpiMUZnY1RjVG1HSHBpb1BsX1hlcXJCdmttOXlBcUcwakJvUzRDbUxkZ0p5OXpxVWVSZFFMbk5hUXE0cmRqWkg2ZXNkak1Ddm14dTNLUTlKcHJrdl9kdGdiZ3V0bnc?oc=5",
-       "publishedAt": "2026-12-01T19:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "President Murmu inaugurates Nagaland’s 27th Hornbill Festival",
-     "link": "https://www.hindustantimes.com/india-news/president-murmu-inaugurates-nagaland-s-27th-hornbill-festival-101796142104625.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "Hub News",
-      "News On AIR",
-      "PM India",
-      "The Economic Times",
-      "The New Indian Express"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T21:51+05:30",
-     "score": 6.7,
-     "summary": "She pointed out that Nagaland, which is home to several tribes, is a “living centre” of rich traditions and culture",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/The-10-day-cultural-and-tourism-festival-celebrate_1796142090882_S2kc.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "President Murmu inaugurates Nagaland’s 27th Hornbill Festival",
-       "link": "https://www.hindustantimes.com/india-news/president-murmu-inaugurates-nagaland-s-27th-hornbill-festival-101796142104625.html",
-       "publishedAt": "2026-12-01T21:51+05:30"
-      },
-      {
-       "source": "News On AIR",
-       "title": "President Murmu inaugurates 27th Hornbill Festival at Kisama on Nagaland’s 64th Statehood Day",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcnBXbEdRLU8xRnozYVhBQi1PYWIzemdWdVBfUDJCYUtiR3RaaXNDLXdXSU1QeHl0TlRfWU5QcGNpWF9WbXhwMUhtei1SWDU1c1FtcDZmMzJnWUtHcXZkVGpiTkFVNzhLWEl3SjZVMU90YnMwcklRN0xWX2R6ZlNjc2lFR2thNXZCYVhSSE9RTlE3ejhBbUxGRnd2elhPbTlTYV9TNDRJR2RKSDVoVmVveEZMZURlZGZpaXc?oc=5",
-       "publishedAt": "2026-12-01T21:24+05:30"
       }
      ]
     }
