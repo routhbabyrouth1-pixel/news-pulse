@@ -1,6 +1,201 @@
 {
- "updated": "2026-12-23T05:50+05:30",
+ "updated": "2026-12-23T12:33+05:30",
  "hours": [
+  {
+   "hour": "2026-12-23T12:00+05:30",
+   "generatedAt": "2026-12-23T12:33+05:30",
+   "feeds": 13,
+   "headlines": 247,
+   "stories": [
+    {
+     "title": "Delhi fog: Air India, IndiGo issue advisories as over 150 flights face delays at IGI Airport",
+     "link": "https://www.livemint.com/news/india/delhi-fog-air-india-indigo-issue-advisories-as-over-150-flights-face-delays-at-igi-airport-11798000465500.html",
+     "source": "Mint",
+     "sources": [
+      "Business Standard",
+      "Hindustan Times",
+      "Mint",
+      "Telegraph India",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-23T10:13+05:30",
+     "score": 9.36,
+     "summary": "Dense fog disrupted flight operations at Delhi airport on Wednesday, with over 150 flights delayed and more than 20 cancelled. Air India and IndiGo issued advisories as passengers reported extended waits.",
+     "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/T1-Airport-Fog-5_1767143430467_1767143437624_1798000463114_komZ_42a761b5-cfd4-4999-88cb-7513550037ac_lOlv.jpg",
+     "articles": [
+      {
+       "source": "Mint",
+       "title": "Delhi fog: Air India, IndiGo issue advisories as over 150 flights face delays at IGI Airport",
+       "link": "https://www.livemint.com/news/india/delhi-fog-air-india-indigo-issue-advisories-as-over-150-flights-face-delays-at-igi-airport-11798000465500.html",
+       "publishedAt": "2026-12-23T10:13+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Over 100 flights face delays as dense fog impacts operations at Delhi airport",
+       "link": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece",
+       "publishedAt": "2026-12-23T10:12+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Dense fog disrupts flight operations in Delhi; Air India, IndiGo issue advisory",
+       "link": "https://timesofindia.indiatimes.com/india/flight-operations-for-all-airlines-hit-air-india-issues-travel-advisory-amid-dense-fog-in-delhi/articleshow/136968326.cms",
+       "publishedAt": "2026-12-23T09:10+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "IndiGo, Air India flights delayed at Delhi Airport",
+       "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/fog-disrupts-flights-at-delhi-igi-airport-as-cold-wave-grips-national-capital-indira-gandhi-international-airport/articleshow/136966261.cms",
+       "publishedAt": "2026-12-23T06:38+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Flight operations for all airlines hit': Air India, IndiGo issue advisory amid dense fog in Delhi",
+       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdnp2YWRyYzhIUWVnOVdOdkFJNzFNaHNSWHdnWElEUzFTSVhkbnZ5RXRFb21oMWNQVUlOZUxiVUs0WXdyaUJSZHREZ2JpQlpjeHZpZWtMNlAwYlkzci1aNlhjY2xUUmhSSDZkNTV0ZHB3NjVEWUpxTnRETlJzcHpHZjlDRjM3ZXg0Qjg4c2FwaDJ3Q3lyY2xnbjlMeEdwbng1aExQU1czb2w5UG9lNHU0a2MxSkVFYmZ3MUJKaHBwQ0k5OFRURkNrOUJ1VTdoSEtCSUpNMldITjR5ancxcWdFdENpdUZybkRxdUwxWkpFMEpfN1VGVFE?oc=5",
+       "publishedAt": "2026-12-23T09:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+     "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Rediff.com",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu",
+      "The New York Times",
+      "Variety"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T11:02+05:30",
+     "score": 7.81,
+     "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+     "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+       "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+       "publishedAt": "2026-12-23T11:02+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+       "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+       "publishedAt": "2026-12-23T07:37+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0s5eXB5aXlzdmRuRHpNdWl3ZGhfVkdUYUFsNWVNb3ljakV6UEhJcVotZmdQQkRxUVdOZ1lnUFVQTWF5OG4zdnc5TXJjdGNlQVZQUzhwRHVabVRhQ1pOME16MDUweGdmMFlpNE5KdjZackhKbENKSVZRQWtMdGdPYU1xdDhyRkJta3NpVGNZQ2cteF9qWmV2RzVSQTlJcW5RVUFr0gGqAUFVX3lxTFBicmdGN0o0cGNiOUp6UEN2RnY4a0c0cnRva01reV80ZlFFWmlDd2dVQXdyR18zQlVZZEwxN2I2SWFTM0sybDhOSl9VcFFrNFN2bEVJbzZ0VFk3NUdNQ3RYVXlCclNtcExwRk1EY28xXzJVTmw0cThUYmUwUUVGZExBUXM2a0Ywd1JLeTRlaVc2NmNSSC1UcVpic1lTVzdiTmpGbUtOX2VqMUlB?oc=5",
+       "publishedAt": "2026-12-23T07:35+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "NDTV",
+      "Telegraph India",
+      "The Indian Express",
+      "TheWire.in"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-23T06:48+05:30",
+     "score": 7.54,
+     "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+       "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-23T06:48+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5",
+       "publishedAt": "2026-12-23T06:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistani bombing in Afghanistan kills 12",
+     "link": "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Firstpost",
+      "NDTV",
+      "Reuters",
+      "Telegraph India",
+      "The Economic Times",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-23T09:39+05:30",
+     "score": 7.27,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Pakistani bombing in Afghanistan kills 12",
+       "link": "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms",
+       "publishedAt": "2026-12-23T08:56+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+       "publishedAt": "2026-12-23T09:39+05:30"
+      }
+     ]
+    },
+    {
+     "title": "India's ODI squad vs Zimbabwe: Iyer to lead; Kishan vice-captain, no Sooryavanshi",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/bcci-announces-squad-for-zimbabwe-odis-shreyas-iyer-to-lead-india-virat-kohli-rohit-sharma-included/articleshow/136968303.cms",
+     "source": "Times of India",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Cricinfo",
+      "ICC",
+      "Telegraph India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-23T09:32+05:30",
+     "score": 7.25,
+     "summary": "Shreyas Iyer will captain India in the three-match ODI series against Zimbabwe in January 2027, with Ishan Kishan named vice-captain. Virat Kohli and Rohit Sharma are also part of the 15-member squad. Kuldeep Yadav and Mohammed Siraj will miss the third ODI, with Harsh Dubey and Anshul Kamboj replacing them. The matches will be held in Kolkata, Hyderabad and Mumbai.",
+     "image": "https://static.toiimg.com/photo/msid-136968341,imgsize-590352.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "India's ODI squad vs Zimbabwe: Iyer to lead; Kishan vice-captain, no Sooryavanshi",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/bcci-announces-squad-for-zimbabwe-odis-shreyas-iyer-to-lead-india-virat-kohli-rohit-sharma-included/articleshow/136968303.cms",
+       "publishedAt": "2026-12-23T09:06+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Shreyas Iyer named captain for Zimbabwe ODIs; Ishan Kishan named vice-captain",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTW15REdCblRUaHBaeWxkTWVWMUFBTUlnbHZsQzd4bVVFak5UMURtZThfb1BiTnhqUFZ3eFRGZ0NCbWlHdzVmcnpVdEFKd3MyNEwwQk1aX2JFaWV1dDFQcTgzTVRuLWNmdFpCNHRFeTZEUG9WU3VYOFZlcld6U0pPX3BkTFMxSDVEVXZRblpPd3VReVU?oc=5",
+       "publishedAt": "2026-12-23T09:32+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-23T05:00+05:30",
    "generatedAt": "2026-12-23T05:50+05:30",
@@ -29140,207 +29335,6 @@
        "title": "President Murmu inaugurates 27th Hornbill Festival at Kisama on Nagaland’s 64th Statehood Day",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcnBXbEdRLU8xRnozYVhBQi1PYWIzemdWdVBfUDJCYUtiR3RaaXNDLXdXSU1QeHl0TlRfWU5QcGNpWF9WbXhwMUhtei1SWDU1c1FtcDZmMzJnWUtHcXZkVGpiTkFVNzhLWEl3SjZVMU90YnMwcklRN0xWX2R6ZlNjc2lFR2thNXZCYVhSSE9RTlE3ejhBbUxGRnd2elhPbTlTYV9TNDRJR2RKSDVoVmVveEZMZURlZGZpaXc?oc=5",
        "publishedAt": "2026-12-01T21:24+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T23:00+05:30",
-   "generatedAt": "2026-12-01T23:25+05:30",
-   "feeds": 17,
-   "headlines": 375,
-   "stories": [
-    {
-     "title": "Delimitation Bill LIVE Updates: Historic Delimitation Bill Clears Lok Sabha With 2/3rd Majority",
-     "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-lok-sabha-debate-womens-reservation-bill-voting-lok-sabha-braces-for-crucial-test-today-parliament-special-session-news-12399307#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "DD News",
-      "Hindustan Times",
-      "Mint",
-      "NDTV",
-      "News On AIR",
-      "Telegraph India",
-      "The Hindu",
-      "The Leaflet",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-12-01T22:14+05:30",
-     "score": 14.3,
-     "summary": "Delimitation Bill LIVE Updates: Of the 532 out of 543 members who were present and voted, 363 were in favour, 166 against, giving the BJP-led government a comfortable Special Majority, with more than 10 votes above the threshold.",
-     "image": "https://c.ndtvimg.com/2026-12/2eyd9fxw0_pm-modi-delimitation-bill_625x300_01_December_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill LIVE Updates: Historic Delimitation Bill Clears Lok Sabha With 2/3rd Majority",
-       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-lok-sabha-debate-womens-reservation-bill-voting-lok-sabha-braces-for-crucial-test-today-parliament-special-session-news-12399307#publisher=newsstand",
-       "publishedAt": "2026-12-01T22:14+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Opposition cites Assam as working specimen of gerrymandering as delimitation Bill passed in Lok Sabha",
-       "link": "https://www.thehindu.com/news/national/opposition-cites-assam-as-working-specimen-of-gerrymandering-as-delimitation-bill-passed/article71765475.ece",
-       "publishedAt": "2026-12-01T22:10+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Delimitation Bill passed in Lok Sabha with 363-166 vote",
-       "link": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
-       "publishedAt": "2026-12-01T19:00+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Lok Sabha passes Constitution amendment bill to implement delimitation-linked women's quota",
-       "link": "https://www.hindustantimes.com/india-news/lok-sabha-passes-delimitation-constitution-amendment-bills-bjp-congress-dmk-vote-results-101796121206202.html",
-       "publishedAt": "2026-12-01T18:51+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N0NWRldoMEhNaXhNWW56aWtQUm5OdWRveUViVjJqdXZQMHEzQ3U3UWRGV0NldUtzRFV5S3JLd0FYR3A5VnBndzM2a2RLTlZoS0tEVE5UQlZfd0k?oc=5",
-       "publishedAt": "2026-12-01T19:05+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel coalition talks live: Eisenkot, Bennett unite to unseat Netanyahu",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "CNN",
-      "The Hindu",
-      "The Indian Express",
-      "The New York Times",
-      "The Times of Israel"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T22:24+05:30",
-     "score": 8.33,
-     "summary": "Yashar party leader says he intends 'to move quickly' to present a government to the Knesset for its approval.",
-     "image": "https://images.indianexpress.com/2026/12/eisenkot.jpg",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Israel coalition talks live: Eisenkot, Bennett unite to unseat Netanyahu",
-       "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
-       "publishedAt": "2026-12-01T22:24+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Setback for Netanyahu as rival Eisenkot seals Israeli coalition deal with ‌Bennett",
-       "link": "https://indianexpress.com/article/world/world-israel-gadi-eisenkot-coalition-deal-naftali-bennett-byachad-donald-trump-phone-call-iran-10986941/",
-       "publishedAt": "2026-12-01T18:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"DMK Fought, Tamil Nadu Won\": MK Stalin On Delimitation Bill",
-     "link": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-test-dmk-fought-tamil-nadu-won-mk-stalin-on-delimitation-bill-12402786#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T20:24+05:30",
-     "score": 8.0,
-     "summary": "The DMK had opposed the earlier delimitation bill introduced in April but was supporting the revised legislation because the government had accommodated its concerns.",
-     "image": "https://c.ndtvimg.com/2026-11/8xj35017c_mk-stalin_625x300_30_November_26.jpg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"DMK Fought, Tamil Nadu Won\": MK Stalin On Delimitation Bill",
-       "link": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-test-dmk-fought-tamil-nadu-won-mk-stalin-on-delimitation-bill-12402786#publisher=newsstand",
-       "publishedAt": "2026-12-01T20:24+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Stalin’s first response to Delimitation Bill: DMK ‘secured fair representation for Tamil Nadu’",
-       "link": "https://indianexpress.com/article/india/stalins-first-response-to-delimitation-bill-dmk-secured-fair-representation-for-tamil-nadu-10987076/",
-       "publishedAt": "2026-12-01T20:11+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘DMK has fought, Tamil Nadu has won’: MK Stalin amid Lok Sabha vote on delimitation",
-       "link": "https://www.hindustantimes.com/india-news/delimitation-dmk-mk-stalin-tamil-nadu-lok-sabha-vote-101796134972750.html",
-       "publishedAt": "2026-12-01T19:59+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-     "source": "The Guardian",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC News",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "WSJ"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T20:20+05:30",
-     "score": 7.86,
-     "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on…",
-     "image": "https://i.guim.co.uk/img/media/bfcba895d8add97e57ded7214c33d8158295cfe5/1281_960_5357_4288/master/5357.jpg?width=140&quality=85&auto=format&fit=max&s=aa117c2bd79fc77410122b76bee0b4a1",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-       "publishedAt": "2026-12-01T20:20+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-01T18:27+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "China’s Xi hosts North Korea’s Kim for talks in first state visit",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
-       "publishedAt": "2026-12-01T18:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Tata Steel scraps Rs 28,000-crore asset sale to APL Apollo, cuts promoter stake purchase",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnNIbVFIc2NNSHJHbk5pcG5hQXJrb2FaTzFGZUhVNTFUNTNhRnUxejlwaFZWbFUwUjVBdXNkX2NWZXMzRi1ZS2EwaU9ZYlBCWkVYYk5KMDFxODNOanN5YWdqWDNRM04xLXpPcTVtTDN2ZWFJUFdXREJKLXU1VnVuSUowMUNnQU03OWV4Z2lwaUItZjd3SUpveE9DM21CZjQ1U0hrRS1IS3laeG1GRU11MnI0NmN0Sno3aktCcjlwWUdWZ3hNeFhObGtGZFZQYjhoc2xZN2p4aWs3LXdRTmdWY1dkTDJQNnktZEHSAe8BQVVfeXFMTnZTb3FLRUQxblJpdXRoQkRSc2c0ajh1ZElYbGxKaWtPbUNxZ2tEdU82LXZfWkdaZHB0b2xLOFNLcllsdW5mcXR6SzV0aHZtQkIxMC1SNlVBb3NNZEFnYkpWbWtZV3p0MURXTVZRdEFMSkhWX3JramoyeXIxT1VLX09XZXgxbFEtVFhBU3pWRFJmdmhLTTFxUURnZW52NFRMeFFXNHlQU3g3RUpJeGRsSWp3dFhXWVZLeDZmTHZDRWZGdnZSanFtUUNHWUJFaGpaS2U1Mi1SWnBXeU9IQzJpZW1kYkdpZEtOcUNTWTBnaFU?oc=5",
-     "source": "Moneycontrol.com",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "ETLegalWorld",
-      "Moneycontrol.com",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T17:47+05:30",
-     "score": 7.81,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Moneycontrol.com",
-       "title": "Tata Steel scraps Rs 28,000-crore asset sale to APL Apollo, cuts promoter stake purchase",
-       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnNIbVFIc2NNSHJHbk5pcG5hQXJrb2FaTzFGZUhVNTFUNTNhRnUxejlwaFZWbFUwUjVBdXNkX2NWZXMzRi1ZS2EwaU9ZYlBCWkVYYk5KMDFxODNOanN5YWdqWDNRM04xLXpPcTVtTDN2ZWFJUFdXREJKLXU1VnVuSUowMUNnQU03OWV4Z2lwaUItZjd3SUpveE9DM21CZjQ1U0hrRS1IS3laeG1GRU11MnI0NmN0Sno3aktCcjlwWUdWZ3hNeFhObGtGZFZQYjhoc2xZN2p4aWs3LXdRTmdWY1dkTDJQNnktZEHSAe8BQVVfeXFMTnZTb3FLRUQxblJpdXRoQkRSc2c0ajh1ZElYbGxKaWtPbUNxZ2tEdU82LXZfWkdaZHB0b2xLOFNLcllsdW5mcXR6SzV0aHZtQkIxMC1SNlVBb3NNZEFnYkpWbWtZV3p0MURXTVZRdEFMSkhWX3JramoyeXIxT1VLX09XZXgxbFEtVFhBU3pWRFJmdmhLTTFxUURnZW52NFRMeFFXNHlQU3g3RUpJeGRsSWp3dFhXWVZLeDZmTHZDRWZGdnZSanFtUUNHWUJFaGpaS2U1Mi1SWnBXeU9IQzJpZW1kYkdpZEtOcUNTWTBnaFU?oc=5",
-       "publishedAt": "2026-12-01T17:47+05:30"
       }
      ]
     }
