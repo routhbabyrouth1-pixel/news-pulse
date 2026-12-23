@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-23T20:16+05:30",
+ "updated": "2026-12-24T02:03+05:30",
  "hours": [
+  {
+   "hour": "2026-12-24T02:00+05:30",
+   "generatedAt": "2026-12-24T02:03+05:30",
+   "feeds": 16,
+   "headlines": 266,
+   "stories": [
+    {
+     "title": "'Courage knows no altitude': PM Modi meets 'hero' pilot Smit Machchhar",
+     "link": "https://timesofindia.indiatimes.com/india/courage-knows-no-altitude-pm-modi-meets-hero-pilot-smit-machchhar/articleshow/136989448.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "NarendraModi.in",
+      "Rediff.com",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T21:16+05:30",
+     "score": 7.95,
+     "summary": "Prime Minister Narendra Modi met Indian pilot Smit Machchhar, who had thwarted an alleged cockpit takeover attempt. The incident occurred aboard Flydubai flight FZ1073 travelling from Dubai to Tel Aviv on September 30. Machchhar was attacked by his co-pilot, who allegedly tried to seize control and crash the aircraft. Despite injuries, the captain opened the cockpit door, allowing passengers and crew to restrain the…",
+     "image": "https://static.toiimg.com/photo/msid-136989530,imgsize-112800.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Courage knows no altitude': PM Modi meets 'hero' pilot Smit Machchhar",
+       "link": "https://timesofindia.indiatimes.com/india/courage-knows-no-altitude-pm-modi-meets-hero-pilot-smit-machchhar/articleshow/136989448.cms",
+       "publishedAt": "2026-12-23T21:16+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "PM Modi meets Smit Machchhar, flydubai captain stabbed in cockpit attack: ‘He shows courage with remarkable ease’",
+       "link": "https://www.hindustantimes.com/india-news/pm-modi-meets-pilot-smit-machchar-for-first-time-since-flydubai-incident-says-his-courage-knows-no-altitude-101798038938929.html",
+       "publishedAt": "2026-12-23T20:47+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Courage knows no altitude': PM Modi meets 'hero' pilot Smit Machchhar",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZFA5WGlvLVJqU3RUV2cwdUpucDhycGpfQ3l1Q1NNb2Uxcnhzel9INlN1Qm1tWFdmOU5LUWVGQm4xRWJ1Rlh1RDBTSGJUeTZIMHJhaGpoSGxCTU5nM21vMU9DOHhEX0Z5dldXYXVwS0JEWUF0WVFUX1lKbzdYQThxNGFJUWxyNEQ4dGYybU9BUzZxamhIakhsbGgyNDVLMUhkQ0tMOUZmdzhUQU1FTEFqSUljel9IN1MxazY1R3Z0SVQ3dXNmT0ZKamI0Vk1UQQ?oc=5",
+       "publishedAt": "2026-12-23T21:16+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "\"His Courage Knows No Altitude\": PM Modi Meets flydubai Hero Smit Machchhar",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmJUMjdnYWFRd3ZlN184WFJPUVBBZ3ZQdkRxVXQ0c290WXVkaVJsZ0MyRV9zUU9IUC1hbmh1aDR2dmJQaWg4WDMxd3BpY3QwVEpZa3lRSHFnblV6QXliSkFHNkQtU0NaajdfbGlZU0VMcFF6ZjJqaTc4d3d2M2o0SFhQV3hhQnBGWTZyTUhrM2g5bDh4dVo0b2VVenRDcmhtdjk4OXQtWUxKVkpxemFZSzJoU1VJcVJrUWVseTF6cFBjNEFobVEtRGJhcFlOOTBmWVVhLTZHWlhNdUpqTHNF?oc=5",
+       "publishedAt": "2026-12-23T20:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Anti-doping bill passed in Rajya Sabha; Union minister Mansukh Mandaviya says no criminal action against athletes",
+     "link": "https://www.hindustantimes.com/india-news/anti-doping-bill-passed-in-rajya-sabha-union-minister-mansukh-mandaviya-says-no-criminal-action-against-athletes-101798046769708.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Adda247",
+      "Hindustan Times",
+      "Telangana Today",
+      "The Hindu",
+      "The New Indian Express",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T22:59+05:30",
+     "score": 7.74,
+     "summary": "The bill proposes jail terms ranging from five to 10 years, with the maximum punishment for those found guilty of smuggling prohibited substances to minors.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/PTI12-23-2026-000685B-0_1798046782456_VP4O_1798046798232_goFY_e34c6337-7a49-45a8-a8a8-3ae2687cbdaa_WWEB.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Anti-doping bill passed in Rajya Sabha; Union minister Mansukh Mandaviya says no criminal action against athletes",
+       "link": "https://www.hindustantimes.com/india-news/anti-doping-bill-passed-in-rajya-sabha-union-minister-mansukh-mandaviya-says-no-criminal-action-against-athletes-101798046769708.html",
+       "publishedAt": "2026-12-23T22:59+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Rajya Sabha clears amendments to Anti-Doping Bill",
+       "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece",
+       "publishedAt": "2026-12-23T22:54+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "No criminal action against athletes: Anti-doping Bill passed; targets doping suppliers",
+       "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/no-criminal-action-against-athletes-anti-doping-bill-passed-as-sports-minister-mansukh-mandaviya-targets-doping-suppliers/articleshow/136990981.cms",
+       "publishedAt": "2026-12-23T22:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Al Jazeera",
+      "Ministry of External Affairs",
+      "NDTV",
+      "Reuters",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T23:24+05:30",
+     "score": 7.06,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+       "publishedAt": "2026-12-23T23:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
+     "link": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Khaosod English",
+      "NDTV",
+      "News18",
+      "Thai Examiner",
+      "The Pioneer"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T00:30+05:30",
+     "score": 6.49,
+     "summary": "The woman disappeared while taking part in a recreational scuba dive on December 20. The search continued on December 22, with rescue teams widening the area covered by divers.",
+     "image": "https://c.ndtvimg.com/2026-12/dj08v3m3a_pattaya-woman_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
+       "link": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
+       "publishedAt": "2026-12-24T00:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "ACC approves Tarun Chhabra's appointment as BSNL CMD",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHRtMGJoWFd5dzFwVzlyMUdUYXFlaG1UR0oyd3N3VjBiTF8xYnk2LVUyVUZfdklROGVLN0lxa2ZUUi1JdndZdXhhU0VJX0piT2pfNWRtVHBGLThZY0FodWVsYUM0YjVIcERuOFRiam9TQWZSR3IySlZPZ2xCWElYMmc2TmRKTVpvOG52cXVvQkNaNTNZX25hemRGSHZrbV9pNTZRMWdwMGpSSWhPNklreNIBwgFBVV95cUxQcU8xN0UxX2RNc2hHZmxyV1VTaV9jekFzQmg5b0dYQzQzVnY4TXZyRnBZbjhSS3VqZTA5ZUpQN3VwRm0tQm93RkViTE1tVWtncS1wZ3N6c0xKTFpNbkV3UEdrMG1wdHJJNGY3MmEtUmR5TTUtaTFaT3pkbTZxXzUwdFBRbkYxVlktMjVVR3oyVUxHYjdVWERxRVVpckRQcm5rdG9TYXNLTkFWUGxrOE04Vk9iY3cwdDQ2ZFVFeEF6TUU0Zw?oc=5",
+     "source": "ET Telecom",
+     "sources": [
+      "BusinessLine",
+      "ET Telecom",
+      "Indian Television Dot Com",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T01:12+05:30",
+     "score": 6.23,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "ET Telecom",
+       "title": "ACC approves Tarun Chhabra's appointment as BSNL CMD",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHRtMGJoWFd5dzFwVzlyMUdUYXFlaG1UR0oyd3N3VjBiTF8xYnk2LVUyVUZfdklROGVLN0lxa2ZUUi1JdndZdXhhU0VJX0piT2pfNWRtVHBGLThZY0FodWVsYUM0YjVIcERuOFRiam9TQWZSR3IySlZPZ2xCWElYMmc2TmRKTVpvOG52cXVvQkNaNTNZX25hemRGSHZrbV9pNTZRMWdwMGpSSWhPNklreNIBwgFBVV95cUxQcU8xN0UxX2RNc2hHZmxyV1VTaV9jekFzQmg5b0dYQzQzVnY4TXZyRnBZbjhSS3VqZTA5ZUpQN3VwRm0tQm93RkViTE1tVWtncS1wZ3N6c0xKTFpNbkV3UEdrMG1wdHJJNGY3MmEtUmR5TTUtaTFaT3pkbTZxXzUwdFBRbkYxVlktMjVVR3oyVUxHYjdVWERxRVVpckRQcm5rdG9TYXNLTkFWUGxrOE04Vk9iY3cwdDQ2ZFVFeEF6TUU0Zw?oc=5",
+       "publishedAt": "2026-12-24T01:12+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-23T20:00+05:30",
    "generatedAt": "2026-12-23T20:16+05:30",
@@ -29100,202 +29267,6 @@
        "title": "'Not looking for agreement': Donald Trump rules out deal with Iran",
        "link": "https://timesofindia.indiatimes.com/world/us/not-looking-for-agreement-donald-trump-rules-out-deal-with-iran/articleshow/136344929.cms",
        "publishedAt": "2026-12-01T23:52+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T03:00+05:30",
-   "generatedAt": "2026-12-02T03:25+05:30",
-   "feeds": 16,
-   "headlines": 248,
-   "stories": [
-    {
-     "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-     "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Deadline",
-      "The Economic Times",
-      "The Hindu",
-      "The Hollywood Reporter",
-      "The National",
-      "Times of India",
-      "Yahoo"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-02T00:26+05:30",
-     "score": 11.0,
-     "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
-     "image": "https://static.toiimg.com/photo/msid-136341903,imgsize-630195.cms",
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-       "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-       "publishedAt": "2026-12-01T22:53+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Oscar-winning actor Michael Caine dies at 93",
-       "link": "https://economictimes.indiatimes.com/news/international/world-news/michael-caine-dies-at-93-oscar-winning-actor-who-played-alfred-in-batman-trilogy-appeared-in-around-160-films/articleshow/136342114.cms",
-       "publishedAt": "2026-12-01T22:52+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Two-time Oscar winner actor Michael Caine dies at 93",
-       "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sir-michael-caine-aka-alfred-pennyworth-from-dark-knight-rises-passes-away-at-93-family-says-the-screen-legend-passed-away-peacefully-this-morning-as-he-would-have-wished-at-home-in-london/articleshow/136341711.cms",
-       "publishedAt": "2026-12-01T22:38+05:30"
-      },
-      {
-       "source": "The National",
-       "title": "Oscar-winning actor Sir Michael Caine dies",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU5qckNuZjRxa2VPWUF2amQ4clFhcnNtX0IwamVoREtJR0d1THUxOGpWaFpBUFFobkQ0dTYxUU1zZ1N2QWJxbzdOakhQcGZEVlpoOG80eWJuMWEtRWZCMDdGMDd3MHRrMnhSYWtNU3BzTGhzRVRjc1ZLUXQ1LUpLdThVWFF4T2s4MVdjbVpFY3ZoeDFBWnNKbVoydmpSMTdn?oc=5",
-       "publishedAt": "2026-12-02T00:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill in Rajya Sabha now",
-     "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "TheWire.in"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-02T01:20+05:30",
-     "score": 9.4,
-     "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
-     "image": "https://th-i.thgim.com/public/incoming/vml2kk/article71766702.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000473B.jpg",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Delimitation Bill in Rajya Sabha now",
-       "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
-       "publishedAt": "2026-12-02T01:20+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
-       "publishedAt": "2026-12-02T00:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Why Assam's 2023 Delimitation Is In Focus As Bill Clears Lok Sabha",
-       "link": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
-       "publishedAt": "2026-12-02T00:44+05:30"
-      },
-      {
-       "source": "Telegraph India",
-       "title": "Lok Sabha passes delimitation bill with 363 votes in favour, 166 against; one MP abstains",
-       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3hKbnNhQVhEbHlxai1kMEI1UlZheWNpcmN1ZXo5R0VyN21qcnhiZ1NoV1J4MEZpS19xUmNyWDR3WEY2M2xGSGdySzZQN0xWOWJhUXdEc3VnM09WMU9wcUNwTFBTSEl1Wm8wcjlyRHNFUnppSFB5eXJKSEVLSmJmaVV2a1JjZmF4ZzRmRnZZTlI1d2tmdTg5MUdOSTY4bUNCdEtZd2RGM21yeGk1NlRqOTVZLWc0Q01nYW9LQV9hVHBZQzRtRjd5TGRwZmJLaXRVakVhWFlYazROMDlfdW1saUR5TmlkRkdvaTRmQkgwZVY2dHFTVmxlUmpiMnY?oc=5",
-       "publishedAt": "2026-12-01T22:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "China conducted new space weapon test in October, raising concerns in US: Report",
-     "link": "https://timesofindia.indiatimes.com/world/china/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-us-report/articleshow/136339698.cms",
-     "source": "Times of India",
-     "sources": [
-      "Firstpost",
-      "Forth.News",
-      "India Today",
-      "Reuters",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T21:55+05:30",
-     "score": 7.58,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136340358,imgsize-188256.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "China conducted new space weapon test in October, raising concerns in US: Report",
-       "link": "https://timesofindia.indiatimes.com/world/china/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-us-report/articleshow/136339698.cms",
-       "publishedAt": "2026-12-01T21:55+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "China conducted new space weapon test in October, raising concerns in US: Report",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWUh5SVdPYllMdDAtZ1hFdTh3QTFDRXpTYTRTc010ajVNVXJYVVZ5aC1zS25SS2g4NkRwRUNuajZEZUhaRkp4MVowbW0zTG5hSHBnODlNMGIxZzR3OHlldXlHRERleWlwYm9LWnV3Q3Bpc2VqQmhwLVJKbnRzLWVkNUJqU3dzZlpGTkpxdTZNSVhtY08tUVJueENMQ0VHSjdDRUFUX1BObHotSnhFNWZQcXFjb3BMYld5RGtkdEFNejZjR0RabWhkR2N1MUZ6bEE1TXRZSFdTb0Zaa18yWVh6QUF2eTVIWVnSAewBQVVfeXFMUExNUHhTTEFGZWRVb1RGQ1lta2xmTkltbmFCMDhzazE5dTUtdHRWQ0RhQnA4alROemdDb3NWcGpPNGsxemlyS1o5bWFUX3VCOFFNSGp1V3NTX1JPWUQzdlEyNXh5aUQtR1ItX29ldlBiYUFSTGE0WHZMMFE2QUVBLUh5QTN1R1VKeWdxckRud3NjeklxZ1BHNUc1a09pV2FvWjMzek91d1F0d1JxWTREVkFTZE1tTXRhbW5Gck83R0Mydmp3aFZRRUd3WVRVVEI4RVpxbF9Xc3hXd2gzX0l0aVFSZWNDUGtLZWpOQzQ?oc=5",
-       "publishedAt": "2026-12-01T21:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘Big day for India, a big day for women power’: PM Modi",
-     "link": "https://www.thehindu.com/news/national/big-day-for-india-a-big-day-for-women-power-pm-modi/article71766610.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T00:25+05:30",
-     "score": 7.25,
-     "summary": "Union Home Minister Amit Shah, on his part, posted that ‘women’s power has been given its rightful place’",
-     "image": "https://th-i.thgim.com/public/incoming/2ecir9/article71766629.ece/alternates/LANDSCAPE_1200/20261201673L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "‘Big day for India, a big day for women power’: PM Modi",
-       "link": "https://www.thehindu.com/news/national/big-day-for-india-a-big-day-for-women-power-pm-modi/article71766610.ece",
-       "publishedAt": "2026-12-02T00:25+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
-       "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
-       "publishedAt": "2026-12-02T00:22+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "'Big day for nari shakti': PM Modi hails passage of delimitation bills to implement women's quota",
-       "link": "https://www.hindustantimes.com/india-news/big-day-for-nari-shakti-pm-modi-hails-passage-of-delimitation-bills-to-implement-womens-quota-101796142968653.html",
-       "publishedAt": "2026-12-01T22:07+05:30"
-      }
-     ]
-    },
-    {
-     "title": "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmotcHAzbWt4T2F0NlRzWGNwRmFaWUFDcHRJOERRNnVRLTkyZmZtaUJvU0RsYUJ2cDRyR0tYYUxNNFJvMmpJbkxMY09xYjNzRjFva0d2MnZIRzlqSjVfRy1vd1VKSTh0WVREZVI0b3JsMVQ4UTFPVzFTcHNiSGlqVThPOUhuWjNtbzdXRFhHWDFEcmZ5aV80czVB?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Business Standard",
-      "ETLegalWorld.com",
-      "Reuters",
-      "The Hindu",
-      "The Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-01T23:59+05:30",
-     "score": 6.93,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmotcHAzbWt4T2F0NlRzWGNwRmFaWUFDcHRJOERRNnVRLTkyZmZtaUJvU0RsYUJ2cDRyR0tYYUxNNFJvMmpJbkxMY09xYjNzRjFva0d2MnZIRzlqSjVfRy1vd1VKSTh0WVREZVI0b3JsMVQ4UTFPVzFTcHNiSGlqVThPOUhuWjNtbzdXRFhHWDFEcmZ5aV80czVB?oc=5",
-       "publishedAt": "2026-12-01T23:59+05:30"
       }
      ]
     }
