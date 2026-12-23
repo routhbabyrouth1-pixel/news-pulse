@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-23T00:37+05:30",
+ "updated": "2026-12-23T05:50+05:30",
  "hours": [
+  {
+   "hour": "2026-12-23T05:00+05:30",
+   "generatedAt": "2026-12-23T05:50+05:30",
+   "feeds": 17,
+   "headlines": 139,
+   "stories": [
+    {
+     "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
+     "link": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+     "source": "Times of India",
+     "sources": [
+      "Ars Technica",
+      "BBC News",
+      "CNBC",
+      "Reuters",
+      "Space",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-23T02:42+05:30",
+     "score": 7.65,
+     "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+     "image": "https://static.toiimg.com/photo/msid-136962730,imgsize-2713784.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
+       "link": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+       "publishedAt": "2026-12-23T02:42+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "SpaceX makes historic double catch of Starship rocket",
+       "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-23T01:43+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUtIeDh2UF9LN0FtSUVtQW5qMmQwaGNCMnpEV2FaTkUzMkZMd2g4THNIaVgxVjdWZEpBNlk5WGNtRjRqbGdnNVcxZDlSSlV1NnBYMEZJb3NJTmEtX1NkamlpTjVwWG53RmNIb2MyVVFaVFVSTE1YLTl5eTJWWTU0UmR3U0NLNjh4Sm0tYUNRWHpaTlJGYmJlcE1CWlpUdnZhT3NqUXNDb0pYT1FRVlhBWm5NdTlBU05MUnNEanYyWEg0QjJFWGJLcGpZRUlJM2g5SWpOOFNCNEtVSlBOa2JrYWJlU3pFdw?oc=5",
+       "publishedAt": "2026-12-23T02:42+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "BBC",
+      "CGTN",
+      "Reuters",
+      "The Guardian",
+      "The Times of Israel"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T01:41+05:30",
+     "score": 6.81,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+       "publishedAt": "2026-12-23T01:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjl3ZzNMNkoxR01tc0dWTE5GSmtQdllkRGJ4VFVJa1FGc0Q1bjREYVVUQXpqYm5MUjcyc2dXYWZMblZlMkY2T01EV21KalMweVl4WlhoS0N0RWNoNW03cmdyWVoxQTk3clVmY3RvYTRvOGJOaDJVRVRCUHp6ODM3bUk3bUVHbmFtTnhCSE9uMzduM0lvejRXdzNn?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Al Jazeera",
+      "Cricbuzz",
+      "Cricinfo",
+      "Rediff.com",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T01:22+05:30",
+     "score": 6.76,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjl3ZzNMNkoxR01tc0dWTE5GSmtQdllkRGJ4VFVJa1FGc0Q1bjREYVVUQXpqYm5MUjcyc2dXYWZMblZlMkY2T01EV21KalMweVl4WlhoS0N0RWNoNW03cmdyWVoxQTk3clVmY3RvYTRvOGJOaDJVRVRCUHp6ODM3bUk3bUVHbmFtTnhCSE9uMzduM0lvejRXdzNn?oc=5",
+       "publishedAt": "2026-12-23T01:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "MC Stan throws Bigg Boss 16's winner trophy into toilet; Deletes BB memories",
+     "link": "https://timesofindia.indiatimes.com/tv/news/hindi/mc-stan-throws-bigg-boss-16s-winner-trophy-into-toilet-deletes-bb-memories-photos-with-host-salman-khan-from-instagram/articleshow/136961194.cms",
+     "source": "Times of India",
+     "sources": [
+      "IBTimes India",
+      "MissMalini",
+      "The Economic Times",
+      "The Siasat Daily",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-23T00:12+05:30",
+     "score": 6.21,
+     "summary": "Reports suggest MC Stan threw his Bigg Boss 16 trophy into a toilet after Salman Khan made comments during the finale. Stan also removed Bigg Boss photos, including images with Khan, from Instagram. Khan told Yung DSA he had outperformed Stan, referencing DSA’s age, family, performances and Yerwada. The remarks sparked fan discussion, while Stan’s season win followed conflicts and friendships, including with Shiv…",
+     "image": "https://static.toiimg.com/photo/msid-47529300.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "MC Stan throws Bigg Boss 16's winner trophy into toilet; Deletes BB memories",
+       "link": "https://timesofindia.indiatimes.com/tv/news/hindi/mc-stan-throws-bigg-boss-16s-winner-trophy-into-toilet-deletes-bb-memories-photos-with-host-salman-khan-from-instagram/articleshow/136961194.cms",
+       "publishedAt": "2026-12-23T00:12+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "MC Stan throws Bigg Boss 16's winner trophy into toilet; Deletes BB memories, Photos with host Salman Kha",
+       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNanFvVUhNYXZsQkZ1b3Z0bmxDYTREMHVhSmlpd3BZSFhfMkhfLVljWDh5V2Jjc2RodGQxbTRfNUc5Y3Y4VWNqSnAzUDA4YjhMNk10YWRfbGNWYm1TUENNaEhyaTJUNU1iRWxDWmk1c2F2ZVVnVTg3c2gtVWJrVXVJVUhrbE12V2J4R3d3bm9yQkNNX1JyN0lMUkVON0pYOHZ2ZkYwS1ZCRHlRRDgzUEhDUW5YanRhTFFEdzRmUnR5aUgyUGo3dzhDZkRHYm1rMF9GeG13cWE5V1pkOHFmS2F6RjNLak5aR0VVS2gyNDFnYktlNnJ2ZWU2LWwxR2xyVHZqNXkteTlWb0dXNWRHaEg2dkUwWDN6em9sd2w5elp1c9IBpAJBVV95cUxOcEpHay1FRnA3Q1NvSGRpTERXSHRfOWJOM1lQODU5R3RKSm8yenhaY2Rfb3ppSXViREhrdWdrU2xkdFZNVkZFT2w2ZzAyZ2JFSmsyUjhsZmVsMHEweTF4VEFJZGhsbHktVUZKT0tJZGFROG4tWFFyYWdoRVJNTUh2ZmVfbmNfdWdVNXBlcUFFVzNmc3lSVDVZMDhkMk0zWmk5eXR3Qjlrd1J6THVJSEJtamE0aG95Nl9ZQjZXMVhoQmgwU0Y5bGdabDJFU281ckFQSXhlN2RNNkRwcUtMNHo2RnljUS02Rk03dDZUT2I1dzZ3aGlnRjlpQTRyZ2VsSzdHSmhGNEtMWW9QZ3FBWkxjRlhQeW9Pa0gxSVFSYmJGNGRWY19O?oc=5",
+       "publishedAt": "2026-12-23T00:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "WHO probes unexplained spread of deadly MERS virus in China | Business Mirror - newspaper",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0ZGdUstb05pSjFRcFdYdm4xSEM4ZzltRnJoUWVJcWc4TDYzR3JuMGt3d0NsM21WSzB5MmZaR0xMOVNIYzRnM2QxbVU1M3k3S1ZYU0N3MDUxQk51bnBJLWtyYmQ4RU5aM2hBT0xacjd4MFQ3dk1ndVhGUkgtb1FfSUdhd2N1QUdvMHdjY2FkWVh0bi1nUEEtcUhCYWxUZlVqc0QxVkVkX2h0alZtYy1Mem9KYnBOZGha?oc=5",
+     "source": "Magzter",
+     "sources": [
+      "ET HealthWorld",
+      "Hindusthan Samachar English",
+      "Magzter",
+      "NDTV",
+      "Vajiram & Ravi"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-23T04:07+05:30",
+     "score": 5.76,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Magzter",
+       "title": "WHO probes unexplained spread of deadly MERS virus in China | Business Mirror - newspaper",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0ZGdUstb05pSjFRcFdYdm4xSEM4ZzltRnJoUWVJcWc4TDYzR3JuMGt3d0NsM21WSzB5MmZaR0xMOVNIYzRnM2QxbVU1M3k3S1ZYU0N3MDUxQk51bnBJLWtyYmQ4RU5aM2hBT0xacjd4MFQ3dk1ndVhGUkgtb1FfSUdhd2N1QUdvMHdjY2FkWVh0bi1nUEEtcUhCYWxUZlVqc0QxVkVkX2h0alZtYy1Mem9KYnBOZGha?oc=5",
+       "publishedAt": "2026-12-23T04:07+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-23T00:00+05:30",
    "generatedAt": "2026-12-23T00:37+05:30",
@@ -29187,203 +29341,6 @@
        "title": "Tata Steel scraps Rs 28,000-crore asset sale to APL Apollo, cuts promoter stake purchase",
        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnNIbVFIc2NNSHJHbk5pcG5hQXJrb2FaTzFGZUhVNTFUNTNhRnUxejlwaFZWbFUwUjVBdXNkX2NWZXMzRi1ZS2EwaU9ZYlBCWkVYYk5KMDFxODNOanN5YWdqWDNRM04xLXpPcTVtTDN2ZWFJUFdXREJKLXU1VnVuSUowMUNnQU03OWV4Z2lwaUItZjd3SUpveE9DM21CZjQ1U0hrRS1IS3laeG1GRU11MnI0NmN0Sno3aktCcjlwWUdWZ3hNeFhObGtGZFZQYjhoc2xZN2p4aWs3LXdRTmdWY1dkTDJQNnktZEHSAe8BQVVfeXFMTnZTb3FLRUQxblJpdXRoQkRSc2c0ajh1ZElYbGxKaWtPbUNxZ2tEdU82LXZfWkdaZHB0b2xLOFNLcllsdW5mcXR6SzV0aHZtQkIxMC1SNlVBb3NNZEFnYkpWbWtZV3p0MURXTVZRdEFMSkhWX3JramoyeXIxT1VLX09XZXgxbFEtVFhBU3pWRFJmdmhLTTFxUURnZW52NFRMeFFXNHlQU3g3RUpJeGRsSWp3dFhXWVZLeDZmTHZDRWZGdnZSanFtUUNHWUJFaGpaS2U1Mi1SWnBXeU9IQzJpZW1kYkdpZEtOcUNTWTBnaFU?oc=5",
        "publishedAt": "2026-12-01T17:47+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-01T20:00+05:30",
-   "generatedAt": "2026-12-01T20:38+05:30",
-   "feeds": 16,
-   "headlines": 352,
-   "stories": [
-    {
-     "title": "Special Parliament session on delimitation LIVE: Delimitation Bill passed in Lok Sabha; Ayes 363, Noes 166",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Mint",
-      "NDTV",
-      "Scroll.in",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-01T20:29+05:30",
-     "score": 11.48,
-     "summary": "Om Birla announces that the Bill has been passed since more than two-thirds of those present voted in favour; Opposition amendments rejected by the Lok Sabha",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/ANI-20230526147-0_1685243351009_1796131768007_dL2Z_c5d2d4d9-46e1-4105-92cf-c0d2433433ab_aZEy.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation LIVE: Delimitation Bill passed in Lok Sabha; Ayes 363, Noes 166",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-       "publishedAt": "2026-12-01T20:29+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Delimitation Bill passed in Lok Sabha with 363-166 vote",
-       "link": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
-       "publishedAt": "2026-12-01T19:00+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "RJD MPs tear up Delimitation Bill in Lok Sabha",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rjd-mps-tear-up-copies-of-delimitation-bill-in-lok-sabha/articleshow/136326681.cms",
-       "publishedAt": "2026-12-01T16:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-     "source": "The Guardian",
-     "sources": [
-      "BBC",
-      "CNBC",
-      "NDTV",
-      "Politico",
-      "Reuters",
-      "The Guardian"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T20:06+05:30",
-     "score": 8.41,
-     "summary": "Boss of chipmaker releases prepared remarks as he arrives for closed-door sessions with House committees today Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today. A secret, closed-door election: Unlike the public Speaker of the House vote, where…",
-     "image": "https://i.guim.co.uk/img/media/22832db98fad547c6691265bd85c7d844a538a6f/0_358_2992_2394/master/2992.jpg?width=140&quality=85&auto=format&fit=max&s=12d0419599fee959e92074f5b9fa5cb2",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics live",
-       "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-       "publishedAt": "2026-12-01T20:04+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese intelligence operative",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
-       "publishedAt": "2026-12-01T20:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-     "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "CNN",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The Times of Israel"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-01T18:21+05:30",
-     "score": 8.12,
-     "summary": "The former military chief says he is nearly ready to form a government after sealing coalition deals with key partners.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-       "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
-       "publishedAt": "2026-12-01T17:55+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"She Was Threatened\": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says \"Not True\"",
-     "link": "https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India",
-      "The News Minute",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T19:50+05:30",
-     "score": 8.12,
-     "summary": "The debate over the Delimitation Bill in the Lok Sabha saw a high drama today as Congress' Leader of the Opposition Rahul Gandhi accused the BJP of using underhand tactics to ensure the passage of the bill",
-     "image": "https://c.ndtvimg.com/2026-12/wkrk5fnhi_rahul-gandhi_650x400_01_December_26.jpg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"She Was Threatened\": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says \"Not True\"",
-       "link": "https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand",
-       "publishedAt": "2026-12-01T19:50+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "‘Rahul Gandhi is 100% mad’: Himanta attacks Congress leader over Supriya Sule claim",
-       "link": "https://timesofindia.indiatimes.com/india/rahul-gandhi-is-100-mad-himanta-sarma-attacks-congress-leader-over-supriya-sule-claim/articleshow/136334171.cms",
-       "publishedAt": "2026-12-01T19:27+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "'Very unfair': Supriya Sule hits back as Rahul Gandhi claims that Centre is threatening her over delimitation",
-       "link": "https://www.hindustantimes.com/india-news/supriya-sule-dismisses-rahul-gandhis-claim-of-being-threatened-ahead-of-delimitation-vote-101796120695966.html",
-       "publishedAt": "2026-12-01T16:55+05:30"
-      },
-      {
-       "source": "Telegraph India",
-       "title": "Delimitation live: Rahul says ‘my friend Supriya Sule was threatened’; NCP (SP) MP responds ‘not true’",
-       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3hKbnNhQVhEbHlxai1kMEI1UlZheWNpcmN1ZXo5R0VyN21qcnhiZ1NoV1J4MEZpS19xUmNyWDR3WEY2M2xGSGdySzZQN0xWOWJhUXdEc3VnM09WMU9wcUNwTFBTSEl1Wm8wcjlyRHNFUnppSFB5eXJKSEVLSmJmaVV2a1JjZmF4ZzRmRnZZTlI1d2tmdTg5MUdOSTY4bUNCdEtZd2RGM21yeGk1NlRqOTVZLWc0Q01nYW9LQV9hVHBZQzRtRjd5TGRwZmJLaXRVakVhWFlYazROMDlfdW1saUR5TmlkRkdvaTRmQkgwZVY2dHFTVmxlUmpiMnY?oc=5",
-       "publishedAt": "2026-12-01T17:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-     "source": "The Guardian",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC News",
-      "CNBC",
-      "DW.com",
-      "NDTV",
-      "The Guardian"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-01T20:20+05:30",
-     "score": 8.12,
-     "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on…",
-     "image": "https://i.guim.co.uk/img/media/bfcba895d8add97e57ded7214c33d8158295cfe5/1281_960_5357_4288/master/5357.jpg?width=140&quality=85&auto=format&fit=max&s=aa117c2bd79fc77410122b76bee0b4a1",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-       "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-       "publishedAt": "2026-12-01T20:20+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-01T18:27+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Kim Jong Un arrives in China for state visit",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
-       "publishedAt": "2026-12-01T18:24+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China",
-       "link": "https://www.ndtv.com/world-news/why-kim-jong-un-chose-his-60-kmph-armoured-train-for-his-visit-to-china-12401610#publisher=newsstand",
-       "publishedAt": "2026-12-01T17:37+05:30"
       }
      ]
     }
