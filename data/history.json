@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-24T02:03+05:30",
+ "updated": "2026-12-24T06:49+05:30",
  "hours": [
+  {
+   "hour": "2026-12-24T06:00+05:30",
+   "generatedAt": "2026-12-24T06:49+05:30",
+   "feeds": 17,
+   "headlines": 141,
+   "stories": [
+    {
+     "title": "US-China trade truce extended by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "BusinessLine",
+      "CNBC",
+      "NDTV",
+      "The Guardian",
+      "The Hindu",
+      "The Times of India",
+      "Times of India",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2026-12-24T06:09+05:30",
+     "score": 11.39,
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "US-China trade truce extended by six months",
+       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-24T06:09+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US and China extend trade truce by 6 months, Trump administration says",
+       "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+       "publishedAt": "2026-12-24T06:00+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "US, China Agree To Extend Their Trade Truce For 6 Months",
+       "link": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
+       "publishedAt": "2026-12-24T05:05+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war",
+       "link": "https://timesofindia.indiatimes.com/world/us/us-china-extend-trade-truce-by-six-months-as-trump-seeks-to-avoid-fresh-tariff-war/articleshow/136998672.cms",
+       "publishedAt": "2026-12-24T04:28+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "US and China agree to extend trade truce for another six months",
+       "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+       "publishedAt": "2026-12-24T04:18+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdU1VNjBuZW1IdWZxa0FuemQ4c0JRY2h3c1hCLW5rMk9aWDlHT3hUYmRlZDZuQmZHemRJc1V0aVlpWFd3WWlZOE1PX3NzR0NMa1Z1TzZqQTYyVzVjdmNOWVFLSTBaNXFVejQybGVoM2xpN2tDLTdRSTRvU3ZTNXhKRF8zREt5MmIyd0RmbXhaVU9YY19leEMzUmJQa3Z3Y296cjJOejJQRlJWR2NzaENtYnpOYXhNMXBLa3Rnb0RVRjRtODZ5UjZtV0tDeGhVeG9CMjNwalhjVlZMUEppLWkxNkQ0bFJQejJv?oc=5",
+       "publishedAt": "2026-12-24T04:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "No flights? Sheikh Hasina may take land route; workers called to Petrapole by Dec 26",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "TheWire.in",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-24T01:07+05:30",
+     "score": 7.55,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-136995499,imgsize-891946.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "No flights? Sheikh Hasina may take land route; workers called to Petrapole by Dec 26",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
+       "publishedAt": "2026-12-24T01:07+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "No flights, Sheikh Hasina to take the land route? Awami League supremo asks workers to gather at Petrapo",
+       "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYzUwaUlKUVlvNnl4eG1TU2RqLUZ0UzNzbHFlaXMwQUhOaEtQMGsyTEtydGpJR3dWU0d4SDVXT016Y1lESFhNVlZCNEhOZHpyX1hCZGR6a0JVd014VUhuN3lXMGczOWdvMkRpWGt6d0NHcnAzeDJ0SUJqMk04RUU1al9NdGVSYmVUR3BDZDFVMXNRUE1hMnd0cjdmV2RhMlRzUlRHUFVuS2g5WG5XemVzSnpoYm5KVG1FRHN6MWhyNmtDRE9hd3I4Mm1RQ0k5U0tNNDk2aXpINFN0MlJ0Q3JQUi1IS29VT25Dd1E0UWVBY29iSUw5UV9qeFlxSUJnQkNkR3NMTXRTRW0wakROVDVxbW8yLXBjNldObndyZTlyQ3NjbzU1U1EtdUk5cEFiZw?oc=5",
+       "publishedAt": "2026-12-24T01:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Apple Eyes AI Advancements, Smart Glasses In 2027",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXU3TGtkMDlyUVRMT2NPZlR3UTZubmpFVy1IbDlrVk1Ld3ZKVjdoNko3blRXT0lHUE41Tm4zR09BTmhoWGItcXdjWll1RlI4N0hGTGlDc1NuZTZUMUxOemNaNEREbEZScjJZSVF3VlJTWDBIeWZGTG1vM1puSExtVUhib0FPZzNPV3VscFhhRGpIMlVFRm1jbEcwLVZHZlR1VV81Zg?oc=5",
+     "source": "Investor's Business Daily",
+     "sources": [
+      "Financial Express",
+      "Gadget Review",
+      "Investor's Business Daily",
+      "MacRumors",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T03:06+05:30",
+     "score": 6.13,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Investor's Business Daily",
+       "title": "Apple Eyes AI Advancements, Smart Glasses In 2027",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXU3TGtkMDlyUVRMT2NPZlR3UTZubmpFVy1IbDlrVk1Ld3ZKVjdoNko3blRXT0lHUE41Tm4zR09BTmhoWGItcXdjWll1RlI4N0hGTGlDc1NuZTZUMUxOemNaNEREbEZScjJZSVF3VlJTWDBIeWZGTG1vM1puSExtVUhib0FPZzNPV3VscFhhRGpIMlVFRm1jbEcwLVZHZlR1VV81Zg?oc=5",
+       "publishedAt": "2026-12-24T03:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzZfX2FIVWxOVVEzcE9tNnRMSEFHWE5td0p4bVYwcmlSanBySGFFdXFYNVRnV05yVUZaalhMRmJ1N3JyYnJDb0t3LVhuZVVmdGRYWXZIWWNVelk3cTJtRDUtTGZhdXlPMGZwVkUwaFAtWGVGMjJMZU82X0lObS1BNW4ybFBqVnhVYm5PUklFWkhtREwtTWF0TE5YR04wa2ZiQ3c?oc=5",
+     "source": "SciTechDaily",
+     "sources": [
+      "Earth.com",
+      "NASA (.gov)",
+      "Phys.org",
+      "Popular Science",
+      "SciTechDaily"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T05:45+05:30",
+     "score": 5.87,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "SciTechDaily",
+       "title": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzZfX2FIVWxOVVEzcE9tNnRMSEFHWE5td0p4bVYwcmlSanBySGFFdXFYNVRnV05yVUZaalhMRmJ1N3JyYnJDb0t3LVhuZVVmdGRYWXZIWWNVelk3cTJtRDUtTGZhdXlPMGZwVkUwaFAtWGVGMjJMZU82X0lObS1BNW4ybFBqVnhVYm5PUklFWkhtREwtTWF0TE5YR04wa2ZiQ3c?oc=5",
+       "publishedAt": "2026-12-24T05:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEpSSzJNdGNzMXczVHNuM3dFZU16bGFCamlMSHpGN1l1N3pzMXB4T1N6ckdnR0ZGa2NnR1FBaHlsaWtGQUtnSThYUVFCVXYzNV92S3dCQXJwRWo0RS1Cei1YUGhvdWdqTXNIdjN5SXBWVEU2a2w1dUJoV25GdHNZUzhmZkhPTm5HV2FfMEYzejZwUkFINlhKdkNmd0RpRmREX004TUtwc0dVTU0?oc=5",
+     "source": "PhoneArena",
+     "sources": [
+      "91Mobiles",
+      "Beebom Gadgets",
+      "GSMArena.com",
+      "Livemint",
+      "PhoneArena"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T04:19+05:30",
+     "score": 5.75,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "PhoneArena",
+       "title": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEpSSzJNdGNzMXczVHNuM3dFZU16bGFCamlMSHpGN1l1N3pzMXB4T1N6ckdnR0ZGa2NnR1FBaHlsaWtGQUtnSThYUVFCVXYzNV92S3dCQXJwRWo0RS1Cei1YUGhvdWdqTXNIdjN5SXBWVEU2a2w1dUJoV25GdHNZUzhmZkhPTm5HV2FfMEYzejZwUkFINlhKdkNmd0RpRmREX004TUtwc0dVTU0?oc=5",
+       "publishedAt": "2026-12-24T04:19+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-24T02:00+05:30",
    "generatedAt": "2026-12-24T02:03+05:30",
@@ -29098,175 +29273,6 @@
        "title": "Docker Sandboxes flaw could send AI API keys to attackers via kit updates",
        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkN3TDNoTWZqTzE5aENvSWx3ZGFBS3VVZzFwaWh5WmszMHRXR2dVbTMyRGl6RmR0Z0tXTlNGYUhYN0R5S0N3UHhMSUhleU4tdVhQNktuYlpNT3Z6NmtnampIbS02bi1Ma0RKUXF2SDFvRkdGajR5ZTduYVVEdjdicHJTZ29icmMyTVhYTERFb0FCMS0yQnotVjJB?oc=5",
        "publishedAt": "2026-12-02T04:58+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T05:00+05:30",
-   "generatedAt": "2026-12-02T05:12+05:30",
-   "feeds": 10,
-   "headlines": 161,
-   "stories": [
-    {
-     "title": "Billionaire philanthropist Warren Buffett dies at 96",
-     "link": "https://indianexpress.com/article/world/billionaire-philanthropist-warren-buffett-dies-at-96-10987445/",
-     "source": "The Indian Express",
-     "sources": [
-      "Al Jazeera",
-      "The Guardian",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-12-02T05:08+05:30",
-     "score": 4.99,
-     "summary": "Son Howard Buffett says: ‘Berkshire and the world lost a man who meant so much to so many’ Warren Buffett, the famed investor and philanthropist, died Tuesday at 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
-     "image": "https://images.indianexpress.com/2026/12/1-2024-05-05T164152.066_20261201233754.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Billionaire philanthropist Warren Buffett dies at 96",
-       "link": "https://indianexpress.com/article/world/billionaire-philanthropist-warren-buffett-dies-at-96-10987445/",
-       "publishedAt": "2026-12-02T05:08+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Billionaire investor Warren Buffett, the 'Oracle of Omaha', dies at 96",
-       "link": "https://timesofindia.indiatimes.com/business/international-business/billionaire-investor-warren-buffett-the-oracle-of-omaha-dies-at-96/articleshow/136351952.cms",
-       "publishedAt": "2026-12-02T04:58+05:30"
-      },
-      {
-       "source": "The Guardian",
-       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-       "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-       "publishedAt": "2026-12-02T04:50+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-       "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
-       "publishedAt": "2026-12-02T04:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delimitation Bill in Rajya Sabha now",
-     "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "NDTV",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 3,
-     "publishedAt": "2026-12-02T01:20+05:30",
-     "score": 3.36,
-     "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
-     "image": "https://th-i.thgim.com/public/incoming/vml2kk/article71766702.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000473B.jpg",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Delimitation Bill in Rajya Sabha now",
-       "link": "https://economictimes.indiatimes.com/news/india/delimitation-bill-in-rajya-sabha-now-focus-on-southern-parties-again/articleshow/136346842.cms",
-       "publishedAt": "2026-12-02T01:20+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-       "link": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
-       "publishedAt": "2026-12-02T00:54+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Why Assam's 2023 Delimitation Is In Focus As Bill Clears Lok Sabha",
-       "link": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
-       "publishedAt": "2026-12-02T00:44+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC News"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-12-02T04:02+05:30",
-     "score": 2.81,
-     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-       "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-02T04:02+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
-       "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
-       "publishedAt": "2026-12-02T03:17+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
-     "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "The Hindu"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-12-02T03:53+05:30",
-     "score": 2.78,
-     "summary": "Visuals showed women MPs accompanying PM Modi as he walked down the Lok Sabha corridor towards the exit after the passage of delimitation bills.",
-     "image": "https://c.ndtvimg.com/2026-12/n8427bvk3_modi-with-women-mps_625x300_01_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
-       "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
-       "publishedAt": "2026-12-02T03:53+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "‘Big day for India, a big day for women power’: PM Modi",
-       "link": "https://www.thehindu.com/news/national/big-day-for-india-a-big-day-for-women-power-pm-modi/article71766610.ece",
-       "publishedAt": "2026-12-02T00:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"Not Looking For Agreement\": Trump Rules Out Deal With Iran",
-     "link": "https://www.ndtv.com/world-news/donald-trump-rules-out-deal-with-iran-12404215#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "NDTV",
-      "Times of India"
-     ],
-     "sourceCount": 2,
-     "publishedAt": "2026-12-02T01:33+05:30",
-     "score": 2.39,
-     "summary": "Clarifying Washington's posture towards Tehran's leadership against this backdrop, the US President noted that while he is not actively seeking a change of leadership in Iran, he would raise no objection if a political upheaval were to unfold.",
-     "image": "https://c.ndtvimg.com/2026-11/vuqp7c3o_donald-trump-_625x300_20_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"Not Looking For Agreement\": Trump Rules Out Deal With Iran",
-       "link": "https://www.ndtv.com/world-news/donald-trump-rules-out-deal-with-iran-12404215#publisher=newsstand",
-       "publishedAt": "2026-12-02T01:33+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Not looking for agreement': Donald Trump rules out deal with Iran",
-       "link": "https://timesofindia.indiatimes.com/world/us/not-looking-for-agreement-donald-trump-rules-out-deal-with-iran/articleshow/136344929.cms",
-       "publishedAt": "2026-12-01T23:52+05:30"
       }
      ]
     }
