@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-24T21:49+05:30",
+ "updated": "2026-12-25T03:25+05:30",
  "hours": [
+  {
+   "hour": "2026-12-25T03:00+05:30",
+   "generatedAt": "2026-12-25T03:25+05:30",
+   "feeds": 16,
+   "headlines": 206,
+   "stories": [
+    {
+     "title": "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
+     "link": "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Asianet Newsable",
+      "Hindustan Times",
+      "India Today",
+      "NDTV",
+      "NDTV Profit",
+      "The Economic Times",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-24T23:07+05:30",
+     "score": 8.78,
+     "summary": "Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/photo-1635068741358-ab1b98136_1798133563114_xU4k_1798133563398_JTkI_4926727f-b707-4cb4-9f81-59639649a957_hclI.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
+       "link": "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
+       "publishedAt": "2026-12-24T23:07+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra",
+       "link": "https://timesofindia.indiatimes.com/india/magnitude-4-8-earthquake-hits-himachal-pradeshs-kangra/articleshow/137022309.cms",
+       "publishedAt": "2026-12-24T22:14+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "4.8 magnitude earthquake hits Kangra",
+       "link": "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-4-8-strikes-himachal-pradeshs-kangra/articleshow/137022211.cms",
+       "publishedAt": "2026-12-24T22:12+05:30"
+      },
+      {
+       "source": "India Today",
+       "title": "Magnitude 4.8 quake jolts Himachal's Kangra, tremors felt in Chamba and Chandigarh",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnl1U2t6TXNMZVVxYkFBQUc0MG9aMnhsNXlJY1B4aE0wclYtTUp2TDhpOUNidEp3UlFsbnFnRkdPdGdoVmxJYURZSVBpLUJESnVLY0dTY2hPUHFrYl9OVzlGbFlBNW84ZWtaWWRhSUlFcU5YeUtZY3hMN254TF8wLXZmSDF1R08wM3JjSlFJbkhMRjhUUWlIMXdLWWlfbXgwcnQ4bVFsTTRrZWx5b1QzendpSTJzVzVyUGl1OHp6bkF0clFXZVRaeE1NZjFrdW9XbXRWbWVJa25QQzNiZFBTQ2hrbzMyZ9IB6wFBVV95cUxNd0pHQU5jYno3UE9LVU90LU1pQi1jekt0TlZRWG03SzFPaDZEaXFxeEZFV2ZFcmdISUd0T3k2YW5sc0FkdzEtNk5RbG50VWhVaEtLd1FDZUZMQVVhQ2JKbmR3MFFHbS1IRUpYbHZjdmhFa3ltbzN5OVZibVM5ckhKSTd5NXd3anh2eXZ0VW9wdkpvNXlsSFUtVXN1d1Fzc3pQQkJTUEFCMW9faldUNkxWMTF1MXI3TnI0TnZPYlRvcVFLSl9veVNnUVdpN25ET0NsOERncFhKcncwaGw1M3RWVDBXdG44QXlxNlRZ?oc=5",
+       "publishedAt": "2026-12-24T22:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+     "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Cricbuzz",
+      "ESPN India",
+      "Rediff.com",
+      "Telegraph India",
+      "The Economic Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-24T23:26+05:30",
+     "score": 7.83,
+     "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+       "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+       "publishedAt": "2026-12-24T23:26+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "India beat Sri Lanka by 30 runs, seal series 2-0",
+       "link": "https://economictimes.indiatimes.com/news/sports/cricket/ishan-kishans-82-indias-bowling-blitz-sink-sri-lanka-as-hosts-win-by-30-runs-to-seal-series-2-0/articleshow/137023394.cms",
+       "publishedAt": "2026-12-24T23:02+05:30"
+      },
+      {
+       "source": "Cricbuzz",
+       "title": "Kishan’s valiance, Arshdeep’s early strikes seal series for India",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3dOd1VQSi1UOHRjbGJKUXFfLVc3dUJqeElIUHlXX0Y4dFpwdlN2dEFwUTJaZ2J2dDNXUmhIanlKUFhzQkNnZHB1SnZwX3lhUG5hb2JZUWI0X1lHcktVMG4zRGhudzQ2MXVFeTRLcUMwcU1STnZicFBveHRjRTdwbjJhdVFTZ0lSTDVXWlpxVDEwRnBiVlNteVRoamZNWXNZYjAwbVNNT0I3Qjg?oc=5",
+       "publishedAt": "2026-12-24T23:15+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Daily Sabah",
+      "Hindustan Times",
+      "News On AIR",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-24T21:37+05:30",
+     "score": 6.53,
+     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Two Indian crew missing after tankers struck off Oman coast",
+       "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+       "publishedAt": "2026-12-24T21:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Reuters",
+      "TechCrunch",
+      "Telegraph India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-24T22:33+05:30",
+     "score": 6.49,
+     "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+       "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+       "publishedAt": "2026-12-24T22:30+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Sale of Meta smart glasses banned in Netherlands",
+       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-24T22:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Venomous sea snake washes up on California beach amid El Nino; more may follow",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-venomous-yellow-bellied-sea-snake-washed-up-on-a-california-beach-as-el-nino-brings-rare-marine-life-north-experts-warn-more-could-appear-along-southern-california-coast/articleshow/137023395.cms",
+     "source": "Times of India",
+     "sources": [
+      "Hoodline",
+      "Los Angeles Times",
+      "New York Post",
+      "Patch",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-24T23:18+05:30",
+     "score": 6.35,
+     "summary": "Two highly venomous yellow-bellied sea snakes washed ashore at Laguna Beach and La Jolla in Southern California within 24 hours, prompting warnings for beachgoers. Scientists believe El Niño conditions and warmer ocean waters could bring more of these rare reptiles north. Experts have urged people not to touch the snakes, even if they appear dead, and report sightings to lifeguards.",
+     "image": "https://static.toiimg.com/photo/msid-137024214,imgsize-176809.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Venomous sea snake washes up on California beach amid El Nino; more may follow",
+       "link": "https://timesofindia.indiatimes.com/world/us/a-venomous-yellow-bellied-sea-snake-washed-up-on-a-california-beach-as-el-nino-brings-rare-marine-life-north-experts-warn-more-could-appear-along-southern-california-coast/articleshow/137023395.cms",
+       "publishedAt": "2026-12-24T23:18+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "A venomous yellow-bellied sea snake washed up on a California beach as El Nino brings rare marine life no",
+       "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPeUtTSGhFT3JLeUJzRzlhN2ZrX29oaUVaWXF5SVU3TGxEUlpQVXB5dHJhVmFaN2x4VXJwWlA0M3VDb3g2ZElMUUt0cnNmc3VCLV9ma2NoUU8tMjFwVFYtRExNWml2R3Qtc3NocjNPdWFWcDZteExSSVB2Q0VXM1RpQ0R0SDhHRTlQVU52UjhMUkd5bENqMUIzNFlYSUk0NUc5UEJ5YVYxWFZnVk12QlFiclVQeU5nUm9IYjhZTkZDWWp3SU43cVZvYlBYRmQ5cTJ6Nkp1Q01nMnA2b0hwaktKT2hMWV9TOHBSQnZjaDFBZXAybE10S08xOGtxcHJvNmducFBTQl9SbVdpU3hUVm9lNXdCODRwN2U1UHFfclZqZ3JZUWMyU1U4N21GNjZXSDJab2pocTMyeE01eWtBSlBKVjRoaVNNekdDYlhTOUhHazlrUnB3UVhlc0JoNXIzbjDSAeQCQVVfeXFMTlRwM2pSNTlFQ3luUHRSVmhlOXVWVzdjYlV3YWM2bVZrZTJsZDk3d3Q1RkpjbDVvdXJtdllZWGVabnA4d3Nwd3ZDQlhCcURBcm5kSGQtWTVRUW5DN29aSVlaeFh1SXlmWmR6cl9iZjh2YmlRR0JhTlVEaExyZDhHY2NCeHBScmZoUllIWml2cG1fc3Y3T3V0U0dPbEdYYmlreUd2WDM3dGlfVVlWa3lSRVdTX2hxY1JPamlSYVJsUUU2YnlkU3daU1FqV19jcXpRSEVMYmJxQkNtc1hCNUxMSm5xVnozWGtYWXFZbElFdkcyZFpuVy1mTGU1cUlyMmNGZm1pUjNrM0VuclliVlA4RThWNHpuc1lCNjRDV1ZMX092RUhEV0dkSno5OEFCelJRRUZOMzJTSTRhWjhOcXdrVzYyUW01MW9ra01sdndVUloyeWM2dVE0djBmNWNVMmM2bEhpdEQ?oc=5",
+       "publishedAt": "2026-12-24T23:18+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-24T21:00+05:30",
    "generatedAt": "2026-12-24T21:49+05:30",
@@ -29115,186 +29296,6 @@
        "title": "Gambhir's experiments with truth",
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5",
        "publishedAt": "2026-12-02T12:53+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T12:00+05:30",
-   "generatedAt": "2026-12-02T12:44+05:30",
-   "feeds": 16,
-   "headlines": 272,
-   "stories": [
-    {
-     "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQklleWhNeDJhMXB4Wi1FQzdPXzZHdFlDUWNobmxCbFBDd1d3NDYwVFIwX2FybkpnMnY5S3RwRVE1ZXROcWlFQm9kZnVWbHNGcl9fN193Q2R5Tk82eDVRLTNOQjRpLXFCSTkxeVZoaVdTY1JjWElUMHpRRVVSckw5QTFNc0xUQm05OGtYb09SYnVNMUdCV3NITklSQ01YVjFNZXVyUUxDeGJTMEZwNVVjcU9VcTVJWHFPYzZaRTJCS2FHVld0UVZlVmlPSjXSAdMBQVVfeXFMTTEwV0I4bVBGdEsyM1djOXc0Sm91eEZET3ZTUWhJQzMyZHNrUEFFdk5iMXg1RmtvUGFQbGdRMTVsU0kydVUxR1phZjlhMTZudXktMmpucmxWV0tpdzE1RXlaN0k0TFl0RDB0ckY3cFhLcndBbGY0VFI0ZExUMmVHbXQtbXdzdTBjbXFySUZLSjM1RndUTGstUEhEekR5VG5SUHRoMmxaQXlZSUpHRVlNblJsUTF1WDdnWFhMOVotaHd0Y0Fkd1QwWWxsMEFZUXBIUkRWVQ?oc=5",
-     "source": "The Hindu",
-     "sources": [
-      "BBC",
-      "Bloomberg.com",
-      "CNBC",
-      "NBC News",
-      "Politico",
-      "Reuters",
-      "The Hindu",
-      "electronics.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-02T08:09+05:30",
-     "score": 9.73,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQklleWhNeDJhMXB4Wi1FQzdPXzZHdFlDUWNobmxCbFBDd1d3NDYwVFIwX2FybkpnMnY5S3RwRVE1ZXROcWlFQm9kZnVWbHNGcl9fN193Q2R5Tk82eDVRLTNOQjRpLXFCSTkxeVZoaVdTY1JjWElUMHpRRVVSckw5QTFNc0xUQm05OGtYb09SYnVNMUdCV3NITklSQ01YVjFNZXVyUUxDeGJTMEZwNVVjcU9VcTVJWHFPYzZaRTJCS2FHVld0UVZlVmlPSjXSAdMBQVVfeXFMTTEwV0I4bVBGdEsyM1djOXc0Sm91eEZET3ZTUWhJQzMyZHNrUEFFdk5iMXg1RmtvUGFQbGdRMTVsU0kydVUxR1phZjlhMTZudXktMmpucmxWV0tpdzE1RXlaN0k0TFl0RDB0ckY3cFhLcndBbGY0VFI0ZExUMmVHbXQtbXdzdTBjbXFySUZLSjM1RndUTGstUEhEekR5VG5SUHRoMmxaQXlZSUpHRVlNblJsUTF1WDdnWFhMOVotaHd0Y0Fkd1QwWWxsMEFZUXBIUkRWVQ?oc=5",
-       "publishedAt": "2026-12-02T08:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gold rate today: Check 24k vs 22k vs 20k prices",
-     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-2-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136358945.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Business Standard",
-      "BusinessLine",
-      "Livemint",
-      "MSN",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-02T10:30+05:30",
-     "score": 8.88,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Gold rate today: Check 24k vs 22k vs 20k prices",
-       "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-2-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136358945.cms",
-       "publishedAt": "2026-12-02T10:30+05:30"
-      },
-      {
-       "source": "Livemint",
-       "title": "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others",
-       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTk9XMTlya1JkM3h5cFJRTGcwa1hYeGhva2gxR1VjQUhwQTlEZWk0N2xzSEV3a1VFcThSRzY0X3ppal9Oa3gyMS1aN0NGUGgwSFMzSm9GWm5mLTFJRFpRTmM0R214ZzZZLVlseGdlMTZFMzB2dm5aOE4yUWx2ZG04QWpvdTF1X0M4WURoaVJzMi05dFlHWXloMmJjVlZkcTVrSWF2SWF5UDh1R3ltNkMya3VBNFpvZ0RHNGRWTTNVT19LWm1McjJPM2FmS3dGT25oeFJOWU9uMEZscm5tN2I0a0dFSlZSa2dGMXpsajFHZXo0QmY1V2RxLUZCX3AzbTF4QjRVbUl3bkFOQQ?oc=5",
-       "publishedAt": "2026-12-02T09:22+05:30"
-      }
-     ]
-    },
-    {
-     "title": "AAP in tatters after delimitation cross-voting, moves to expel Rajya Sabha leader",
-     "link": "https://timesofindia.indiatimes.com/india/aap-in-tatters-after-delimitation-cross-voting-moves-to-expel-rajya-sabha-leader/articleshow/136363392.cms",
-     "source": "Times of India",
-     "sources": [
-      "Deccan Herald",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-02T12:30+05:30",
-     "score": 8.15,
-     "summary": "AAP Rajya Sabha MP Sanjay Singh took to X to name party MP Malvinder Singh Kang as one of those who allegedly cross-voted in favour of the Bills",
-     "image": "https://static.toiimg.com/photo/msid-136363523,imgsize-84462.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "AAP in tatters after delimitation cross-voting, moves to expel Rajya Sabha leader",
-       "link": "https://timesofindia.indiatimes.com/india/aap-in-tatters-after-delimitation-cross-voting-moves-to-expel-rajya-sabha-leader/articleshow/136363392.cms",
-       "publishedAt": "2026-12-02T12:30+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
-       "link": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece",
-       "publishedAt": "2026-12-02T09:52+05:30"
-      },
-      {
-       "source": "Deccan Herald",
-       "title": "'Whoever weakens our fight will be written off': AAP moves to end Malvinder Kang's LS membership over 'cross-voting' on delimitation Bills",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeGlCWm45RXJ3VURlaFlYZFVlMFlRVjd0dzF2NUx6OTJwRElrOFR4cExWWWxSU20wX3RQcUI4X2VVcU8zbHRnU25fWEpxdzVWRFBwTUdXV2g0bEFsNEVfRXBDTHFCOTBBb0wwN3RmZTNyY1pGVE9RbTBsdVA1X1J5cE5WU2dEQkdFajU0VDFaRVNZcmxHek1WWnRZeXBteDNlMDVGYXNCeXJQRG5fZU0xbmN4YkwtSUdVUkFpZFhmTzlOWWR4UVNDNGR1M25wQkZyQnZrdkRzaDh5N0NkSHNBWEt2Vm0xZ3pEQkxKeGViaG83UldBR0xPZHZ4WGNYZWNweWFVWG5B?oc=5",
-       "publishedAt": "2026-12-02T10:13+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Cong leader Bijendra Majra shot dead at tea stall",
-     "link": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-leader-bijendra-majra-shot-dead-haryana-jhajjar/articleshow/136360833.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "The Economic Times",
-      "The New Indian Express",
-      "The Straits Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-02T11:21+05:30",
-     "score": 7.86,
-     "summary": "The body of the Haryana Congress leader has been taken into custody and sent for a post-mortem examination. The motive behind the murder is not yet known.",
-     "image": "https://c.ndtvimg.com/2026-12/ctnt1b7oe_congress-leader_625x300_02_December_26.jpeg",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Cong leader Bijendra Majra shot dead at tea stall",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/congress-leader-bijendra-majra-shot-dead-haryana-jhajjar/articleshow/136360833.cms",
-       "publishedAt": "2026-12-02T11:21+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Out On Morning Walk, Haryana Congress Leader Shot Dead While Having Tea",
-       "link": "https://www.ndtv.com/india-news/haryana-congress-bijender-majra-leader-shot-dead-while-having-tea-on-morning-walk-12405303#publisher=newsstand",
-       "publishedAt": "2026-12-02T10:27+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Haryana Congress leader shot dead at tea stall; attacker returns to fire two more rounds",
-       "link": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-congress-leader-dead-at-tea-stall-near-jhajjar-attacker-returns-to-fire-two-more-rounds/articleshow/136358272.cms",
-       "publishedAt": "2026-12-02T09:59+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Congress leader Bijendra Majra shot dead at tea shop in Haryana's Jhajjar",
-       "link": "https://www.hindustantimes.com/india-news/congress-leader-bijendra-majra-shot-dead-at-tea-shop-in-haryanas-jhajjar-101796182707266.html",
-       "publishedAt": "2026-12-02T09:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Oscar-winning actor Michael Caine dies at 93",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVNHaDNZX1lRLVI4elJxQXVweUxHZ2tBeUZjSjRrWnhRekNSNTRBT1B1V1h0VnltYkg1RnVOWDFnQ3VadXBsNkZDNGhPTlZGWVFaVHpOTy1QdWx5UWVPcHdxVUhGN3pJT1hndlVwR3RLQWk2NzFON3BVMmRqYXJyWFk3TzUzQQ?oc=5",
-     "source": "The News Minute",
-     "sources": [
-      "BBC",
-      "Deadline",
-      "The Economist",
-      "The Hindu",
-      "The News Minute",
-      "Variety"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T08:20+05:30",
-     "score": 7.77,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The News Minute",
-       "title": "Oscar-winning actor Michael Caine dies at 93",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVNHaDNZX1lRLVI4elJxQXVweUxHZ2tBeUZjSjRrWnhRekNSNTRBT1B1V1h0VnltYkg1RnVOWDFnQ3VadXBsNkZDNGhPTlZGWVFaVHpOTy1QdWx5UWVPcHdxVUhGN3pJT1hndlVwR3RLQWk2NzFON3BVMmRqYXJyWFk3TzUzQQ?oc=5",
-       "publishedAt": "2026-12-02T08:20+05:30"
       }
      ]
     }
