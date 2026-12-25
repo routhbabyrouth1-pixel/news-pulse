@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-25T23:06+05:30",
+ "updated": "2026-12-26T04:13+05:30",
  "hours": [
+  {
+   "hour": "2026-12-26T04:00+05:30",
+   "generatedAt": "2026-12-26T04:13+05:30",
+   "feeds": 16,
+   "headlines": 128,
+   "stories": [
+    {
+     "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanBkSFl4bHYzNHZvS2ZZOENLRGxMNlVNWm5Xa1o4R0RtbnU1TEhpSHBrelo1ZGMxMWk1Q01qM1hmLWZrZTVESTU0NXYwR2x2S0dKaU5SQTBLWHFHRXU0ZXp1bmV2Zm50bEpsVmc4MjZTbzVFZEY3WURLdFdtNy1VbEkxSG9lLTdsRW5VUkR5T0xNWWJ0MUJlLWJUMjNpc2ZYbmVhdQ?oc=5",
+     "source": "ESPN India",
+     "sources": [
+      "BBC",
+      "ESPN India",
+      "Football Insider",
+      "Goal.com",
+      "London Evening Standard",
+      "Managing Madrid",
+      "SportsAdda",
+      "懂球帝"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-26T03:21+05:30",
+     "score": 8.88,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "ESPN India",
+       "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanBkSFl4bHYzNHZvS2ZZOENLRGxMNlVNWm5Xa1o4R0RtbnU1TEhpSHBrelo1ZGMxMWk1Q01qM1hmLWZrZTVESTU0NXYwR2x2S0dKaU5SQTBLWHFHRXU0ZXp1bmV2Zm50bEpsVmc4MjZTbzVFZEY3WURLdFdtNy1VbEkxSG9lLTdsRW5VUkR5T0xNWWJ0MUJlLWJUMjNpc2ZYbmVhdQ?oc=5",
+       "publishedAt": "2026-12-26T03:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+     "link": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "Forth.News",
+      "Fox News",
+      "NDTV",
+      "Times of India",
+      "Yahoo"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T00:27+05:30",
+     "score": 6.75,
+     "summary": "Trump's latest remark focusses heavily on urban law enforcement and immigration controls.",
+     "image": "https://c.ndtvimg.com/2026-12/azik10fr4_trump-christmas-eve-afp_625x300_25_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+       "link": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+       "publishedAt": "2026-12-26T00:27+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'Sickos': Trump's Christmas message targets crime in US cities, illegal immigrants",
+       "link": "https://timesofindia.indiatimes.com/world/us/sickos-trumps-christmas-message-targets-crime-in-us-cities-illegal-immigrants/articleshow/137046350.cms",
+       "publishedAt": "2026-12-25T22:38+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+     "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms",
+     "source": "Times of India",
+     "sources": [
+      "CNBC",
+      "The Economic Times",
+      "The Times of India",
+      "TheStreet",
+      "Times of India",
+      "immigration-analytics.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T02:06+05:30",
+     "score": 6.69,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-137048947,imgsize-77651.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+       "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms",
+       "publishedAt": "2026-12-26T02:06+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczJMZmlYZmQxOVR4WEUwREdldEtZVVlxblU4T3llNVUyZjhzb09tSFJnd1hTbnh2bkdiU2pTNEI4ZG9WT1c4aHRlLXNYRFVYajlhdGVYTHlBOEg0RkRUZ3M3akxMTGk5ZjV1ZVNYUjV0V3d6RGt3VkQ3VVRYQ0d1eW1BenBUX1lTRWJzTGJxeXdUWkZ5bHJhSkJFZVdxRVBiTUJzZjZMVnA5blZvdkRPa0dKUGRKS0hGekJyT2FyZ3Fld2ZxNDNuNXluOTdxbUNWbXk3V2Z4N2JnUFNVTHlkTDl6MTAzNGFZSmFuUWpBVk4tbVVUemxRQm9Fa9IBgAJBVV95cUxQRXRHUXNoekUwanZDaXlwZFZWeXVHYjBPdm1xR3RpUGdrQmRfTE0yb0dlSnE1NnNCYV9PU2xjN3JFeVREcHBXLTFsNkdNcmE1LXk5UFF4WGdBOV9UNTRhNnZlTUFRd1NJNk43d3h2TndsaEhETUktSHAzWVFwdFh4OTktVThkOC1CbzAxTXZZbEsza0hoek1jSjdyd3dET3J1elV3Ry1VZWNDUHIzUmczT3JJQXpNNTQyeFdDLWRFNGNQUkJXSEpvWXgtck1TMWJfNHMxNjkxbVpJWExKYXpncHVfMFVkMUk1TGRCN2FNMjdhM3l6dmxIa1JzeXFTa0FX?oc=5",
+       "publishedAt": "2026-12-26T02:06+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+     "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Arab News",
+      "Dawn",
+      "NDTV",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T02:39+05:30",
+     "score": 6.24,
+     "summary": "Authorities had previously tightened controls for international media outlets.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+       "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+       "publishedAt": "2026-12-25T23:53+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Reality Box Office Collection Day 1",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CYkJVbDhwd2tZNEhfSWt3XzFJRTZNSlNuSWxTRXEtNHU2c01lSHRTQTlDaXlMZ2J3Z2pManZaN0pqYU93SzMybkZGUmpqMUdYSk51cFRhUzNKcERVUVdYQ2JjYzZKYmZfcnVFWHpuZTZiMEVlWW5DbEV5X21mM0k?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "AP7AM",
+      "Sacnilk",
+      "TeluguOne",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T02:00+05:30",
+     "score": 5.8,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Reality Box Office Collection Day 1",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CYkJVbDhwd2tZNEhfSWt3XzFJRTZNSlNuSWxTRXEtNHU2c01lSHRTQTlDaXlMZ2J3Z2pManZaN0pqYU93SzMybkZGUmpqMUdYSk51cFRhUzNKcERVUVdYQ2JjYzZKYmZfcnVFWHpuZTZiMEVlWW5DbEV5X21mM0k?oc=5",
+       "publishedAt": "2026-12-26T02:00+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-25T23:00+05:30",
    "generatedAt": "2026-12-25T23:06+05:30",
@@ -29070,176 +29220,6 @@
        "title": "'Not returning on December 16': Hasina reveals fresh timeline for Bangladesh return",
        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVVzZGRHN3pkUk9wa1Fja3FOa0JfUjAwbUtwYzViWHRGczI1dGJHeFlOQjJkUmZ6THpYUXhzR1EtZUUzRGJOaGRBYnVOUzFNZGI3SzlxMHE0b0ppc2xhVjBpQ19MVFJFc0NYTGdvWS15eGFHNEdtaURvUDU5T2pWVXZKUk5yT2ZydXhocUY5MThoWGNyUVhfSzlIY0J0V3loaUN1Mm5nN1hWaVJ1QzllMS15MXo4UzBrejRFVXB4Q1ZMSjBsazJlTS1lN09nN2xHU3luNV92a3p6QUZLQWVMUG45SjNiUkF3bUd3TTdpcjc?oc=5",
        "publishedAt": "2026-12-02T22:16+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T23:00+05:30",
-   "generatedAt": "2026-12-02T23:22+05:30",
-   "feeds": 16,
-   "headlines": 298,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "Lensmen Reviews",
-      "NDTV",
-      "Sacnilk",
-      "Telegraph India",
-      "Telugu360",
-      "The Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-02T21:37+05:30",
-     "score": 8.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 13",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZQbUJyUkZZbzF4cEd0Sk1xdDdFSlZHSVVGVUlaWl90QVJSSEdwUTVpdzhuX1JWMGtyeWVHNWFSYlMyV243enJWOW1pVXFzbllnbWh6ZzBLelVxRWVIY0NSWlFCR1dqaGQxS2REc3p5aVpWTHdqX1E3MFdVMTRZMnNhb3JnMHBXUEFSVzY0dw?oc=5",
-       "publishedAt": "2026-12-02T21:37+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
-     "link": "https://timesofindia.indiatimes.com/india/even-when-bills-failed-in-april-we-never-called-mps-traitor-pm-modi-raps-rahul/articleshow/136378450.cms",
-     "source": "Times of India",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "News On AIR",
-      "Telegraph India",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-02T19:39+05:30",
-     "score": 8.13,
-     "summary": "Prime Minister Narendra Modi condemned the Congress party for branding MPs as traitors over their backing of the delimitation Bills. He pointed out that his party gracefully accepted past defeats without questioning the loyalty of its opponents. Additionally, Modi underscored his government's ongoing initiatives to ensure women's reservation and to foster parliamentary cooperation, noting that contrary celebrations…",
-     "image": "https://static.toiimg.com/photo/msid-136378911,imgsize-112316.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
-       "link": "https://timesofindia.indiatimes.com/india/even-when-bills-failed-in-april-we-never-called-mps-traitor-pm-modi-raps-rahul/articleshow/136378450.cms",
-       "publishedAt": "2026-12-02T19:39+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘We never called anyone traitor after bill's defeat in April’: PM Modi's swipe at Congress",
-       "link": "https://www.hindustantimes.com/india-news/we-never-called-anyone-traitor-pm-modi-swipe-at-opposition-over-delimitation-bill-cross-voting-row-supriya-sule-dmk-ncp-sp-101796217313924.html",
-       "publishedAt": "2026-12-02T18:58+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Even when Bills failed in April, we never called MPs traitor': PM Modi raps Rahul",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQkNwRDJiN2psZHNZSVdLQ1FDWkU3Qm1tSmpkejdpVnJLOHk4XzM1V0hLUDN6bjVoRlZpTDB0eldYWEJoZTdpWXpqVTlSYlhSMWJTdHpYX0owT3o2bGpRNDFua2t3VEJMRGlfYjJFcENsNGtNem1xZzQ3VE5QTDR3dGVQbE5KdlFoeUFqcGhaNElUOW0td3RRcWw0X0ZhZXRzSXY1a25NWkg0QlhCX29hY2dwU1lUTFdxTE83TEtlajRzNEF0Q1pZcnRZNUtfbWJ3anlfVE1zOUd1QktPMWVv?oc=5",
-       "publishedAt": "2026-12-02T19:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
-     "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ET Government",
-      "Hindustan Times",
-      "News On AIR",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T23:16+05:30",
-     "score": 7.73,
-     "summary": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
-     "image": "https://th-i.thgim.com/public/incoming/rhr35z/article71770552.ece/alternates/LANDSCAPE_1200/20261202574L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
-       "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-       "publishedAt": "2026-12-02T23:16+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi appeals to all parties to back delimitation bills in Rajya Sabha",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-appeals-to-all-parties-to-back-delimitation-bills-in-rajya-sabha-101796216455006.html",
-       "publishedAt": "2026-12-02T18:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "NCP(SP) MLA Rohit Pawar resigns from party posts over Delimitation Bills",
-     "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand/article71769111.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "National Herald",
-      "The Economic Times",
-      "The Hindu",
-      "The Tribune"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T22:13+05:30",
-     "score": 7.31,
-     "summary": "Rohit Pawar remains an MLA with the party; he said he will consult supporters on his future course of action following the upcoming winter session of the Maharashtra Assembly",
-     "image": "https://th-i.thgim.com/public/incoming/7kpexe/article71769119.ece/alternates/LANDSCAPE_1200/PTI11_03_2026_000294B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "NCP(SP) MLA Rohit Pawar resigns from party posts over Delimitation Bills",
-       "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand/article71769111.ece",
-       "publishedAt": "2026-12-02T22:13+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "HT Evening Brief December 2: Kharge's allegation on delimitation vote, Rohit Pawar quits party posts, Gavaskar responds to Gambhir and more",
-       "link": "https://www.hindustantimes.com/india-news/ht-evening-brief-december-2-kharge-delimitation-vote-rohit-pawar-quits-gavaskar-gambhir-and-more-101796214026548.html",
-       "publishedAt": "2026-12-02T18:07+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Rohit Pawar quits NCP (SP) posts over delimitation Bill",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rohit-pawar-resigns-from-ncp-sp-posts-over-differences-with-party-on-delimitation-bill/articleshow/136373544.cms",
-       "publishedAt": "2026-12-02T17:32+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia pounds Ukraine with waves of drones, kills at least 17",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "BBC",
-      "NDTV",
-      "Reuters",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-02T21:52+05:30",
-     "score": 7.25,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Russia pounds Ukraine with waves of drones, kills at least 17",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
-       "publishedAt": "2026-12-02T21:52+05:30"
       }
      ]
     }
