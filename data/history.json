@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-25T15:41+05:30",
+ "updated": "2026-12-25T23:06+05:30",
  "hours": [
+  {
+   "hour": "2026-12-25T23:00+05:30",
+   "generatedAt": "2026-12-25T23:06+05:30",
+   "feeds": 17,
+   "headlines": 262,
+   "stories": [
+    {
+     "title": "Coimbatore techie murder: Suspect nabbed in Goa",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The New Indian Express",
+      "The News Minute",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-25T22:33+05:30",
+     "score": 7.66,
+     "summary": "Based on the suspect’s statement, the police have intensified the search for the victim’s severed head at a specific location in the Valankulam Lake area",
+     "image": "https://th-i.thgim.com/public/news/national/yxah4t/article71857283.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%2021.52.09.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Coimbatore techie murder: Suspect nabbed in Goa",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
+       "publishedAt": "2026-12-25T22:33+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa",
+       "link": "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657#publisher=newsstand",
+       "publishedAt": "2026-12-25T21:14+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
+       "link": "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms",
+       "publishedAt": "2026-12-25T19:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Finland Says Object Shot Down By Fighter Jets Was Russian Cruise Missile",
+     "link": "https://www.ndtv.com/world-news/finland-says-object-shot-down-by-fighter-jets-was-russian-cruise-missile-12513048#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "ANI News",
+      "AP News",
+      "Al Jazeera",
+      "CNN",
+      "NDTV",
+      "Reuters"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-25T21:27+05:30",
+     "score": 7.47,
+     "summary": "On Wednesday, the object crossed Finland's eastern border from Russia around 11:18 AM local time. Finnish fighter jets tracked it during a roughly 35-minute airspace violation before shooting it down at 11:55 AM in a forest area.",
+     "image": "https://i.ndtvimg.com/i/2017-01/missile-generic_650x400_61484300105.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Finland Says Object Shot Down By Fighter Jets Was Russian Cruise Missile",
+       "link": "https://www.ndtv.com/world-news/finland-says-object-shot-down-by-fighter-jets-was-russian-cruise-missile-12513048#publisher=newsstand",
+       "publishedAt": "2026-12-25T21:27+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Finland says it likely shot down an armed Russian cruise missile",
+       "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+       "publishedAt": "2026-12-25T20:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "When and why does Sheikh Hasina want to return to Bangladesh? What we know",
+     "link": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-when-why-december-2026-11020549/",
+     "source": "The Indian Express",
+     "sources": [
+      "Reuters",
+      "Telegraph India",
+      "The Indian Express",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-25T21:25+05:30",
+     "score": 7.22,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/02/sheikh-hasina-2.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "When and why does Sheikh Hasina want to return to Bangladesh? What we know",
+       "link": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-when-why-december-2026-11020549/",
+       "publishedAt": "2026-12-25T17:16+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+       "publishedAt": "2026-12-25T21:25+05:30"
+      }
+     ]
+    },
+    {
+     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "CNN",
+      "The Guardian",
+      "Yahoo"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-25T23:00+05:30",
+     "score": 7.17,
+     "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-25T23:00+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+       "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+       "publishedAt": "2026-12-25T18:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B0gGiAUFVX3lxTE5UQjlLTzQ5ZkRldWE1RzZqZFNadkdSUWNzTGlhQlZITkdFV1pkbjRmUGg5S0JnOHdDbEhZNFdnUDIwVzNCdnl4WDFoZHNIU1d5dDNEQ0RFX1ZacDg3dHY2ZGR1Rm91NVZURzRaMmh6Yk1SbHFoc2hCclJLU1JzOFhhM2U2ZTFJc3BEa2dkZm9rS3c4eTFYOUE5NVVKZzNaUU5kZw?oc=5",
+     "source": "GSMArena.com",
+     "sources": [
+      "Firstpost",
+      "GSMArena.com",
+      "Gulf News",
+      "MacRumors",
+      "Notebookcheck"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-25T20:30+05:30",
+     "score": 7.06,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "GSMArena.com",
+       "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B0gGiAUFVX3lxTE5UQjlLTzQ5ZkRldWE1RzZqZFNadkdSUWNzTGlhQlZITkdFV1pkbjRmUGg5S0JnOHdDbEhZNFdnUDIwVzNCdnl4WDFoZHNIU1d5dDNEQ0RFX1ZacDg3dHY2ZGR1Rm91NVZURzRaMmh6Yk1SbHFoc2hCclJLU1JzOFhhM2U2ZTFJc3BEa2dkZm9rS3c4eTFYOUE5NVVKZzNaUU5kZw?oc=5",
+       "publishedAt": "2026-12-25T20:30+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-25T15:00+05:30",
    "generatedAt": "2026-12-25T15:41+05:30",
@@ -29074,179 +29240,6 @@
        "title": "Russia pounds Ukraine with waves of drones, kills at least 17",
        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
        "publishedAt": "2026-12-02T21:52+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-02T20:00+05:30",
-   "generatedAt": "2026-12-02T20:49+05:30",
-   "feeds": 16,
-   "headlines": 338,
-   "stories": [
-    {
-     "title": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
-     "link": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece",
-     "source": "The Hindu",
-     "sources": [
-      "NDTV",
-      "Scroll.in",
-      "The Economic Times",
-      "The Hindu",
-      "The Quint",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-02T20:11+05:30",
-     "score": 9.64,
-     "summary": "The Sharad Pawar-led party's decision to back the delimitation bill has triggered internal dissent, with several functionaries resigning in protest over the last couple of days",
-     "image": "https://th-i.thgim.com/public/incoming/c1dp8v/article71769942.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000262B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Following Rohit Pawar, some NCP (SP) office-bearers quit party posts over delimitation bill",
-       "link": "https://www.thehindu.com/news/national/maharashtra/following-rohit-pawar-some-ncp-sp-office-bearers-quit-party-posts-over-delimitation-bill/article71769893.ece",
-       "publishedAt": "2026-12-02T20:11+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Rohit Pawar Quits NCP(SP) Posts Over Its Delimitation Support, Meets Top Congress Leader",
-       "link": "https://www.ndtv.com/india-news/rohit-pawar-quits-party-posts-after-ncp-sp-votes-in-favour-of-delimitation-bill-12407297#publisher=newsstand",
-       "publishedAt": "2026-12-02T18:31+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Rohit Pawar quits NCP (SP) posts over delimitation Bill",
-       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rohit-pawar-resigns-from-ncp-sp-posts-over-differences-with-party-on-delimitation-bill/articleshow/136373544.cms",
-       "publishedAt": "2026-12-02T17:32+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Big NCP(SP) split over delimitation vote: Rohit Pawar resigns from all party posts",
-       "link": "https://timesofindia.indiatimes.com/india/big-ncpsp-split-over-delimitation-vote-rohit-pawar-resigns-from-all-party-posts/articleshow/136373044.cms",
-       "publishedAt": "2026-12-02T17:18+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Big NCP(SP) split over delimitation vote: Rohit Pawar resigns from all party posts",
-       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlV5VVpuejJjc3diUE1IMDJPSmNER0t4RTFIejhyQVBURkZkU1RpdV9XTDQ5YjhMYzV2WEd1ZlRkVkJPSzRlUXJPSFlMWlNoVklzZHZwZWl0Q3FOUkVRWVZXTGx1Y0R6QTZqTWZuNkpXWlJOZG1VRXRoSG5SblFscVJrNXFsU0IzdFkyNVhRZFdNWW5LWFVLb2hTZ3BYeFNSdnA0NHBDSFFGRkVMNUNGTEhZSWRzUC1FS3FoM19PcUFNTTFQVnFpSWk5djBid2xGd0RobGhmSUxpOVcyR0NDSA?oc=5",
-       "publishedAt": "2026-12-02T17:18+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
-     "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Al Jazeera",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-02T20:43+05:30",
-     "score": 7.48,
-     "summary": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/Narendra_Modi_1796216492371_0w2w_1796216492540_FaSX_3d70955a-d6d0-43c1-86ca-edc720ad0adc_0EwS.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation LIVE: PM appeals for unanimity on Bills in Rajya Sabha",
-       "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-       "publishedAt": "2026-12-02T20:43+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi appeals to all parties to back delimitation bills in Rajya Sabha",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-appeals-to-all-parties-to-back-delimitation-bills-in-rajya-sabha-101796216455006.html",
-       "publishedAt": "2026-12-02T18:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ChessBase India",
-      "ESPN India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-02T19:27+05:30",
-     "score": 7.27,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
-       "publishedAt": "2026-12-02T19:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Delhi police to book Youth Congress workers over protest outside Kanimozhi’s house",
-     "link": "https://www.hindustantimes.com/india-news/delhi-police-to-book-youth-congress-workers-over-protest-outside-kanimozhi-s-house-101796223443906.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-02T20:27+05:30",
-     "score": 7.03,
-     "summary": "Kanimozhi accused the Congress of changing its language towards the DMK depending on its political requirements",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Asked-which-MPs-would-receive-additional-security-_1796223435854_YEyp.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "Delhi police to book Youth Congress workers over protest outside Kanimozhi’s house",
-       "link": "https://www.hindustantimes.com/india-news/delhi-police-to-book-youth-congress-workers-over-protest-outside-kanimozhi-s-house-101796223443906.html",
-       "publishedAt": "2026-12-02T20:27+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Indian Youth Congress protest against DMK’s Kanimozhi outside her Delhi residence",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUFhGZHhCZGFiaHIxTVFYMTdrNWxTSkhTUDBtdXN4Q2I5X045UmduaVRSVkdGMl9GbVh1OVh6ckY3VEtwX0dzUFZCemRfRTN3VzFwOFc5V0NxX29FVFdTcTJNMWxrTzZkRFRGSXVQT2xTcGdPMmpCY1VEanJ0d0lpcTJnU2wyS3pwQl93S3JTbEV0LWMzakVQNDVic0JMOXQ1NU1aMHd2cTdmcHNyLWpTcExFYkNSRmQzTmdlbW1vcVdPQzNzTE82c3AyQjJqOE9aYm15dFJR0gHcAUFVX3lxTFBaTEZZVnNBSEJuM1h6MVZ6SURSVTFBOFo1em5CeXc4SXRIREJfaWxNSXAzUk9ncjM2ZHVvOTMxNFFzWERvcUdCZkpBNl9INkhLc0NSeEdGMjhSXzVwUjdtUU1ackJWTE05cHRQRW5tb3pfZTM5dzgxUnAxdG5CanNUczhOejVaNmg1UGVwNE1kNVNXUUFwRzc2MjhFektHUkZfdkFEMjlQcGFZcmg5eldiMmZaX05xc2ZEcVhfemxVMWxsOGhwdjdqcUhXemVqejZpQUR1RmtxSnNHRFY?oc=5",
-       "publishedAt": "2026-12-02T16:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
-     "source": "Reuters",
-     "sources": [
-      "Al Jazeera",
-      "NDTV",
-      "Reuters",
-      "The Hindu",
-      "The News Minute"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-02T18:00+05:30",
-     "score": 7.03,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Reuters",
-       "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
-       "publishedAt": "2026-12-02T18:00+05:30"
       }
      ]
     }
