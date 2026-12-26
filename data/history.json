@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-26T15:12+05:30",
+ "updated": "2026-12-26T21:43+05:30",
  "hours": [
+  {
+   "hour": "2026-12-26T21:00+05:30",
+   "generatedAt": "2026-12-26T21:43+05:30",
+   "feeds": 16,
+   "headlines": 272,
+   "stories": [
+    {
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Telegraph India",
+      "The Hindu",
+      "The Quint",
+      "TheWire.in"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T20:43+05:30",
+     "score": 7.33,
+     "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+       "publishedAt": "2026-12-26T20:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+     "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "Dawn",
+      "Moneycontrol.com",
+      "NDTV Sports",
+      "News18",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T17:20+05:30",
+     "score": 6.64,
+     "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+       "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+       "publishedAt": "2026-12-26T17:20+05:30"
+      },
+      {
+       "source": "Dawn",
+       "title": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
+       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zalR5Y2NoYWpqNGcyR3VFRGFpVjl0ZDJmNnhCNmZOblBnSXlHVk5qcmdRRndCMXUwR1daRF8tT3RmOVdybG41eg?oc=5",
+       "publishedAt": "2026-12-26T17:12+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘For first time, such a big incident happened’, says Jama Masjid Shahi Imam after multiple rounds fired outside restaurants",
+     "link": "https://www.hindustantimes.com/india-news/for-first-time-such-a-big-incident-happened-says-jama-masjid-shahi-imam-after-multiple-rounds-fired-outside-restaurants-delhi-101798284416385.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "National Herald",
+      "Telegraph India",
+      "The Siasat Daily",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T17:22+05:30",
+     "score": 6.57,
+     "summary": "Jama Masjid Shahi Imam Syed Shaban Bukhari said such a major firing incident had occurred in the area for the first time.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/PTI12-26-2026-000353B-0_1798284569266_Zw12_1798284582073_nSkd_c724fd1b-af65-482c-a75c-71c284ce8653_ZWLs.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "‘For first time, such a big incident happened’, says Jama Masjid Shahi Imam after multiple rounds fired outside restaurants",
+       "link": "https://www.hindustantimes.com/india-news/for-first-time-such-a-big-incident-happened-says-jama-masjid-shahi-imam-after-multiple-rounds-fired-outside-restaurants-delhi-101798284416385.html",
+       "publishedAt": "2026-12-26T17:04+05:30"
+      },
+      {
+       "source": "The Siasat Daily",
+       "title": "Multiple rounds fired in Jama Masjid area, suspects flee spot",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmZQX25FSDZDT3NmY2dpYXdxbTc3cU9YNldTYmtTOHFZUEVrRTFYNENKcUM5WGY5Mk9lRU9HNUI1UGJlN25vbXVmQnZVWm8yVDZwZFY4T3pMQ3pPdlNsZGc4SjllLUdzaXNDTHN4S1o1d3Fkd2JSRGYyUzZhU1RsUk9jdG9JVTZtaG04ODBvYl9ubzBjdHY00gGcAUFVX3lxTFBiamZhejZlZXV5NzE1QW9qaDlhTjZlTVczYVZqckxaVWNyVmZ6dXMwN29GM05jNGd3UzhQYnlaR1VGNDQ5Q19pX0I1cWR0aHpiOFptZnpIYktBVFZuenFuVVM3T09GNTJ4LWo0cGVVWFB1UnA5MmRtUkNqZFZZN2RPcnlxUmNENy1DZ0ZRTWU2eG1NWWU1anV4bUhFTg?oc=5",
+       "publishedAt": "2026-12-26T17:22+05:30"
+      }
+     ]
+    },
+    {
+     "title": "SpiceJet's Rs 5,500 Crore Revival Plan Amid Financial Allegations",
+     "link": "https://www.ndtv.com/india-news/spicejet-denies-fund-diversion-allegations-against-chairman-ajay-singh-12515609#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Business Today",
+      "ETHRWorld",
+      "NDTV",
+      "National Herald",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T20:00+05:30",
+     "score": 6.46,
+     "summary": "In a clarification issued on Saturday, SpiceJet also rejected allegations concerning Singh's alleged overseas properties and the alleged import of thousands of bottles of wine into India, describing the claims as malicious and without substance.",
+     "image": "https://c.ndtvimg.com/2026-12/iajiar78t_spicejet_625x300_11_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "SpiceJet's Rs 5,500 Crore Revival Plan Amid Financial Allegations",
+       "link": "https://www.ndtv.com/india-news/spicejet-denies-fund-diversion-allegations-against-chairman-ajay-singh-12515609#publisher=newsstand",
+       "publishedAt": "2026-12-26T20:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘Looking to play good cricket’: SL coach admits India dominance ahead of final T20I",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/looking-forward-to-playing-good-cricket-sri-lanka-coach-admits-india-dominance-seeks-batting-consistency-ahead-of-final-t20i/articleshow/137064656.cms",
+     "source": "Times of India",
+     "sources": [
+      "Rediff.com",
+      "Social News XYZ",
+      "Sportstar",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T19:59+05:30",
+     "score": 6.46,
+     "summary": "Sri Lanka head to Pune seeking a sharper display after losing the first two T20Is to India. Coach Jordan Gregory says the side needs greater clarity and consistency in batting, fielding and spin. Despite taking three powerplay wickets in Cuttack, Sri Lanka could not contain Ishan Kishan’s 82. Gregory praised Sineth Jayawardene, who featured after Pathum Nissanka rested, as Sri Lanka try to prevent a series sweep on…",
+     "image": "https://static.toiimg.com/photo/msid-137064843,imgsize-595040.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘Looking to play good cricket’: SL coach admits India dominance ahead of final T20I",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/looking-forward-to-playing-good-cricket-sri-lanka-coach-admits-india-dominance-seeks-batting-consistency-ahead-of-final-t20i/articleshow/137064656.cms",
+       "publishedAt": "2026-12-26T19:59+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘Looking forward to playing good cricket’: Sri Lanka coach admits India dominance, seeks batting consiste",
+       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPQ0VLWEd3R0ZxeEFpQ0hUaE5NNVZvTEpQN2JSM3A0QmRXVUtHOVExWWNfbnUxb2gxeXZSc3JIenZKMHNpdnExUjh5aUxYUzMxYmYtbERPSkhtQWgyeFpsZXdpaE5oZjV4STJOOFJ5OHVtN01wY0VrQ1NZYm52RGtySmt6WjBfUVo5U1ZjWG1ERGVYNV9zcUN1Y3d2YmFXbWQyLU05WTNudzFkek9XNlNrOEEzMGxNWTh2aEFYakZfb0F4VXgxNzJVZWVKZWdrSDFCdFZTSVM3UkF2S05ZekE0RmRmUnZfcnU4WndqUFBoZlNVcjk0ZC1LSXdPeDJQUS1fODRUV2RpUG1sMlNxcXFwbG1kemF5MC14TG5XbjZoNEJrU0gtVTJISk13TjVJVS1BMFYyRVhrX3NJVnVKcmhib0FR?oc=5",
+       "publishedAt": "2026-12-26T19:59+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-26T15:00+05:30",
    "generatedAt": "2026-12-26T15:12+05:30",
@@ -29078,161 +29231,6 @@
        "title": "If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM's aide",
        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0RwTVJtOGZOVkNWZERsVFNNMTVTdEk2ZXBjZWVuZk56Vms0ajJYR29CNmZCU0FsVURxQW1GdlZiVnJ4RDA1N1Q4eGRNMldwVlFEeUUtLTI5Q002dWhCaEIwaWo3MEFmUTRqbkw5aDdpcDBoVGlSQlRVRndTYVFMQ1lTb1lkNzlESEM2SU5abVpjdXRpNnhfQldQRkxFYm9neE5uam1TUG01Mkx3U3VhVjlWU250NkZDVHNwQ21aSkViMkZzaUhTdExXT3RLbkxiWDFGSG5Rd2N2Xy1oeUVGSEN3aTN3N0tfc1MwVw?oc=5",
        "publishedAt": "2026-12-03T03:20+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-03T05:00+05:30",
-   "generatedAt": "2026-12-03T05:23+05:30",
-   "feeds": 16,
-   "headlines": 178,
-   "stories": [
-    {
-     "title": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Delivers 66.4% Earnings Of His Reported Paycheck For Sooraj Barjatya’s Film!",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BbGVxSWViUml0aXZ1YWRUUURJSzFkSnB3WXFodkc0YjZFUVllUjBCM0tlSDRkS3gtVFBSa0V3U1BqZk0wZ1lJc0RPYXpFb0Z2MHNPTmZ4LXBkWTJhMFppakxR?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Baradwaj Rangan",
-      "GQ India",
-      "IMDb",
-      "Lensmen Reviews",
-      "Sacnilk",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-03T01:59+05:30",
-     "score": 9.62,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Delivers 66.4% Earnings Of His Reported Paycheck For Sooraj Barjatya’s Film!",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BbGVxSWViUml0aXZ1YWRUUURJSzFkSnB3WXFodkc0YjZFUVllUjBCM0tlSDRkS3gtVFBSa0V3U1BqZk0wZ1lJc0RPYXpFb0Z2MHNPTmZ4LXBkWTJhMFppakxR?oc=5",
-       "publishedAt": "2026-12-03T01:59+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 6",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2Y3NFgtYk81bFppUGxSdHFOTnlwX1B4WDBNZG8wajd6RTlody1zOWdYS3hHUWYwSk05RUpVTmprYVZOR3lJM3J5UVRJWm5ONU5OLXcwTzFKNk01Y24xWUFQNE92ckZFbVNLRWJEbXJlTWZvM013YmdkRUdaSjliZEJZNFI2MGc?oc=5",
-       "publishedAt": "2026-12-03T00:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-     "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Hindu",
-      "The New York Times",
-      "UN News"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T02:12+05:30",
-     "score": 6.84,
-     "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-       "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-03T02:12+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "More Than 100 Feared Dead On Migrant Boat Off Mauritania",
-       "link": "https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand",
-       "publishedAt": "2026-12-03T01:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOc2JneDNpZzc1Vm0wdEVUemduZUlyMTdTQUJfVEVrWXV4d1NORE9yZ3YtbUc3bnMwRmJwMVNkcXI2Z1FzbHVLd0w3WDZNdWtDU0dkdlVUejBJNnVNLUxEb2pkc2pnWFoxaFRlRC1EZVZibHhVRFhVUzVMTWhuYTVkTzFGcmIwZGQza3JtVzhBcFFmRWZucTlTZDk5Z2RHX2Z5aGs3dW1acDduY0ZVaWxJNEpseUxsOFJvRVNPNms4d1N1NkxEUXA4bXFNNTlVU19ldUdxelZ6dmg0cjVjaWlZa0hxTzlMZVYzZmtPa1JMWV96Z3A2ZmJQYVpURzZWZ1AyY2lnemh1MTk2eTc0dllLR2ttQ3hvLTZVc1UzaEVR?oc=5",
-     "source": "TradingView",
-     "sources": [
-      "ET BrandEquity",
-      "Eurogamer.net",
-      "Forbes",
-      "Polygon.com",
-      "TradingView"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-02T23:35+05:30",
-     "score": 6.53,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "TradingView",
-       "title": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
-       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOc2JneDNpZzc1Vm0wdEVUemduZUlyMTdTQUJfVEVrWXV4d1NORE9yZ3YtbUc3bnMwRmJwMVNkcXI2Z1FzbHVLd0w3WDZNdWtDU0dkdlVUejBJNnVNLUxEb2pkc2pnWFoxaFRlRC1EZVZibHhVRFhVUzVMTWhuYTVkTzFGcmIwZGQza3JtVzhBcFFmRWZucTlTZDk5Z2RHX2Z5aGs3dW1acDduY0ZVaWxJNEpseUxsOFJvRVNPNms4d1N1NkxEUXA4bXFNNTlVU19ldUdxelZ6dmg0cjVjaWlZa0hxTzlMZVYzZmtPa1JMWV96Z3A2ZmJQYVpURzZWZ1AyY2lnemh1MTk2eTc0dllLR2ttQ3hvLTZVc1UzaEVR?oc=5",
-       "publishedAt": "2026-12-02T23:35+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Make amends, vote for bills in Rajya Sabha: PM Modi to opposition",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek02aFhWRS1sQ2Q1ZVVVRFpOWFlLV0p3bGE4bjNJWmhqc1VCdnJkWUdDY3lGV0dkWGdEUFZVMWEwTVhsakxXaXU3UWNmbUpTUTJtM3lYYzB6cFFQRjdCaHNZVVNkdUFEcWFOWTBKcjdqNG1VVGwxNjhWNnpJMWsyMjhDMk9kb3R6NU5WRFhxR1RrMjBNczlHQXZoaHpieURIaElIbXpfWExSb0hSR1A4QmI5QmVUWjBxd19WX2JySW94d18tclZkaDVtTQ?oc=5",
-     "source": "The Times of India",
-     "sources": [
-      "NDTV",
-      "News On AIR",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 4,
-     "publishedAt": "2026-12-03T02:53+05:30",
-     "score": 6.08,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Times of India",
-       "title": "Make amends, vote for bills in Rajya Sabha: PM Modi to opposition",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek02aFhWRS1sQ2Q1ZVVVRFpOWFlLV0p3bGE4bjNJWmhqc1VCdnJkWUdDY3lGV0dkWGdEUFZVMWEwTVhsakxXaXU3UWNmbUpTUTJtM3lYYzB6cFFQRjdCaHNZVVNkdUFEcWFOWTBKcjdqNG1VVGwxNjhWNnpJMWsyMjhDMk9kb3R6NU5WRFhxR1RrMjBNczlHQXZoaHpieURIaElIbXpfWExSb0hSR1A4QmI5QmVUWjBxd19WX2JySW94d18tclZkaDVtTQ?oc=5",
-       "publishedAt": "2026-12-03T02:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
-     "link": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "ESPN India",
-      "Manchester United",
-      "Sky Sports"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T04:28+05:30",
-     "score": 5.94,
-     "summary": "Harvey Barnes double seals win as Mauricio Pochettino makes worst start by United manager in 105 years.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
-       "link": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss",
-       "publishedAt": "2026-12-03T04:28+05:30"
-      },
-      {
-       "source": "ESPN India",
-       "title": "Newcastle vs. Man United LIVE: Premier League score, updates and commentary",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWJWZkNaTFR6SkhnWmtIcWJQeDRlREhMMHlscFY1d0Z2V18yUHRQZ3VhV05rQmVPWmo1V01IR3M4WEN4ajlnakFvS2dKcWllOWthZkJDeGs4N2NXdWRhMWJ2UTA2OHFzemFrdm5hN1V1UFYtZk55X0FEY3FHMjkwUDlWSnczV2NIbExtZ2c4aEpGMkdlU0FGOVRidW83UQ?oc=5",
-       "publishedAt": "2026-12-03T00:32+05:30"
       }
      ]
     }
