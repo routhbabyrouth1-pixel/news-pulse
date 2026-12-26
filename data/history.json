@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-26T21:43+05:30",
+ "updated": "2026-12-27T02:15+05:30",
  "hours": [
+  {
+   "hour": "2026-12-27T02:00+05:30",
+   "generatedAt": "2026-12-27T02:15+05:30",
+   "feeds": 16,
+   "headlines": 205,
+   "stories": [
+    {
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "Telegraph India",
+      "The Hindu",
+      "The Quint",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T21:44+05:30",
+     "score": 7.75,
+     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-26T21:44+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
+       "publishedAt": "2026-12-26T21:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "1st T20I (N), India Women tour of South Africa at Benoni, Dec 26 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZU5yMHRfMFpYWEZsQmxBVTJTejlnclRVakpTbmRGSDRqYl9WYjI3WlF0SVBlbEI4eGZtOUpTVklXVkxoZTNZcFJod285ZHRMeXFHR3Zpdi1lcERNOHdDS2ZYdDFqYmRiMmdhYnZUcGJRa3U0Z0dOLXZlb1lDV0d3b2stMUNVRXhSQTVndWxLU1Mxd1h3MnZSOFdadXFTOGVaSERPLW5MV2NoMVk?oc=5",
+     "source": "ESPN India",
+     "sources": [
+      "BCCI",
+      "Cricbuzz",
+      "Cricinfo",
+      "ESPN India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-27T01:07+05:30",
+     "score": 7.31,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "ESPN India",
+       "title": "1st T20I (N), India Women tour of South Africa at Benoni, Dec 26 2026",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZU5yMHRfMFpYWEZsQmxBVTJTejlnclRVakpTbmRGSDRqYl9WYjI3WlF0SVBlbEI4eGZtOUpTVklXVkxoZTNZcFJod285ZHRMeXFHR3Zpdi1lcERNOHdDS2ZYdDFqYmRiMmdhYnZUcGJRa3U0Z0dOLXZlb1lDV0d3b2stMUNVRXhSQTVndWxLU1Mxd1h3MnZSOFdadXFTOGVaSERPLW5MV2NoMVk?oc=5",
+       "publishedAt": "2026-12-27T01:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Kothari scripts history, becomes only 2nd Indian to complete billiards Grand Slam",
+     "link": "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
+     "source": "Times of India",
+     "sources": [
+      "Goa Chronicle",
+      "Rediff.com",
+      "Telangana Today",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T22:43+05:30",
+     "score": 7.16,
+     "summary": "Sourav Kothari completed billiards’ Grand Slam, winning national, Asian and world titles in the same year. In Bangkok, he beat Min Sithu Tun 4-2 in the Asian final, earning his second continental crown. He won the national title after his father’s death and retained the IBSF World crown in April. He sealed a four-and-a-half-hour contest with an 86 break after losing his opener for his second Asian title.",
+     "image": "https://static.toiimg.com/photo/msid-137067743,imgsize-488572.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Kothari scripts history, becomes only 2nd Indian to complete billiards Grand Slam",
+       "link": "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
+       "publishedAt": "2026-12-26T22:43+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Sourav Kothari scripts history, becomes only second Indian after Pankaj Advani to complete billiards Gran",
+       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNUV96bGtoekJkWGpZdGppdUM1c2hKbFBhVEJTbWJJZ0F5d3FBTVJUd0VodHh4dHNNUGpoY0FGSHZDOFVqQWFNREY4LWpGUG9VbmpjTzVpTmlYemFNY3VyX2VKSzN1bngyZ1hNSC05MkdtVE8wYjFYbmhXa0lWblBuRmNqemYzbnFCRmFhQ0x1cjdUempWVTV1eXVRXzVOaTBNakxma0lWdzc3cEZKUlR5Vk95ZEIzUTVmbC1mbXBfcFBGZ3JqSXBKMXhQQV9uX2hXUmN0VTJQTmtSdUEtNWdhdVR1NV81VDJWTFRBWHptSkFLaGxJZzR1RlNCY1R4RHgzUFVTcDlhQUFXMUNkQi1YcnV4LVprU1hVbVFJVFRyYkpWMDhJNG85VFFfWVVrdVlPM1pv?oc=5",
+       "publishedAt": "2026-12-26T22:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "CNN",
+      "Reuters",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-26T23:31+05:30",
+     "score": 7.04,
+     "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+       "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+       "publishedAt": "2026-12-26T23:24+05:30"
+      }
+     ]
+    },
+    {
+     "title": "A Christmas gift! Leeds' comical own goal hands Aston Villa a win in EPL – Watch",
+     "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/a-christmas-gift-leeds-uniteds-comical-own-goal-hands-aston-villa-a-win-in-premier-league-watch/articleshow/137066112.cms",
+     "source": "Times of India",
+     "sources": [
+      "BBC",
+      "ESPN India",
+      "Goal.com",
+      "The Guardian",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-26T21:20+05:30",
+     "score": 6.23,
+     "summary": "Aston Villa moved up to fifth in the Premier League after beating Leeds United 2-0, extending their unbeaten league streak to 13 matches. Nicolas Jackson opened the scoring, before Ilia Gruev’s first-half back-pass rolled into his own net after goalkeeper James Trafford had left his position. Villa made it three league victories without conceding, while Leeds’ unbeaten run ended, leaving them sixth, one point behind.",
+     "image": "https://static.toiimg.com/photo/msid-137066275,imgsize-857943.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "A Christmas gift! Leeds' comical own goal hands Aston Villa a win in EPL – Watch",
+       "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/a-christmas-gift-leeds-uniteds-comical-own-goal-hands-aston-villa-a-win-in-premier-league-watch/articleshow/137066112.cms",
+       "publishedAt": "2026-12-26T21:20+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "A Christmas gift! Leeds United’s comical own goal hands Aston Villa a win in Premier League – Watch",
+       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTGNJT1BFSW1VTVMzb2F5NkpWaVdCZjRKcENCOWJhMVJmSnFfTGVrSFBzcW5rM21TdThqUENtZEtiUUh2TkZXeURqZm9jVDZwdjVfVDk0UWNzZ041WHR2MUZyOWdKSjF0cDhBeEJEWTBDNmxvMFZFbW1vY0Y4U1RkVDgwUnpFR2lhWnhvZHU2cWlPMVZCTnFVamNCVWZsVWltcWVFLVV6VFJLTEVCc1BrRThfQU5IekpVemhGbm9IbEVhZHpoSjNiNm8yR0JGUGh3UGh4ZGVWN2V2X0FWY25DNjhUdFJhMVUzaDRrQlozR2dJX1E5NjY5YVhJNXUyckZVdXI2QnpMbEdsbEk1U08zaHpWNA?oc=5",
+       "publishedAt": "2026-12-26T21:20+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-26T21:00+05:30",
    "generatedAt": "2026-12-26T21:43+05:30",
@@ -29061,176 +29215,6 @@
        "title": "Delimitation, women's quota bills enter final test as Rajya Sabha set to vote today",
        "link": "https://timesofindia.indiatimes.com/india/delimitation-womens-quota-bills-enter-final-test-as-rajya-sabha-set-to-vote-today/articleshow/136397497.cms",
        "publishedAt": "2026-12-03T07:41+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-03T07:00+05:30",
-   "generatedAt": "2026-12-03T07:45+05:30",
-   "feeds": 17,
-   "headlines": 182,
-   "stories": [
-    {
-     "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
-     "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Moneycontrol.com",
-      "NDTV",
-      "News On AIR",
-      "PM India",
-      "The Hindu",
-      "The Indian Express",
-      "The New Indian Express",
-      "The Times of India",
-      "ThePrint"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-03T07:37+05:30",
-     "score": 11.48,
-     "summary": "Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha",
-     "image": "https://images.indianexpress.com/2026/12/rajya-sabha_20261202215334.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
-       "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-       "publishedAt": "2026-12-03T07:37+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Delimitation-linked Bills in Rajya Sabha today: What next",
-       "link": "https://indianexpress.com/article/india/delimitation-linked-bills-in-rajya-sabha-today-what-next-10989129/",
-       "publishedAt": "2026-12-03T03:24+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Make amends, vote for bills in Rajya Sabha: PM Modi to opposition",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek02aFhWRS1sQ2Q1ZVVVRFpOWFlLV0p3bGE4bjNJWmhqc1VCdnJkWUdDY3lGV0dkWGdEUFZVMWEwTVhsakxXaXU3UWNmbUpTUTJtM3lYYzB6cFFQRjdCaHNZVVNkdUFEcWFOWTBKcjdqNG1VVGwxNjhWNnpJMWsyMjhDMk9kb3R6NU5WRFhxR1RrMjBNczlHQXZoaHpieURIaElIbXpfWExSb0hSR1A4QmI5QmVUWjBxd19WX2JySW94d18tclZkaDVtTQ?oc=5",
-       "publishedAt": "2026-12-03T02:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Trump seeks $1.5 trillion military budget to match China's might",
-     "link": "https://timesofindia.indiatimes.com/world/us/trump-seeks-1-5-trillion-military-budget-to-match-chinas-might/articleshow/136394849.cms",
-     "source": "Times of India",
-     "sources": [
-      "Forbes",
-      "NDTV",
-      "Punchbowl News",
-      "TRT World",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T04:47+05:30",
-     "score": 8.01,
-     "summary": "US President Donald Trump has urged Congress to approve a $1.5 trillion defence budget for fiscal 2027, saying the spending is essential to maintain America's military edge over China. He warned that cuts could jeopardise national security, claiming Beijing spends over $4 trillion on its armed forces. The proposed budget includes major investments in drones, munitions and artificial intelligence.",
-     "image": "https://static.toiimg.com/photo/msid-136394892,imgsize-1480190.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Trump seeks $1.5 trillion military budget to match China's might",
-       "link": "https://timesofindia.indiatimes.com/world/us/trump-seeks-1-5-trillion-military-budget-to-match-chinas-might/articleshow/136394849.cms",
-       "publishedAt": "2026-12-03T04:47+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Trump Urges US Congress To Approve $1.5 Trillion Military Budget",
-       "link": "https://www.ndtv.com/world-news/need-1-5-trillion-military-budget-to-match-china-trump-12409680#publisher=newsstand",
-       "publishedAt": "2026-12-03T04:34+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Trump seeks $1.5 trillion military budget to match China's might",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONU15YUdBaXNTR1pBbTRpQ0ZRMHAwQl9zMklkZmYwVEtlWFNOOGhKSTVFdEU0Q29udjVNSzNKWS1QaHFEenQtRXBpWGtBVWlDaGlabzA0RzNCbmVPOFBPbnB0VWxXcHVvNUxKSnplS00zanBnaEVzcWdEcFRycy1rWUhSOEJERnM3RjRDcFdaMVZVSEJac3otdkdQTklfNzJJbzc0RTlsdENUVEtWcUx5ek9uZUFnOGduZFFTeG1lRFRzRjdvN25vSS1rSnF2QQ?oc=5",
-       "publishedAt": "2026-12-03T04:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFKMS1kNEV2NWlWWGVBVFhnVVJ2N2tqcDNtTFprVE1HREpTY09ZdkczTGF4XzdvVjFPbkg5d3VDaXA4VDZhWGxSeXhEbmFqaGhuUEcwMGVjR2xKSDlMTHVNaGh0dklpRmdVRGZZdTFaMHMxZ3BVYm9FZ0ZOUFFpY1phSF9WODh6WFBj?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "India Today",
-      "Rediff.com",
-      "Sportstar",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T06:25+05:30",
-     "score": 7.53,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFKMS1kNEV2NWlWWGVBVFhnVVJ2N2tqcDNtTFprVE1HREpTY09ZdkczTGF4XzdvVjFPbkg5d3VDaXA4VDZhWGxSeXhEbmFqaGhuUEcwMGVjR2xKSDlMTHVNaGh0dklpRmdVRGZZdTFaMHMxZ3BVYm9FZ0ZOUFFpY1phSF9WODh6WFBj?oc=5",
-       "publishedAt": "2026-12-03T06:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2ak5CX29kQkVVT0ZiX09WaEJ2X0lIYm1LR3ctYTRIU3NHdGJwX0JMYTFkTzFsWlN4UVE2TE5uOTZWNEsyNVg1OG5GVjRtVnRma29MdXFrYlVaZDc2VFdxbm9RTmplZw?oc=5",
-     "source": "Chess News | ChessBase",
-     "sources": [
-      "Chess News | ChessBase",
-      "ChessBase India",
-      "ESPN India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T04:30+05:30",
-     "score": 6.96,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess News | ChessBase",
-       "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2ak5CX29kQkVVT0ZiX09WaEJ2X0lIYm1LR3ctYTRIU3NHdGJwX0JMYTFkTzFsWlN4UVE2TE5uOTZWNEsyNVg1OG5GVjRtVnRma29MdXFrYlVaZDc2VFdxbm9RTmplZw?oc=5",
-       "publishedAt": "2026-12-03T04:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "If Hasina returns, her execution will be shown live: Bangladesh PM's aide",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/if-sheikh-hasina-returns-her-execution-will-be-shown-live-bangladesh-pms-aide/articleshow/136391707.cms",
-     "source": "Times of India",
-     "sources": [
-      "India Today",
-      "Scroll.in",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T03:20+05:30",
-     "score": 6.34,
-     "summary": "A political aide to Bangladesh PM Tarique Rahman has said preparations are in place to carry out the death sentence against former PM Sheikh Hasina if she returns from India, adding that her execution would be broadcast live. Hasina, ousted in 2024, has expressed willingness to return on December 16. Meanwhile, political violence killed at least 17 people in Bangladesh in November, a rights group said.",
-     "image": "https://static.toiimg.com/photo/msid-136391755,imgsize-1359233.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "If Hasina returns, her execution will be shown live: Bangladesh PM's aide",
-       "link": "https://timesofindia.indiatimes.com/world/south-asia/if-sheikh-hasina-returns-her-execution-will-be-shown-live-bangladesh-pms-aide/articleshow/136391707.cms",
-       "publishedAt": "2026-12-03T03:20+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "If Sheikh Hasina returns, her execution will be shown live: Bangladesh PM's aide",
-       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT0RwTVJtOGZOVkNWZERsVFNNMTVTdEk2ZXBjZWVuZk56Vms0ajJYR29CNmZCU0FsVURxQW1GdlZiVnJ4RDA1N1Q4eGRNMldwVlFEeUUtLTI5Q002dWhCaEIwaWo3MEFmUTRqbkw5aDdpcDBoVGlSQlRVRndTYVFMQ1lTb1lkNzlESEM2SU5abVpjdXRpNnhfQldQRkxFYm9neE5uam1TUG01Mkx3U3VhVjlWU250NkZDVHNwQ21aSkViMkZzaUhTdExXT3RLbkxiWDFGSG5Rd2N2Xy1oeUVGSEN3aTN3N0tfc1MwVw?oc=5",
-       "publishedAt": "2026-12-03T03:20+05:30"
       }
      ]
     }
