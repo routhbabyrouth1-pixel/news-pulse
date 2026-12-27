@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-27T06:02+05:30",
+ "updated": "2026-12-27T12:29+05:30",
  "hours": [
+  {
+   "hour": "2026-12-27T12:00+05:30",
+   "generatedAt": "2026-12-27T12:29+05:30",
+   "feeds": 16,
+   "headlines": 248,
+   "stories": [
+    {
+     "title": "Ten killed as SUV with three families returning from Tirupati crashes on Bengaluru–Mysuru highway",
+     "link": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Deccan Herald",
+      "Hindustan Times",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-27T12:17+05:30",
+     "score": 9.18,
+     "summary": "The deceased, comprising three men, four women and two children, were returning from Tirupati to Mysuru.",
+     "image": "https://th-i.thgim.com/public/incoming/65qdd2/article71861274.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-27%20at%2008.38.43.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Ten killed as SUV with three families returning from Tirupati crashes on Bengaluru–Mysuru highway",
+       "link": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+       "publishedAt": "2026-12-27T12:17+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "10 pilgrims killed in road accident in Karnataka on Bengaluru-Mysuru highway",
+       "link": "https://indianexpress.com/article/india/9-pilgrims-killed-in-road-accident-in-karnataka-on-bengaluru-mysuru-highway-11022375/",
+       "publishedAt": "2026-12-27T08:14+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "9 pilgrims returning from Tirupati killed in SUV crash on Bengaluru-Mysuru highway",
+       "link": "https://www.hindustantimes.com/india-news/9-pilgrims-including-2-children-killed-in-suv-crash-on-bengaluru-mysuru-highway-101798337931074.html",
+       "publishedAt": "2026-12-27T07:52+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "9 killed as car crashes into divider on Bengaluru-Mysuru Expressway",
+       "link": "https://timesofindia.indiatimes.com/city/bengaluru/at-least-9-killed-as-innova-crashes-into-divider-on-bengaluru-mysuru-expressway/articleshow/137073687.cms",
+       "publishedAt": "2026-12-27T07:41+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "At least 9 killed as car crashes into divider on Bengaluru-Mysuru Expressway",
+       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnM0eDlMU25aanIzTnQ5V28tVWtMSVp1aTJ3NGVjY2ZWRm9PUWZFamw3YWVqUkRzV3d0bnZzNWw2RXJmVm41Vzc2QVZGR3M2Z3NMak44Nkp2VWVIZEwtTXZaZGhnZzR6UVpGX29QQmlFYTItSFA3U2ZFVXVWNldwN1VZWnhfTkZ0Ylhia3FuaXJ5QTFYVmZxUEpmQ0V0LVlkQ2R6OXVodWRFU2FnakNucnpISmhjNGJacUFHVzBicDl0RDVOSzZOQUtldXUtaVQ4TWxodUFVTmJKLTBPTndJeHlfR19NUzVYQ2pXdw?oc=5",
+       "publishedAt": "2026-12-27T07:41+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Pune Couple Arrested In Rs 92-Crore Bank Of Maharashtra Cyber Fraud Case",
+     "link": "https://www.ndtv.com/india-news/pune-couple-arrested-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-case-12517171#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "Inshorts",
+      "Mint",
+      "Moneycontrol.com",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-27T12:08+05:30",
+     "score": 9.15,
+     "summary": "Police seized seven mobile phones, seven debit cards of different banks, five Aadhaar cards, two PAN cards, five blank cheques and Rs 3.40 lakh in cash from Shruti Bafna.",
+     "image": "https://c.ndtvimg.com/2026-12/7xrkq49tv_bom-fraud_625x300_27_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Pune Couple Arrested In Rs 92-Crore Bank Of Maharashtra Cyber Fraud Case",
+       "link": "https://www.ndtv.com/india-news/pune-couple-arrested-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-case-12517171#publisher=newsstand",
+       "publishedAt": "2026-12-27T12:08+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "First arrest in Bank of Maharashtra's  ₹92 crore cyber fraud case; couple held in Pune, cash and bank cards seized",
+       "link": "https://www.livemint.com/news/india/first-arrest-in-bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-couple-held-cash-bank-cards-seized-11798350011715.html",
+       "publishedAt": "2026-12-27T11:11+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, cards seized",
+       "link": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-101798348960810.html",
+       "publishedAt": "2026-12-27T10:56+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Pune Police makes first arrest in Rs 92.5-cr Bank of Maharashtra cyber heist, couple held",
+       "link": "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-rs-92-5-crore-pune-police-arrest-couple-11022528/",
+       "publishedAt": "2026-12-27T10:40+05:30"
+      },
+      {
+       "source": "Moneycontrol.com",
+       "title": "Rs 92.54 crore, 65,000 bank accounts and a Pune couple: First arrests in Bank of Maharashtra cyber fraud",
+       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEV3MDFqUDJxeG1fdDM3eW9MdFlQdy1hV3NjQ1lrM0t3M2VpMG91WW9JdUl5QUZlTW9uX2x2T2VySWpnU3IzdjhEVVZhM1VqcFpaMzN1Rno0RkN1emZiR1g1ZWZ0alNMb1g2SzZCYzZrR3pLNFotRGFqeklOeDJIUk4tN1U4Z0FTeC1UMDNqRjRmT2tDWW9rQ3RESkVUQzFtZmNleHNYX1VuaU05WkM0aUp5bkZIZVhoNjJGcFNXVnl2S3FIb2wydnFMZ1RHanBkV3QtS1hwMVhQeEVwY1BIdXpuR1NsVDhESVhidVdYNFnSAfYBQVVfeXFMUGpSOTJQTmYyMzZQUFQ1dHhvQWRXMDd6NHhXSUJ6dUlRNWxEeFZ1dFc3X19KRU9QWkNYRWlfRDZRNGluTkpzWXlSNXA2VTRDcFYycTN6WENpUU0zV1FlZlVtZ0poRWZXVC10dVFkdWpnUkRsaERkSVluTWNpQVBlODdHMTRTaVVRSUlPb2ZoZkFIdXlmNG8zWlZvT2dEUUw5OFRJa29GeFlqLTRteEJjWFhCYU5QLWRDZk5BMWwzbWktdzFELWhNaHNUVVZpT2FQOHduRjAzSWRQd2h4bFJ5c0J1QnlnRnNMQnJQZ0daeThKTEpob2dn?oc=5",
+       "publishedAt": "2026-12-27T11:36+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israel Kills Hezbollah Chief Of Staff In Strike Near Beirut",
+     "link": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CGTN",
+      "Iran International",
+      "NDTV",
+      "The Economic Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-27T12:02+05:30",
+     "score": 7.67,
+     "summary": "The Israeli military identified the target of the strike as Bilal Abu Issa, whom it described as Hezbollah's chief of staff. Hezbollah confirmed early Sunday that an Israeli strike killed Abu Issa",
+     "image": "https://c.ndtvimg.com/2026-12/zxp5o3q1m_beirut_625x300_27_December_26.jpeg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Israel Kills Hezbollah Chief Of Staff In Strike Near Beirut",
+       "link": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182#publisher=newsstand",
+       "publishedAt": "2026-12-27T12:01+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+       "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+       "publishedAt": "2026-12-27T08:41+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Israel strikes Hezbollah military chief near Beirut",
+       "link": "https://economictimes.indiatimes.com/news/defence/israel-strikes-hezbollah-military-chief-bilal-abu-issa-in-attack-near-beirut/articleshow/137073411.cms",
+       "publishedAt": "2026-12-27T06:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Veteran actor S Ve Shekher's wife Uma Maheswari passes away at 66",
+     "link": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cinema Express",
+      "News18",
+      "The Hans India",
+      "The Statesman",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-27T10:43+05:30",
+     "score": 7.21,
+     "summary": "Uma Maheshwari, wife of Tamil actor S Ve Shekher, has died at 66 following a heart attack. She is survived by her husband, son Ashwin Shekher and daughter Anuradha Shekher. On X, Shekher reflected on the end of their 47-year bond. DMK president MK Stalin visited the family’s Chennai home to pay his respects, as condolences arrived from others.",
+     "image": "https://static.toiimg.com/photo/msid-137075450,imgsize-129557.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Veteran actor S Ve Shekher's wife Uma Maheswari passes away at 66",
+       "link": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms",
+       "publishedAt": "2026-12-27T10:43+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "S. Ve. Shekher's wife Uma Maheswari passes away at 66; MK Stalin pays last respects",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOEtobktOQ19VVkJJZWhld0lrMTJoZmNyMEdWT25WRnYxLXpGeElrT00yeklvVjZLR3h2a2wwRnZZOWhNMTBWc2s3S3lIeGpaemtaUmNGVUloSDNFVUFpSjUxbC1kMEJoR0I1RUNRbU9URDJjRzVob0UtQnBvVlJuU1RXNC1FOTFqcU90OGVza2h4d0pqRWRmeE1IZGRsY3JfaXhsTWJNTnN4bkNTeVp2LVlzcUJ5RmlsaUxic0RFNWlyaV9EWlVkaUpTek1BODNJdG0ycWxmOXJzUUxyMWFvenRZaVdLYlQxT2V5NUhUQVhtSXR5Ump0ekdDaURKR3hPRDZJ?oc=5",
+       "publishedAt": "2026-12-27T10:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Inappropriate relationship with teacher': Indian-origin teen dies by suicide in US",
+     "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/indian-origin-teen-dies-by-suicide-in-us-probe-reveals-inappropriate-relationship-with-teacher/articleshow/137075139.cms",
+     "source": "Times of India",
+     "sources": [
+      "Inshorts",
+      "NDTV",
+      "New York Post",
+      "News18",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-27T11:43+05:30",
+     "score": 7.06,
+     "summary": "New York investigators found teacher Natalie Zedzian exchanged after-hours messages with student Kumar Naraine. They alleged she altered attendance records and failed to report his self-harm disclosures. Naraine disappeared in April 2025 and later died after jumping from a bridge over Jamaica Bay. Investigators found no established sexual involvement and recommended communication safeguards and an employment…",
+     "image": "https://static.toiimg.com/photo/msid-137076310,imgsize-128714.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Inappropriate relationship with teacher': Indian-origin teen dies by suicide in US",
+       "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/indian-origin-teen-dies-by-suicide-in-us-probe-reveals-inappropriate-relationship-with-teacher/articleshow/137075139.cms",
+       "publishedAt": "2026-12-27T11:43+05:30"
+      },
+      {
+       "source": "News18",
+       "title": "17-Year-Old Indian Origin US Student Dies By Suicide After Teacher's Relationship Comes To Light",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeUtKZEtJMGQ2VmRLa05RdWtLQU9iLWMwNU1YTEJnMktOTkgwMm1TcFFiMDlaOEo5aEduR2kwX3lFbUxkMjBHa3RpaV9uY09wX0R5WDJLTm9TbDhibVRPTXRtUnFydWxxczlOemlldlhzSHFhcXRuaS10c3I5bnMzZy05N3k4YkZXQ2pEQVhEbnR4N0Z1RDNpT2JzeThucVNIdVlWUDh4QjQydDJ1eWhIaV9uV2NmaWYyYTJxUzNsNm5kajU3STM4S0RlZnZNcVI0WE9LZkdDOFcxdkFH0gHiAUFVX3lxTE5PdGp3UkpQUzQxcHhpRG1RTVlvT3RkandiNmtKSFRjb1RmQmVZbC1jY1FQWkZvSW43VUdMYXhWVllYZ0dvemc2Z0pVVEFTdjc0bHlmbkZlY0JIbmkyZzdFNV9aN1pxLXRFeTdOTzRxdlplREpUOWtNX1FfZWxlTVRndUpfUTBraVZBX3BxZFhMQ3Nka3NtSnFaYjNuM1BuZUhXbmU4czJ3bXpza3pkRktMclBuQWJ5ZDhKRlBES1kzQWVxeXhRdmVjUkVZeTlaZW5BR3hWVlM2MjRWc3RxSzdyUWc?oc=5",
+       "publishedAt": "2026-12-27T09:19+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-27T06:00+05:30",
    "generatedAt": "2026-12-27T06:02+05:30",
@@ -28998,181 +29212,6 @@
        "title": "Supreme Court Dismisses Plea To Ban 'Ramayana' Movie For Alleged Distortion Of Ancient Epic",
        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5sUUF6YnhxNnB2YU40Q0tCRVFzTkFqNm93Y3VLRHljSllKaHZXSnR2MW9rUG82WW5zUzBDd091OGtqZnY4dVRWdVpMRWtlaVV1RGhWZkU3OTNRbHdydGotOVkyb28zSjBkYjRhTzkwdXJjNkZQOFN0b0F6SGkweGV1QkVKNUFFeWZpVXVMdUN3bE9QXzV3Z0VZaWlVZkRlUy1uNXBBZUt5WTJlOUZHTmZkRlliQ215TmJ6aUdLblFsUXotcnBBZHVB0gHPAUFVX3lxTFBrc1QyUWdPRF9qay10M1JLdFV0azlsdzBqeXdxZ3ZmSXk5N3VCQWVfSUxRVzBSbm11TmNwYTF3c0djc25faGJDdVVxWW1KekFEMmprRXNGYnhZbWtzQkhwMXZxVXh6dExVQVpTdkEwSGs1Mkd2Y3JfWXl5VWxxNzBVUjM5bkZ6ejlMQVdEMWplWjlWZWFIWVZodTJGcmVBX3ZrdnN5aEJrMi1EYjVMUUZ4S25CSDh2dF9lQWVWc0p1eDN2SThIWUlseVo5VGJ2Zw?oc=5",
        "publishedAt": "2026-12-03T11:38+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-03T13:00+05:30",
-   "generatedAt": "2026-12-03T13:55+05:30",
-   "feeds": 16,
-   "headlines": 339,
-   "stories": [
-    {
-     "title": "Special Parliament session on delimitation LIVE: There will be no reduction in LS seats of southern states; SC, ST seats too will increase by 50% after delimitation, said Amit Shah",
-     "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bloomberg.com",
-      "NDTV",
-      "PM India",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "The Indian Express",
-      "The Shillong Times",
-      "Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-03T13:48+05:30",
-     "score": 11.48,
-     "summary": "Opposition protested Union Parliamentary Affairs Minister Kiren Rijiju's \"personal remarks\" against Independent MP Kapil Sibal and demanded an apology; P. Chidambaram initially declines to speak citing reduced time limits but eventually participated in the debate",
-     "image": "https://c.ndtvimg.com/2026-12/yb6zv91l5_rajya-sabha_625x300_03_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session on delimitation LIVE: There will be no reduction in LS seats of southern states; SC, ST seats too will increase by 50% after delimitation, said Amit Shah",
-       "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-       "publishedAt": "2026-12-03T13:37+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Delimitation Bill LIVE Updates: Congress Did Injustice With Shah Bano, Says Amit Shah In Rajya Sabha",
-       "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-voting-live-parliament-session-amit-shah-pm-modi-delimitation-bill-congress-india-bloc-12410126#publisher=newsstand",
-       "publishedAt": "2026-12-03T13:34+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Congress did injustice with Shah Bano': Amit Shah in Rajya Sabha - top developments",
-       "link": "https://timesofindia.indiatimes.com/india/high-drama-in-rajya-sabha-opposition-stages-brief-walkout-over-rijijus-remark-top-developments-delimitation-second-bill-women-quota-bill/articleshow/136407029.cms",
-       "publishedAt": "2026-12-03T13:09+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Stock Market Today Live, December 3: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVQ?oc=5",
-     "source": "BusinessLine",
-     "sources": [
-      "BusinessLine",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T13:41+05:30",
-     "score": 7.46,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BusinessLine",
-       "title": "Stock Market Today Live, December 3: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVQ?oc=5",
-       "publishedAt": "2026-12-03T13:41+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
-     "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Bar and Bench",
-      "Live Law",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T13:13+05:30",
-     "score": 7.38,
-     "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
-     "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
-       "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-       "publishedAt": "2026-12-03T13:13+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "Supreme Court Dismisses Plea To Ban 'Ramayana' Movie For Alleged Distortion Of Ancient Epic",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5sUUF6YnhxNnB2YU40Q0tCRVFzTkFqNm93Y3VLRHljSllKaHZXSnR2MW9rUG82WW5zUzBDd091OGtqZnY4dVRWdVpMRWtlaVV1RGhWZkU3OTNRbHdydGotOVkyb28zSjBkYjRhTzkwdXJjNkZQOFN0b0F6SGkweGV1QkVKNUFFeWZpVXVMdUN3bE9QXzV3Z0VZaWlVZkRlUy1uNXBBZUt5WTJlOUZHTmZkRlliQ215TmJ6aUdLblFsUXotcnBBZHVB0gHPAUFVX3lxTFBrc1QyUWdPRF9qay10M1JLdFV0azlsdzBqeXdxZ3ZmSXk5N3VCQWVfSUxRVzBSbm11TmNwYTF3c0djc25faGJDdVVxWW1KekFEMmprRXNGYnhZbWtzQkhwMXZxVXh6dExVQVpTdkEwSGs1Mkd2Y3JfWXl5VWxxNzBVUjM5bkZ6ejlMQVdEMWplWjlWZWFIWVZodTJGcmVBX3ZrdnN5aEJrMi1EYjVMUUZ4S25CSDh2dF9lQWVWc0p1eDN2SThIWUlseVo5VGJ2Zw?oc=5",
-       "publishedAt": "2026-12-03T11:38+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gold and silver rates today across major cities",
-     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "Business Standard",
-      "Inshorts",
-      "Livemint",
-      "The Economic Times",
-      "The Shillong Times",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T10:30+05:30",
-     "score": 7.18,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Gold and silver rates today across major cities",
-       "link": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-3-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136401889.cms",
-       "publishedAt": "2026-12-03T10:30+05:30"
-      },
-      {
-       "source": "Livemint",
-       "title": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
-       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZjd5UzBXZ0ZPY1JVVDBaeGpxQmd1R0dwZWhEdXAxUzI4WGpaTWo5b1JzRmZuU0RQcWU3OW1OWHZGSWh2amhnNnhHY1BOLXc3VlQyeWR2MTlvYmJKNVBrNmg3LUk3NGpSakpNcF91YTJYMllpamc4UDVObTVGVkFBQUxHa0FQT1M0X3BHbGF3Q2RlVGQ2d1dHdGhrSktrMzdhSmlmMTFOMF85X25JWU0yalN2MFRPcDA3ajh4eUMtZF9tU3hpS3U2MWhLTTRINl9Valhjd1lWdFFIZjA2SFdaRG1Tejh2cnIxanVLRkNRY3VvUkppMnpDU0dlWlAyZF9xdjNaY2RLONIBjAJBVV95cUxQcndDR1k3NVZwVmhJYXpoRjFqMHBPdk5ad1VOQzZic19WUm1GLWs2blZpbWNGM0c3U1BfVlJ2Qi1fR3hHcVlqc3c1bVdhdkM0VEs0dzhxbHBRZUZja3hlM2hxMWRlOXUyWVVyb0owdUttNDJNM1RpOGhaSHdJS1JaQVlmLUxIUnl3UFFjblNmZEQ4UjY5enNjYVV6ZnR2eUNHZHFhUW5jOTd0amNTajQzcFl5Q3BNOHJ6THlIempjWEZsNW5zNTVhelpWTWJQT0hlUDJyeUZrWW1iNVZRYlBBUEVLQzVESmtmWmxWeThiQm5PNTFNTFU1dDJUaUthVUlVTWFOY2F2Tzl2VXM2?oc=5",
-       "publishedAt": "2026-12-03T09:27+05:30"
-      }
-     ]
-    },
-    {
-     "title": "SC declines to restrain seven former AAP MPs from voting on delimitation Bills in Rajya Sabha",
-     "link": "https://www.thehindu.com/news/national/sc-refuses-urgent-hearing-on-aap-plea-on-disqualification-of-rebel-rajya-sabha-mps-ahead-of-delimitation-bill-vote/article71772035.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T12:17+05:30",
-     "score": 7.03,
-     "summary": "When told to approach the House, AAP Rajya Sabha MP pointed out that the disqualification petition filed before the Rajya Sabha Chairman had remained undecided for seven months, with even preliminary proceedings yet to commence",
-     "image": "https://th-i.thgim.com/public/incoming/k3rgbw/article71772046.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000049B.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "SC declines to restrain seven former AAP MPs from voting on delimitation Bills in Rajya Sabha",
-       "link": "https://www.thehindu.com/news/national/sc-refuses-urgent-hearing-on-aap-plea-on-disqualification-of-rebel-rajya-sabha-mps-ahead-of-delimitation-bill-vote/article71772035.ece",
-       "publishedAt": "2026-12-03T12:17+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "SC declines to restrain seven ex-AAP MPs from voting on delimitation bills in Rajya Sabha",
-       "link": "https://www.hindustantimes.com/india-news/sc-declines-to-restrain-seven-ex-aap-mps-from-voting-on-delimitation-bills-in-rajya-sabha-101796276265107.html",
-       "publishedAt": "2026-12-03T11:07+05:30"
-      },
-      {
-       "source": "Live Law",
-       "title": "BREAKING | Supreme Court Declines To Restrain 7 Rajya Sabha MPs Who Switched From AAP To BJP From...",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeElJdEk1X3FPalJPTlRobHJMZHVpeVM2VlR6N3NmN29MVms4cnRsdWZDaEdPZWJ1VXpUN2lzTWxNczRPVGx3ZXhUWjNxM1lWekE4bnU0SUNKbWdDYW0xcHFDMkNBaXR3VkppaDcxNmQ0d2VKd0VFMDd6dXMzUUFXQnRJQVZZLXVXYXJHMGtuY2M0d1BIRWpyVzRmMDdKcDFVWHpZSFdqZzlIcnlraXRjbi1sWHl1Ukt0OXVTZDh4Qzgyd0NESzUwTUtjWHZZeVBfc0tPRVFGMTZlaHo2bjhTcW52ZEkwZ9IB6wFBVV95cUxPOWZYaGlGVHllUzE2YTZUcDFSUW5IcHRMVWI1dG56WERzcENPRzdMR2FnNFZZZTJzMERRaXNIUkRHaTJxRlBkWEVGV1dGOUVaWGNjc0RscWUtLUNFc1RTMlpBVDZBemVJTUl6TUxXbUhac1QybHFuODB4SkZvdDFpeXRTVm5hWmV6Q2hpZXJUenl3dkFXbWwxMkhTWVJSYzBES0tnSU9iY2xJcUNadVY3Y25nOTYxbGU0TVhhQ3NmZHRaMVJFeWs5LWZjYzBvNUpXLUNPTFZ0eWRvRHNDM1I4VVJQMl9iZV8xS2cw?oc=5",
-       "publishedAt": "2026-12-03T10:45+05:30"
       }
      ]
     }
