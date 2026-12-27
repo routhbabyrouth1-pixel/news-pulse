@@ -1,6 +1,197 @@
 {
- "updated": "2026-12-27T19:53+05:30",
+ "updated": "2026-12-28T01:06+05:30",
  "hours": [
+  {
+   "hour": "2026-12-28T01:00+05:30",
+   "generatedAt": "2026-12-28T01:06+05:30",
+   "feeds": 16,
+   "headlines": 237,
+   "stories": [
+    {
+     "title": "Dada Box Office Collection Day 4",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aX1JKeGNBZ1E4YnZlVmZhX1gyV0t6RFRKMmdReGRUZ0I5Z2lxc0RZS3FfZktFdmFYTDVkQngzZDJUenZxVGtwV2UwUHFXcE12Tl91OW5HYmMxOU96LUkyQno1T0F1d0k1bWlKbzBvQnFMSEpQVVlwR25QOA?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "AP7AM",
+      "Deccan Chronicle",
+      "MensXP",
+      "Sacnilk",
+      "TeluguOne",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-28T00:03+05:30",
+     "score": 8.92,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Dada Box Office Collection Day 4",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aX1JKeGNBZ1E4YnZlVmZhX1gyV0t6RFRKMmdReGRUZ0I5Z2lxc0RZS3FfZktFdmFYTDVkQngzZDJUenZxVGtwV2UwUHFXcE12Tl91OW5HYmMxOU96LUkyQno1T0F1d0k1bWlKbzBvQnFMSEpQVVlwR25QOA?oc=5",
+       "publishedAt": "2026-12-28T00:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+     "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "CNBC",
+      "Reuters",
+      "The Guardian",
+      "The Times of Israel",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-27T23:48+05:30",
+     "score": 8.54,
+     "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and…",
+     "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=140&quality=85&auto=format&fit=max&s=1ced50839046bbba749dfb0c6ab07c7b",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+       "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+       "publishedAt": "2026-12-27T23:48+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Israel launches fresh strikes on Lebanon after killing Hezbollah military commander",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms",
+       "publishedAt": "2026-12-27T21:37+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+       "publishedAt": "2026-12-27T21:57+05:30"
+      }
+     ]
+    },
+    {
+     "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+     "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Mathrubhumi English",
+      "Onmanorama",
+      "Telangana Today",
+      "The Hindu",
+      "The New Indian Express",
+      "The South First",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-28T01:00+05:30",
+     "score": 8.29,
+     "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
+     "image": "https://th-i.thgim.com/public/incoming/399wkb/article71862758.ece/alternates/LANDSCAPE_1200/K.-Jayakumar-taG5IF632VV.3.jpg.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+       "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+       "publishedAt": "2026-12-28T01:00+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "TDB president K Jayakumar dies after collapsing on Sabarimala trek",
+       "link": "https://timesofindia.indiatimes.com/india/tdb-president-k-jayakumar-dies-after-collapsing-on-sabarimala-trek/articleshow/137090602.cms",
+       "publishedAt": "2026-12-28T00:47+05:30"
+      },
+      {
+       "source": "Onmanorama",
+       "title": "TDB president K Jayakumar collapses after heart attack near Sabarimala, condition critical",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVUotcWRxV3VUOFVPbVd1Nkpvd1NhdThYNkVsS2wwQmtQY1RaSTBEWmlHUTExa1YtQkkzWU5BTWJodEtKRkVyUzUxUU9VTTdnQ3pWVzcteThBeTU2Q0Vud0NUOVViWHVVNkhtbUNPeDAzMkUyWVdEN2huNkV6SEpDeDdTbV9KbU5mbW1hQ1Q4NElUQmM3T2duNUVFSS1uOGNBc3FDNjBaU1lyME1xX0s5dk9aQWc5Y21kZmF5bk5CTUc?oc=5",
+       "publishedAt": "2026-12-27T20:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+     "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Mint",
+      "NarendraModi.in",
+      "News On AIR",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-27T23:12+05:30",
+     "score": 8.18,
+     "summary": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
+     "image": "https://th-i.thgim.com/public/incoming/ih8q3h/article71862872.ece/alternates/LANDSCAPE_1200/HXUfDpJaUAAB1M-.jpeg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+       "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
+       "publishedAt": "2026-12-27T23:12+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "PM Modi calls on states to turn FTAs into export gains",
+       "link": "https://www.livemint.com/news/india/prime-minister-narendra-modi-calls-states-turn-ftas-to-export-gains-11798391044898.html",
+       "publishedAt": "2026-12-27T23:08+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "PM Modi asks states to frame district-level strategies to tap FTA opportunities",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms",
+       "publishedAt": "2026-12-27T21:01+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "PM Modi asks states to frame district-level strategies to tap FTA opportunities",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNnlqWDFlVlYxRDhlVU1FRmwtLWh3QlNEZmRyeC14aC1iTTNqc3dGdFpYMWc4TlN0ODQySk9LVktIbFhxMDI3OFNvRlpfdnY4VjNKQ2FrcHJIWUtaaUhMMlU1Vm1JWVdxX3B6T2dPQWUwdENjY3RFRHF0TlFMeHZPVkZRVG93bGgwNUlBS3ZEbEsxNVFEanBMZzJiSTBMeHN3OTNjLUNFLUluVlNuUWQyRnc4R3I2SVJPdFl0VVNuSXc2WUJTOEprRWVyeUZuSzFiYk1CVldjbUI1aks0dGFPbHU3MnFRcUltaTMtUVRZdlRUUDFRQ25zaQ?oc=5",
+       "publishedAt": "2026-12-27T21:01+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "Deccan Herald",
+      "Telegraph India",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-27T23:48+05:30",
+     "score": 6.97,
+     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-27T23:48+05:30"
+      },
+      {
+       "source": "BBC",
+       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwR3A3cWlWMXhtQk9Ra3NhbEcwNXktS25LOVpzOENzMnJnSURyM3JfcUg3UEJJNVNtSlZCNVlpMFBseHJaR1ZMNVhSUEJLRkFCcHV4NURkVG1jZWs?oc=5",
+       "publishedAt": "2026-12-27T20:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-27T19:00+05:30",
    "generatedAt": "2026-12-27T19:53+05:30",
@@ -29076,189 +29267,6 @@
        "title": "India news: Rajya Sabha approves delimitation bill after fiery debate",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5",
        "publishedAt": "2026-12-03T21:19+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-03T19:00+05:30",
-   "generatedAt": "2026-12-03T19:38+05:30",
-   "feeds": 16,
-   "headlines": 333,
-   "stories": [
-    {
-     "title": "Rajya Sabha passes Delimitation Bill with 177 votes in favour and 65 against",
-     "link": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html",
-     "source": "Mint",
-     "sources": [
-      "BBC",
-      "DW.com",
-      "Drishti IAS",
-      "Mint",
-      "NDTV",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-03T16:28+05:30",
-     "score": 8.97,
-     "summary": "The Rajya Sabha passed three bills on women’s representation and delimitation by 177 votes to 65. Amit Shah called the vote a historic step for women’s political participation. The package proposes expanding the Lok Sabha to 850 seats and state assemblies to 650.",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/03/1600x900/ANI-20261203167-0_1796290022625_fxLX_1796290027612_D9OZ_42b5703b-84b6-4f75-9c42-fd868c90ef22_iMQz.jpg",
-     "articles": [
-      {
-       "source": "Mint",
-       "title": "Rajya Sabha passes Delimitation Bill with 177 votes in favour and 65 against",
-       "link": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html",
-       "publishedAt": "2026-12-03T14:55+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Special Parliament session, LIVE: Rajya Sabha passes Delimitation Bill; House adjourned sine die",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXd5R0ZKRF8xWDREMjlRYmlzeE5yOUdWeXM1NG51S2Y4R0g4Y2M0aDVqRWdRdTVLU245blhmLV93Z2lQak1WTmh4Y2NQX29jdTNYdjlmdHlNaGJFdXlpOGNFOG1SakdUNDliTlZmd0o1MVdsWHI3VzJqV25RYmJKSkxoVExZZWFsb1NMOE9aYjUtbVpBV1lQazd4YXdtenhwTDVMdE1qVFdnZ1UtVFVoNVJidUV4Q2E0TDBOdDRyZGF0dTZ6eVlpbDQ1Wkc4Q2NxOEswME5nZ1otcFYyOXk2VEw5ZTFEbHk2?oc=5",
-       "publishedAt": "2026-12-03T16:28+05:30"
-      },
-      {
-       "source": "BBC",
-       "title": "Delimitation: Rajya Sabha passes Modi government's bills to expand parliament",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYkNOYUpHeGFYcTdWcDE1QXhWWERlbURlTG9Wc080TERpY0lkNXhKemRRVml6TVFEU1AxSHl3SDNiUkw0NF9uVGhKZ3Fsd0RscHlUZG5TQjRXS2c?oc=5",
-       "publishedAt": "2026-12-03T16:11+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 14",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjN5MHEwQUlJZmJWM3JpSGUxTTA3dVlwS1hxSEVJbEJJd2ttck5vNG04bllIMlZZaW42YVJHVWhoYUlTT25Bd1dueWRPVldMSFE1WHoxZ1RCbmlybDVuM1ltWWFXNGd1ODJpeE1MZXJuRXpwbUR4VnpvRUpmX3I3bEdUNzl4ckJMYzJFRmZDTQ?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "India Today",
-      "NDTV",
-      "Sacnilk",
-      "Telugu360",
-      "The Times of India",
-      "Youth Ki Awaaz",
-      "Zee Business"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-03T16:33+05:30",
-     "score": 8.52,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 14",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjN5MHEwQUlJZmJWM3JpSGUxTTA3dVlwS1hxSEVJbEJJd2ttck5vNG04bllIMlZZaW42YVJHVWhoYUlTT25Bd1dueWRPVldMSFE1WHoxZ1RCbmlybDVuM1ltWWFXNGd1ODJpeE1MZXJuRXpwbUR4VnpvRUpmX3I3bEdUNzl4ckJMYzJFRmZDTQ?oc=5",
-       "publishedAt": "2026-12-03T16:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"Day To Be Remembered\": PM Modi After Parliament Clears Delimitation Bill",
-     "link": "https://www.ndtv.com/india-news/day-to-be-remembered-pm-narendra-modi-after-parliament-clears-delimitation-bill-12412710#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "NarendraModi.in",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T18:10+05:30",
-     "score": 7.51,
-     "summary": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 to implement women's quota in the Lok Sabha and state assemblies was passed by the Rajya Sabha with the required two-thirds majority.",
-     "image": "https://c.ndtvimg.com/2026-12/icdidgxi7_pm-modi_650x400_02_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"Day To Be Remembered\": PM Modi After Parliament Clears Delimitation Bill",
-       "link": "https://www.ndtv.com/india-news/day-to-be-remembered-pm-narendra-modi-after-parliament-clears-delimitation-bill-12412710#publisher=newsstand",
-       "publishedAt": "2026-12-03T18:10+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'A day that'll be remembered forever!' PM after Parliament clears delimitation Bills",
-       "link": "https://timesofindia.indiatimes.com/india/a-day-thatll-be-remembered-forever-pm-modi-after-parliament-clears-delimitation-bills/articleshow/136415617.cms",
-       "publishedAt": "2026-12-03T16:52+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Historic day for women’: NDA leaders cheer after Parliament clears delimitation bills",
-       "link": "https://www.hindustantimes.com/india-news/delimitation-bill-passed-rajya-sabha-womens-reservation-constitutional-amendment-parliament-pm-modi-mallikarjun-kharge-amit-shah-rahul-gandhi-101796289371731.html",
-       "publishedAt": "2026-12-03T16:20+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'A day that'll be remembered forever!' PM Modi after Parliament clears delimitation Bills",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWdmN0Y0b3ZWdS1IdlEyTWstTGNYS1UwOFI4R0tZSWV6N0xDcGZhLTVNVml4SzZhaThweHpUNXFxM3BTczNoaG5rNFBuSldsX1c4T3RTZi1QV2xvUTJYc09rZ0pCRVZwdHpNNHFpSjJCU0xoVlExRXpYT1FEOXBEaEZHeFU3S1RfcmNscmNScl90SVpfYzBwel9BcUpjTVJuUmFtbGEwVXFBWkVIcHBLQ0gyY2xoNUlVRi02Z1RzV25kQ2JpN214TlB0RWVfNUlfMTByNlJ2ZHFfdzF2TFY2LTVWVWdzaUdE?oc=5",
-       "publishedAt": "2026-12-03T16:52+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Kattmullah' row in RS as Amit Shah targets Congress over Shah Bano, triple talaq",
-     "link": "https://timesofindia.indiatimes.com/india/kattmullah-uproar-in-rajya-sabha-as-amit-shah-targets-congress-over-shah-bano-case-triple-talaq/articleshow/136411668.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T15:08+05:30",
-     "score": 7.0,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136411951,imgsize-130902.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Kattmullah' row in RS as Amit Shah targets Congress over Shah Bano, triple talaq",
-       "link": "https://timesofindia.indiatimes.com/india/kattmullah-uproar-in-rajya-sabha-as-amit-shah-targets-congress-over-shah-bano-case-triple-talaq/articleshow/136411668.cms",
-       "publishedAt": "2026-12-03T15:08+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "‘Kattmullah’: Uproar in Rajya Sabha as Amit Shah targets Congress over Shah Bano case, triple talaq",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRWxvdWxSSlRRUXFmN0JnR1EzajZlTk9Rbzl5MjdCbFo2c3pnOUhER21hTlpCZlo2N3l0dGEyMmdrNGJxRWtXMEg3WnZYWWxCclNKUU1pcUtvSUo2QUVFLVQwTEdsUEt6NnRrMlA2WGRuMU8tbGlxVnc3VGkzRXVlSlFKMmdjanVXS3pTOXNYU2RGUmFMWmEwNmZ3aXVDcHk0Z3BIX2xNU05LaTc1UGNFRFlzYVNsd1lSdUFHX09HMmowWkpUOF9tbEEtZVZpUUlVUVdxaXo5a1ptUnFkOVFJclVaVnJPWVVGb1RpVjlNZEVXM3RkMmc?oc=5",
-       "publishedAt": "2026-12-03T15:08+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Why drag patriotism into it?' Ashwin slams Gambhir; says India coach 'crossed line'",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-drag-patriotism-into-it-ashwin-hits-out-at-gautam-gambhir-says-india-coach-crossed-line/articleshow/136410747.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Telegraph India",
-      "The Indian Express",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T14:51+05:30",
-     "score": 6.7,
-     "summary": "\"Why is it that if you don't pick someone, don't win the match, or if someone asks why this player wasn't picked, you then have to start talking about patriotism? What does that have to do with patriotism?\" Ashwin said on his YouTube channel.",
-     "image": "https://static.toiimg.com/photo/msid-136411328,imgsize-109604.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Why drag patriotism into it?' Ashwin slams Gambhir; says India coach 'crossed line'",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-drag-patriotism-into-it-ashwin-hits-out-at-gautam-gambhir-says-india-coach-crossed-line/articleshow/136410747.cms",
-       "publishedAt": "2026-12-03T14:51+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Why drag patriotism into it?' Ashwin hits out at Gautam Gambhir; says India coach 'crossed line'",
-       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSWFGRUdMS0tZWkV3endyWlpJOXRNMC1pczhIdmR1d0FTWmR3NGpaMV9KcElGdVRkb1JTeE1oTzBscTZOQ2Rhc1R5UXRaQ21Pb1R5V0lBNVptZnIyRnJpSUc4ZmYwMDk2WTNobnZXQ2NGUDQyckhaZmU1bC1JbFMzeUpoSmtxRDhFeUY3ZWhRcFREamZTdVc3ekl2aV8yb1BhNWdnWlVIVHNJSFRQUXdYUHk5aXlHMFJXdUM3MUFBbTNWQ0MxSEsxcEJmdDhjMEd1TlFQSXRKajZ0dlE5cGpDMWROMW5iREE4ZGhXa1l1b08ybzhkZUdJT0NKZEtody15M25z?oc=5",
-       "publishedAt": "2026-12-03T14:51+05:30"
       }
      ]
     }
