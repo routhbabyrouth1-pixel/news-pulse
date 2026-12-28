@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-28T05:10+05:30",
+ "updated": "2026-12-28T11:27+05:30",
  "hours": [
+  {
+   "hour": "2026-12-28T11:00+05:30",
+   "generatedAt": "2026-12-28T11:27+05:30",
+   "feeds": 16,
+   "headlines": 238,
+   "stories": [
+    {
+     "title": "Sheikh Hasina To Fly To India-Bangladesh Border, Cross Over With 300 Party Workers",
+     "link": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Daily Star",
+      "The Economic Times",
+      "The Indian Express",
+      "The New Indian Express"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-28T11:23+05:30",
+     "score": 10.49,
+     "summary": "Awami League leaders and supporters have gathered at Akankha More in Kolkata to board transport to Petrapole, where they plan to cross into Benapole, Bangladesh, on foot.",
+     "image": "https://c.ndtvimg.com/2026-12/p8li1v6ot_sheikh-hasina_625x300_26_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Sheikh Hasina To Fly To India-Bangladesh Border, Cross Over With 300 Party Workers",
+       "link": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
+       "publishedAt": "2026-12-28T10:32+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Hasina’s return turns bloody in Bangladesh",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/as-hasina-plans-return-two-awami-league-student-activists-dead-in-clash-with-bnp/articleshow/137096032.cms",
+       "publishedAt": "2026-12-28T09:08+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+       "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+       "publishedAt": "2026-12-28T07:30+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Sheikh Hasina Bangladesh Return News Live: Sheikh Hasina arrives at Bangladesh border, PM Tarique Rahman calls all-party meet",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzhlb1dScEhaOUdzNThoMXJaVVJ2aTdXSm9uOWltVXBUQlR5czI3eWpiaHZ3TE9HS0d0VG05RW9lWjFJajRuRlpNbzNzTDFodTN0ckU3UFlDNnA2T1NfU1FweGlkTFRpWjhzWnFkWnNJdHExNzlhZlJUcGtuN284WlVMcklOZ0ZIUWR1clBjem0zbmFTNW10U0tkYzVPV3RzX3MwaVRodVFuVFlsSnAybWloMGU5M2tGcG5rdWRn0gHEAUFVX3lxTE00RjBmRDFVVEZpU0dLOXBrS0ljSkhnQ3ptUVRmLXdLZ09ZVUZHeF9IdnRoWHJlT0M2ZWZYY1hUX2p1YkpGTm9HakJtMjN5U1Z0Qm50dS1lQWw2TFJWb05iYV9jTnRPdVRUdHQ5MUU1bnlucHVLbEFJUnNCMnJiamhrUDFkZFhTQS1GNHNpcUFndV9ldDh0OUxaeUg1YnUzdDZ4UnluYjF5UFJtRDAzQWNaTF9oWFNoc0NxVzJOMjB0aFpXOVE?oc=5",
+       "publishedAt": "2026-12-28T11:23+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Gemini Horoscope Today: December 28, 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YblhsSVBPNk1VNkgwT3FJc2xfdG5hYUtocWVrSVVLUWxUMzhWRWM5V1owbGxCZ0xsTEpocWduVjR3ZWJtMldZZk5kcmZxdWNEaVItRzhLd2dSdWxWM0s1WDVEUzJkTEcwRmVFRW1Qd3UtaWxlaDFn?oc=5",
+     "source": "Vogue India",
+     "sources": [
+      "Astrosofa",
+      "Business Today",
+      "Hindustan Times",
+      "Mid-Day",
+      "The Economic Times",
+      "The Times of India",
+      "Vogue India",
+      "Yahoo",
+      "iDiva"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2026-12-28T05:50+05:30",
+     "score": 9.13,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Vogue India",
+       "title": "Gemini Horoscope Today: December 28, 2026",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YblhsSVBPNk1VNkgwT3FJc2xfdG5hYUtocWVrSVVLUWxUMzhWRWM5V1owbGxCZ0xsTEpocWduVjR3ZWJtMldZZk5kcmZxdWNEaVItRzhLd2dSdWxWM0s1WDVEUzJkTEcwRmVFRW1Qd3UtaWxlaDFn?oc=5",
+       "publishedAt": "2026-12-28T05:50+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'King' box office day 4: SRK starrer headed for Rs 350 crore worldwide",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-shah-rukh-khan-starrer-grosses-rs-200-crore-india-headed-for-rs-350-crore-worldwide-in-debut-weekend/articleshow/137093689.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Chronicle",
+      "MensXP",
+      "Sacnilk",
+      "Telugu Filmnagar",
+      "TeluguOne",
+      "The Economic Times",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-28T09:03+05:30",
+     "score": 8.75,
+     "summary": "King crossed Rs 200 crore in India gross across four days, according to box-office estimates. Sunday brought Rs 36.75 crore net, raising India’s total net collection to Rs 168.30 crore. Hindi earned Rs 36.25 crore; Telugu and Tamil contributed Rs 35 lakh and 15 lakh. Day 4 overseas earnings added Rs 25 crore, taking overseas gross to Rs 125 crore. Worldwide gross reached Rs 326.",
+     "image": "https://static.toiimg.com/photo/msid-137093969,imgsize-216398.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'King' box office day 4: SRK starrer headed for Rs 350 crore worldwide",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-shah-rukh-khan-starrer-grosses-rs-200-crore-india-headed-for-rs-350-crore-worldwide-in-debut-weekend/articleshow/137093689.cms",
+       "publishedAt": "2026-12-28T06:11+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Dada Box Office Collection Day 5",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BcXNKM1Z6eEEwSk81aUdxVkZvU2lWOVJYWVIyaXJyNTdta3pDQUwwLVEwZW1SSmhabVRibXFrQlJ4Qmc0c1RDbDlOWkVBdlZibE9zMDBhcmRkc2VHUlhOV3Z6M25hUWlZdGFyOGd3MXNpeXc4dUNXSGpqRQ?oc=5",
+       "publishedAt": "2026-12-28T09:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "AP News",
+      "BBC",
+      "BBC News",
+      "Reuters",
+      "The Hindu",
+      "WSJ"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-28T10:22+05:30",
+     "score": 7.57,
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-28T10:22+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlpnOW5naUgwaG1hcEE3OHhjN3QtRXBCaTg1NVhISjJBd2VlMUlVcHpHQXdPSkJkWVNtZXpRdFZUUmlub2VwRGgzeVZTZ2FIZUNxVjdKcVNvZENzSjhXNzRabHRreEkzaG1SUmVuNWVMQk9CbXhSVWlOMkFoVE9hcExLc0JSYzVCRkRMUE9mMEx2YVVkb1VmN3lVWWV3QUJ5UGZfMy1SNndhT09peEdFVUVhOUVHRmYyTDlwd2c5WFh5T2oweTBfcEF0UkrSAdMBQVVfeXFMTlhDRGR0Tmc1UUZlNTF0LTV1MFNuZENfOUJMcjRvbm4wOXVoU09xRkpJM3NSUGtndElIUDJVZFU0SWtlRUdvUG1nRW5WTjN0S3duMDdYU0RXZXloc2gzX0xZTVZVLXJEUXJ1TmJIZzhnUHpkUGg5Tm90OHkwVTRjMEJadUY0YUxtZG05ck1ISXdxNWlXUTRmWmxERG5Dbi1nREhLdXowUlQ1R3BlODRHLTZYWFNOMkxOSnNQbV8tbWhGOUx1UFdRMWU4VEJ5VHI1M3lPbw?oc=5",
+       "publishedAt": "2026-12-28T06:51+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Foreign Outflows",
+     "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-28-december-oil-prices-12519520#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "BusinessLine",
+      "Livemint",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-28T09:18+05:30",
+     "score": 7.14,
+     "summary": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude futures fell to $89.98 a barrel, while US WTI crude was at $80.25 a barrel.",
+     "image": "https://c.ndtvimg.com/2026-12/jv715btnr_share-market_625x300_28_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Foreign Outflows",
+       "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-28-december-oil-prices-12519520#publisher=newsstand",
+       "publishedAt": "2026-12-28T09:18+05:30"
+      },
+      {
+       "source": "Livemint",
+       "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUQzSUx2bEVfV0NuOXJQT2ZtM0owaGhHM0dyUERqUDctc2NadkdkbzJSUmZkSUJMZkVJS2wyd0FqVlh6ZjM0TkFCc1RfVVRHek9Ld2ZyYUJfbi1udEI5aDNRSF9zd2RadjMzcS1FRF9aYTh3V0NKUDloRTZya1NuTWlhcDFkTnp6UC1nZEFaVjRhcURmSnIxeDBFYjA3b3lfVG5WRk9BeV9jUmFVWUlwSnJqM1hJT2dsc1RJRXZvVWJMc2pDU1EtY2JlVEh6YmFWT2I3QmUtcHRlZUlWWWlxT2ZDZUZMMDQ1UVZGVC1PU3RwLWwyVzNBZ2U0WFdUNnpLOHVoc9IBigJBVV95cUxNQmpqYUx5Y283YThHbFVFeUtWYnZXMUJpNWVZYmZlUzIxeS10enVzWmhwZTRLUmJGX2xraVpfTldoVDdQcXBJN0lBN3hlN1lyVG9GLXowLTE1bDFGLVBvZW1iZ0Z0ZDRPRmROaTdySnQ2dEV1RDhhRXM3R0oycl92d1dqV3JBSDRLTEZoS2w2R09DdjBKRmdkanJ0QUJaYzA3UVotUWhjb1JMY3JzZEZpTXNNTVZLb05oeExKbzlNUV9jMnQzMzlxSkJVY0pQUThmZmROQTh2NkdYZWw0NlFkVUFYMzhWU3BCSU5pUU1JZW1LQWQ2eloxR2RCTmpNNXplLTFTUVVOMmwtUQ?oc=5",
+       "publishedAt": "2026-12-28T06:51+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-28T05:00+05:30",
    "generatedAt": "2026-12-28T05:10+05:30",
@@ -29103,167 +29283,6 @@
        "title": "‘Say with regret, he is not a Muslim’: Farooq Abdullah’s delimitation attack on Owaisi",
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ2NxOHdBWnJqZjhqbFBpQTRqMmJFaHZCaXhkVmh1TUFzOG9SR2tiSlR1T0tLaE8yWTVXWXBiaTlsYXJYWE5zZV9rTC1lMGVUWUtnZU5ITHplQTZaYXk1V3ZTaTlrQ0FoVldDU1M2R0djN2NzeE5PanQwaW1QU1p4QnJ0SlBhOEdidXRESGlhaFhycW1xd3M3U0c0R3NOdmlEUVNkMFZNWnNHYkVXcTgzM2RxVnp5bmtwanp2MXpLeFlwS2szQzZpempRQVNza1BSLTlYTEY0dTREZw?oc=5",
        "publishedAt": "2026-12-04T00:16+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T00:00+05:30",
-   "generatedAt": "2026-12-04T00:27+05:30",
-   "feeds": 16,
-   "headlines": 295,
-   "stories": [
-    {
-     "title": "Gunmaaster G9 Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "India Today",
-      "Inshorts",
-      "Lensmen Reviews",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 15,
-     "publishedAt": "2026-12-03T23:30+05:30",
-     "score": 16.05,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
-       "publishedAt": "2026-12-03T23:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Loss-Making SpiceJet Did Not Operate Any Scheduled Flight Today: Report",
-     "link": "https://www.ndtv.com/india-news/loss-making-spicejet-did-not-operate-any-scheduled-flight-today-report-12414226#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BusinessLine",
-      "NDTV",
-      "NDTV Profit",
-      "Telegraph India",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-03T22:26+05:30",
-     "score": 7.88,
-     "summary": "It could not be immediately ascertained whether the airline has temporarily suspended scheduled operations.",
-     "image": "https://c.ndtvimg.com/2026-11/lt6lm0c_spicejet_625x300_13_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Loss-Making SpiceJet Did Not Operate Any Scheduled Flight Today: Report",
-       "link": "https://www.ndtv.com/india-news/loss-making-spicejet-did-not-operate-any-scheduled-flight-today-report-12414226#publisher=newsstand",
-       "publishedAt": "2026-12-03T22:26+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "End of runway? No scheduled flight of SpiceJet for over 24 hours",
-       "link": "https://timesofindia.indiatimes.com/business/india-business/end-of-runway-no-scheduled-flight-of-spicejet-for-over-24-hours/articleshow/136424826.cms",
-       "publishedAt": "2026-12-03T20:50+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "End of runway? No scheduled flight of SpiceJet for over 24 hours",
-       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEk3QXBoNFdGVF83czN1M1ljTlZvQy1vNVZiaUFncndFRHdNUjZ0c0tYYkUzcy01c0V4MlJCMVhqVENoSU51bVZ0QVFpQjZqdHdFMzZ5Wl9EZndzQktQODZhM0VFejNQU21wbFBTbmNlZWIzckNYbUxfd3hsanJtSm1wV2N6N2I2blNydDRRZmlRWjVjeEVac3lSbjBWSEg3VEJMdU8zUEo2bTRzUVNncDFCMVdVSlVidG9Wbi1UbHhyNGdZLVd4cHpqSUNSTXVVejVsUU41dnhqWmFtdjNIZEtwRQ?oc=5",
-       "publishedAt": "2026-12-03T20:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Telegraph India",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T23:10+05:30",
-     "score": 7.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
-       "publishedAt": "2026-12-03T23:10+05:30"
-      }
-     ]
-    },
-    {
-     "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "IPL",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-03T21:28+05:30",
-     "score": 7.25,
-     "summary": "A total of 282 players will participate in the IPL 2027 auction scheduled for December 16 in Goa. The player list includes 208 Indian players and 74 overseas players, with 66 slots available. Among the players, 12 are capped Indians, while 196 are uncapped Indians. Additionally, 25 players have registered at the highest reserve price of Rs 2 crore.",
-     "image": "https://static.toiimg.com/photo/msid-136426368,imgsize-71863.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "IPL 2027 auction: Complete list of players, set-wise breakdown and base prices",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-complete-list-of-players-set-wise-breakdown-and-base-prices/articleshow/136425711.cms",
-       "publishedAt": "2026-12-03T21:28+05:30"
-      },
-      {
-       "source": "IPL",
-       "title": "TATA IPL 2027 Player Auction List Announced",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaURwRlg3U0xrUEdJTDZEYjlNV1lpV3NoMHp0WHUtd3lUeUk1VmpSZW9jazlTMnFLQ2lvcHExM0Fzdkp3YjJpb20zVHhMZW5IY19iWnkxOXFSdmFITXUyUWVQMy1BVEV6aXdQcG5ZS2xaS0ZaNmZMSVFsTUxKSWpQVEdoc1Radw?oc=5",
-       "publishedAt": "2026-12-03T20:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang testimony live updates: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
-     "source": "The Indian Express",
-     "sources": [
-      "Bloomberg",
-      "The Economist",
-      "The Hindu",
-      "The Indian Express",
-      "The New York Times"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T22:51+05:30",
-     "score": 7.23,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Jensen Huang testimony live updates: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZGS1cwaWdPLUpGeFdLMzJrSUhvUFdZVUlxaklqMWJSa1FvY0J6LXdtd2ZaYlZoZmx0dDdNRE03MjJqU3Q3RndFRms4ZmNLcHZrRjFmRVhVQ1FINzdrUFpzaWZYRldvSXR3VzB2bkV2blk2Qmt1M2FWS1R1VzV1Y3p4ZXJPR0dYSkdqNE5VSEhmUGcyZi1JaERyX2pCeWJBaldJQ0FCX2lFUDFpU2VlOFhxNXJCMmJRNmZBMnlXRDHSAccBQVVfeXFMTkZZQlhmVl9BZTNaODZXcmRwVGlJcExfaWF6dXkzZnV4amJ0WmdWdU5Kd2QxSEp5NWV0aGZFUnVHZEYxZWJ0bk81NDM3ald3Um83dGxpeVNHYXFLSUwxbzJqRDNLY3BubFU4b05vMEVSNTY1TlhqLWRHU21zSnJLcWRRVWh6TjRkWUFBeTJ1Y250dDhzSkFGUHNycU1RZm9XVkktSFBPeWFpWmtfWGgzVGcwMUpiRTRRLVBfSW5Eb3Zpa0dJZkZNbw?oc=5",
-       "publishedAt": "2026-12-03T22:51+05:30"
       }
      ]
     }
