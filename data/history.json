@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-28T11:27+05:30",
+ "updated": "2026-12-28T21:45+05:30",
  "hours": [
+  {
+   "hour": "2026-12-28T21:00+05:30",
+   "generatedAt": "2026-12-28T21:45+05:30",
+   "feeds": 10,
+   "headlines": 301,
+   "stories": [
+    {
+     "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+     "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 4,
+     "publishedAt": "2026-12-28T21:23+05:30",
+     "score": 4.94,
+     "summary": "This turn of developments is deeply concerning and has serious implications for peace and stability in the region, the MEA said in a brief statement",
+     "image": "https://th-i.thgim.com/public/incoming/jeooa8/article71866083.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+       "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+       "publishedAt": "2026-12-28T21:23+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US launches strike on Cuba: What we know",
+       "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+       "publishedAt": "2026-12-28T20:52+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "‘Deeply concerning’: India calls for restraint, dialogue after US strikes against Cuba",
+       "link": "https://indianexpress.com/article/india/india-calls-for-restraint-dialogue-after-us-strikes-cuba-havana-port-mea-11024523/",
+       "publishedAt": "2026-12-28T19:29+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "US-Cuba Tensions Live Updates: India Calls For 'Restraint, Respect For Sovereignty' After US Strikes Cuba",
+       "link": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand",
+       "publishedAt": "2026-12-28T19:08+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Why has the US launched an attack on Cuba?",
+     "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC News",
+      "The Guardian",
+      "The Indian Express"
+     ],
+     "sourceCount": 4,
+     "publishedAt": "2026-12-28T19:49+05:30",
+     "score": 4.68,
+     "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Why has the US launched an attack on Cuba?",
+       "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-28T19:49+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
+       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+       "publishedAt": "2026-12-28T19:21+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "Russia hits out at US for Cuba attack, says ‘violates international law’",
+       "link": "https://indianexpress.com/article/world/united-states-attacks-cuba-russia-violates-international-law-yuri-ushakov-pete-hegseth-11024444/",
+       "publishedAt": "2026-12-28T18:56+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "World reacts to US military attack on Cuba",
+       "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+       "publishedAt": "2026-12-28T17:13+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sparks fly in Lok Sabha over Rahul’s ‘Adivasi vs Vanvasi’ barbs, BJP hits back",
+     "link": "https://indianexpress.com/article/political-pulse/rahul-gandhi-adivasi-vs-vanvasi-remark-sparks-lok-sabha-uproar-and-opposition-walkout-tribal-rights-debate-11024599/",
+     "source": "The Indian Express",
+     "sources": [
+      "The Economic Times",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 3,
+     "publishedAt": "2026-12-28T20:30+05:30",
+     "score": 3.79,
+     "summary": "",
+     "image": "https://images.indianexpress.com/2026/12/rahul-gandhi-3-1.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Sparks fly in Lok Sabha over Rahul’s ‘Adivasi vs Vanvasi’ barbs, BJP hits back",
+       "link": "https://indianexpress.com/article/political-pulse/rahul-gandhi-adivasi-vs-vanvasi-remark-sparks-lok-sabha-uproar-and-opposition-walkout-tribal-rights-debate-11024599/",
+       "publishedAt": "2026-12-28T20:30+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Rahul Gandhi's 'adivasi vs vanvasi' remark sparks uproar in Lok Sabha; Rijiju hits back",
+       "link": "https://timesofindia.indiatimes.com/india/rahul-gandhi-adivasi-vs-vanvasi-remark-spark-uproar-in-lok-sabha-rijiju-hits-back/articleshow/137108780.cms",
+       "publishedAt": "2026-12-28T17:35+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Rahul’s ‘Adivasi vs Vanvasi’ remark sparks LS uproar",
+       "link": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhis-adivasi-vs-vanvasi-remarks-spark-uproar-in-lok-sabha-during-tribal-rights-debate/articleshow/137108362.cms",
+       "publishedAt": "2026-12-28T16:57+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
+     "link": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
+     "source": "The Indian Express",
+     "sources": [
+      "BBC News",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 3,
+     "publishedAt": "2026-12-28T19:54+05:30",
+     "score": 3.69,
+     "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+     "image": "https://images.indianexpress.com/2026/12/sheikh-hasina-4.jpg",
+     "articles": [
+      {
+       "source": "The Indian Express",
+       "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
+       "link": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
+       "publishedAt": "2026-12-28T19:54+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Sheikh Hasina staged a sinister drama, can only be extradited: Bangladesh",
+       "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-staged-a-sinister-drama-can-only-be-extradited-bangladesh/articleshow/137110894.cms",
+       "publishedAt": "2026-12-28T18:15+05:30"
+      },
+      {
+       "source": "BBC News",
+       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+       "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-28T16:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Winter Session of Parliament Day 5 LIVE: Rajya Sabha passes Railways (Amendment) Bill; Ashwini Vaishnaw says, 'there is no question of privatisation of railways'",
+     "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+     "source": "The Hindu",
+     "sources": [
+      "The Economic Times",
+      "The Hindu"
+     ],
+     "sourceCount": 2,
+     "publishedAt": "2026-12-28T21:37+05:30",
+     "score": 2.98,
+     "summary": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Winter Session of Parliament Day 5 LIVE: Rajya Sabha passes Railways (Amendment) Bill; Ashwini Vaishnaw says, 'there is no question of privatisation of railways'",
+       "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+       "publishedAt": "2026-12-28T21:37+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Rajya Sabha passes Railways (Amendment) Bill",
+       "link": "https://economictimes.indiatimes.com/industry/transportation/railways/rajya-sabha-passes-railways-amendment-bill-to-strengthen-passenger-safety-enable-high-speed-trains/articleshow/137114353.cms",
+       "publishedAt": "2026-12-28T20:24+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-28T11:00+05:30",
    "generatedAt": "2026-12-28T11:27+05:30",
@@ -29136,153 +29326,6 @@
        "title": "Iron Man Game Trailer Out: Marvel Reveals First Look, 2027 Release Confirmed",
        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWG56V3ZINEdXZkRYbS1ScmpUc1VWSDVyb0JSMFlmMGl5TzRHczR0WHZnQlp4aE1mMlQ4Nm5QQnlBekFEellxMWRDOVBvdmx1SUlDR2FvTXZoN2lfMDd5YmZHQ1gzR3JYeXNlbnlvNmhzeThSa0FhOTRiZHhSY0E2VHJGTXlVUHkxeGN6YjRjWEp4Vkp2YlhUenplbzRROVR1WFFZU05Nb0s5ZzN2eEk3UGpwQ2dETDd0aDVNTnUzWDAtUQ?oc=5",
        "publishedAt": "2026-12-03T23:46+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T02:00+05:30",
-   "generatedAt": "2026-12-04T02:32+05:30",
-   "feeds": 15,
-   "headlines": 259,
-   "stories": [
-    {
-     "title": "Gunmaaster G9 Box Office Collection Day 7",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "India Today",
-      "Inshorts",
-      "Lensmen Reviews",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 14,
-     "publishedAt": "2026-12-03T23:30+05:30",
-     "score": 14.71,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 7",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
-       "publishedAt": "2026-12-03T23:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang Shares When He Began Having Sex With Alice Huang",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFdYU1FGN1dlaV9ScXRmZzhpMHNFcDNnWWpLNXdqUnYxTl9POXdtQmdvelpUb0lnV1lpS3k3aXg5cy1rejNXeG5zdzZjMF9ZbDlMRUtaaG9mLVBEb0JWTHJzb3I3UTRKUzIxQ1dLemJtVVdZcHBNRnk4SGh0LVh4SzJCRzA0Nnd2OGRmeg?oc=5",
-     "source": "Business Insider",
-     "sources": [
-      "Al Jazeera",
-      "Bloomberg",
-      "Business Insider",
-      "Inc.com",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T22:39+05:30",
-     "score": 6.85,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Business Insider",
-       "title": "Jensen Huang Shares When He Began Having Sex With Alice Huang",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFdYU1FGN1dlaV9ScXRmZzhpMHNFcDNnWWpLNXdqUnYxTl9POXdtQmdvelpUb0lnV1lpS3k3aXg5cy1rejNXeG5zdzZjMF9ZbDlMRUtaaG9mLVBEb0JWTHJzb3I3UTRKUzIxQ1dLemJtVVdZcHBNRnk4SGh0LVh4SzJCRzA0Nnd2OGRmeg?oc=5",
-       "publishedAt": "2026-12-03T22:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Telegraph India",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T22:30+05:30",
-     "score": 6.83,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5",
-       "publishedAt": "2026-12-03T22:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Meta Weighs a Phone as Muse AI Pulls Shelved Hardware Off the Shelf",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yd2JwX3U1ODhsWkNyNmxkb1RfS3M4RzNSTFJNbnlQeEhVNzRscmpfOTI3b1UwY01scllLeDNibGZtdkMwdVd5WE5qOFd4bHpBUWZNR3ZJVXBvZGpTRVhhbUxFWWtsMTBLX3lfNkZ1cDlyOGZrOHc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "Bloomberg",
-      "CNBC",
-      "Deccan Herald",
-      "The Economic Times"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-03T22:25+05:30",
-     "score": 6.81,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Meta Weighs a Phone as Muse AI Pulls Shelved Hardware Off the Shelf",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yd2JwX3U1ODhsWkNyNmxkb1RfS3M4RzNSTFJNbnlQeEhVNzRscmpfOTI3b1UwY01scllLeDNibGZtdkMwdVd5WE5qOFd4bHpBUWZNR3ZJVXBvZGpTRVhhbUxFWWtsMTBLX3lfNkZ1cDlyOGZrOHc?oc=5",
-       "publishedAt": "2026-12-03T22:25+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Farooq Abdullah calls Engineer Rashid BJP’s spy in Tihar, Owaisi a non-Muslim",
-     "link": "https://timesofindia.indiatimes.com/india/farooq-abdullah-calls-engineer-rashid-bjps-spy-in-tihar-owaisi-a-non-muslim/articleshow/136433310.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV",
-      "Rising Kashmir",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T00:50+05:30",
-     "score": 6.8,
-     "summary": "National Conference chief Farooq Abdullah called Baramulla MP Engineer Rashid a “BJP spy in Tihar jail” after records showed he switched his vote from ‘No’ to ‘Yes’ on the delimitation Bill. He also accused AIMIM chief Asaduddin Owaisi of betraying Muslims for abstaining. Rashid's party rejected the allegations and questioned NC's past ties with BJP.",
-     "image": "https://static.toiimg.com/photo/msid-136433343,imgsize-1003251.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Farooq Abdullah calls Engineer Rashid BJP’s spy in Tihar, Owaisi a non-Muslim",
-       "link": "https://timesofindia.indiatimes.com/india/farooq-abdullah-calls-engineer-rashid-bjps-spy-in-tihar-owaisi-a-non-muslim/articleshow/136433310.cms",
-       "publishedAt": "2026-12-04T00:50+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "‘Say with regret, he is not a Muslim’: Farooq Abdullah’s delimitation attack on Owaisi",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ2NxOHdBWnJqZjhqbFBpQTRqMmJFaHZCaXhkVmh1TUFzOG9SR2tiSlR1T0tLaE8yWTVXWXBiaTlsYXJYWE5zZV9rTC1lMGVUWUtnZU5ITHplQTZaYXk1V3ZTaTlrQ0FoVldDU1M2R0djN2NzeE5PanQwaW1QU1p4QnJ0SlBhOEdidXRESGlhaFhycW1xd3M3U0c0R3NOdmlEUVNkMFZNWnNHYkVXcTgzM2RxVnp5bmtwanp2MXpLeFlwS2szQzZpempRQVNza1BSLTlYTEY0dTREZw?oc=5",
-       "publishedAt": "2026-12-04T00:16+05:30"
       }
      ]
     }
