@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-29T06:26+05:30",
+ "updated": "2026-12-29T13:34+05:30",
  "hours": [
+  {
+   "hour": "2026-12-29T13:00+05:30",
+   "generatedAt": "2026-12-29T13:34+05:30",
+   "feeds": 16,
+   "headlines": 285,
+   "stories": [
+    {
+     "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers",
+     "link": "https://www.ndtv.com/world-news/sailor-killed-in-drone-attack-on-vessel-carrying-17-indian-seafarers-12524483#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "News18",
+      "Reuters",
+      "Swarajya",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-29T11:25+05:30",
+     "score": 8.02,
+     "summary": "The vessel was subsequently diverted to Khor Fakkan in the United Arab Emirates, and according to Sonowal, arrangements are underway to repatriate Fernando's remains to India.",
+     "image": "https://c.ndtvimg.com/2026-12/755md15xm_ship_625x300_29_December_26.jpg",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers",
+       "link": "https://www.ndtv.com/world-news/sailor-killed-in-drone-attack-on-vessel-carrying-17-indian-seafarers-12524483#publisher=newsstand",
+       "publishedAt": "2026-12-29T11:25+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
+       "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+       "publishedAt": "2026-12-29T11:19+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Indian seafarer killed after drone attack on vessel near UAE",
+       "link": "https://timesofindia.indiatimes.com/india/indian-seafarer-killed-after-drone-attack-on-vessel-near-uae/articleshow/137127831.cms",
+       "publishedAt": "2026-12-29T10:14+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "Indian seafarer killed in drone attack on vessel off UAE coast; 16 others on board",
+       "link": "https://www.hindustantimes.com/india-news/indian-seafarer-killed-in-drone-attack-on-vessel-off-uae-coast-16-others-on-board-101798518476159.html",
+       "publishedAt": "2026-12-29T09:58+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tamil Nadu declares drought in all 38 districts, CM Vijay announces  ₹6,000 crore relief package",
+     "link": "https://www.hindustantimes.com/india-news/tamil-nadu-declares-drought-in-all-38-districts-cm-vijay-announces-rs-6-000-crore-relief-package-101798526413988.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Deccan Chronicle",
+      "Hindustan Times",
+      "The Hindu",
+      "The Indian Express",
+      "The New Indian Express",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-29T12:17+05:30",
+     "score": 7.28,
+     "summary": "₹3,000 crore has been earmarked for drought crop relief and drinking water works, and ₹3,000 crore for rural employment schemes.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/ANI-20261217146-0_1798526587441_p79T_1798526611761_yHl9_8eb158e7-ae2e-4909-93bb-612ce4b3c10b_QZ7V.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Tamil Nadu declares drought in all 38 districts, CM Vijay announces  ₹6,000 crore relief package",
+       "link": "https://www.hindustantimes.com/india-news/tamil-nadu-declares-drought-in-all-38-districts-cm-vijay-announces-rs-6-000-crore-relief-package-101798526413988.html",
+       "publishedAt": "2026-12-29T12:17+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "Tamil Nadu govt. declares entire State drought-affected",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+       "publishedAt": "2026-12-29T11:21+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEMtWmhkMjRSNUQxc2RrX1d1THJBVC1ZMkpQSWlTUGZrYlZuZDNyMTB0TWlfQ3lGanJ0MlUwWWZFZEpJZ2o1MkFyTk9GMndCblZOZThpWjZQMDVKYjJQRk5GdDRJLTYxYktxUURpVUlOMEcyS2xySGdfSHRKTk1CcWNMdVk4Nkg2Tkx3T2g0X3Fhand5Q0ljWTBMZElqOEZwR0xQbW1CaUxRNjN1YS0wZXJLZ3hSYl9JX2pUamF4TXFxbVlVQWhjTnQzVHk1WlFYdm4xazVR0gHcAUFVX3lxTFBJRGpkSjczSHItWHVrYzhCLVl1eWlST2hvQWhsOUx0M1RPa1BpUkV5NnVMQU9rVUhOYWlQNE5aTElGcjdnUjh0X21RZWdvSml1ZW42bkJlb3pCQk01MUEzWHZEdi1fQWFkdURNajlCOEZxS0hNSFplcy1TanpCVHpTUHlMQmlwT0t2ZHc0SklQeUpWNVgyaFZ3NTJRQ0JRcmktTUhaSThSMUtaOGRtazlBVm1XRWtLeHFidzhZX1JQUzJwVVBuTWoyZmV0aTl4YXNraTVQejRpQjU0OFg?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "Alt News",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "TheWire.in"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-29T11:03+05:30",
+     "score": 7.08,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEMtWmhkMjRSNUQxc2RrX1d1THJBVC1ZMkpQSWlTUGZrYlZuZDNyMTB0TWlfQ3lGanJ0MlUwWWZFZEpJZ2o1MkFyTk9GMndCblZOZThpWjZQMDVKYjJQRk5GdDRJLTYxYktxUURpVUlOMEcyS2xySGdfSHRKTk1CcWNMdVk4Nkg2Tkx3T2g0X3Fhand5Q0ljWTBMZElqOEZwR0xQbW1CaUxRNjN1YS0wZXJLZ3hSYl9JX2pUamF4TXFxbVlVQWhjTnQzVHk1WlFYdm4xazVR0gHcAUFVX3lxTFBJRGpkSjczSHItWHVrYzhCLVl1eWlST2hvQWhsOUx0M1RPa1BpUkV5NnVMQU9rVUhOYWlQNE5aTElGcjdnUjh0X21RZWdvSml1ZW42bkJlb3pCQk01MUEzWHZEdi1fQWFkdURNajlCOEZxS0hNSFplcy1TanpCVHpTUHlMQmlwT0t2ZHc0SklQeUpWNVgyaFZ3NTJRQ0JRcmktTUhaSThSMUtaOGRtazlBVm1XRWtLeHFidzhZX1JQUzJwVVBuTWoyZmV0aTl4YXNraTVQejRpQjU0OFg?oc=5",
+       "publishedAt": "2026-12-29T11:03+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Vaibhav Sooryavanshi's Rs 1.10 crore IPL salary 'can't be fair': Bhogle to IPL",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/vaibhav-sooryavanshis-rs-1-10-crore-ipl-salary-cant-be-fair-harsha-bhogles-big-message-to-ipl/articleshow/137128597.cms",
+     "source": "Times of India",
+     "sources": [
+      "CricTracker",
+      "NDTV Sports",
+      "Oherald",
+      "The Times of India",
+      "Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-29T11:00+05:30",
+     "score": 7.07,
+     "summary": "Rajasthan Royals signed Vaibhav Sooryavanshi for Rs 1.1 crore at the IPL 2025 mega auction, when he was just 13. The franchise has continued to retain him at the same price for the next two seasons.",
+     "image": "https://static.toiimg.com/photo/msid-137128705,imgsize-35670.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Vaibhav Sooryavanshi's Rs 1.10 crore IPL salary 'can't be fair': Bhogle to IPL",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/vaibhav-sooryavanshis-rs-1-10-crore-ipl-salary-cant-be-fair-harsha-bhogles-big-message-to-ipl/articleshow/137128597.cms",
+       "publishedAt": "2026-12-29T11:00+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Vaibhav Sooryavanshi's Rs 1.10 crore IPL salary 'can't be fair': Harsha Bhogle's big message to IPL",
+       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOTTlnbEhLMjU4dmswRXN6NHl0T250ZGNWbWQ3QzA0eTJFMG0tbnYxbV9xQU5ZYmdTc09tVGc0NHFlSDh6R2c1Z2NEcVZTSnJhNUlBUEFsMVhXX0ljR1RkcGRfTUxhckNSX0szbmZBb2F5cGpBQllxS0lNZG5VNEo1WWJFMGpSQXBXZWptQWdLaW5Ubkkyb2lNdTdjWFpoaHVFdzQ3MV9hOE9DYmNSSGcxQVR4a2RqeGp4V1l2aWhhNGdSeDVBeFpub2JqM1dOcjFvOTdJM2FQUEl5UlRnZjVsdW1mbGFLTWp3WVNBd1I4bXZuQmJFRWZGbGszRzFRNjBkaG5ZLXhGT25fUnU3SHRxX9IBlgJBVV95cUxNd0Vrakxva3F3REdILXB0S09tcVFFNGtmbW1CWXMxN0FyTnV4UHF4VUNGSXBfOVk3WEVqVHFESWVoMVRxWTR0aEo4MTlaeks2OFh1RHhLdkU2VUNxUzUzT3FmeWVnT1hKekhsVUFuelA4dUpiS205a1ZLQnFmdnNxUU81TmlxRmRMWUtQMlJfd0duaXZZdmo3WkQ0OWNCa1pXa194YkNTT1BWaGpKbHBDM192eTlVaC13cE9TQ1JGRlBxM1BVU3I1d1Bvc3EtdlQydVByekRmNTUzQlY0RE9BVWpZdFRCSmNqMWF0RGZ1X2EwN0hmQkdpano0aVhKeFF5WEtLUUIwT0JKcmZ2MWhCQjhPQUhnZw?oc=5",
+       "publishedAt": "2026-12-29T11:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Athimanoharam Worldwide Box Office: Beats Dulquer Salmaan’s I’m Game To Become 8th Highest Mollywood Grosser Of 2026!",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80TDhrbFQ1WG9Ha2N3UEFuWmRpWWRITFpvcVN0MGZnN1VWQzc0cTl1T2xWVmhOY3JESlJJTFRUazFsSUQ3VmFMakVkdW1SdGtnUGM5YjM3ZW1tcVZyV3Nocw?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "Filmfare",
+      "IMDb",
+      "Livemint",
+      "Rediff.com",
+      "THE WEEK"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-29T12:42+05:30",
+     "score": 6.61,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "Athimanoharam Worldwide Box Office: Beats Dulquer Salmaan’s I’m Game To Become 8th Highest Mollywood Grosser Of 2026!",
+       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80TDhrbFQ1WG9Ha2N3UEFuWmRpWWRITFpvcVN0MGZnN1VWQzc0cTl1T2xWVmhOY3JESlJJTFRUazFsSUQ3VmFMakVkdW1SdGtnUGM5YjM3ZW1tcVZyV3Nocw?oc=5",
+       "publishedAt": "2026-12-29T12:42+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-29T06:00+05:30",
    "generatedAt": "2026-12-29T06:26+05:30",
@@ -29136,161 +29303,6 @@
        "title": "Microsoft AI Chief Discloses: Models Using CPU Cache to \"Signal Each Other,\" Multiple Cases Emerge",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByeDdoeFpUdWh0X21Qb1NqOXVpOGhXSm0zUHNHbllWMTZTUmJPLWF0V1VwclpBbmlDWDRBTU5EVHp2dS1SeDdoempHUHl3Vmw0S0lqWmpyT2l1OWFiQ1FYakNSZFZ5MzFGRFp0NmVlaTdSLXYtRHc?oc=5",
        "publishedAt": "2026-12-04T05:35+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T06:00+05:30",
-   "generatedAt": "2026-12-04T06:44+05:30",
-   "feeds": 16,
-   "headlines": 144,
-   "stories": [
-    {
-     "title": "IPL 2027 auction: Franchises leave all Bangladesh players out of final list",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-franchises-leave-all-bangladesh-players-out-of-final-list/articleshow/136430084.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "ESPN India",
-      "IPL",
-      "India Today",
-      "Telegraph India",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-04T06:00+05:30",
-     "score": 9.63,
-     "summary": "The 11 Bangladesh players who had put their names forward were Hasan Mahmud, Parvez Hossain Emon, Ripon Mondol, Rishad Hossain, Saif Hassan, Shak Mahedi Hasan, Shamim Hossain, Shoriful Islam, Tanzim Hasan Sakib, Towhid Hridoy and Md Rubel. None of them found a place in the final list.",
-     "image": "https://static.toiimg.com/photo/msid-136430547,imgsize-41457.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "IPL 2027 auction: Franchises leave all Bangladesh players out of final list",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-2027-auction-franchises-leave-all-bangladesh-players-out-of-final-list/articleshow/136430084.cms",
-       "publishedAt": "2026-12-04T06:00+05:30"
-      },
-      {
-       "source": "Cricbuzz",
-       "title": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDF4b3NHSVZVbFpUaFBQVkJ4R1lJZzdteTFjbFpnUFFhX1lwbDB3Vkphc0JvVUF0UjA5R2ZJZGMtUzdJLWJ4OExiYmI2dlY4UmtsamNtbmZPa245YnRsc2FOWVVLVXpHMF9UekNtMHp6dDNrWE1XZjRwTkdWMURaVWtCOF8ySlhSNEtmSzZtVWNsbnB5TXpVWXJPNUttSVA5Z1hkMFN5NmtGNFdQNWtQaHR6LTBSaG9oY1RTZDJ2QVN1eVZabGtwUkE3X00tQQ?oc=5",
-       "publishedAt": "2026-12-04T01:35+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "IPL 2027 CSK Auction | CSK's Players List, Price, Top Buys, Auction Strategy",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXFocUYxRzV1ZlQyMXFScTJ0MXJJLUFVSkwwMzM5dWlmd2g5a3JDbW01U0lUM2ZXWXFxVUhkc0poZ1prd25lYjFESVd4UUdjQmpLZ0EtcGVUblcxU01lcnBOd0xsZXVjVF9Jdk94U1dobGotWHVGR0dDQjFmWlloc0RKamVrcTMxdGJzTg?oc=5",
-       "publishedAt": "2026-12-04T01:33+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
-     "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Euronews.com",
-      "NDTV",
-      "News On AIR"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T05:16+05:30",
-     "score": 6.51,
-     "summary": "Rubio's remarks to US allies during a meeting in Brussels sharply contrast with repeated assertions by US President Donald Trump and his Ukraine peace negotiators, Jared Kushner and Steve Witkoff, that Moscow wants a deal to end the conflict.",
-     "image": "https://c.ndtvimg.com/2026-12/7qven6e0a_marco-rubio_625x300_04_December_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
-       "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
-       "publishedAt": "2026-12-04T05:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bitcoin plunges on encryption warnings",
-     "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "Bloomberg",
-      "Investopedia",
-      "Investor's Business Daily",
-      "Reuters",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T02:48+05:30",
-     "score": 6.41,
-     "summary": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Bitcoin plunges on encryption warnings",
-       "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-       "publishedAt": "2026-12-04T01:59+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "Stocks rise, bitcoin tumbles on encryption worries",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-       "publishedAt": "2026-12-04T02:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdaQ2xhSGpVQ0ZIX3hqVUJnYlNEVzVtZHVyMnpUb0lBRkRSdmtKalZKdEJJdi1kcV9fcTRTRmx3WE9ycnk2dlhrZGhOdTBpdVlFUEREWFJidEhxaXhhVXAwYWxCc29iZ2Jvd1JlWmVUYnp5TTB1WkliRHFueC1KSU5CNG5xTE5ucUtwZkwxNmk4cXVOeEthdkFsUk1pejB0Mi1qMjR2Uk8?oc=5",
-     "source": "MarketWatch",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Bloomberg",
-      "MarketWatch",
-      "The New York Times"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T03:42+05:30",
-     "score": 5.99,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "MarketWatch",
-       "title": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdaQ2xhSGpVQ0ZIX3hqVUJnYlNEVzVtZHVyMnpUb0lBRkRSdmtKalZKdEJJdi1kcV9fcTRTRmx3WE9ycnk2dlhrZGhOdTBpdVlFUEREWFJidEhxaXhhVXAwYWxCc29iZ2Jvd1JlWmVUYnp5TTB1WkliRHFueC1KSU5CNG5xTE5ucUtwZkwxNmk4cXVOeEthdkFsUk1pejB0Mi1qMjR2Uk8?oc=5",
-       "publishedAt": "2026-12-04T03:42+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Google Labs Launches Pillowfort, an AI Game Builder Built With Monument Valley's Ustwo",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42dF9zTW5OSWt1VEU0SWdKYUhqdzdsZzhWZ0NJNXdGY2p2d05oQk84cUdXXzR1clIzMUpoQUl0RGR6eHVJaXNqdXZmQTM3N2Rpa1FJN2txdE5MMUJ2NFNmZHFSYUVXbks3VHkyalN1Q1RJUDI2ZEE?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "GameDev.net",
-      "Instagram",
-      "TechCrunch",
-      "blog.google"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T00:55+05:30",
-     "score": 5.78,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Google Labs Launches Pillowfort, an AI Game Builder Built With Monument Valley's Ustwo",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42dF9zTW5OSWt1VEU0SWdKYUhqdzdsZzhWZ0NJNXdGY2p2d05oQk84cUdXXzR1clIzMUpoQUl0RGR6eHVJaXNqdXZmQTM3N2Rpa1FJN2txdE5MMUJ2NFNmZHFSYUVXbks3VHkyalN1Q1RJUDI2ZEE?oc=5",
-       "publishedAt": "2026-12-04T00:55+05:30"
       }
      ]
     }
