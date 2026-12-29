@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-29T21:56+05:30",
+ "updated": "2026-12-30T04:09+05:30",
  "hours": [
+  {
+   "hour": "2026-12-30T04:00+05:30",
+   "generatedAt": "2026-12-30T04:09+05:30",
+   "feeds": 16,
+   "headlines": 192,
+   "stories": [
+    {
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "source": "The Guardian",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "The Guardian",
+      "The Hindu",
+      "U.S. Embassy in Cuba (.gov)"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-30T03:14+05:30",
+     "score": 7.35,
+     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a…",
+     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+     "articles": [
+      {
+       "source": "The Guardian",
+       "title": "US isolated as UN security council members condemn attack on Cuba",
+       "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+       "publishedAt": "2026-12-30T03:14+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "UN Security Council members spar over US strike on Cuba, international law",
+       "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+       "publishedAt": "2026-12-30T00:45+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWpGQ0dTV3ppTFBHTElKRmtqQzJlOW5UNEpIc1dTMUVRR0QwUE41blVTcEJES2FkeTFfWlZJM2ZHelR0TnpueXBXYjBJVmNEc01TYVQtQU9ZN29la2FtSjhqLXM2Y0ZfeklKUmtIenk0MG4wc0NvTV9lM2pvTGtyZzZGakNtUVNtaXdtYmxEd2UzS2tUNFFscXFWTnJFOVJUelkwd3puZ3dlTHE2UHlGMk10Ni0yWmxQLW9HMndHOFczZXNvem9MTUVybnRsQzBsaTN5dGlpVnVqX00?oc=5",
+       "publishedAt": "2026-12-30T01:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "iPhone 20 Could Get a More Vivid Display as Apple Approves Samsung's Next-Gen M17 OLED Materials",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlVSNTVnNS01NlhhRkpnWENUb3M2am11LUZZSjVJNGRQcEtORTZ0MzVlNUhneEhWSTJSWWEyLWp1YkVEd1pOWmlkTjdtM2xrMVlKTlc2UjNZOTlDUFdSVllZWjFPUDFiM1R0Z1JvVlJRYl8xdUI0WDhoM1RWVTY3TFk4XzMybHR5b2NZZDdpejJaNU5VMHlTb0l3?oc=5",
+     "source": "Beebom Gadgets",
+     "sources": [
+      "AppleInsider",
+      "Beebom Gadgets",
+      "GSMArena.com",
+      "Notebookcheck",
+      "PhoneArena"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-30T00:07+05:30",
+     "score": 6.83,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Beebom Gadgets",
+       "title": "iPhone 20 Could Get a More Vivid Display as Apple Approves Samsung's Next-Gen M17 OLED Materials",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlVSNTVnNS01NlhhRkpnWENUb3M2am11LUZZSjVJNGRQcEtORTZ0MzVlNUhneEhWSTJSWWEyLWp1YkVEd1pOWmlkTjdtM2xrMVlKTlc2UjNZOTlDUFdSVllZWjFPUDFiM1R0Z1JvVlJRYl8xdUI0WDhoM1RWVTY3TFk4XzMybHR5b2NZZDdpejJaNU5VMHlTb0l3?oc=5",
+       "publishedAt": "2026-12-30T00:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "2026 FIDE Blitz World Championships Day 1: Niemann Leads World Blitz, Song Leads Women With 7-Game Streak",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0JtX0Vhb3dFc3B5XzJOd0ZkSVRNV0xZOGd3MzY1LVNxVGNiWm4yN0NLS1VFQ05GcFVINkhWYmFQV2REVmNfTXBFemJObi0waEV1eGcyc1d0cXA5REMwbWNNZkpKcFVpVkp2eWRyRVZtN1AwSml1Tnh4cTQtazhJdGpEdUI?oc=5",
+     "source": "Chess.com",
+     "sources": [
+      "Chess.com",
+      "ChessBase India",
+      "Hindustan Times",
+      "Sportstar",
+      "The New Indian Express"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-29T23:20+05:30",
+     "score": 6.7,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Chess.com",
+       "title": "2026 FIDE Blitz World Championships Day 1: Niemann Leads World Blitz, Song Leads Women With 7-Game Streak",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0JtX0Vhb3dFc3B5XzJOd0ZkSVRNV0xZOGd3MzY1LVNxVGNiWm4yN0NLS1VFQ05GcFVINkhWYmFQV2REVmNfTXBFemJObi0waEV1eGcyc1d0cXA5REMwbWNNZkpKcFVpVkp2eWRyRVZtN1AwSml1Tnh4cTQtazhJdGpEdUI?oc=5",
+       "publishedAt": "2026-12-29T23:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "The switch that turns Kagiso Rabada world-class",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFpnNnpBWmhfMHRMOVllb3JkbGZfcXJtT3ViLU9SOXRIVzNwSVRUUDJiTUh0cTZKbXZzT0Fwb29UelJDRHgwOEoyT3BDMmw5M1NQYTZJeFQzQmV1b1pKT3F6ajBYNEF1cHBxSDNkU3BhMkpMLXY0Q3pfY1c3b21zZWpZOEdib0tpQm9rNkVLYlVVbGJwVXBYU1JSZFRTQjJsVk5Dc3Y4Q1XSAboBQVVfeXFMUEdTT0JhN095WC15UllzTnozY3AteFJyZlRtWXh4YUFSQ1oySkRHd2psVDNEeERNS0NsLWZ4Njh4dmNsQmFqM2FtVGhWaEk5eVdnM25SblhsVlR0eE1wMHF0TkhrZzB3bzBpZGNQODRvXzdnejZtWjNUMjFLMVVNNDRmZEdEYU4xVk1sa2QtLWlndklVVWtnN0NuQVVJREkzUVgtZG4ybkc4dnE2WnBpRkc0bnNkalNwaFNn?oc=5",
+     "source": "Cricinfo",
+     "sources": [
+      "Cricbuzz",
+      "Cricinfo",
+      "Cricket World",
+      "ICC",
+      "Rediff.com",
+      "The Hindu"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-29T23:32+05:30",
+     "score": 6.6,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricinfo",
+       "title": "The switch that turns Kagiso Rabada world-class",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFpnNnpBWmhfMHRMOVllb3JkbGZfcXJtT3ViLU9SOXRIVzNwSVRUUDJiTUh0cTZKbXZzT0Fwb29UelJDRHgwOEoyT3BDMmw5M1NQYTZJeFQzQmV1b1pKT3F6ajBYNEF1cHBxSDNkU3BhMkpMLXY0Q3pfY1c3b21zZWpZOEdib0tpQm9rNkVLYlVVbGJwVXBYU1JSZFRTQjJsVk5Dc3Y4Q1XSAboBQVVfeXFMUEdTT0JhN095WC15UllzTnozY3AteFJyZlRtWXh4YUFSQ1oySkRHd2psVDNEeERNS0NsLWZ4Njh4dmNsQmFqM2FtVGhWaEk5eVdnM25SblhsVlR0eE1wMHF0TkhrZzB3bzBpZGNQODRvXzdnejZtWjNUMjFLMVVNNDRmZEdEYU4xVk1sa2QtLWlndklVVWtnN0NuQVVJREkzUVgtZG4ybkc4dnE2WnBpRkc0bnNkalNwaFNn?oc=5",
+       "publishedAt": "2026-12-29T23:32+05:30"
+      }
+     ]
+    },
+    {
+     "title": "King Worldwide Box Office Day 5: Becomes Bollywood’s 6th Highest-Grossing Film Of 2026!",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT2xTYWVuT0xvWDVHQk1ZVHpJOXA0dEotUUN4TGRDNE1HQlJiejR4ZFNHSDBMQWduSW9qOThNRFFMVkxzRnVMS2VlWWEtcFh0eG8tRDZ3Q29kanRnZjRWc3hScDJOYjA?oc=5",
+     "source": "IMDb",
+     "sources": [
+      "IMDb",
+      "Rediff.com",
+      "Telegraph India",
+      "The Indian Express",
+      "Variety"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-29T22:39+05:30",
+     "score": 6.58,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "IMDb",
+       "title": "King Worldwide Box Office Day 5: Becomes Bollywood’s 6th Highest-Grossing Film Of 2026!",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT2xTYWVuT0xvWDVHQk1ZVHpJOXA0dEotUUN4TGRDNE1HQlJiejR4ZFNHSDBMQWduSW9qOThNRFFMVkxzRnVMS2VlWWEtcFh0eG8tRDZ3Q29kanRnZjRWc3hScDJOYjA?oc=5",
+       "publishedAt": "2026-12-29T22:39+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-29T21:00+05:30",
    "generatedAt": "2026-12-29T21:56+05:30",
@@ -29177,174 +29323,6 @@
        "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into head coach Gautam Gambhir",
        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE53bk9OLTY5bDBZaXVEcEcyRXdQc19LR1d3S1gtLXBRaU9xemZLbFNucGY4NjNaRmV1cTNkcWtDY3lZVEE4N2VJS29Lb2M4aUc4QkhGVkExMUFicllIVFFkclhIOVlNbkdMVVFxWmt3V0JEOGlrUzl6SThfN0RzUGpzY3VVak12ZnlYYVpyVm90S05udFJYWDlTVjJBWFVkNFlXdnhyQWpCNlJfRkRxX2hEUThWUzVvb2U1cUV4RTlQdHFRLW41TjlZOXZONEFNRVNZQWo4dl9TX3o4SU9rWFZsdzBDWTk3cjE5Z01odEhIQmNNMm1hRXZR?oc=5",
        "publishedAt": "2026-12-04T11:22+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T10:00+05:30",
-   "generatedAt": "2026-12-04T10:40+05:30",
-   "feeds": 16,
-   "headlines": 237,
-   "stories": [
-    {
-     "title": "Aries Horoscope Today: December 4, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43eS04dDhOUUlNcFIybWRsN0FJcl9mRE41RVM0YWtfRTJBTzB3WEdJaGNmejg1SF9xLXBiRzBCMHpLdkpCY19DX1hsY2hXRWttb1U1LTF5eEJNRVlTMGQyMk9ORDR1ZmNCZ0RxR2Y0Uk9lbUNa?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "AstroVed",
-      "ETV Bharat",
-      "India Today",
-      "OrissaPOST",
-      "Outlook India",
-      "Susan Miller Astrology Zone",
-      "The Economic Times",
-      "The Indian Express",
-      "The Times of India",
-      "Vogue India",
-      "Yahoo",
-      "YourTango"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-12-04T05:50+05:30",
-     "score": 12.41,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Aries Horoscope Today: December 4, 2026",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43eS04dDhOUUlNcFIybWRsN0FJcl9mRE41RVM0YWtfRTJBTzB3WEdJaGNmejg1SF9xLXBiRzBCMHpLdkpCY19DX1hsY2hXRWttb1U1LTF5eEJNRVlTMGQyMk9ORDR1ZmNCZ0RxR2Y0Uk9lbUNa?oc=5",
-       "publishedAt": "2026-12-04T05:50+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RBI MPC Meeting LIVE updates: Governor announces increase in repo rate by 50 bps",
-     "link": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
-     "source": "The Hindu",
-     "sources": [
-      "ET Government",
-      "ETCFO.com",
-      "NDTV",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T10:30+05:30",
-     "score": 8.47,
-     "summary": "The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit",
-     "image": "https://c.ndtvimg.com/2026-12/xlkvs44xk_rpi-mpc-live_625x300_04_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "RBI MPC Meeting LIVE updates: Governor announces increase in repo rate by 50 bps",
-       "link": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
-       "publishedAt": "2026-12-04T10:30+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "RBI MPC Meeting LIVE Updates: Governor Sanjay Malhotra Raises Repo Rate To 0.5% Amid Inflation Concerns",
-       "link": "https://www.ndtv.com/business-news/rbi-mpc-meeting-live-updates-repo-rate-decision-today-governor-sanjay-malhotra-announcement-12415016#publisher=newsstand",
-       "publishedAt": "2026-12-04T10:03+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Body discovered by dog walker': Indian woman found buried in London park",
-     "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "London Evening Standard",
-      "NewsBytes",
-      "The Economic Times",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T09:14+05:30",
-     "score": 7.86,
-     "summary": "UK police initiated a murder investigation after discovering 24-year-old Urvashiben Rashikbhai Sakariya's body buried in a park. She arrived in the UK from Gujarat in June and is believed to have died in September. The authorities are appealing to anyone who met or interacted with her during her stay in the country. Detectives are focused on gathering information to understand her movements and activities.",
-     "image": "https://static.toiimg.com/photo/msid-136439319,imgsize-34640.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Body discovered by dog walker': Indian woman found buried in London park",
-       "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
-       "publishedAt": "2026-12-04T09:14+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Gujarati woman's body found buried in London park",
-       "link": "https://economictimes.indiatimes.com/nri/latest-updates/gujarati-womans-body-found-buried-in-london-park-uk-police-launch-murder-probe/articleshow/136437795.cms",
-       "publishedAt": "2026-12-04T07:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Body discovered by dog walker': UK police probe murder after 24-year-old Indian woman found buried in pa",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQl9yenlCVDNDMkdwSVNWNV93N3JRMXdGOXlVakxQTTFhRmpaRXo3TnU0VlBsUlQzVmJEOVJzRlZ4X0RyUTZYUF80NnJrYzNaeVVXaXdFZTdia2Y4ZmFaMjl6V2VoREU0ZWZPZGlDRllMZE55V1Q0R0hGTU1WRVFqeGlhT1JrdUVRbXc2aTB5SXBjdExxU0c0M0lyejZaanBYQklvX0U1VVd2S0ZOeE0yOFZ4ckdRRjZyaXhRMDd4MUJFajZtd3hJeEw2THNfVHJMeVhUTG5BQTI3bndtdXdBUUtLTWJKUi0yY05yZG02UEZKWnFPYWl6TWRHVzlXdDlIQUo0MWlR?oc=5",
-       "publishedAt": "2026-12-04T09:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "\"Bajrangi Bhaijaan Vibes, Mindblowing Climax\": Internet Reviews Salman Khan's Maatrubhumi",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejFSZ3FWdGx5THJ1elBBTGZZQ1c3My1PNFl5QlRHSWpEWHN4WkRUaGJEckFldV9aNTFRY0FRUThvaU1CTFp2a1pnOGp5T2dWcWhOdUVlMEhHNlg4dWltTEtEeko4WmNKRG1RS2J6bUY0b3ZLTmtoWkFEcllSd182SVMyNVEzVEoxUTZsYmM3Z2U0UTk3TTRNQWVKVzR2dVZuZ3Nrdm1aZ3ZQUkNJZk9pMEhsYUdoeXNVemUxT0F3cHhyYWUxbV840gHPAUFVX3lxTE9za0JOTmxMOXNGMGZTN3hBRzk5aXBCOFpZS3VSUTNVSXF0SWExQjZmOXo3YkFpSDFWM0s3Z3N0THUyVW01cHg4UU4ycWVfQ2xiNWk0YUZDUEtsd3BxWTJUZmNIOUVlOHdtdDVRVnBUUVp0NVJVTjlZeFNCbU15eVZyQ0FHaHBxZF9zRGJxbFpGQmFBTDgxT1JJNW16UWJaQVFaaGpvSFp4U1cxbnBKOXJfUHhFNXhOTHRYd1BLR19kdFhzMnExTmtwTWtoZ05mQQ?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "Film Information",
-      "NDTV",
-      "Telangana Today",
-      "The Economic Times",
-      "The Times of India"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T09:23+05:30",
-     "score": 7.29,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "\"Bajrangi Bhaijaan Vibes, Mindblowing Climax\": Internet Reviews Salman Khan's Maatrubhumi",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejFSZ3FWdGx5THJ1elBBTGZZQ1c3My1PNFl5QlRHSWpEWHN4WkRUaGJEckFldV9aNTFRY0FRUThvaU1CTFp2a1pnOGp5T2dWcWhOdUVlMEhHNlg4dWltTEtEeko4WmNKRG1RS2J6bUY0b3ZLTmtoWkFEcllSd182SVMyNVEzVEoxUTZsYmM3Z2U0UTk3TTRNQWVKVzR2dVZuZ3Nrdm1aZ3ZQUkNJZk9pMEhsYUdoeXNVemUxT0F3cHhyYWUxbV840gHPAUFVX3lxTE9za0JOTmxMOXNGMGZTN3hBRzk5aXBCOFpZS3VSUTNVSXF0SWExQjZmOXo3YkFpSDFWM0s3Z3N0THUyVW01cHg4UU4ycWVfQ2xiNWk0YUZDUEtsd3BxWTJUZmNIOUVlOHdtdDVRVnBUUVp0NVJVTjlZeFNCbU15eVZyQ0FHaHBxZF9zRGJxbFpGQmFBTDgxT1JJNW16UWJaQVFaaGpvSFp4U1cxbnBKOXJfUHhFNXhOTHRYd1BLR19kdFhzMnExTmtwTWtoZ05mQQ?oc=5",
-       "publishedAt": "2026-12-04T09:23+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'No issue with such decisions': Ben Stokes reacts to Jansen's shock IPL exit",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-issue-with-players-making-such-decisions-ben-stokes-reacts-to-marco-jansens-shock-ipl-exit/articleshow/136438917.cms",
-     "source": "Times of India",
-     "sources": [
-      "Cricbuzz",
-      "The Hindu",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India",
-      "sports.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T09:16+05:30",
-     "score": 7.07,
-     "summary": "Ben Stokes has expressed support for players who choose to focus on their international careers. He highlighted the decisions of Marco Jansen and Harry Brook to step away from IPL commitments. Stokes stated that increasing demands on players necessitate such sacrifices for longevity in international cricket. He anticipates ongoing challenges for the 50-over format compared to Test cricket.",
-     "image": "https://static.toiimg.com/photo/msid-136438954,imgsize-29006.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'No issue with such decisions': Ben Stokes reacts to Jansen's shock IPL exit",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-issue-with-players-making-such-decisions-ben-stokes-reacts-to-marco-jansens-shock-ipl-exit/articleshow/136438917.cms",
-       "publishedAt": "2026-12-04T09:16+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQejYtODFGRTBBTzlfSkg4QU5TbExhSnN4RW9TSWkyN2wxUXpVeHItUk1scDR3Z3A0SDljbUxyMGZ2R1hqUzB1OUo3bzBGYkZ3VHc4S0s4S1ZaaS1ha3VqbThoX2hIcmY1VE5KYVV3d3o3bUl0NXBNVFRIQm5FYkRRejU0OVhNUkk5Y2FXZjBQOUlsVndFejZROU5rLUpmbmNHSkRVdDRhbkxBbU5BX1BSZ2NZOWZlcXdMWm5TNnBtR3Z4ZFdjVzJwNzNzbF9zaHd4LVVEOVRnYnY3NkdXY0ZjZTFFeFE5cjNxMWh2MDg4ZzdWNU8zbjdXeTl2NXdpSEhDR3hGeWN3?oc=5",
-       "publishedAt": "2026-12-04T09:16+05:30"
       }
      ]
     }
