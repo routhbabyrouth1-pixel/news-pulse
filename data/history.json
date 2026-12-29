@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-29T13:34+05:30",
+ "updated": "2026-12-29T21:56+05:30",
  "hours": [
+  {
+   "hour": "2026-12-29T21:00+05:30",
+   "generatedAt": "2026-12-29T21:56+05:30",
+   "feeds": 16,
+   "headlines": 297,
+   "stories": [
+    {
+     "title": "Sheikh Hasina Wanted To Return To Bangladesh, But Wasn't Allowed: Centre",
+     "link": "https://www.ndtv.com/india-news/sheikh-hasina-wanted-to-return-to-bangladesh-but-wasnt-allowed-centre-12526871#publisher=newsstand",
+     "source": "NDTV",
+     "sources": [
+      "Al Jazeera",
+      "ET Government",
+      "Hindustan Times",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-29T19:57+05:30",
+     "score": 9.17,
+     "summary": "Randhir Jaiswal also responded to a question on why India provided security cover to Hasina during her visit to West Bengal.",
+     "image": "https://c.ndtvimg.com/2026-12/lsuc8cu7c_sheikh-hasina_625x300_29_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+     "articles": [
+      {
+       "source": "NDTV",
+       "title": "Sheikh Hasina Wanted To Return To Bangladesh, But Wasn't Allowed: Centre",
+       "link": "https://www.ndtv.com/india-news/sheikh-hasina-wanted-to-return-to-bangladesh-but-wasnt-allowed-centre-12526871#publisher=newsstand",
+       "publishedAt": "2026-12-29T19:57+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "'She herself wants to return': MEA on Sheikh Hasina's extradition demand by Bangladesh",
+       "link": "https://timesofindia.indiatimes.com/india/she-herself-wants-to-return-mea-on-sheikh-hasinas-extradition-demand-by-bangladesh/articleshow/137141472.cms",
+       "publishedAt": "2026-12-29T18:51+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+       "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+       "publishedAt": "2026-12-29T17:37+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Google: Hacker stole code from two Gemini AI models over Christmas using credential flaw",
+     "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models-over-christmas-says-on-december-24-and-25-the-attacker-exploited-a-vulnerability-involving-an-employee-credential-to-/articleshow/137145484.cms",
+     "source": "Times of India",
+     "sources": [
+      "Bloomberg.com",
+      "NDTV",
+      "Rediff.com",
+      "Reuters",
+      "The Economic Times",
+      "The Guardian",
+      "Times of India",
+      "Yahoo Finance"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-29T21:28+05:30",
+     "score": 9.0,
+     "summary": "Google said an attacker accessed a standalone cloud testing environment on December 24 and 25 through an employee credential vulnerability, copying code from Gemini 4 Hydrogen and Gemini 4 Carbon. It blocked access and found no signs of tampering or access to customer, user, or training data, and no access to unreleased next-generation models. Operations remain normal as Google coordinates with authorities and…",
+     "image": "https://static.toiimg.com/photo/msid-137145508,imgsize-25798.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Google: Hacker stole code from two Gemini AI models over Christmas using credential flaw",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models-over-christmas-says-on-december-24-and-25-the-attacker-exploited-a-vulnerability-involving-an-employee-credential-to-/articleshow/137145484.cms",
+       "publishedAt": "2026-12-29T21:15+05:30"
+      },
+      {
+       "source": "NDTV",
+       "title": "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential",
+       "link": "https://www.ndtv.com/world-news/google-says-hacker-stole-code-of-its-ai-models-gemini-4-hydrogen-and-gemini-4-carbon-12527115#publisher=newsstand",
+       "publishedAt": "2026-12-29T21:04+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Google says attacker stole code of Gemini AI models",
+       "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach/articleshow/137144031.cms",
+       "publishedAt": "2026-12-29T20:08+05:30"
+      },
+      {
+       "source": "Reuters",
+       "title": "Google says attacker stole code of two Gemini AI models in data breach",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+       "publishedAt": "2026-12-29T21:28+05:30"
+      }
+     ]
+    },
+    {
+     "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWpGQ0dTV3ppTFBHTElKRmtqQzJlOW5UNEpIc1dTMUVRR0QwUE41blVTcEJES2FkeTFfWlZJM2ZHelR0TnpueXBXYjBJVmNEc01TYVQtQU9ZN29la2FtSjhqLXM2Y0ZfeklKUmtIenk0MG4wc0NvTV9lM2pvTGtyZzZGakNtUVNtaXdtYmxEd2UzS2tUNFFscXFWTnJFOVJUelkwd3puZ3dlTHE2UHlGMk10Ni0yWmxQLW9HMndHOFczZXNvem9MTUVybnRsQzBsaTN5dGlpVnVqX00?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "NDTV",
+      "The Guardian",
+      "The Hindu"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-29T19:46+05:30",
+     "score": 7.14,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWpGQ0dTV3ppTFBHTElKRmtqQzJlOW5UNEpIc1dTMUVRR0QwUE41blVTcEJES2FkeTFfWlZJM2ZHelR0TnpueXBXYjBJVmNEc01TYVQtQU9ZN29la2FtSjhqLXM2Y0ZfeklKUmtIenk0MG4wc0NvTV9lM2pvTGtyZzZGakNtUVNtaXdtYmxEd2UzS2tUNFFscXFWTnJFOVJUelkwd3puZ3dlTHE2UHlGMk10Ni0yWmxQLW9HMndHOFczZXNvem9MTUVybnRsQzBsaTN5dGlpVnVqX00?oc=5",
+       "publishedAt": "2026-12-29T19:46+05:30"
+      }
+     ]
+    },
+    {
+     "title": "ChatGPT rebuilds torn Delhi Metro QR ticket in 5 minutes, Noida commuter claims",
+     "link": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
+     "source": "Times of India",
+     "sources": [
+      "India Today",
+      "NDTV",
+      "NDTV Profit",
+      "News18",
+      "The Economic Times",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-29T21:29+05:30",
+     "score": 7.02,
+     "summary": "A Delhi Metro commuter said ChatGPT Astra reconstructed a QR code from his torn ticket, letting him exit. He had torn the ticket while returning to Noida with friends after an outing in Delhi on Christmas night. After photographing its pieces, he asked the AI tool to rebuild the code, which it produced after about five minutes.",
+     "image": "https://static.toiimg.com/photo/msid-137145771,imgsize-116051.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "ChatGPT rebuilds torn Delhi Metro QR ticket in 5 minutes, Noida commuter claims",
+       "link": "https://timesofindia.indiatimes.com/city/noida/a-torn-delhi-metro-ticket-a-qr-code-and-chatgpt-noida-commuter-claims-ai-rebuilt-damaged-ticket-in-5-minutes-helping-him-get-through-exit-gate-reddit-post-sparks-debate-over-ais-capabilities-and-ticket-misuse/articleshow/137145705.cms",
+       "publishedAt": "2026-12-29T21:29+05:30"
+      },
+      {
+       "source": "India Today",
+       "title": "Delhi man uses ChatGPT Astra to recreate torn Metro ticket, QR code actually works",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTDZnbHRnMDVFV0NuWWNqZGZ2NENiMHhiU09IaXVSak96bTBEQmZFWDBqRjJ2ckNncjFvX1dZdDNQLW8zWlgydV9FY0ZTdEZRUEFCUnZ3dUFUX2s0OTEtN2JYbFR0QXp2aWhxUGszVG5ySklma08zVGlhUjJBWjlaS2VTdmJDNEJHdG5haTN1cDNhMkMwTllFOGRNTzYtUUlYYjZYdXhNRm9sa2JGZDlZa3BvczZXWWVPTXJDSmViY05zXy1FM1JzZk41LU5WS0RoY0ZVcjdRM1lmUTZrd2QtR2NR0gHnAUFVX3lxTE5LLTBRVnpWcXNLYlJHS0N5R0FyR1o2MC1NREhMcjNiNU9tb0VmcmsyTTBfT3JXTVhuRkNiWFM3dnVxRXFZSVE2emF4YUQxS2hlbDdkVmMxVC1DN094UEpEakR3RmFNY3ZsNG8xX1lxUXg5aXN6N3FoeURYZVJkYjFiZWNRZTJoY3BXc2pkWFA4a2NLXzFnbExuVXVvMTVOQjNRbkp3TkYzeUxtQndyVGZqMXhuX3hkZnJYek9OZ2RqT3JIdEZia3ZjaVc5UVExbDYwVVdmYm5zaVVGZE5uVWE0V0FoeGNDMA?oc=5",
+       "publishedAt": "2026-12-29T17:55+05:30"
+      }
+     ]
+    },
+    {
+     "title": "WTC Final race: What does South Africa's Boxing Day Test win mean for India?",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-where-does-india-stand-in-race-after-south-africas-boxing-day-test-triumph/articleshow/137144897.cms",
+     "source": "Times of India",
+     "sources": [
+      "Khel Now",
+      "Newswire",
+      "Sportstar",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-29T20:49+05:30",
+     "score": 7.0,
+     "summary": "South Africa returned to the World Test Championship summit with a 191-run win over England in Centurion. New Zealand beat Australia in Adelaide to take second, pushing Australia to third. India could improve their final prospects with five wins over Australia, potentially lifting their points percentage to 62.96, though other results matter. England, Bangladesh, West Indies, Sri Lanka and Pakistan have limited…",
+     "image": "https://static.toiimg.com/photo/msid-137144986,imgsize-524511.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "WTC Final race: What does South Africa's Boxing Day Test win mean for India?",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-where-does-india-stand-in-race-after-south-africas-boxing-day-test-triumph/articleshow/137144897.cms",
+       "publishedAt": "2026-12-29T20:49+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "WTC Final scenarios: Where does India stand in race after South Africa's Boxing Day Test triumph?",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQa245YU5SQzRrNHFhRWRRNUtTZEJqUDJuSzFRQzZhZEt2Z0lacXE3Z1BsYlltcElKd1RqNUNoOTRicHo0RVVjQ3U3ZUw2RkdTYnN1OTRaOXBFZGlWR2E5S1hUaXZMd3h2RTU4VHo2N2tOQlFHeXJtTGJmV2lEOEx0UmRkc2xqSlFhdW5JWkdyNFY2dW1LSExjT0l2TWNwUGRfeGxZbG5aaUxEeFBaNFFiTHIyNDZlMFZNMHRVcTVTMWVHX2c4dlJLUkJmbGNtalpHblgzZnU3MEtTWGVLR2FJaHlUR25YY3RNMm1XbVVPaWpnOHh6UENiM3VjbHBfU3cyZ2FzbFQtMA?oc=5",
+       "publishedAt": "2026-12-29T20:49+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-29T13:00+05:30",
    "generatedAt": "2026-12-29T13:34+05:30",
@@ -29163,146 +29345,6 @@
        "title": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit",
        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQejYtODFGRTBBTzlfSkg4QU5TbExhSnN4RW9TSWkyN2wxUXpVeHItUk1scDR3Z3A0SDljbUxyMGZ2R1hqUzB1OUo3bzBGYkZ3VHc4S0s4S1ZaaS1ha3VqbThoX2hIcmY1VE5KYVV3d3o3bUl0NXBNVFRIQm5FYkRRejU0OVhNUkk5Y2FXZjBQOUlsVndFejZROU5rLUpmbmNHSkRVdDRhbkxBbU5BX1BSZ2NZOWZlcXdMWm5TNnBtR3Z4ZFdjVzJwNzNzbF9zaHd4LVVEOVRnYnY3NkdXY0ZjZTFFeFE5cjNxMWh2MDg4ZzdWNU8zbjdXeTl2NXdpSEhDR3hGeWN3?oc=5",
        "publishedAt": "2026-12-04T09:16+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T09:00+05:30",
-   "generatedAt": "2026-12-04T09:10+05:30",
-   "feeds": 16,
-   "headlines": 188,
-   "stories": [
-    {
-     "title": "Horoscope Today: December 4, 2026",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96YkNhNU1zempjamcyUXdqMWFuM0IzdHFqRl9rV0JoSDFsWjZIYmI2Mm11ajFwVEZqM3dld05ZX1dvNDBqSU5XdWdPcE9SNWRxMmNvalktSmtTX1JBQmZIQndCNTlHdVh5Sy1NNw?oc=5",
-     "source": "Vogue India",
-     "sources": [
-      "AstroVed",
-      "Deccan Herald",
-      "ETV Bharat",
-      "India Today",
-      "News18",
-      "OrissaPOST",
-      "The Economic Times",
-      "The Times of India",
-      "VICE",
-      "Vogue India",
-      "YourTango",
-      "nss g-club"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-12-04T06:00+05:30",
-     "score": 12.85,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Vogue India",
-       "title": "Horoscope Today: December 4, 2026",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96YkNhNU1zempjamcyUXdqMWFuM0IzdHFqRl9rV0JoSDFsWjZIYmI2Mm11ajFwVEZqM3dld05ZX1dvNDBqSU5XdWdPcE9SNWRxMmNvalktSmtTX1JBQmZIQndCNTlHdVh5Sy1NNw?oc=5",
-       "publishedAt": "2026-12-04T06:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
-     "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BBC",
-      "DW.com",
-      "Euronews.com",
-      "NDTV",
-      "News On AIR"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T05:16+05:30",
-     "score": 6.1,
-     "summary": "Rubio's remarks to US allies during a meeting in Brussels sharply contrast with repeated assertions by US President Donald Trump and his Ukraine peace negotiators, Jared Kushner and Steve Witkoff, that Moscow wants a deal to end the conflict.",
-     "image": "https://c.ndtvimg.com/2026-12/7qven6e0a_marco-rubio_625x300_04_December_26.jpeg",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
-       "link": "https://www.ndtv.com/world-news/marco-rubio-says-russia-not-serious-about-ukraine-peace-deal-12414847#publisher=newsstand",
-       "publishedAt": "2026-12-04T05:16+05:30"
-      }
-     ]
-    },
-    {
-     "title": "INDIA bloc faces a crisis of trust, political purpose over allies' delimitation bill support",
-     "link": "https://www.hindustantimes.com/india-news/india-bloc-faces-a-crisis-of-trust-political-purpose-101796345097704.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "India Today",
-      "NDTV",
-      "The Indian Express",
-      "The New Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T06:29+05:30",
-     "score": 6.05,
-     "summary": "Congress leader Rahul Gandhi questioned their position and alleged pressure, while the parties defended their support.",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/ANI-20261203647-0_1796345476189_3cYd_1796345490347_NfWU_f24b0d4e-abbc-4b89-bcee-2d8359a80c7d_f1zO.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "INDIA bloc faces a crisis of trust, political purpose over allies' delimitation bill support",
-       "link": "https://www.hindustantimes.com/india-news/india-bloc-faces-a-crisis-of-trust-political-purpose-101796345097704.html",
-       "publishedAt": "2026-12-04T06:29+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sailor Listed Dead For 114 Years After Titanic Sinking Was Actually In Pub Drinking Beer",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejN4VWtMVWxRWEVqeTJwS2dFTHhyT2hDQUJJb3JOTEFBRGdfNVpYUWNpRm05VWJyMmduN084Q1EyV1hqT1NkdkVXbGR1YjZwcGo4QW1ybnZySk1FZ2w1TzF1WUFlbW5zb1pNb2J4SEVoM01DLWFTb2ZkNlZkQUprR1ZxekVZTFJGcHJoVE15LXRvdnhPVlR6d0dfM2hMQmZPZFlKdzhRM0xvMlAzeHdoRGVqQ05feFhWZ0Fpa1k0SERpOXly0gHMAUFVX3lxTE1LbWRQT2t0LUFFOERfNFpPNmdtWm1QXzhkTmEwZ2ZKLURIU2k0RE8tTGhwZUVINDlMRy0yR1RtV1hPQzY3ZS1PbTVOX2wzdVFqQjhOcHlYS1gya0FmTDVGTUVUdjgyazhvVk9BSUcxQ2hfUEQydzVkMWZOa1U3Xzh1c2pXQ19TSGgwemRCVkZKQkhqc25RbWllUDY4UG9fMkh0bzBNd0RuZU9SaHJFODM0X2wxc3RGZmhqeV8yRUFIME5SeHZ1c3E5VU50Mw?oc=5",
-     "source": "NDTV",
-     "sources": [
-      "AL.com",
-      "NDTV",
-      "NewsBreak: Local News & Alerts",
-      "The Telegraph",
-      "Wisevoter"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T07:00+05:30",
-     "score": 5.7,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "Sailor Listed Dead For 114 Years After Titanic Sinking Was Actually In Pub Drinking Beer",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejN4VWtMVWxRWEVqeTJwS2dFTHhyT2hDQUJJb3JOTEFBRGdfNVpYUWNpRm05VWJyMmduN084Q1EyV1hqT1NkdkVXbGR1YjZwcGo4QW1ybnZySk1FZ2w1TzF1WUFlbW5zb1pNb2J4SEVoM01DLWFTb2ZkNlZkQUprR1ZxekVZTFJGcHJoVE15LXRvdnhPVlR6d0dfM2hMQmZPZFlKdzhRM0xvMlAzeHdoRGVqQ05feFhWZ0Fpa1k0SERpOXly0gHMAUFVX3lxTE1LbWRQT2t0LUFFOERfNFpPNmdtWm1QXzhkTmEwZ2ZKLURIU2k0RE8tTGhwZUVINDlMRy0yR1RtV1hPQzY3ZS1PbTVOX2wzdVFqQjhOcHlYS1gya0FmTDVGTUVUdjgyazhvVk9BSUcxQ2hfUEQydzVkMWZOa1U3Xzh1c2pXQ19TSGgwemRCVkZKQkhqc25RbWllUDY4UG9fMkh0bzBNd0RuZU9SaHJFODM0X2wxc3RGZmhqeV8yRUFIME5SeHZ1c3E5VU50Mw?oc=5",
-       "publishedAt": "2026-12-04T07:00+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Microsoft AI Chief Discloses: Models Using CPU Cache to \"Signal Each Other,\" Multiple Cases Emerge",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByeDdoeFpUdWh0X21Qb1NqOXVpOGhXSm0zUHNHbllWMTZTUmJPLWF0V1VwclpBbmlDWDRBTU5EVHp2dS1SeDdoempHUHl3Vmw0S0lqWmpyT2l1OWFiQ1FYakNSZFZ5MzFGRFp0NmVlaTdSLXYtRHc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "TechRadar",
-      "The Times of India",
-      "Wccftech",
-      "finance.biggo.com"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T05:35+05:30",
-     "score": 5.49,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "Microsoft AI Chief Discloses: Models Using CPU Cache to \"Signal Each Other,\" Multiple Cases Emerge",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByeDdoeFpUdWh0X21Qb1NqOXVpOGhXSm0zUHNHbllWMTZTUmJPLWF0V1VwclpBbmlDWDRBTU5EVHp2dS1SeDdoempHUHl3Vmw0S0lqWmpyT2l1OWFiQ1FYakNSZFZ5MzFGRFp0NmVlaTdSLXYtRHc?oc=5",
-       "publishedAt": "2026-12-04T05:35+05:30"
       }
      ]
     }
