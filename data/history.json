@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-30T04:09+05:30",
+ "updated": "2026-12-30T08:56+05:30",
  "hours": [
+  {
+   "hour": "2026-12-30T08:00+05:30",
+   "generatedAt": "2026-12-30T08:56+05:30",
+   "feeds": 15,
+   "headlines": 184,
+   "stories": [
+    {
+     "title": "'King' box office collection day 6: SRK's starrer worldwide gross reaches Rs 383.68 cr",
+     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-shah-rukh-khan-and-suhana-khan-starrer-worldwide-gross-reaches-rs-383-68-cr-tuesday-net-drops-13-4-to-rs-13-30-cr/articleshow/137154832.cms",
+     "source": "Times of India",
+     "sources": [
+      "Gizmodo",
+      "Hindustan Times",
+      "Rotten Tomatoes",
+      "Sacnilk",
+      "Times of India",
+      "Variety"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-30T07:33+05:30",
+     "score": 7.52,
+     "summary": "King earned Rs 13.30 crore net on Tuesday, taking domestic net collections to Rs 198.20 crore. It recorded Rs 15.95 crore domestic gross and 22.8% occupancy across 13,838 screenings across India. Overseas earnings added Rs 10 crore, lifting international gross to Rs 146 crore and worldwide gross to Rs 383.68 crore. Hindi generated Rs 194.75 crore net, while Telugu earned Rs 2.42 crore and Tamil collected Rs 1.03…",
+     "image": "https://static.toiimg.com/photo/msid-137154854,imgsize-228670.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'King' box office collection day 6: SRK's starrer worldwide gross reaches Rs 383.68 cr",
+       "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-shah-rukh-khan-and-suhana-khan-starrer-worldwide-gross-reaches-rs-383-68-cr-tuesday-net-drops-13-4-to-rs-13-30-cr/articleshow/137154832.cms",
+       "publishedAt": "2026-12-30T05:49+05:30"
+      },
+      {
+       "source": "Sacnilk",
+       "title": "Avengers: Doomsday Box Office Collection Day 14",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakZwTWRvalNMRUJHZ3phQTRLbm16cUtRZUZzOUhyUVdCLVVLUG02VTZteV81QlhSX294b0l5ZU8xcXFwTzFCOGI2d2tvUWpJR092MTg4em5SQm9WTUZlOFJMeG5FNGIyVFQ3MGRMb0VLNWhKYmVSQnVNUW5EcVpadXZjMHJwOVpMOHo1OXF3?oc=5",
+       "publishedAt": "2026-12-30T07:33+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Delhi government on ‘cloud mine’ over Monday’s rain, experts disagree",
+     "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-on-cloud-mine-over-mondays-rain-experts-disagree/articleshow/137155538.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Herald",
+      "Telegraph India",
+      "The New Indian Express",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-30T07:16+05:30",
+     "score": 6.81,
+     "summary": "Delhi officials credited cloud seeding with bringing rain, but experts pointed to a western disturbance as the cause. The IMD had forecast rainfall, while CREA reported that pollution fell as winds strengthened across the NCR. Delhi’s PM2.5 declined 17.3%, though four nearby cities saw larger drops. Officials cited cleaner air, but researchers said data and trials are needed to separate seeding’s effects.",
+     "image": "https://static.toiimg.com/photo/msid-137155647,imgsize-63898.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Delhi government on ‘cloud mine’ over Monday’s rain, experts disagree",
+       "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-on-cloud-mine-over-mondays-rain-experts-disagree/articleshow/137155538.cms",
+       "publishedAt": "2026-12-30T07:16+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Delhi govt on ‘cloud mine’ over Monday’s rain, experts disagree",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWFuXzJlRHNHSXY3WU9nM2hjemdjdFNPT0ZYSmdNOTdjdlprRjF5bW9JSFRTaHBNZEVSMmVtZEpZQjBUa3NydjhVdWVZMTMwaVJKcEdsTnZtRFdjNkRpU3RKb0dTSDQ5QmdXS1J1ZXRkNXcxUW9tS1o3djREbm1xd3FZcW54SERESkc3T1dRUWplUVF0QkFMd3JmRGFJSWRmZHNVa3Z1d2l4dE5rUFZQd3l4LXg3NHQ4NXV4a0hGTVdZMmNTc1VyRGNKWHQ?oc=5",
+       "publishedAt": "2026-12-30T07:16+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Two F-16 fighter jets collide at Arizona airport",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/two-f-16-fighter-jets-collide-at-arizona-airport-report/articleshow/137155221.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Fox News",
+      "India Today",
+      "NDTV",
+      "The Economic Times",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-30T06:59+05:30",
+     "score": 6.79,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Two F-16 fighter jets collide at Arizona airport",
+       "link": "https://economictimes.indiatimes.com/news/international/world-news/two-f-16-fighter-jets-collide-at-arizona-airport-report/articleshow/137155221.cms",
+       "publishedAt": "2026-12-30T06:19+05:30"
+      },
+      {
+       "source": "India Today",
+       "title": "Two F-16 jets collide on tarmac at US airport, go up in flames. Pilots escape harm",
+       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTmZ0Rm9IaFUxZTFsLVhLMTJHVm9tSmpYWklKVjV0YzhvQ21sdWxHNFBKT0RxTHkyTUtTUkJHWG9odFpaSVRubEJ6WTlaZDVTUTJGT1ppLXQ5by01N3BVREJVT2hkNDd5LUNuajhMbF9BQ1pfYnV1WVlqVjVkczlFTnQ3TlY3VWdoY3VadldON2cxQ2RicXB3YUViZk1LblI4LXFGOGkzbjcwWEZNWU9kMTFPQjBIR3oxbHlYNC1YbDFheHJ2RjIyQk9vUXZNREpFQVVGZWI4enJwZ1FTd1JsWW04RW9lcVFqcUwwRGx3QUJJbDktV0ww0gH8AUFVX3lxTFBxcElMS0hZYUZEYUdSd2YwZEJKSjZNN1RpVjZVaGtJcy13NXlaLWxSZElPeXlHQWIyanNnU3lTRG5rSjJCTGRuVlJmcDg4V2I2cFVwRmdfazA2aFpoOHVPWGdMWHdiOG5GRnlGcUFibWNybDRJUUEtT1M5VzRTMEoyZWt6TkdQc1Z1TlM5ZGNxSXM1VkYzNEdLTGZOUFdEWW1NUWNfdkhlNU5ZS3BmNTJRYVNUWXdmTmFESXVqa25MMEF1WW4xR1FuTjcyZl81b0dRSnlZaXljNmRtdm5rTlFsMHJtdzBrUXlVOU9xQVFGN0VKYTBqcV83TEpURw?oc=5",
+       "publishedAt": "2026-12-30T06:59+05:30"
+      }
+     ]
+    },
+    {
+     "title": "IRGC members 'stranded' at Phuket airport after US intervention; video captures chaos",
+     "link": "https://timesofindia.indiatimes.com/world/middle-east/irgc-members-stranded-at-phuket-airport-after-us-intervention-video-captures-chaos/articleshow/137154580.cms",
+     "source": "Times of India",
+     "sources": [
+      "Air Journal",
+      "Firstpost",
+      "Hindustan Times",
+      "NewsBytes",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-30T04:56+05:30",
+     "score": 6.47,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-137154793,imgsize-12242667.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "IRGC members 'stranded' at Phuket airport after US intervention; video captures chaos",
+       "link": "https://timesofindia.indiatimes.com/world/middle-east/irgc-members-stranded-at-phuket-airport-after-us-intervention-video-captures-chaos/articleshow/137154580.cms",
+       "publishedAt": "2026-12-30T04:56+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "IRGC members 'stranded' at Phuket airport after intervention, claims top US official; video captures chao",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOektvZmJkVVlUTHNHVHVtdWRIUjduWHdhTHl0VjdFQk5sUVZacnJUYVgxbUVfSlEtdnJPbE5ITWVtbDVUc29TTm5sNHRwb01qdXZkbEs1UWJyWnR0UFJUbFpHbVN2aG1JWG9LSlpwSFpxZHVST0FzNlVSckJ4SmRDUWt3VlhBYUhKY2RtWTNDVVRSZm1Mam8zbDBKOFRTa3pJWmV4aUdWZUt3cXdkLTN2SFlZenp3X0dCc2xIU1k2dGxhNHB6MFJQVFNSMHB2RDVXZEFjOW1XbW1PQmh2c0QyeW9WVzhSdS1KU2lVRVMtQ19YQlpG?oc=5",
+       "publishedAt": "2026-12-30T04:56+05:30"
+      }
+     ]
+    },
+    {
+     "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1Y4TmljeG9TdjdDVlpLdTI3UHFacWxMQ1FhTjdPNFRRS25FUWFrRVIzVmtEYmRfZGdVZVpSc0JTZ2hwc1Bzb2VNSzNSemdlRjJVaTR1cXJrTkctbVd4UGpsZXBwWmgwOF9IZFlNbW5HRDZ3U2tud3ptOGg1T21yVE15cC1na1BfNGlKMDJkX2Y5UVRLcTdkWlVfVmUwT0ZvdnNra2Z2REgxR0RYVkpDLTNERjhGWU9sSmlkaERWNGw3eHNfVGJvMEY0ZHdVemJBMTJjZ1otZ2FLQdIB4AFBVV95cUxOM1VLenFSUi1lUHo5MWdQd1hMU1VkaEtqMUtQSFhpQU9WS3Ztb0l5WW41WEFYampSV2xpX1NPb2gxeGFSa2djemV2N19TUHNBNURyXzBtblRWTG5KSHF2WU5pamNTOUZoQlFwMkZ2NmZQUnc4N1NTZHlsUUdGUGhrRF9ieTlrbFF6ZG5lOFpROHQtWm9uVXdvWElLSVEwbFlacmVESVRJS2FfWWRHS2l6SFdLYmdON2dRd1pWdDJjcjJGa1lnRnFTcnBuQ2NWQ0RWMlJPOWxwWjJSa0t0R3hleg?oc=5",
+     "source": "The Hindu",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Guardian",
+      "The Hindu",
+      "ThePrint"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-30T07:04+05:30",
+     "score": 6.19,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1Y4TmljeG9TdjdDVlpLdTI3UHFacWxMQ1FhTjdPNFRRS25FUWFrRVIzVmtEYmRfZGdVZVpSc0JTZ2hwc1Bzb2VNSzNSemdlRjJVaTR1cXJrTkctbVd4UGpsZXBwWmgwOF9IZFlNbW5HRDZ3U2tud3ptOGg1T21yVE15cC1na1BfNGlKMDJkX2Y5UVRLcTdkWlVfVmUwT0ZvdnNra2Z2REgxR0RYVkpDLTNERjhGWU9sSmlkaERWNGw3eHNfVGJvMEY0ZHdVemJBMTJjZ1otZ2FLQdIB4AFBVV95cUxOM1VLenFSUi1lUHo5MWdQd1hMU1VkaEtqMUtQSFhpQU9WS3Ztb0l5WW41WEFYampSV2xpX1NPb2gxeGFSa2djemV2N19TUHNBNURyXzBtblRWTG5KSHF2WU5pamNTOUZoQlFwMkZ2NmZQUnc4N1NTZHlsUUdGUGhrRF9ieTlrbFF6ZG5lOFpROHQtWm9uVXdvWElLSVEwbFlacmVESVRJS2FfWWRHS2l6SFdLYmdON2dRd1pWdDJjcjJGa1lnRnFTcnBuQ2NWQ0RWMlJPOWxwWjJSa0t0R3hleg?oc=5",
+       "publishedAt": "2026-12-30T07:04+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-30T04:00+05:30",
    "generatedAt": "2026-12-30T04:09+05:30",
@@ -29107,222 +29268,6 @@
        "title": "Madan Mitra passes away, Kamarhati MLA dies of heart attack a day after birthday",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRU0wSF9JZUUwbFRCdWNVSlFhdkJNSXdSSFhReU1IaGNDNGhPR1djMTdjXzc5UnNPVS1tTjkxXzZaZGNBQzkwTGF0akc1UjhjMEN5dnN1TGdJQTh5Q2pwZDYwdWs3RFBJUmFEaFhRRUtpcHZPU0FpQ1FOS2tOZG1SY3JNczl3TGdGYzNpRHNHckRCVDN3Snp1TQ?oc=5",
        "publishedAt": "2026-12-04T13:17+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T12:00+05:30",
-   "generatedAt": "2026-12-04T12:47+05:30",
-   "feeds": 17,
-   "headlines": 362,
-   "stories": [
-    {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "BBC News",
-      "Bloomberg.com",
-      "Forbes",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "The Indian Express",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-04T12:46+05:30",
-     "score": 9.09,
-     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-04T12:46+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "New affair, AI chips smuggled to China, and more: What Jensen Huang revealed in bruising testimony",
-       "link": "https://indianexpress.com/article/explained/explained-global/jensen-huang-affairs-chips-china-testimony-10991046/",
-       "publishedAt": "2026-12-04T12:29+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Painful lesson': Jensen Huang's handwritten notes at US Senate hearing go viral",
-       "link": "https://timesofindia.indiatimes.com/world/us/more-careful-painful-lesson-jensen-huangs-handwritten-notes-at-us-senate-hearing-go-viral/articleshow/136437950.cms",
-       "publishedAt": "2026-12-04T07:53+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "\"You Think You Can Land On Sun If...?\" Jensen Huang Mocked At Senate Hearing",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVMzaEQ1ckRlYTNNSHR4VVBkTVpvTTBEU0FFN2ZOcHgxWWhFMjVPTWE3TE02bm5fc1FDS3BZeU1weFpDMWU4MW9wOU5KNnZqaG1VTXdSamE0WnpRVGlMMXZWZEFobXpHajJfVDdvNlpmTElwdTBLdHg1R2VZTm53UkNnUW1Ocjl6a1FSMHhtS0hHYW9SaDdJUzYzRk1Ma29vQUZXQmtjMA?oc=5",
-       "publishedAt": "2026-12-04T07:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Indian woman found buried in London park, Met police launch murder probe",
-     "link": "https://indianexpress.com/article/world/indian-woman-uk-london-park-met-police-murder-probe-gujarat-10990978/",
-     "source": "The Indian Express",
-     "sources": [
-      "BBC",
-      "India Today",
-      "Telegraph India",
-      "The Economic Times",
-      "The Hindu",
-      "The Indian Express",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 8,
-     "publishedAt": "2026-12-04T12:24+05:30",
-     "score": 9.02,
-     "summary": "UK police initiated a murder investigation after discovering 24-year-old Urvashiben Rashikbhai Sakariya's body buried in a park. She arrived in the UK from Gujarat in June and is believed to have died in September. The authorities are appealing to anyone who met or interacted with her during her stay in the country. Detectives are focused on gathering information to understand her movements and activities.",
-     "image": "https://images.indianexpress.com/2026/12/Uk-met-police.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Indian woman found buried in London park, Met police launch murder probe",
-       "link": "https://indianexpress.com/article/world/indian-woman-uk-london-park-met-police-murder-probe-gujarat-10990978/",
-       "publishedAt": "2026-12-04T12:24+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Body discovered by dog walker': Indian woman found buried in London park",
-       "link": "https://timesofindia.indiatimes.com/world/uk/body-discovered-by-dog-walker-uk-police-probe-murder-after-24-year-old-indian-woman-found-buried-in-park/articleshow/136438886.cms",
-       "publishedAt": "2026-12-04T09:14+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "Gujarati woman's body found buried in London park",
-       "link": "https://economictimes.indiatimes.com/nri/latest-updates/gujarati-womans-body-found-buried-in-london-park-uk-police-launch-murder-probe/articleshow/136437795.cms",
-       "publishedAt": "2026-12-04T07:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Body discovered by dog walker': UK police probe murder after 24-year-old Indian woman found buried in pa",
-       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQl9yenlCVDNDMkdwSVNWNV93N3JRMXdGOXlVakxQTTFhRmpaRXo3TnU0VlBsUlQzVmJEOVJzRlZ4X0RyUTZYUF80NnJrYzNaeVVXaXdFZTdia2Y4ZmFaMjl6V2VoREU0ZWZPZGlDRllMZE55V1Q0R0hGTU1WRVFqeGlhT1JrdUVRbXc2aTB5SXBjdExxU0c0M0lyejZaanBYQklvX0U1VVd2S0ZOeE0yOFZ4ckdRRjZyaXhRMDd4MUJFajZtd3hJeEw2THNfVHJMeVhUTG5BQTI3bndtdXdBUUtLTWJKUi0yY05yZG02UEZKWnFPYWl6TWRHVzlXdDlIQUo0MWlR?oc=5",
-       "publishedAt": "2026-12-04T09:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Bilkis Bano moves Supreme Court, questions bail granted to two gangrape convicts",
-     "link": "https://timesofindia.indiatimes.com/india/bilkis-bano-moves-supreme-court-questions-bail-granted-to-two-gangrape-convicts/articleshow/136443356.cms",
-     "source": "Times of India",
-     "sources": [
-      "Hindustan Times",
-      "Live Law",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T12:21+05:30",
-     "score": 8.68,
-     "summary": "Ms. Bano submitted that repeated requests from her lawyer's side for copies of the case papers in the Supreme Court has been denied as she was not made a party in the appeal",
-     "image": "https://static.toiimg.com/photo/msid-136443428,imgsize-121918.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Bilkis Bano moves Supreme Court, questions bail granted to two gangrape convicts",
-       "link": "https://timesofindia.indiatimes.com/india/bilkis-bano-moves-supreme-court-questions-bail-granted-to-two-gangrape-convicts/articleshow/136443356.cms",
-       "publishedAt": "2026-12-04T12:21+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Supreme Court to hear Bilkis Bano plea to implead her in convicts’ appeal, access case papers",
-       "link": "https://www.thehindu.com/news/national/bilkis-bano-supreme-court-hearing-december-4-2026/article71775888.ece",
-       "publishedAt": "2026-12-04T11:55+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "Supreme Court to hear Bilkis Bano's plea against bail granted to 2 gang rape case convicts",
-       "link": "https://www.hindustantimes.com/india-news/supreme-court-to-hear-bilkis-banos-plea-against-bail-granted-to-2-gangrape-case-convicts-101796355825966.html",
-       "publishedAt": "2026-12-04T10:17+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "Bilkis Bano Moves Supreme Court Against Bail To 2 Gangrape Convicts",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3Y5UnlySUNQNUZxSW5HYi03MWpMLUxFS2JXakJYWVVOQUlMY3I1UnUyZ1VUNmZKWDYyRzlRUlJNOTlUVEE5QXJHUWc5ZE1xMXQtTEkzTGllblBuYXVKZWFKbm1ZRGI1ZENpNHJFQzM3Vzc5cXBGUVlYcUZaUlRnU1Q0SlZBcEFHbUlreC1USnYxaG1iQUxHckpMZGZHZnhTNnVvd1RBYWFjTldtMGV3MWhDeDQ3YU5VMXo4Ni14SUlxb0E0YXfSAc4BQVVfeXFMUDk5X1BQSjVIdGlTME5OX2VkUEtxVXVkbnhUTmRmbWlqVXpEZ1ZpVzdLQXlJUFIwYldvazROT0hGcDdHUVZENExKQ05BV1Q3OVZvcjFPWmkzN0YyTnN6a0s5QU9wX0pNZ1JaQVBHZnpUZmxDN2t1a19obWxIYnlldWhuVkV0bkZ0LXNMYThXcWs0aWF6MkNiRUNaaGE0QV9xLUowRGYyTDBkMG5fYjRNWUtPS20wMWR2Wkl3NEhsVHh1eklFNDdHUEFtS002T2c?oc=5",
-       "publishedAt": "2026-12-04T09:40+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Gold rates today: Check prices across brands",
-     "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-4-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136440835.cms",
-     "source": "The Economic Times",
-     "sources": [
-      "BusinessLine",
-      "Jagran Josh",
-      "Livemint",
-      "The Economic Times",
-      "The Indian Express",
-      "ThePrint",
-      "bfsi.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T10:53+05:30",
-     "score": 7.93,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/12/gold-prices-1-1.png",
-     "articles": [
-      {
-       "source": "The Economic Times",
-       "title": "Gold rates today: Check prices across brands",
-       "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-december-4-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136440835.cms",
-       "publishedAt": "2026-12-04T10:53+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "Gold Rate Today, December 4: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-       "link": "https://indianexpress.com/article/india/gold-rate-today-december-4-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10990982/",
-       "publishedAt": "2026-12-04T10:15+05:30"
-      },
-      {
-       "source": "Livemint",
-       "title": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
-       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcldFV2pLdDA4STJ6ZnFFc1picWxCYi1ESHFQYkxLNUc1ZmlXWGM1UmRTdUd4VjdSUDB1UUNGU0hValJ3RVFzRlhBc0R3bEtqYm5ZR3pNUi1OVEFINkVmY1F0U2duWTZSQkFXNXZQVldvZDdZUHpuT0g2aWViVGM1RjJHdm9ZakpnMEduSkNHcm51M3g4NjFQUFpJWGJYUXJwUm44WTl1UE9hcWEyUE1La3FNZk8xeklEckdBT0Z4SkRuZ1d2Rk9jekIxYlZQeVpuSmVPVTYwVmk1aEttVkd2Y0NMdEVCZmVjdG5XdlZnUmJDNXZDMXZCSENhVFZ6ZkFk0gGGAkFVX3lxTFBBbWJVLWxTUDU4d3VSaV9lYi12Rk9hQ0NDUldkckMxRHdiRkNBT19MdUV2eVRGRlNRNTZrNGo0NWlWM1pWLVNud2NRVnhGOUVWTU1OcFJ4bTNLaXo3NlJLRG1nQU1PNnhka1lRX0xiblJzTjl5SjVMd2xVRmZyZmVJMUM4bWR0TFVaTGpjRE1YWjM1Q2pkYk1yZXlXTEpkNmtvUTNyTko3MjhqV093c1hKTzlERkNMNEVFUjhoY2NhRFJOSEE3cUNMbUdtREUzVFl5eGFWMUFOcVFscDZ1MGFYS0h6Z0xhVE41cjA5dVV4LXFaZDlVVE5FSjZ3RlFWRFJ4WlIyQWc?oc=5",
-       "publishedAt": "2026-12-04T09:04+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into Gautam Gambhir",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tried-to-ruin-kl-rahuls-career-ex-india-captain-tears-into-head-coach-gautam-gambhir/articleshow/136441889.cms",
-     "source": "Times of India",
-     "sources": [
-      "NDTV Sports",
-      "News18",
-      "Rediff.com",
-      "Sangri Today",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T11:22+05:30",
-     "score": 7.51,
-     "summary": "Kris Srikkanth has accused Gautam Gambhir of mismanaging KL Rahul's batting position during his coaching tenure. He highlighted Rahul's outstanding performance in the recent Test series against New Zealand. Srikkanth also criticized the treatment of players like Yashasvi Jaiswal and Vaibhav Sooryavanshi under Gambhir's leadership. He expressed concerns about India remaining in a state of transition without…",
-     "image": "https://static.toiimg.com/photo/msid-136442193,imgsize-69140.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into Gautam Gambhir",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/tried-to-ruin-kl-rahuls-career-ex-india-captain-tears-into-head-coach-gautam-gambhir/articleshow/136441889.cms",
-       "publishedAt": "2026-12-04T11:22+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Tried to ruin KL Rahul's career': Ex-India captain tears into head coach Gautam Gambhir",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE53bk9OLTY5bDBZaXVEcEcyRXdQc19LR1d3S1gtLXBRaU9xemZLbFNucGY4NjNaRmV1cTNkcWtDY3lZVEE4N2VJS29Lb2M4aUc4QkhGVkExMUFicllIVFFkclhIOVlNbkdMVVFxWmt3V0JEOGlrUzl6SThfN0RzUGpzY3VVak12ZnlYYVpyVm90S05udFJYWDlTVjJBWFVkNFlXdnhyQWpCNlJfRkRxX2hEUThWUzVvb2U1cUV4RTlQdHFRLW41TjlZOXZONEFNRVNZQWo4dl9TX3o4SU9rWFZsdzBDWTk3cjE5Z01odEhIQmNNMm1hRXZR?oc=5",
-       "publishedAt": "2026-12-04T11:22+05:30"
       }
      ]
     }
