@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-31T06:28+05:30",
+ "updated": "2026-12-31T13:21+05:30",
  "hours": [
+  {
+   "hour": "2026-12-31T13:00+05:30",
+   "generatedAt": "2026-12-31T13:21+05:30",
+   "feeds": 16,
+   "headlines": 297,
+   "stories": [
+    {
+     "title": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+     "link": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
+     "source": "The Hindu",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T12:33+05:30",
+     "score": 8.37,
+     "summary": "The 20-year-old accused allegedly told police that repeated arguments and physical altercations over the past month had led to the fatal attack in Barak Hostel; he also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident",
+     "image": "https://th-i.thgim.com/public/incoming/k6qbil/article71875194.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000331B.jpg",
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+       "link": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
+       "publishedAt": "2026-12-31T12:33+05:30"
+      },
+      {
+       "source": "Hindustan Times",
+       "title": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+       "link": "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
+       "publishedAt": "2026-12-31T10:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "BBC",
+      "BBC News",
+      "Open Magazine",
+      "The Guardian",
+      "The Times of India",
+      "Times of India",
+      "marketscreener.com"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-31T12:50+05:30",
+     "score": 8.29,
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Trump signs legislation to ban Chinese cars from US market",
+       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2026-12-31T12:50+05:30"
+      },
+      {
+       "source": "Times of India",
+       "title": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+       "link": "https://timesofindia.indiatimes.com/world/us/trump-signs-law-to-keep-chinese-cars-off-us-roads-for-at-least-15-years/articleshow/137187998.cms",
+       "publishedAt": "2026-12-31T10:48+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONHp1M1kzTVdBMDFoUWxLOEZBNEk4c3JPT25NMERZOUhWQnFnTUhKdXlQbUVpM1VRTWFpTDV2U19Dd1RQQ1dobFpGdEg5aDEzUDVDeXVsOXp2bGlpMGs2d3pja010VG5lUGt2QnRFcmpDSlhvTFFUVXltc3ZFZkZReDRuUkFRY0RBYnpLeGx4ZklnSzFBeWFjNVl2WWZBM21PbU5DOHh4ZE1LRzFmQWtBUDhnR2cxMGRIVmQ4ajdOS2RpV2RvS2JCN2ZYcmdWQy05YW5PMkY0aXZfQdIB3wFBVV95cUxQSURkZDN0UEVYc1hpRVRQVllrcEM4OFhWbzhtblhleUo2M2U5MV9ZcFN0dlhFajh3WDlXb2lXWHNNeHJBbnM5YXBQdzJWdDNwdUlGN2Fxa1dSX3ZjY1pZYlVzWmVJckpHMmo1Y1BmTzAtbXVOVzJNaVVmQUMzV1ozdG1ObTZLQlE3Y1MxdWhCZGxuMkNWYjdRemNjZUFyVWNfRWZid01XeFdUN3lNR082WDdqRVF4MjlnVTRTX04xR1EwMTljS0NFcUV5ZW1TV1pnSkVCTmEyaFBSY2JhWWE0?oc=5",
+       "publishedAt": "2026-12-31T10:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sir Kane Williamson: Former New Zealand captain receives knighthood",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
+     "source": "Times of India",
+     "sources": [
+      "Cricinfo",
+      "Sport Nation",
+      "Telegraph India",
+      "The Economic Times",
+      "The Indian Express",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T09:43+05:30",
+     "score": 7.9,
+     "summary": "Former New Zealand captain Kane Williamson has received one of the country's highest honours for his contribution to cricket. He has been knighted in the New Year's Honours List and will now be known as Sir Kane Williamson. The 36-year-old announced his retirement from international cricket earlier this year, bringing the curtain down on a 16-year career. He is regarded as one of the finest batters of his generation.",
+     "image": "https://static.toiimg.com/photo/msid-137187820,imgsize-35104.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Sir Kane Williamson: Former New Zealand captain receives knighthood",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
+       "publishedAt": "2026-12-31T09:43+05:30"
+      },
+      {
+       "source": "Cricinfo",
+       "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFpHZFhoaDBhd0lJZW5GMXhVUWxma3o5M1dDOHlTVTBjRnN1ZGNsZ1MxQVEzdzB5YmVEWnprNVBIQXBnM3VfenljMWFaZjJrdk5qM0syMi1tSjN1SlcxNlpDdTVuRHo5eWZLUTRLbGRmcFI5NmNrZUViVnh6NEYxWWc0dmtxRWNaZFpoYTBpTFctbS1OcmZHUjlXTkxRMW9mNktaY0J2WXlnZlRabWRwWtIBwgFBVV95cUxOdDFDbm9rNVhHVnZfWmhSR05sb1dQRXRFUTAwWFBzcUVnQVpVVHlSMktHTmhtZXhIa0NRM185eVYtUzh0WmF6aG9BSWtYOEJ3bHQtaDJRd3R6aVhlbEp3MG5maERXZHg0bHJ3VGwwWlpvRS1CNEFueHFmR2dsMmZlbGNfT2dXR0pvUThaTnFmTkpuNFpWZGRvYnhRaEprc29lNldYY19henZDUTBWYmY3ak11MFBGVWVycnFkc1NkYjM0UQ?oc=5",
+       "publishedAt": "2026-12-31T09:20+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+     "source": "Reuters",
+     "sources": [
+      "Bloomberg.com",
+      "Business Standard",
+      "BusinessLine",
+      "Equitypandit",
+      "National Herald",
+      "Reuters"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T12:53+05:30",
+     "score": 7.42,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Reuters",
+       "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+       "publishedAt": "2026-12-31T12:53+05:30"
+      },
+      {
+       "source": "Bloomberg.com",
+       "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
+       "publishedAt": "2026-12-31T10:26+05:30"
+      }
+     ]
+    },
+    {
+     "title": "‘I felt hurt’: Mysuru cop suspended over Hanuman Jayanti reel breaks silence",
+     "link": "https://timesofindia.indiatimes.com/city/mysuru/i-felt-hurt-when-they-said-lapse-mysuru-cop-suspended-for-making-devotional-reel-during-hanuman-jayanti-procession-breaks-silence/articleshow/137189580.cms",
+     "source": "Times of India",
+     "sources": [
+      "Deccan Herald",
+      "NDTV",
+      "The Hindu",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T11:29+05:30",
+     "score": 7.06,
+     "summary": "Police suspended Mysuru head constable S. Shivakumar after a video showed him singing and filming reels during Hanuman Jayanti security duty. He said the decision hurt, noting he reported on December 26 with three colleagues and had served without lapses. The 52-year-old cited his sports medals. Suspended on December 29 pending inquiry, he faced a reminder from Commissioner N.",
+     "image": "https://static.toiimg.com/photo/msid-137189736,imgsize-96204.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "‘I felt hurt’: Mysuru cop suspended over Hanuman Jayanti reel breaks silence",
+       "link": "https://timesofindia.indiatimes.com/city/mysuru/i-felt-hurt-when-they-said-lapse-mysuru-cop-suspended-for-making-devotional-reel-during-hanuman-jayanti-procession-breaks-silence/articleshow/137189580.cms",
+       "publishedAt": "2026-12-31T11:29+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "‘I felt hurt when they said lapse’: Mysuru cop suspended for making devotional reel during Hanuman Jayant",
+       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOC1FSE5lRThBcEV6aFI3QXZCT2tWd1pNc0c0Z1ktamVUM3cxVWRSczFaenBMSnZDZmR5WWstbGNkNl9vS3hoVkFlSkx4V1lJaTkzcnRPRVZ0X3VRWDNPdFlBdTdEb0ZZckFiSXZ5N2NCQXFWcHVBdUdUZVRocS00bFdaRUtnOWxfYS1BQlNCaHd0d1dnV2VqQ1V0dHNTY28zajJoM0tVVUhxVmR0UGhIaEg2eGNVeld6RlZCTnB5ZHNGd0pRZ3kzUDE1cTdCT0luR0tzZEZMNXpTZFV2d2U0YVVUUGdlLWhYc0FDcUF2VTRUbTV6Zks5TXVQQy1jcEFpSUtENUk0QWpQeVNkbzNZZExMSjNZenR0Q2dyemN3Tm5TZ3lfM1RrV2dTUdIBsAJBVV95cUxQVmNTSjFES0NvV2Z5OThuUGJHekdlVUlKemxLRkxBZ2ZlbGhYekF6WFd6MkRxREhXenNmRW1xVHd3MDA0amJpbUg1cExneFlBbkEzVUo4OFM4SjRSWU5peTZrQWR6aWpVX3Q4VVh5SVA5OG5FVGNPUUJ5bl9BMks0NDBTYWMwMlZqMzFwd1JhVFFpWWt4UzJnazEwalZCYjVkdklHVmtJdzBwVjZteGNDRUtOWWdEczI4bVRHWkE4cU5kX3JrSEg2aXYydi0yXy1rQ0NMd256LUQ3TU1NSTZQMWJVVE1xNDJkajVsRmk3eGV1N0RqUTBtX2szWFdaWHVBamowUmRFUExGNVBuVFlBak96eUVJUnJaWGxPclhnVmsyaUdfQ0xDUWd3UGphY015?oc=5",
+       "publishedAt": "2026-12-31T11:29+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-31T06:00+05:30",
    "generatedAt": "2026-12-31T06:28+05:30",
@@ -29010,199 +29185,6 @@
        "title": "'Congress Has Become Party Of Obstruction': PM Modi's Scathing Remark In Tirupati",
        "link": "https://www.ndtv.com/india-news/pm-modi-tirupati-congress-has-become-party-of-obstruction-pm-modis-scathing-remark-in-tirupati-12417767#publisher=newsstand",
        "publishedAt": "2026-12-04T18:47+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T18:00+05:30",
-   "generatedAt": "2026-12-04T18:49+05:30",
-   "feeds": 17,
-   "headlines": 456,
-   "stories": [
-    {
-     "title": "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha",
-     "link": "https://indianexpress.com/article/entertainment/bollywood/maatrubhumi-box-office-collection-day-1-early-report-10991541/",
-     "source": "The Indian Express",
-     "sources": [
-      "Deccan Chronicle",
-      "Firstpost",
-      "Hindustan Times",
-      "IMDb",
-      "India Today",
-      "Inshorts",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "THE WEEK",
-      "Telegraph India",
-      "The Hindu"
-     ],
-     "sourceCount": 15,
-     "publishedAt": "2026-12-04T17:34+05:30",
-     "score": 16.01,
-     "summary": "",
-     "image": "https://images.indianexpress.com/2026/12/salman-shraddha.jpg",
-     "articles": [
-      {
-       "source": "The Indian Express",
-       "title": "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha",
-       "link": "https://indianexpress.com/article/entertainment/bollywood/maatrubhumi-box-office-collection-day-1-early-report-10991541/",
-       "publishedAt": "2026-12-04T16:51+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 8",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEQxdVVqWW56Y3dvczNlVEpuWjNrSmJraVdwVFdGU2Z5cTNjaHVhS1hhY1B4MWZWTmI4aGpBN2JIWFNnbk1BY1VnWTJTclg2bGxLVnJDSVB1aUFQQzBVWG9JOE1EcEIyVEJkZXZtV2IwT1JOQ18za1NWMzdhNnQwSTZFMFNXb28?oc=5",
-       "publishedAt": "2026-12-04T17:34+05:30"
-      },
-      {
-       "source": "IMDb",
-       "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
-       "publishedAt": "2026-12-04T15:56+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "‘Maatrubhumi’ vs ‘Eetha’ box office collection Day 1 (LIVE): Shraddha Kapoor’s film takes early lead over",
-       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOc0FmR05JeVNTTGdtbVEwOXZVVll3QS1QNzllN2FGLUpvQkUwZkNNQTd3bm16eWR5QVlMbDRVWW5TSURtb19RdkhlN01vTTVnT0RVSVJ6UENYNlhiVUJSYjlCSEFxWmFNTlB1Qjh6R29CLVBnN1FHRGQwNTYwUEhnSWlvRUR2aExleEFMRWcxVUYxQlN2YU9HUk1pbnBhOVZuSTRpdHhQVmZIVWZsWHdPWXR6MG41dm5XZ1ZKLXRnOE1wRUp5NmJLM19FajRJOF9JMHlrSmhsTnY1VXZ3T3Y5MWk3a3NWbW1wRE8tRlZRbE9Scm5QSV9nOXhib2V0eXpXbnR5cGp6WG8tRTRNM1JEdFhKbE5LdEdjanN0aF92MHVwU2ZZRmlsLXExMVJELUtEdWR0ZVhaMUZDZ01MalpVcjl5cWJ4OUE?oc=5",
-       "publishedAt": "2026-12-04T14:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Five killed in fire at Russian nuclear research centre",
-     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "Reuters",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T17:21+05:30",
-     "score": 8.51,
-     "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident…",
-     "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Five killed in fire at Russian nuclear research centre",
-       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-       "publishedAt": "2026-12-04T17:21+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-04T14:51+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "5 Killed In Fire At Russia's Main Nuclear Research Centre",
-       "link": "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787#publisher=newsstand",
-       "publishedAt": "2026-12-04T14:49+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-       "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-       "publishedAt": "2026-12-04T14:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "Bam Smack Pow",
-      "BigGo Finance",
-      "Empire",
-      "Epic Games",
-      "Nerdist",
-      "Pure Xbox",
-      "The Hollywood Reporter"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T15:05+05:30",
-     "score": 8.13,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
-       "publishedAt": "2026-12-04T15:05+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘The first day’: Captain Amarinder Singh on when he realised joining BJP was a mistake",
-     "link": "https://www.hindustantimes.com/india-news/the-first-day-captain-amarinder-singh-on-when-he-realised-joining-bjp-was-a-mistake-joins-congress-punjab-101796384948824.html",
-     "source": "Hindustan Times",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "TheWire.in"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T17:51+05:30",
-     "score": 7.34,
-     "summary": "At a press conference, he was asked when he realised that his decision to join the BJP had been wrong. Singh replied, \"From the first day.\"",
-     "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/PTI12-04-2026-000126B-0_1796385158647_cBRJ_1796385176830_W0Xc_2a719af7-eb74-47dc-9e78-b6a0b79b7938_PbVp.jpg",
-     "articles": [
-      {
-       "source": "Hindustan Times",
-       "title": "‘The first day’: Captain Amarinder Singh on when he realised joining BJP was a mistake",
-       "link": "https://www.hindustantimes.com/india-news/the-first-day-captain-amarinder-singh-on-when-he-realised-joining-bjp-was-a-mistake-joins-congress-punjab-101796384948824.html",
-       "publishedAt": "2026-12-04T17:51+05:30"
-      },
-      {
-       "source": "The Hindu",
-       "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
-       "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
-       "publishedAt": "2026-12-04T17:06+05:30"
-      }
-     ]
-    },
-    {
-     "title": "RBI MPC Meeting: Governor Sanjay Malhotra Raises Repo Rate To 6% Amid Inflation Concerns",
-     "link": "https://www.ndtv.com/business-news/rbi-mpc-meeting-live-updates-repo-rate-decision-today-governor-sanjay-malhotra-announcement-12415016#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "BusinessLine",
-      "NDTV",
-      "Telegraph India",
-      "The Hindu",
-      "ThePrint",
-      "bfsi.economictimes.indiatimes.com"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T17:47+05:30",
-     "score": 7.13,
-     "summary": "RBI MPC Meeting: RBI had raised the repo rate by 25 bps to 5.50% in October and shifted its neutral stance to \"calibrated tightening\".",
-     "image": "https://c.ndtvimg.com/2026-12/xlkvs44xk_rpi-mpc-live_625x300_04_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "RBI MPC Meeting: Governor Sanjay Malhotra Raises Repo Rate To 6% Amid Inflation Concerns",
-       "link": "https://www.ndtv.com/business-news/rbi-mpc-meeting-live-updates-repo-rate-decision-today-governor-sanjay-malhotra-announcement-12415016#publisher=newsstand",
-       "publishedAt": "2026-12-04T17:47+05:30"
-      },
-      {
-       "source": "BusinessLine",
-       "title": "RBI MPC Meeting Dec 2026 Highlights: Repo rate hiked by 50 bps as retail inflation crosses 6%",
-       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMHA5NC0wWUViU2xYYTNpbE5aQ01laTNjQ0NPS0dIMW5XemZwdzVKN3lmUnVYWExFbk0wZnhhVHY5Qm54VDd0SjNyVTM1Zy1tWlJlaFA0eEgwZnByU3V4MjhfVmROS1c4VUZzN1BrM0ZEcVIzUmRyakY2RmhVbGhjQ0JzYkZ6dHZDN0lEUkJUYlQ1bnRzQ0NDbGZoMDZoY3Y5bWNhT1p0RURRd08zS2tLZUp1Y3c5SmQyRUotVDYzMXRfZGVERVJiSmJLRWYybGw2YzFSY0ZmWi1oOEx1NWc?oc=5",
-       "publishedAt": "2026-12-04T15:13+05:30"
       }
      ]
     }
