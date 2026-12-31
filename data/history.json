@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-31T13:21+05:30",
+ "updated": "2026-12-31T21:45+05:30",
  "hours": [
+  {
+   "hour": "2026-12-31T21:00+05:30",
+   "generatedAt": "2026-12-31T21:45+05:30",
+   "feeds": 16,
+   "headlines": 300,
+   "stories": [
+    {
+     "title": "ICICI app, net banking down: Bank shares update",
+     "link": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms",
+     "source": "Times of India",
+     "sources": [
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Indian Express",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2026-12-31T19:37+05:30",
+     "score": 8.39,
+     "summary": "users on December 31, and the bank has blamed an internal technical issue. In an update on X, ICICI Bank said the outage is not linked to any cyber-breach and teams are working to restore services. iMobile users had reported login errors, including a 'DDOS Attack Detected' message. Here is what ICICI Bank said and what customers can do.",
+     "image": "https://static.toiimg.com/photo/msid-137203007,imgsize-106082.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "ICICI app, net banking down: Bank shares update",
+       "link": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms",
+       "publishedAt": "2026-12-31T19:37+05:30"
+      },
+      {
+       "source": "The Indian Express",
+       "title": "ICICI Bank site, app down, bank dismisses claims of cyberattack",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGpqSGdrT01OUWJHNEJZWUdVTVk4c2wtX214LXBqdlY0OGI3OWZpZXRLY1Y5N2Z0bWdMa3V0ZnpBT2pSZGFZR2h2cHBuS3IxZXNWdUJZM0VBYzJXVGROWjNmOXBpOGlTcUdHcEl0UEhabWNoQVk3cE9icUp1aV9hdnJPekNKcnp3WWdvS2t4ZHl3dWFqY3JiV0JVcVJQSWNXUllvYmoxeGZlV04wdkdz0gG2AUFVX3lxTE5NS2NZcERuSERsQ2tnVmhLR0haWnhhaVJoSjdYei1hUWx2Z2xqRjZueF9SaGxOMHgyRGc3QkF4cmNHZi16RS12QjBKN1M4ZnpVZ2Y5UWNyQTZzS2ZnZk43NnFMeUNhb0h2cFlQU1IxZ2ExUEllRWIyZk12M25IQ05UMU1HbWdJc1FQaDA2OHVYeFNSUUhDWU9MUktHVFU3NkstUG5FSEc3dGoxZnkxVzBBVkhuaU5R?oc=5",
+       "publishedAt": "2026-12-31T17:38+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "ICICI Bank faces outage, internet banking, mobile app down",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSTBFS1Y4TXM0aDRsb191Y0NHcXN3a3VRbHFqQTNnNDUzMFlndi15d0dXM2ptdGRDSktVZ1FmaVQ0VzVVSzd0VTVRTFRlRlFzby1JVTRTb0NTRFVxUVJKd184UDhXQ21sX1pqWW01TXpqZ1hyY1VkU3YwdG83SnpYSXp0SnZYbEpvbENzTXdYOW1uNzdnMGJlZVk4QXhTSHpJWGlNY2J3WUdmVXhzYV95UmdGSWY2MlBOY2wxVU44SG83TkR3aWg3dTFRcFhZb3g1NHA5bA?oc=5",
+       "publishedAt": "2026-12-31T17:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+     "source": "The Hindu",
+     "sources": [
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "ThePrint",
+      "TheWire.in"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-31T21:05+05:30",
+     "score": 7.39,
+     "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+       "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+       "publishedAt": "2026-12-31T21:05+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Most T20I runs in 2026: Ishan, Abhishek script history as India rule shortest format",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/most-t20i-runs-in-2026-ishan-kishan-abhishek-sharma-script-history-as-india-dominate-shortest-format/articleshow/137199230.cms",
+     "source": "Times of India",
+     "sources": [
+      "CricTracker",
+      "Inshorts",
+      "NDTV Sports",
+      "Rediff.com",
+      "The Times of India",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T17:48+05:30",
+     "score": 7.09,
+     "summary": "Ishan Kishan scored 1,358 T20I runs in 2026, setting a calendar-year record among batters from ICC Full Member nations and eclipsing Mohammad Rizwan’s 2021 mark. Abhishek Sharma ranked second with 1,209 runs, 91 sixes and a strike rate of 204.91. Karanbir Singh held the overall record of 1,488 runs from 2025.",
+     "image": "https://static.toiimg.com/photo/msid-137199976,imgsize-560305.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Most T20I runs in 2026: Ishan, Abhishek script history as India rule shortest format",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/most-t20i-runs-in-2026-ishan-kishan-abhishek-sharma-script-history-as-india-dominate-shortest-format/articleshow/137199230.cms",
+       "publishedAt": "2026-12-31T17:48+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Most T20I runs in 2026: Ishan Kishan, Abhishek Sharma script history as India dominate shortest format",
+       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPX25oM1haVk1iZGNTWS1UZmttQ2ctV0t5WjRtVVg3ZktjSXNiZk5Xbzg5SWJKVkxnZmI3WnlnakJpb0Y2STNyN25KT1RrRkNNVk8zLUR3QVQ0bjZJVTVySFJJZ3RzN0VLajVjWndSVWZnQ3hNNHdVNGRMbGZCdVlabU9xc3hVQldtdGZ6cVBzMEtvU2JyVmM4Q2pvUm5vbVRzb1J2bVBIVnZxdFl5b3pfR2FYaVlGclpHVnl0X3hlRk5TXy1VZ21TWkNiRXJNSG1JZFdWVW1WT2hndF90LU1jUGJkRzBMOEVvcGZlNS1qcjlucWdhYW9Ldmk3cjhpbXNfV2hrR2xIU2FtamI2TDVj?oc=5",
+       "publishedAt": "2026-12-31T17:48+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "Abhishek, Ishan, Bumrah: India's T20I heroes of 2026",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEdDSDZsOUg0VnZTY0s2QVhLZXFnVjBCWnc3czZFcnpsay1jaG9kZ0pwNWFOWmhjNmFvM2d4RzdYdldhN2duWnI2VEZ4UlhYRnJKUjQyc1c2azJYU1RJeUVfenhReGJvdjF4Wk5nS2NPRklVVWVRUzNvNWYxdERGckNGYUZ2a2dHZUozd0RSWkVYQi12eEFiOTItdHNfZ9IBowFBVV95cUxPc3EtMkR5TEdpT1pHYVM4ckppeU44MFNsRjUwcEFuRnZPUTEzbFhvUDZtXzVKUVQ1LTFqZnBVdVZHNG5OYVNpY3NBcVQtNG5pSWdoQzFmU2V6SmhwUjI4REYtRjBiQ1M5V0gzYzI5UmVZMGxhdDg2NzFCM1E2Vy1qbkgxeDRVTXNXNG03cVJKRDV4bjZ1XzFQNjlUMTNrLWFjNGdz?oc=5",
+       "publishedAt": "2026-12-31T16:00+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Olympic Games: USA among five teams confirmed for LA28 men’s cricket event",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmFZMy1VLUNjbzdnVWo5RWRERndEVzJEZTNhaUc2cXJEWmNqUDIwZVhweDQ2NFQ1ZWNMNVZEOGRmY25OTHg5SkhlZktvYkpuNk04NFFkbmlSZ1V6MG1DcXJfZFhYQnpubXNlcTZhc2VaVWd0NkxxZWh2MVJLYWtMTjVFWDEwOVNxeU9DOVhMNHpoZ3pvMUxNWVE4cEFKNmxpVnVpN1p5SHZwYlBIM2NncllGN1Z2aWh6Mll6WUplZEZVVWpm?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Cricbuzz",
+      "ESPN",
+      "ICC",
+      "Sportstar",
+      "The Economic Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-31T19:14+05:30",
+     "score": 7.08,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Olympic Games: USA among five teams confirmed for LA28 men’s cricket event",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmFZMy1VLUNjbzdnVWo5RWRERndEVzJEZTNhaUc2cXJEWmNqUDIwZVhweDQ2NFQ1ZWNMNVZEOGRmY25OTHg5SkhlZktvYkpuNk04NFFkbmlSZ1V6MG1DcXJfZFhYQnpubXNlcTZhc2VaVWd0NkxxZWh2MVJLYWtMTjVFWDEwOVNxeU9DOVhMNHpoZ3pvMUxNWVE4cEFKNmxpVnVpN1p5SHZwYlBIM2NncllGN1Z2aWh6Mll6WUplZEZVVWpm?oc=5",
+       "publishedAt": "2026-12-31T19:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Trade deals bring New Year cheer: Chocolates, scotch, cars to get cheaper from Jan 1",
+     "link": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
+     "source": "Times of India",
+     "sources": [
+      "BusinessLine",
+      "Deccan Herald",
+      "Telegraph India",
+      "The Times of India",
+      "Times of India",
+      "cfo.economictimes.indiatimes.com"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T18:58+05:30",
+     "score": 6.83,
+     "summary": "Indians could see lower import duties on a range of consumer products, cars, whisky, wines, chocolates, biscuits, cosmetics, watches, electronics, household appliances, seafood and certain fruits. The changes cover products ranging from Swiss watches and chocolates to Australian seafood, avocados and cherries, as well as New Zealand apples, kiwifruit and Manuka honey.",
+     "image": "https://static.toiimg.com/photo/msid-137201941,imgsize-659217.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "Trade deals bring New Year cheer: Chocolates, scotch, cars to get cheaper from Jan 1",
+       "link": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
+       "publishedAt": "2026-12-31T18:58+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "Trade deals bring New Year cheer! Swiss chocolates, Scotch whisky, beer, British cars, wines & more to get cheaper from January 1, 2027 - check full list",
+       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUDNJc3dNbHdpSXBlWVpwMzlSdEUxdjFsbjA1OHBlcTFNZFIxc1d4YjBEei1uTmhiVWdZVGpIemVHMVZRMUNobl94bnE3cDNpalE2ZnhIOTZGVTkxNld1M242aDFtSlJRM3pxV2hTOHhicVNQalZ4VDI2ekNzVjE5Wmt0UmhyTjZmZ3hRbGpkNXc2VDRCRzYwQjM3VkFHbVlOcFhPclFzSlNTVjBqNEZaUTA1aE9rekEzb3Mzdm1XRzc2QlFFN0ZVRW95VmFmbnlBUUlsRjdYa2otWTd3QzRlcEV4MlI2X252eTYteVVVQWRMaDlLRlJfbkZvaE5tMDJoNk1rT3FGTkNoYkkxU3c5UVppdVVrUXZROUVKdkdXdFQ0Z2NrRU1ZOXdGRWQwX0VMeDZkYS0zdE54TjVUOTk0cDhSREVWSGM?oc=5",
+       "publishedAt": "2026-12-31T18:58+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-31T13:00+05:30",
    "generatedAt": "2026-12-31T13:21+05:30",
@@ -29023,168 +29190,6 @@
        "title": "'Nothing fishy here': Mahua Moitra links IRCTC case hearing delay to RJD MPs cross-voting for delimitatio",
        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmpxMktvamM5ZHRTbW13Z3U2Y3VDMHpYanpScE9NS0tTNW1tSUtORGVoNGRyMk5KeWFKRGV3eVEzSTdPSG1KSktzT0NOV1JHTU5CRXpyalNYdjdBV3pNT3I4NmVuT1RaUkp3T2prc29jWGpEMUtMLTZXSjJPNVd6bDljeWFmN1NLWlBwVmt2R1lQMEI5T2JMVFJ4bExnMXVxQ1N1eFRtN2ZUZVBQYjZPQl9oUUlEMGVlZnZ5SUJPeDh3MmF2ZnA4VkFsaDdVSTNQWGY1ZFlOZERRcFJjUHA3QU1MSWttQWc2ZFhZaFhjZDBNSVZXM2VSMDRXT3YtM0pK?oc=5",
        "publishedAt": "2026-12-04T20:39+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T20:00+05:30",
-   "generatedAt": "2026-12-04T20:35+05:30",
-   "feeds": 16,
-   "headlines": 322,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "Inshorts",
-      "NDTV",
-      "NDTV Profit",
-      "Rediff.com",
-      "Sacnilk",
-      "Telugu360",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India"
-     ],
-     "sourceCount": 12,
-     "publishedAt": "2026-12-04T18:14+05:30",
-     "score": 12.82,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
-       "publishedAt": "2026-12-04T18:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Samson dropped; KL Rahul named vice-captain as India announce squads for SL series",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sanju-samson-dropped-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series/articleshow/136456069.cms",
-     "source": "Times of India",
-     "sources": [
-      "BCCI",
-      "Deccan Herald",
-      "ICC",
-      "India Today",
-      "Rediff.com",
-      "Telegraph India",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T19:14+05:30",
-     "score": 8.52,
-     "summary": "The Sri Lanka series will begin in Visakhapatnam on December 13. The second ODI will be played in Bengaluru on December 16, while Ahmedabad will host the final match on December 19. Seven players who were part of India's squad for the New Zealand tour have been left out for the Sri Lanka series.",
-     "image": "https://static.toiimg.com/photo/msid-136456259,imgsize-55047.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Samson dropped; KL Rahul named vice-captain as India announce squads for SL series",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sanju-samson-dropped-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series/articleshow/136456069.cms",
-       "publishedAt": "2026-12-04T19:13+05:30"
-      },
-      {
-       "source": "ICC",
-       "title": "India announce white-ball squads for Sri Lanka series",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2s1NEpDMHZibEM2NFVjcV9EY1o3TDFhX3kwZmZJbWhDWk85b2RoX2hQbzVrSUhyZ3IzbkxsVkRYWjZVWXR6SFlDd2R4SVZ3dzJtQkpDUi1BRFlhZ0pmc2NmWUduREk3MTg1QmZJLTNkWDVLUzJmM0Rpbm9aSkozLUhLei1EMGh3U1EzcXBlSQ?oc=5",
-       "publishedAt": "2026-12-04T19:14+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Iran-linked hacking group targets US jails, sends bomb threats & steals data",
-     "link": "https://timesofindia.indiatimes.com/world/us/iran-linked-hacking-group-handala-team-targets-us-jails-sends-bomb-threats-and-steals-data/articleshow/136451622.cms",
-     "source": "Times of India",
-     "sources": [
-      "Iran International",
-      "Newsweek",
-      "Reuters",
-      "The Lufkin Daily News",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T16:55+05:30",
-     "score": 6.76,
-     "summary": "The Handala Team, an Iran-linked hacking collective, has reportedly infiltrated the technology infrastructure of multiple correctional facilities across the United States. They allegedly accessed sensitive inmate data and dispatched bomb threats through tablets used by prisoners. Tech companies such as Prodigy Solutions and Tech Friends, which service these institutions, were involved in the breach.",
-     "image": "https://static.toiimg.com/photo/msid-136451653,imgsize-227706.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "Iran-linked hacking group targets US jails, sends bomb threats & steals data",
-       "link": "https://timesofindia.indiatimes.com/world/us/iran-linked-hacking-group-handala-team-targets-us-jails-sends-bomb-threats-and-steals-data/articleshow/136451622.cms",
-       "publishedAt": "2026-12-04T16:55+05:30"
-      },
-      {
-       "source": "Reuters",
-       "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-       "publishedAt": "2026-12-04T16:53+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcldUX2pTT1EtUUNyV0R1WTExQ2wxMW5UVXRXa2k0X0JQVUlwWGpxcm9uaHdkV2JIOF9DeWdjc1QtYmx1TUJvV1dXQ0ZvXzVuNEZ6djdLVzY4bUJ1ajYwUVBlMEE0bVpRTnlaTzV0OW5jc1dVV0NNNUs2VEh1blprcFBWdEUwdFd6MGQ0dQ?oc=5",
-     "source": "Cricbuzz",
-     "sources": [
-      "Cricbuzz",
-      "Cricinfo",
-      "Rediff.com",
-      "Telangana Today",
-      "The Hindu",
-      "The Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T17:19+05:30",
-     "score": 6.67,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Cricbuzz",
-       "title": "Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcldUX2pTT1EtUUNyV0R1WTExQ2wxMW5UVXRXa2k0X0JQVUlwWGpxcm9uaHdkV2JIOF9DeWdjc1QtYmx1TUJvV1dXQ0ZvXzVuNEZ6djdLVzY4bUJ1ajYwUVBlMEE0bVpRTnlaTzV0OW5jc1dVV0NNNUs2VEh1blprcFBWdEUwdFd6MGQ0dQ?oc=5",
-       "publishedAt": "2026-12-04T17:19+05:30"
-      },
-      {
-       "source": "Cricinfo",
-       "title": "Playing XI - RAJ vs MUM Super League Group B | Syed Mushtaq Ali Trophy Squad",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd1FndElmYkpnTWUwc2FyU2xTQnVqQzhSQXd5cC1HV2hYOEVhc2ExZ1V6RW9JdC1SQzFPTVFYSVYzQUMtY24xWlJhd2Y1UEJHc2YwaDhlQWc2VzdqQUZNN1dRRHVMOHRoblpCb19VcmVlcXNUbTJlbWVQNkwzNmZkaXBzMzdhc2ZPYWlxcDdIcW1yTnJidU4wUDEtTFRGX0w5QnJ6MGpULXQxWHRJRlN3ckw3VWhPSy1FdjVGS050LWpLZkg4TmZuSlFramJ5cmxoMW5R?oc=5",
-       "publishedAt": "2026-12-04T16:26+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'Congress Has Become Party Of Obstruction': PM Modi's Scathing Remark In Tirupati",
-     "link": "https://www.ndtv.com/india-news/pm-modi-tirupati-congress-has-become-party-of-obstruction-pm-modis-scathing-remark-in-tirupati-12417767#publisher=newsstand",
-     "source": "NDTV",
-     "sources": [
-      "ET Government",
-      "NDTV",
-      "News On AIR",
-      "Rediff.com",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T18:47+05:30",
-     "score": 6.45,
-     "summary": "PM Modi In Tirupati: PM Modi said that the Congress gets busy creating obstructions whenever something good is planned for the country.",
-     "image": "https://c.ndtvimg.com/2026-12/m8zepjabg_pm-modi_650x400_04_December_26.png",
-     "articles": [
-      {
-       "source": "NDTV",
-       "title": "'Congress Has Become Party Of Obstruction': PM Modi's Scathing Remark In Tirupati",
-       "link": "https://www.ndtv.com/india-news/pm-modi-tirupati-congress-has-become-party-of-obstruction-pm-modis-scathing-remark-in-tirupati-12417767#publisher=newsstand",
-       "publishedAt": "2026-12-04T18:47+05:30"
       }
      ]
     }
