@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-31T05:04+05:30",
+ "updated": "2026-12-31T06:28+05:30",
  "hours": [
+  {
+   "hour": "2026-12-31T06:00+05:30",
+   "generatedAt": "2026-12-31T06:28+05:30",
+   "feeds": 16,
+   "headlines": 129,
+   "stories": [
+    {
+     "title": "Reality Box Office Collection Day 6",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11QjVYQTZ4Njc0RW9PZ3lHYXhmVnR4R1BSRFRzUkp2S05MUlFlb1RDclpycE4xQ0NWOUtLOTB3Z1RfRXhUUzZNeUIxcFIzQ085TVVZQ0RMN3B0cU9xWE56X0NfZTVwSkphRTZNMU1qR3ZPWXJad29SSmxMTXpDTWM?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Baradwaj Rangan",
+      "Koimoi",
+      "Rediff.com",
+      "Sacnilk",
+      "THE WEEK",
+      "Telugu Cinema",
+      "The Times of India",
+      "Tupaki English"
+     ],
+     "sourceCount": 8,
+     "publishedAt": "2026-12-31T00:48+05:30",
+     "score": 8.08,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Reality Box Office Collection Day 6",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11QjVYQTZ4Njc0RW9PZ3lHYXhmVnR4R1BSRFRzUkp2S05MUlFlb1RDclpycE4xQ0NWOUtLOTB3Z1RfRXhUUzZNeUIxcFIzQ085TVVZQ0RMN3B0cU9xWE56X0NfZTVwSkphRTZNMU1qR3ZPWXJad29SSmxMTXpDTWM?oc=5",
+       "publishedAt": "2026-12-31T00:48+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV29WOE9oNGxldXlFaVhRVUxrQ3lYZ29KRHl0Z0lWWGh1Tmg2bjRqeDFXd2JmYThEY0xaOWwtVnczNDdCQWhiUkdscUc1by1XMGUtSlcxNUV5X2JlTS1GWFFtcHF1dV9lNG5UUGZEUkpWS3M5RU1nSXpxSHhOajlFZkJEWDJVVjl1a0ZsUFFMVQ?oc=5",
+     "source": "WSJ",
+     "sources": [
+      "BBC",
+      "Electronics Weekly",
+      "Employee Benefit News",
+      "IEEE Spectrum",
+      "WSJ"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-31T05:30+05:30",
+     "score": 7.34,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "WSJ",
+       "title": "Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV29WOE9oNGxldXlFaVhRVUxrQ3lYZ29KRHl0Z0lWWGh1Tmg2bjRqeDFXd2JmYThEY0xaOWwtVnczNDdCQWhiUkdscUc1by1XMGUtSlcxNUV5X2JlTS1GWFFtcHF1dV9lNG5UUGZEUkpWS3M5RU1nSXpxSHhOajlFZkJEWDJVVjl1a0ZsUFFMVQ?oc=5",
+       "publishedAt": "2026-12-31T05:30+05:30"
+      }
+     ]
+    },
+    {
+     "title": "After leaving IRGC members 'stranded' in Phuket, US eyes next target",
+     "link": "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms",
+     "source": "Times of India",
+     "sources": [
+      "ABC News & Headlines – Australian Broadcasting Corporation",
+      "Inshorts",
+      "NDTV",
+      "The Times of India",
+      "ThePrint",
+      "Times of India"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T04:57+05:30",
+     "score": 7.0,
+     "summary": "",
+     "image": "https://static.toiimg.com/photo/msid-137184755,imgsize-1089445.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "After leaving IRGC members 'stranded' in Phuket, US eyes next target",
+       "link": "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms",
+       "publishedAt": "2026-12-31T04:57+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "After stranding IRGC-linked Iranians in Phuket, US eyes Istanbul as next target",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX1RMdGU1cHZFYVhaOHdjOUVDWVY1dkI1WVUtb0VDWlAtSURvampUMUVwNW52eXRHTUlSbUJuOEIwcmNHS3RmaVZVMUhmSVBlV1VnM3ZLLWdVQTV3VExaakRrWXJMY2N0Y1E3V01sd0ppUGhiWEdJTzZoeU1RbzFrZ3VvTGE5d2VkVExCSkhnTzlDZW1kOGYySUgzMVA3dk5qcFNKZVRmU1BvTkw1TTFpUUVLT2d1MC1oOXRaOU9uUWdtU2g0ZU9PZUtFQlFaRzV5eUc2Y0V2RGJXV0RPRm9VaUoxSQ?oc=5",
+       "publishedAt": "2026-12-31T04:57+05:30"
+      }
+     ]
+    },
+    {
+     "title": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
+     "link": "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
+     "source": "Times of India",
+     "sources": [
+      "ChessBase",
+      "ESPN India",
+      "FIDE",
+      "Nagaland Post",
+      "Times of India",
+      "World Chess"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2026-12-31T05:43+05:30",
+     "score": 6.9,
+     "summary": "Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey’s Ediz Gurel in the final and taking his total world titles to 22. India’s players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women’s event, China’s Zhu Jiner claimed her maiden title, defeating 11-year-old Bodhana Sivanandan. Koneru Humpy finished seventh.",
+     "image": "https://static.toiimg.com/photo/msid-137181419,imgsize-101212.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
+       "link": "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
+       "publishedAt": "2026-12-31T00:43+05:30"
+      },
+      {
+       "source": "ChessBase",
+       "title": "World Blitz Championship - Live!",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5najg4VF8wOUJ5bTI1TzUtNDRvUXlaNHluM2RYSTliTmN5Nmw0OVJtMHAxRThtQncwcXl2OWduR2U3TUdNTTRIRUNheEhhcEdyWFF5dnVKT1Q4dXpsUHJBb0NxV0tuUnZs?oc=5",
+       "publishedAt": "2026-12-31T05:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Which Health Tests Should You Do In 2027? Essential Tests For Every Age Group, Men And Women",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWt1UzRuVFVxdWQ0eHg2bkFoQzhxZzB5cEtsSUFjbGY2MVRubGgtTEtFcm8wMkhQTW5mb3BtcTFkWXRVQl9HVGNkWEJBNDVGTF9pOFU2N1B3YUZCN1RxYVdKbDJVZjJ2akpfR1dIUHZ3VDZ4SkN0dUVhZXRNbVF5R3EwSnlsVEZCT1c3TXctZW90eUlzZFNodEhEbVkydEt0YVJicHBFbnEwVUIxaGFoQjVfTnZMNkZWS01Wd3paSV9zNTdWWEpsdlpVQWstVmZYUlE?oc=5",
+     "source": "Netmeds",
+     "sources": [
+      "Central Oregon Daily",
+      "Hindustan Times",
+      "NDTV",
+      "Netmeds",
+      "News Mobile"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2026-12-31T05:34+05:30",
+     "score": 5.89,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Netmeds",
+       "title": "Which Health Tests Should You Do In 2027? Essential Tests For Every Age Group, Men And Women",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWt1UzRuVFVxdWQ0eHg2bkFoQzhxZzB5cEtsSUFjbGY2MVRubGgtTEtFcm8wMkhQTW5mb3BtcTFkWXRVQl9HVGNkWEJBNDVGTF9pOFU2N1B3YUZCN1RxYVdKbDJVZjJ2akpfR1dIUHZ3VDZ4SkN0dUVhZXRNbVF5R3EwSnlsVEZCT1c3TXctZW90eUlzZFNodEhEbVkydEt0YVJicHBFbnEwVUIxaGFoQjVfTnZMNkZWS01Wd3paSV9zNTdWWEpsdlpVQWstVmZYUlE?oc=5",
+       "publishedAt": "2026-12-31T05:34+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2026-12-31T05:00+05:30",
    "generatedAt": "2026-12-31T05:04+05:30",
@@ -29053,195 +29203,6 @@
        "title": "RBI MPC Meeting Dec 2026 Highlights: Repo rate hiked by 50 bps as retail inflation crosses 6%",
        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMHA5NC0wWUViU2xYYTNpbE5aQ01laTNjQ0NPS0dIMW5XemZwdzVKN3lmUnVYWExFbk0wZnhhVHY5Qm54VDd0SjNyVTM1Zy1tWlJlaFA0eEgwZnByU3V4MjhfVmROS1c4VUZzN1BrM0ZEcVIzUmRyakY2RmhVbGhjQ0JzYkZ6dHZDN0lEUkJUYlQ1bnRzQ0NDbGZoMDZoY3Y5bWNhT1p0RURRd08zS2tLZUp1Y3c5SmQyRUotVDYzMXRfZGVERVJiSmJLRWYybGw2YzFSY0ZmWi1oOEx1NWc?oc=5",
        "publishedAt": "2026-12-04T15:13+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-04T17:00+05:30",
-   "generatedAt": "2026-12-04T17:32+05:30",
-   "feeds": 16,
-   "headlines": 332,
-   "stories": [
-    {
-     "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
-     "source": "IMDb",
-     "sources": [
-      "Firstpost",
-      "Hindustan Times",
-      "IMDb",
-      "India Today",
-      "Inshorts",
-      "NDTV",
-      "Rediff.com",
-      "Sacnilk",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-04T15:56+05:30",
-     "score": 9.92,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "IMDb",
-       "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQUEyZTQtMXNYRGVaVzY4SEVlN0dYVEQ5djRzRktLbnBSYTFENml6VVY0bmhVeFIxaXU0RkxTVlQwNVgzOEw1ZEF6cVNIUzByeFZ0eWZWQUxRY1pCOU1jeE42ZVBUcHM?oc=5",
-       "publishedAt": "2026-12-04T15:56+05:30"
-      },
-      {
-       "source": "Sacnilk",
-       "title": "Gunmaaster G9 Box Office Collection Day 8",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEQxdVVqWW56Y3dvczNlVEpuWjNrSmJraVdwVFdGU2Z5cTNjaHVhS1hhY1B4MWZWTmI4aGpBN2JIWFNnbk1BY1VnWTJTclg2bGxLVnJDSVB1aUFQQzBVWG9JOE1EcEIyVEJkZXZtV2IwT1JOQ18za1NWMzdhNnQwSTZFMFNXb28?oc=5",
-       "publishedAt": "2026-12-04T14:34+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
-     "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "Telegraph India",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T17:06+05:30",
-     "score": 8.43,
-     "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party’s win the polls",
-     "image": "https://th-i.thgim.com/public/incoming/2zpuxg/article71776320.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-04%20at%201.33.46%20PM.jpeg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
-       "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
-       "publishedAt": "2026-12-04T17:06+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "‘Will not contest Punjab assembly polls, will work across state’: Captain Amarinder Singh after rejoining Congress",
-       "link": "https://www.hindustantimes.com/india-news/will-not-contest-punjab-assembly-polls-will-work-across-state-captain-amarinder-singh-after-rejoining-congress-101796369882844.html",
-       "publishedAt": "2026-12-04T13:09+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'Welcome home, captain sahab': Amarinder Singh quits BJP, rejoins Congress; Rahul reacts",
-       "link": "https://timesofindia.indiatimes.com/india/homecoming-for-captain-amarinder-singh-quits-bjp-returns-to-congress-ahead-of-2027-punjab-elections/articleshow/136443453.cms",
-       "publishedAt": "2026-12-04T12:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Five killed in fire at Russian nuclear research centre",
-     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-     "source": "The Guardian",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "NDTV",
-      "The Guardian",
-      "The Hindu",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-04T15:20+05:30",
-     "score": 8.38,
-     "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident…",
-     "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
-     "articles": [
-      {
-       "source": "The Guardian",
-       "title": "Five killed in fire at Russian nuclear research centre",
-       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-       "publishedAt": "2026-12-04T15:20+05:30"
-      },
-      {
-       "source": "BBC News",
-       "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-04T14:51+05:30"
-      },
-      {
-       "source": "NDTV",
-       "title": "5 Killed In Fire At Russia's Main Nuclear Research Centre",
-       "link": "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787#publisher=newsstand",
-       "publishedAt": "2026-12-04T14:49+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Five staff members killed in emergency at Russian nuclear research facility",
-       "link": "https://timesofindia.indiatimes.com/world/europe/five-staff-members-killed-in-emergency-at-russian-nuclear-research-facility/articleshow/136446943.cms",
-       "publishedAt": "2026-12-04T14:30+05:30"
-      },
-      {
-       "source": "Al Jazeera",
-       "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-       "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-       "publishedAt": "2026-12-04T14:24+05:30"
-      }
-     ]
-    },
-    {
-     "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
-     "source": "BigGo Finance",
-     "sources": [
-      "BigGo Finance",
-      "Empire",
-      "Epic Games",
-      "Gematsu",
-      "IGN"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T15:05+05:30",
-     "score": 7.09,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "BigGo Finance",
-       "title": "EA Unveils Marvel's Iron Man Game, Sets 2027 Launch on PS5, Xbox and PC",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQnhyYTRoWlFXWkxSNHZNRnZ1dG42ejRMcjZNYkw5QnJ5UTlhRkh1Vm1iY0lsY25ZNkYwMHFXcTV1RUVyMkNPMmZVZ3hyS2dqRGVSZkxfeExuWW9qbDZVSUE2WS1yZkRSdkFvbTNDZ3ZGSU1GSWc?oc=5",
-       "publishedAt": "2026-12-04T15:05+05:30"
-      }
-     ]
-    },
-    {
-     "title": "'We got some proof': England secretly filmed Australia over ball-tampering suspicions",
-     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-finally-got-some-proof-england-secretly-filmed-australia-over-ball-tampering-suspicions-during-ashes/articleshow/136449019.cms",
-     "source": "Times of India",
-     "sources": [
-      "BBC",
-      "Cricket World",
-      "The Guardian",
-      "The Shillong Times",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T15:45+05:30",
-     "score": 7.0,
-     "summary": "Paul Farbrace, England's assistant coach during the series, has revealed that the England and Wales Cricket Board (ECB) camera crew was specifically instructed to film Australian fielders. England wanted to understand how Australia were getting the ball to reverse swing, especially during the third Test in Perth.",
-     "image": "https://static.toiimg.com/photo/msid-136449225,imgsize-52256.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "'We got some proof': England secretly filmed Australia over ball-tampering suspicions",
-       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/we-finally-got-some-proof-england-secretly-filmed-australia-over-ball-tampering-suspicions-during-ashes/articleshow/136449019.cms",
-       "publishedAt": "2026-12-04T15:45+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'We finally got some proof': England secretly filmed Australia over ball-tampering suspicions during Ashe",
-       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPR2dnMkFPc0hGZ0puSmc4NTd2MGN4QXp5YW9Wei0zdUllMGk0LXZwS1BGQURtbVk0S0dqWDluU0xQU2dzR3lwdXN0anVtdUwzOEhTRlVQQWRKRkpJQ3FtSWJqcEt3LXBwY0lWWnVscjZWbnNZZjUtVkQ2WkNFTHI4Wjdnd1ItNmtGNXphaDJEaTNFaFpwajMxdjFiY2hpRUZxMlZGMFUyekJpTVBNVlRqeVNNR3l0WEVoTldkWmEwRFVEWUVnOEpxWFY0YThHZ1loZzdEaXdHeVVnazRWWVRvOENjSUt4ZWVfMTgtc0RQcFZyNTRDbnduUjJDQk1Qczd2Nk96ZW9kbFVQRWFaN29EdVVmaw?oc=5",
-       "publishedAt": "2026-12-04T15:45+05:30"
       }
      ]
     }
