@@ -1,6 +1,169 @@
 {
- "updated": "2027-01-01T18:01+05:30",
+ "updated": "2027-01-02T02:16+05:30",
  "hours": [
+  {
+   "hour": "2027-01-02T02:00+05:30",
+   "generatedAt": "2027-01-02T02:16+05:30",
+   "feeds": 16,
+   "headlines": 235,
+   "stories": [
+    {
+     "title": "Mysaa Box Office Collection Day 1",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qWGhsdjBQZ09PeTJMVjEzZnVoQjRjUkhVNGFOWXpvRFRoX3hzcmgtNFFzNVVYbElWZGhWM1VJZU5XZ3hVZTA4X0UtZDJmWVFFNlFCLUMwYV9yTTlUNDh1V0MyOFk1LUFnRElyRlpoUllqV3Nia1czdXI3dTY?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Koimoi",
+      "NDTV",
+      "Rediff.com",
+      "Sacnilk",
+      "Telugu Cinema",
+      "The Economic Times",
+      "The Hans India",
+      "The Hindu",
+      "The Indian Express"
+     ],
+     "sourceCount": 9,
+     "publishedAt": "2027-01-02T01:43+05:30",
+     "score": 10.28,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Mysaa Box Office Collection Day 1",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qWGhsdjBQZ09PeTJMVjEzZnVoQjRjUkhVNGFOWXpvRFRoX3hzcmgtNFFzNVVYbElWZGhWM1VJZU5XZ3hVZTA4X0UtZDJmWVFFNlFCLUMwYV9yTTlUNDh1V0MyOFk1LUFnRElyRlpoUllqV3Nia1czdXI3dTY?oc=5",
+       "publishedAt": "2027-01-02T01:43+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "sources": [
+      "Al Jazeera",
+      "BBC",
+      "BBC News",
+      "Reuters",
+      "The Guardian",
+      "The Times of Israel"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2027-01-02T01:39+05:30",
+     "score": 8.4,
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+     "articles": [
+      {
+       "source": "BBC News",
+       "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+       "publishedAt": "2027-01-02T01:39+05:30"
+      },
+      {
+       "source": "The Guardian",
+       "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+       "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+       "publishedAt": "2027-01-01T21:26+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+       "publishedAt": "2027-01-01T23:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
+     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
+     "source": "Times of India",
+     "sources": [
+      "Free Press Journal",
+      "News18",
+      "The Times of India",
+      "Times Now",
+      "Times of India",
+      "Yahoo Sports"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2027-01-01T22:40+05:30",
+     "score": 6.9,
+     "summary": "When asked what technical areas of Sooryavanshi's batting could be targeted by bowlers, Shami chose not to share his observations. He said revealing those details could affect the youngster's batting and development.",
+     "image": "https://static.toiimg.com/photo/msid-137229244,imgsize-85597.cms",
+     "articles": [
+      {
+       "source": "Times of India",
+       "title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
+       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
+       "publishedAt": "2027-01-01T22:40+05:30"
+      },
+      {
+       "source": "The Times of India",
+       "title": "'Telling it affects his life': Mohammed Shami keeps Sooryavanshi's batting flaws secret, says career shou",
+       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjUxTGN0VGxxaXRQanFGWGlPUHdieFFoZmdGb2JxODhuc3BBamVqWU5hazZhb0dUZFM5N0xESnAzLWpNS0RrT010VlpVSENGOWtpTV83X3lzWmpmQ2RDOVFZVHhCbGJWTE1qMnRTWTdCaHlvLUJUWGlIQlBLeURGZXRxZmJQUW5mT3g5R25Uakt3SlZnWnI4Rkk5WlpZQmo5MmhLSXVHWU1aZ3ZRSk55MjFwd29HWWx4cFFfc015NE9MVFpRZm1hY0wtYnNsbFR6VzNCNmZ2STJSMjZPZldQczAzVFJJWEVkTzQ3LVZ6ZnhiMU5ycVZNb3M1d05QZnhLUlNQVmdEbThQNUxHTWZYb2VROHktU0dDdndZTnk1WkU?oc=5",
+       "publishedAt": "2027-01-01T22:40+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+     "link": "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "Hindustan Times",
+      "NDTV",
+      "Rediff.com",
+      "Telegraph India",
+      "The Hindu",
+      "The Shillong Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2027-01-01T22:18+05:30",
+     "score": 6.39,
+     "summary": "Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/PTI12-31-2026-000380B-0_1798817739755_Jdba_1798817757149_OE4L_72abc9ca-1f3d-468a-a445-52f35bdea346_2zPk.jpg",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+       "link": "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
+       "publishedAt": "2027-01-01T21:42+05:30"
+      },
+      {
+       "source": "Rediff.com",
+       "title": "LIVE! Meghalaya mine blast: Search, rescue ops called off",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12VjBJeDc2anFkNzBLRU1GTGVFN0dFQUYwZm5Cay03RGFiU050NVZBNWNyNjhwWEd1cHdRaXMwb3FCTGZyVFBieUxEbzE4Y3NfZXIteHNfRHlWSkZnR05oN3VZb2J0dEpQb0JoMnItLUw2UQ?oc=5",
+       "publishedAt": "2027-01-01T22:18+05:30"
+      }
+     ]
+    },
+    {
+     "title": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+     "source": "The Hindu",
+     "sources": [
+      "ET Government",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu"
+     ],
+     "sourceCount": 4,
+     "publishedAt": "2027-01-02T00:07+05:30",
+     "score": 6.14,
+     "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Hindu",
+       "title": "J&K avalanche LIVE updates: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+       "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+       "publishedAt": "2027-01-02T00:07+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2027-01-01T18:00+05:30",
    "generatedAt": "2027-01-01T18:01+05:30",
@@ -29042,173 +29205,6 @@
        "title": "US loses 6K jobs; is it heading for a recession?",
        "link": "https://economictimes.indiatimes.com/world/us/us-jobs-report-economy-loses-6000-jobs-despite-shrinking-workforce-as-unemployment-falls-to-4-what-it-signals-about-the-us-economy/articleshow/136456427.cms",
        "publishedAt": "2026-12-04T19:47+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-05T00:00+05:30",
-   "generatedAt": "2026-12-05T00:33+05:30",
-   "feeds": 16,
-   "headlines": 265,
-   "stories": [
-    {
-     "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-     "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Deccan Herald",
-      "Hindustan Times",
-      "NDTV",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-05T00:05+05:30",
-     "score": 8.06,
-     "summary": "PMs Modi, Carney to seal India-Canada Comprehensive Economic Partnership Agreement (CEPA), deals on defence and energy, attend Indian diaspora rally in Toronto first; Mr. Modi’s first bilateral visit to Canada since 2015;",
-     "image": "https://th-i.thgim.com/public/incoming/kr35vd/article71778760.ece/alternates/LANDSCAPE_1200/20251123210L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-       "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-       "publishedAt": "2026-12-05T00:05+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi to visit Canada on December 11-12; first bilateral trip since 2015",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-101796401444819.html",
-       "publishedAt": "2026-12-04T22:00+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'New partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Building new partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONlJ6TDFySVZUeHdwVWJuam1OcWh3bXFHQjBzU1FTc0xKOXhvNGs5OERkYlcwWXN3MVVuZGlxSlRoQ2FsOFBvUUVDVE5HVHZub1J0cnpmT0d5OWZtUFRUOHNUNXlRQ0EwX1dQcjRLWDUxOWd0VUxxSUx5NWVMZC14d0VqNTc5NXJDY25uQUphT3U2VEdhUVZHSkRQdXp1VzBDcUIxWUxLR2d4bE11MlluUGpiM1BRczhPVzdoSnlrdE1BOEZkTUJpbFpaeUZWZXhsdnVEazVMcnJBdlRybEg0LWhVWExacEpUNGh2TFN3?oc=5",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "‘Ready to mediate’: Shehbaz Sharif invites US, Iran for talks in Islamabad",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/ready-to-mediate-shehbaz-sharif-invites-us-iran-for-talks-in-islamabad/articleshow/136459320.cms",
-     "source": "Times of India",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "Arab News",
-      "The Indian Express",
-      "The Times of Israel",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T22:28+05:30",
-     "score": 7.03,
-     "summary": "",
-     "image": "https://static.toiimg.com/photo/msid-136459506,imgsize-76468.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "‘Ready to mediate’: Shehbaz Sharif invites US, Iran for talks in Islamabad",
-       "link": "https://timesofindia.indiatimes.com/world/middle-east/ready-to-mediate-shehbaz-sharif-invites-us-iran-for-talks-in-islamabad/articleshow/136459320.cms",
-       "publishedAt": "2026-12-04T21:25+05:30"
-      },
-      {
-       "source": "The Indian Express",
-       "title": "US-Iran War LIVE: Pakistan invites Iran and US for talks in Islamabad, offers mediation",
-       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOGx4alRMVV83eVgtdmFSX3pMVTZTOWlxejNQRm1Vazd1QVN2V2poNTh2U3hQZHNhQWFHVDllbDRyaFBuQ1lYeElDSXdfTV9RNlE5VmZwTTRFNjNYbXdKakl2WV8xdVNpd1B0N3VrdHRHT1J0b3lzTXhrYjBwbjViOWlCQUFzRHpPZnU1QnduV1hhQU43Z19zLU5YSVpEUnZTWXdRbkdpcUlNRnhjOFA0Q2d3OG5nR1pGLTAza3VOdEJzeFNpRGhrcGdnendJaEY2cmU1WkhVWGhRUEN1NzdieWpkTjUyNVc1TmRxZXktSQ?oc=5",
-       "publishedAt": "2026-12-04T22:28+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Google AI Ultra users report 40% quota cut after Dec. 1 reset",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aUdrQ2ZFckdLeFp0OHE3c09lbHpBQXZCSkRtZTE4OFFmc3h0bFd2eXFRX2FURFE5bEhUa21XU00xMGlfc0hDeGlEQjdUNW9XenhBZXgtblNHMmJXQktJWExKcDVraEtkd0tnU1dQNWhnX1dLTWxSckxpeWI4V3c?oc=5",
-     "source": "Mezha.net",
-     "sources": [
-      "9to5Google",
-      "Mezha.net",
-      "NewsBytes",
-      "TOKENPOST",
-      "TechRadar"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T21:43+05:30",
-     "score": 7.03,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Mezha.net",
-       "title": "Google AI Ultra users report 40% quota cut after Dec. 1 reset",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aUdrQ2ZFckdLeFp0OHE3c09lbHpBQXZCSkRtZTE4OFFmc3h0bFd2eXFRX2FURFE5bEhUa21XU00xMGlfc0hDeGlEQjdUNW9XenhBZXgtblNHMmJXQktJWExKcDVraEtkd0tnU1dQNWhnX1dLTWxSckxpeWI4V3c?oc=5",
-       "publishedAt": "2026-12-04T21:43+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-     "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "CNBC",
-      "The Economic Times",
-      "The New York Times",
-      "Yahoo Finance"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T21:15+05:30",
-     "score": 6.82,
-     "summary": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-       "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-       "publishedAt": "2026-12-04T21:00+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "US loses 6K jobs; is it heading for a recession?",
-       "link": "https://economictimes.indiatimes.com/world/us/us-jobs-report-economy-loses-6000-jobs-despite-shrinking-workforce-as-unemployment-falls-to-4-what-it-signals-about-the-us-economy/articleshow/136456427.cms",
-       "publishedAt": "2026-12-04T19:47+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-     "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "The Economist",
-      "The Guardian",
-      "The Times of Israel"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T21:27+05:30",
-     "score": 6.23,
-     "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-       "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-       "publishedAt": "2026-12-04T21:25+05:30"
       }
      ]
     }
