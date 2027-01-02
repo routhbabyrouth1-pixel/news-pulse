@@ -1,6 +1,200 @@
 {
- "updated": "2027-01-02T07:24+05:30",
+ "updated": "2027-01-02T14:29+05:30",
  "hours": [
+  {
+   "hour": "2027-01-02T14:00+05:30",
+   "generatedAt": "2027-01-02T14:29+05:30",
+   "feeds": 16,
+   "headlines": 235,
+   "stories": [
+    {
+     "title": "Dubai attack news LIVE: Indian killed in UAE city amid fresh US-Israel strikes on Iran; PM Modi to chair security meet",
+     "link": "https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html",
+     "source": "Hindustan Times",
+     "sources": [
+      "AFP.com",
+      "Al Jazeera",
+      "Deccan Herald",
+      "ET Government",
+      "Hindustan Times",
+      "Rediff.com",
+      "The Economic Times",
+      "The Guardian",
+      "The Hindu",
+      "The New Indian Express",
+      "The Times of Israel",
+      "ThePrint"
+     ],
+     "sourceCount": 12,
+     "publishedAt": "2027-01-02T14:13+05:30",
+     "score": 14.46,
+     "summary": "Dubai attack news LIVE: The attack comes nearly a year after the city, considered one of the safest in the world, saw unprecedented threats due to Iran's retaliation to the US-Israeli Feb 2026 strikes that sparked war that has since then not stopped despite intermittent efforts for peace.",
+     "image": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/dubai_attack_1798879401934_uqqo_1798879402162_C1tx_59309544-0d58-4fff-bd31-1b541b8301e4_dGvu.JPG",
+     "articles": [
+      {
+       "source": "Hindustan Times",
+       "title": "Dubai attack news LIVE: Indian killed in UAE city amid fresh US-Israel strikes on Iran; PM Modi to chair security meet",
+       "link": "https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html",
+       "publishedAt": "2027-01-02T14:13+05:30"
+      },
+      {
+       "source": "The Economic Times",
+       "title": "Israel & Iran close airspace after US-Israeli strikes",
+       "link": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms",
+       "publishedAt": "2027-01-02T13:06+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "US and Israel attack Iran again: What we know so far",
+       "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+       "publishedAt": "2027-01-02T10:05+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW1RcDdZcWdFR0RwTEtHWU9ydGdXbXJ5Q2ZmN01QZ2ZxVlE2QllpeEp0M1k2U0pGZGM3LUFOWUtjY0t6ZktZLUJuWWM1M3BlUTYyWTllLUU5MmlvOXpPZUhXalJvcDZlME5ZWjN0cnpVMFRxSTVJT19yQWFhNkpCUkRMY0J1NEZkWE16Y1BxX0VvTmJtdDJzejVyNklLNjBPcGxpc1Y3UTlUc1F5SWNDaVlvZFh4cFg1VTVMNjhlX2ZLMG5LbW5hX1lZcE5ZeUE?oc=5",
+       "publishedAt": "2027-01-02T14:10+05:30"
+      },
+      {
+       "source": "The New Indian Express",
+       "title": "West Asia Conflict LIVE | PM Modi to chair security meet; Indian killed in Dubai debris strike",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzlPQlVfMk1YaGtfSHoxUGl5T092R1NNMklOTFVxX2JEUU5wd1YzV1lZblhCM1A0Sl9YMWg5SThLbk5QMGxXS3FzTDRBM29Sb0JPSDgtSDdwc2FGQWJpdWxDT1V1VEZDYUlPWHZGYU5PcVRkVzFqeV9TYkxKRlNQcnV1Mmo5NTRu?oc=5",
+       "publishedAt": "2027-01-02T10:58+05:30"
+      },
+      {
+       "source": "ThePrint",
+       "title": "US-Israel strikes on Iran LIVE UPDATES: Security of Indians, seafarers is highest priority, says Modi",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3FQM2Q5M1BYbV8tbHYyLXJtTjdVUWtEaEFMM25qOWtRQkQ1OWYyQUpHdmUzZ0gwTjF1V1VabHI0T3lGUC10NHVHR2FjdnZtY1hhTnVjSjZEVEpXcHlLYW1aZ1lPVUlEamVxZlE3QmwxUjQ3RVhQLUhGRnF1NFFYaTN4UUE2Vml6clZaM2RDT1VoeVFBZ1hUWlduRDI2bUVxSXlQd3ctTGVHRnQ4VlE?oc=5",
+       "publishedAt": "2027-01-02T08:34+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Mysaa Box Office Collection Day 2",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KSmhUU1Nmb0JUdlhra1RoOWo3dEhPUXNzWENKb2k0dlFmYlZZU0NfcXZZYUozQzZwVVh5NTE4VHBPTm5NR0pPbzB6WUxjaXJveExNTS1yUTc0dFBGakpVa1dTWUdWNE1GajBTYk5ENGRLc2s4UnktUnk2bVg?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "AP7AM",
+      "NDTV",
+      "Pinkvilla",
+      "Rediff.com",
+      "Sacnilk",
+      "Telugu Cinema",
+      "The Economic Times",
+      "The Hindu",
+      "The Indian Express",
+      "Tupaki English"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2027-01-02T13:10+05:30",
+     "score": 11.0,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Mysaa Box Office Collection Day 2",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KSmhUU1Nmb0JUdlhra1RoOWo3dEhPUXNzWENKb2k0dlFmYlZZU0NfcXZZYUozQzZwVVh5NTE4VHBPTm5NR0pPbzB6WUxjaXJveExNTS1yUTc0dFBGakpVa1dTWUdWNE1GajBTYk5ENGRLc2s4UnktUnk2bVg?oc=5",
+       "publishedAt": "2027-01-02T13:10+05:30"
+      }
+     ]
+    },
+    {
+     "title": "3 Upcoming India-bound Bikes Confirmed to Launch in January 2027",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkttVzVLYVBkbTdDMDJWaDc4dVBhMDN6S2FPUlROdXJ6MTFQVVR1c2pWZUZQN1ROLXRvYm01VjZGc0VDdjZwSDdES01ORzVsZWJyZEc3cjkwUDZHR0tFRGpiNWUzcHp3c0UwWjBCUDNta21TQ2pZNFR4U1ZqMTV0b2c5enVTa3ZKaERxVHJ0QnQ?oc=5",
+     "source": "BikeAdvice",
+     "sources": [
+      "ACKO Drive",
+      "Autocar India",
+      "BBC",
+      "BikeAdvice",
+      "Gaadiwaadi.com",
+      "International Business Times Australia",
+      "PlayStation.Blog",
+      "Telegraph India",
+      "The Hans India",
+      "The New Indian Express"
+     ],
+     "sourceCount": 10,
+     "publishedAt": "2027-01-02T12:24+05:30",
+     "score": 10.8,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "BikeAdvice",
+       "title": "3 Upcoming India-bound Bikes Confirmed to Launch in January 2027",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkttVzVLYVBkbTdDMDJWaDc4dVBhMDN6S2FPUlROdXJ6MTFQVVR1c2pWZUZQN1ROLXRvYm01VjZGc0VDdjZwSDdES01ORzVsZWJyZEc3cjkwUDZHR0tFRGpiNWUzcHp3c0UwWjBCUDNta21TQ2pZNFR4U1ZqMTV0b2c5enVTa3ZKaERxVHJ0QnQ?oc=5",
+       "publishedAt": "2027-01-02T12:24+05:30"
+      },
+      {
+       "source": "The Hans India",
+       "title": "Upcoming Video Games in January 2027: Ananta, Tropico 7 and More",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMkJEcHRIaEJMZDdpSDFYUk40MEtmeGVmRTZsT1FHblE1ZnhtaldvUTdNbmp6LVdfcUJtczN2bXdTWG9wanpMM2M3VHZGa1QtZUJNR3ZWSnlUbEtBeTh1T1lTRjhzc3VrWFo4el9mdzhDNS1kZzVkdmZmNTUwWG52QkVSZWtlcktmTXdxeDl6S3lsNExCd0F6a09xWlRzVTc3RGRJdDRLc9IBrAFBVV95cUxNLWx5TElXWnVUSk5RN1hpQWRFenZXZFJzTGN2UFlEcnVkM1hyZDFoTkx1Tjk4S3hPVTR4YjhFM2NJejlCbGpYOXh5ZG9zR0EzZXZUZFpySHhBNlFSYlo1WWlwUFp0SDQxcDVGWlBrT3hmdTd6TXpMTnpyN2FIcFNZU2NvYXJqZjVQY3FZZ3pUZDY4YTlwUngzOTJ1VXc4TF9kWU5UZzhkWmg3SUc3?oc=5",
+       "publishedAt": "2027-01-02T11:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "PM Modi distributes 71,000+ job letters",
+     "link": "https://economictimes.indiatimes.com/news/india/aikyam-balam-samajasya-pm-modi-calls-21st-rozgar-mela-a-sabka-prayas-initiative-distributes-71000-job-letters/articleshow/137242114.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Hindustan Times",
+      "News On AIR",
+      "PM India",
+      "The Economic Times",
+      "The Hindu",
+      "The New Indian Express"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2027-01-02T13:45+05:30",
+     "score": 7.63,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "PM Modi distributes 71,000+ job letters",
+       "link": "https://economictimes.indiatimes.com/news/india/aikyam-balam-samajasya-pm-modi-calls-21st-rozgar-mela-a-sabka-prayas-initiative-distributes-71000-job-letters/articleshow/137242114.cms",
+       "publishedAt": "2027-01-02T12:49+05:30"
+      },
+      {
+       "source": "News On AIR",
+       "title": "PM Modi to distribute over 71,000 appointment letters today to newly appointed youth in various Govt Depts & Organisations",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd0V1SVR0Z1lSSnVhajU1UWd1M1B5MXNFWWcxelVqTXNJcmNtaUxTQ3lpVWJXUGVuc2NDb1pJbHE1OUxzZzhycUMwQ3NJRV93V01LVS1BZ1JtYnU2dW16Z1V0eVJFaGVPd2UzR0RCMF85c2FMVFUzLTJNWWo1LW40UG9XaFU5NkVwblFwbW9kRExHR1M1RW02M0dxWEhGWHZrWHV0d2xnR3BIVXVkOXU0MUQ5cmp0bEkzZEtERUZicXZMaU9UNGVEdmxoWkpUWW5SbGJMM2FpelFxa3BsWkE?oc=5",
+       "publishedAt": "2027-01-02T13:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-escalating-us-iran-tensions-knock-nifty-bulls-off-balance-heres-what-analysts-say/articleshow/137242463.cms",
+     "source": "The Economic Times",
+     "sources": [
+      "Bloomberg",
+      "Bloomberg.com",
+      "BusinessLine",
+      "NDTV Profit",
+      "NewsBytes",
+      "The Economic Times"
+     ],
+     "sourceCount": 6,
+     "publishedAt": "2027-01-02T13:12+05:30",
+     "score": 7.54,
+     "summary": "Indian equities enter the first full trading week of 2027 with sentiment likely to remain cautious as renewed US-Iran tensions, with the US reportedly deploying the \"mother of all bombs\", have sent crude oil prices soaring above $90 a barrel, putting Dalal Street back on edge.Analysts warn that a sustained oil rally, coupled with heightened geopolitical uncertainty, could weigh on investor sentiment and prompt…",
+     "image": null,
+     "articles": [
+      {
+       "source": "The Economic Times",
+       "title": "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-escalating-us-iran-tensions-knock-nifty-bulls-off-balance-heres-what-analysts-say/articleshow/137242463.cms",
+       "publishedAt": "2027-01-02T13:12+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2027-01-02T07:00+05:30",
    "generatedAt": "2027-01-02T07:24+05:30",
@@ -29004,184 +29198,6 @@
        "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
        "publishedAt": "2026-12-04T23:30+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-05T03:00+05:30",
-   "generatedAt": "2026-12-05T03:22+05:30",
-   "feeds": 17,
-   "headlines": 237,
-   "stories": [
-    {
-     "title": "Alias Rukmini Box Office Collection Day 1",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW9iMmpFU1AybU5yNU1NVENfNy1ib21pZEttQ2NvQjNmMUtQZWRBUVBicmJYVDdYY1VUM1BVckU4WDYyT3ZZdVpKVms1U1RPTnpYLW5IUlNYYU9rUG9MMHZvc2dBcmxnN2J2ZWd6MzdwLWQ3WUo3eXZENUFZOEhHN0JGb2lfbDA?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Deccan Chronicle",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Economic Times",
-      "The Hindu",
-      "The New Indian Express",
-      "The Times of India",
-      "https://www.cinemaspeak.in/"
-     ],
-     "sourceCount": 10,
-     "publishedAt": "2026-12-04T23:54+05:30",
-     "score": 10.61,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Alias Rukmini Box Office Collection Day 1",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbW9iMmpFU1AybU5yNU1NVENfNy1ib21pZEttQ2NvQjNmMUtQZWRBUVBicmJYVDdYY1VUM1BVckU4WDYyT3ZZdVpKVms1U1RPTnpYLW5IUlNYYU9rUG9MMHZvc2dBcmxnN2J2ZWd6MzdwLWQ3WUo3eXZENUFZOEhHN0JGb2lfbDA?oc=5",
-       "publishedAt": "2026-12-04T23:54+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "BBC News",
-      "The Times of India",
-      "Times of India",
-      "Xinhua",
-      "Yahoo"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-05T02:24+05:30",
-     "score": 8.22,
-     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-     "articles": [
-      {
-       "source": "BBC News",
-       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-       "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-       "publishedAt": "2026-12-05T02:24+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
-       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-condemns-flagrant-airspace-violation-after-military-jet-flies-over-havana/articleshow/136460949.cms",
-       "publishedAt": "2026-12-04T22:51+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "Cuba condemns 'flagrant' airspace violation after military jet flies over Havana",
-       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdmFzSkhmZndkWEFpNEtsdTUwYzNJcnBVcEU2a05STlhiSjBtRzRRTVJpMjQ1RmhnalozMkN0M09DWHItVVJNelZQcXZzUmk1VEpIc21kRXRLb0RRWHpNRkZtTy1sZGx5OVJTRURiNUVGTXdSZnpwSno3UXZaVlRpdVZLcjAtOTFFZXp1d2RYRlZ6Z0I3cHFDSmlIbnNHZE1teHduUmYzakNJOGN3S3BIakJIRU5FVTNvdG5jV0V5aFRzQ2tIR3U5MzIwNDMySmRNd3JIbllkSVV0TURILVJwbElqR2x2dTRxZFZTeVFlYUdjdw?oc=5",
-       "publishedAt": "2026-12-04T22:51+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ChessBase",
-      "ESPN India",
-      "The Hindu",
-      "The New Indian Express"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T23:30+05:30",
-     "score": 6.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-       "publishedAt": "2026-12-04T23:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-     "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Deccan Herald",
-      "Hindustan Times",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-05T00:05+05:30",
-     "score": 6.59,
-     "summary": "PMs Modi, Carney to seal India-Canada Comprehensive Economic Partnership Agreement (CEPA), deals on defence and energy, attend Indian diaspora rally in Toronto first; Mr. Modi’s first bilateral visit to Canada since 2015;",
-     "image": "https://th-i.thgim.com/public/incoming/kr35vd/article71778760.ece/alternates/LANDSCAPE_1200/20251123210L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-       "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-       "publishedAt": "2026-12-05T00:05+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi to visit Canada on December 11-12; first bilateral trip since 2015",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-101796401444819.html",
-       "publishedAt": "2026-12-04T22:00+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'New partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Building new partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONlJ6TDFySVZUeHdwVWJuam1OcWh3bXFHQjBzU1FTc0xKOXhvNGs5OERkYlcwWXN3MVVuZGlxSlRoQ2FsOFBvUUVDVE5HVHZub1J0cnpmT0d5OWZtUFRUOHNUNXlRQ0EwX1dQcjRLWDUxOWd0VUxxSUx5NWVMZC14d0VqNTc5NXJDY25uQUphT3U2VEdhUVZHSkRQdXp1VzBDcUIxWUxLR2d4bE11MlluUGpiM1BRczhPVzdoSnlrdE1BOEZkTUJpbFpaeUZWZXhsdnVEazVMcnJBdlRybEg0LWhVWExacEpUNGh2TFN3?oc=5",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
-     "link": "https://timesofindia.indiatimes.com/world/china/china-fires-satellite-based-weapon-at-missile-in-unprecedented-space-test-report/articleshow/136461318.cms",
-     "source": "Times of India",
-     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "Reuters",
-      "Space",
-      "The Times of India",
-      "Times of India"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T23:16+05:30",
-     "score": 6.37,
-     "summary": "In a groundbreaking demonstration, China executed a space weapons test aimed at intercepting an Earth-launched missile with a specially designed orbital projectile. This test utilized the Shiyan-33 satellite, originally purported for scientific research. US officials are expressing alarm that such advancements may disrupt military communications, posing a future threat to American satellites. This development…",
-     "image": "https://static.toiimg.com/photo/msid-136462306,imgsize-29095.cms",
-     "articles": [
-      {
-       "source": "Times of India",
-       "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
-       "link": "https://timesofindia.indiatimes.com/world/china/china-fires-satellite-based-weapon-at-missile-in-unprecedented-space-test-report/articleshow/136461318.cms",
-       "publishedAt": "2026-12-04T23:16+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
-       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUTdMQ2h3ZTQzRlBCelNHOUlXckhnd0tOX0dyYXZjQnpma3N5MzBndk5uT3Vabk1DeGF0bnU4NVl6RHRwOVlVTFhzOWhuUjlTU2p2ZEZfLWZmREdjNE4tclgtNTBVNE5vRC1QUnFJR196RXNRdXRSd18tVXhZSGpsQW9NSTg5OXpWd0RzSmFQSHdaUU5ERDdnWkhvVTJERjhwREFONGIwbzVnNi04WWs1cXVtckNfeHZ0ZkF3amlrdWpCcWNlblJucUdXX3lNeDJDZml2aGhEVGQxX1p6SFhpb3psWTFEZC1ac2fSAe8BQVVfeXFMTzFZQ2hGbDFkOEQ1RnBCMXB0QW9UTmJzOS1ySFBXM0xVbGxKNnJTNkRWY25pZGlxZVF4eGhZZFplREd5WTVBWXZDQlF1NU1US2ZOUGNvenMxNW5GbURzdVhlYTg5N2FHRXU4Rkt6RDRFcFZKY2trLWNwY1kzM0o5RzZQTDg0ZzZkYVFFY0h1TmFpUHZVUmlJUkxXaktpQWdoSk1WcktpY3htUGVORlA0aUVscjNOZGRCVkNVYk1td01Bc0R0UmtMa1YyZWJ5b0RnTU81ZjdnUWswc0FKYnFfOVZVcC15elJidTdCTWlPZk0?oc=5",
-       "publishedAt": "2026-12-04T23:16+05:30"
       }
      ]
     }
