@@ -1,6 +1,147 @@
 {
- "updated": "2027-01-02T02:16+05:30",
+ "updated": "2027-01-02T07:24+05:30",
  "hours": [
+  {
+   "hour": "2027-01-02T07:00+05:30",
+   "generatedAt": "2027-01-02T07:24+05:30",
+   "feeds": 17,
+   "headlines": 121,
+   "stories": [
+    {
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "sources": [
+      "Al Jazeera",
+      "NDTV",
+      "Telegraph India",
+      "The Hindu",
+      "The Times of India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2027-01-02T07:17+05:30",
+     "score": 7.48,
+     "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+     "image": null,
+     "articles": [
+      {
+       "source": "Al Jazeera",
+       "title": "Trump says US and Israel have resumed strikes on Iran",
+       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+       "publishedAt": "2027-01-02T05:12+05:30"
+      },
+      {
+       "source": "The Hindu",
+       "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW1RcDdZcWdFR0RwTEtHWU9ydGdXbXJ5Q2ZmN01QZ2ZxVlE2QllpeEp0M1k2U0pGZGM3LUFOWUtjY0t6ZktZLUJuWWM1M3BlUTYyWTllLUU5MmlvOXpPZUhXalJvcDZlME5ZWjN0cnpVMFRxSTVJT19yQWFhNkpCUkRMY0J1NEZkWE16Y1BxX0VvTmJtdDJzejVyNklLNjBPcGxpc1Y3UTlUc1F5SWNDaVlvZFh4cFg1VTVMNjhlX2ZLMG5LbW5hX1lZcE5ZeUHSAdYBQVVfeXFMTTVJS0paRV9yUFI4c1RWdld5RVdXeHdGSkR0VDNIemItTDNoWG4zVGVMSkJsbHBkVzJ2eEkyVzIzV0p3NnhhTk05Y2NSZ2lTUklrMHkyV0NrWTgwdHpUVlYwV2tmdnJKellRUUJUOXk4UTQtU0c3RVdZMVJWbHJGSnVEMWxMSC0tZkh3M0J1R2xVOU00ZnExbE04NF9wbkhtMWVVeS1wYTVLaWNXaER3RlNSaUJTalhYdEtwOUlEbUVKd1N5TklNNlM5enVkMFIxeHF1dmRxUQ?oc=5",
+       "publishedAt": "2027-01-02T07:17+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Eetha Box Office Collection Day 29",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XQlo0Z1FSNmlMdGNqNXNYdHdSRksxaC1YU2dtUjRsZENUWllnT2VKbW45QnRGRFE5V0U2QUlVRmVCa1RmTlpWY1d3a1plbUxzQWo3N3ZUbFVKbFdZcjktOVhDMUZhNFoxWVM4eklXc1ktSWZVcTRyeGdaRW1Ndw?oc=5",
+     "source": "Sacnilk",
+     "sources": [
+      "Business Standard",
+      "Koimoi",
+      "NDTV",
+      "Pinkvilla",
+      "Rediff.com",
+      "Sacnilk",
+      "The Hindu"
+     ],
+     "sourceCount": 7,
+     "publishedAt": "2027-01-02T02:07+05:30",
+     "score": 7.37,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Sacnilk",
+       "title": "Eetha Box Office Collection Day 29",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XQlo0Z1FSNmlMdGNqNXNYdHdSRksxaC1YU2dtUjRsZENUWllnT2VKbW45QnRGRFE5V0U2QUlVRmVCa1RmTlpWY1d3a1plbUxzQWo3N3ZUbFVKbFdZcjktOVhDMUZhNFoxWVM4eklXc1ktSWZVcTRyeGdaRW1Ndw?oc=5",
+       "publishedAt": "2027-01-02T02:07+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHk5OVFTMXpHc0RkcHpDNXJmV2NDOVk2QWlVZ1pTeGVJNFhMQndFdThMYjhUbzk5WDB2b0k1SmtnNTlpUjhRYjBHZGJGemZQN1NnZW5zYXJvcmRPTTc5b2ZFNEJrTVlDc2pEZnpGRVF4eENwZDVVZm1MZWtqMklSb2I5dVFQUFhyNkUzbGlZd0RDc0VqaTRvaVlNQlpmVWpCX1hwWDVadU5UM0RpNFlJMk5oWGVqQ3dJN2Z4QQ?oc=5",
+     "source": "Cricbuzz",
+     "sources": [
+      "Cricbuzz",
+      "Livemint",
+      "NDTV Sports",
+      "Sportstar",
+      "Telegraph India"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2027-01-02T05:14+05:30",
+     "score": 6.39,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Cricbuzz",
+       "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHk5OVFTMXpHc0RkcHpDNXJmV2NDOVk2QWlVZ1pTeGVJNFhMQndFdThMYjhUbzk5WDB2b0k1SmtnNTlpUjhRYjBHZGJGemZQN1NnZW5zYXJvcmRPTTc5b2ZFNEJrTVlDc2pEZnpGRVF4eENwZDVVZm1MZWtqMklSb2I5dVFQUFhyNkUzbGlZd0RDc0VqaTRvaVlNQlpmVWpCX1hwWDVadU5UM0RpNFlJMk5oWGVqQ3dJN2Z4QQ?oc=5",
+       "publishedAt": "2027-01-02T05:14+05:30"
+      }
+     ]
+    },
+    {
+     "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
+     "source": "Forbes",
+     "sources": [
+      "Forbes",
+      "GSMArena.com",
+      "PhoneArena",
+      "SamMobile",
+      "The Economic Times"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2027-01-02T04:45+05:30",
+     "score": 6.31,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Forbes",
+       "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
+       "publishedAt": "2027-01-02T04:45+05:30"
+      }
+     ]
+    },
+    {
+     "title": "LG Unveils New WebOS Features For Its 2027 Smart TVs",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTl9kMUJLVkJjYktOQ3hQUENZY2ZpeHBFd01Jb3NzQjlHSklFNkFXdXlXTzQ0aDhab1pJUXlQNVZFWEtrNzY2UDRIYkpRaGxMLUJfdVVEcHNVWFhkakRKSjN6QkYwNmRpaVRkNzdDbEliLWo0QlpFRU9jTmRqX09wV0lDOXFpYWstUHlvM0VaWnVLSnVmaklUOXhTMzY0WWJRdElXTUl3SQ?oc=5",
+     "source": "Forbes",
+     "sources": [
+      "Forbes",
+      "Gizmo Times",
+      "Magzter",
+      "Newswav",
+      "YugaTech"
+     ],
+     "sourceCount": 5,
+     "publishedAt": "2027-01-02T05:42+05:30",
+     "score": 5.78,
+     "summary": "",
+     "image": null,
+     "articles": [
+      {
+       "source": "Forbes",
+       "title": "LG Unveils New WebOS Features For Its 2027 Smart TVs",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTl9kMUJLVkJjYktOQ3hQUENZY2ZpeHBFd01Jb3NzQjlHSklFNkFXdXlXTzQ0aDhab1pJUXlQNVZFWEtrNzY2UDRIYkpRaGxMLUJfdVVEcHNVWFhkakRKSjN6QkYwNmRpaVRkNzdDbEliLWo0QlpFRU9jTmRqX09wV0lDOXFpYWstUHlvM0VaWnVLSnVmaklUOXhTMzY0WWJRdElXTUl3SQ?oc=5",
+       "publishedAt": "2027-01-02T05:42+05:30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "hour": "2027-01-02T02:00+05:30",
    "generatedAt": "2027-01-02T02:16+05:30",
@@ -29041,170 +29182,6 @@
        "title": "China fires satellite-based weapon at missile in unprecedented space test: Report",
        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUTdMQ2h3ZTQzRlBCelNHOUlXckhnd0tOX0dyYXZjQnpma3N5MzBndk5uT3Vabk1DeGF0bnU4NVl6RHRwOVlVTFhzOWhuUjlTU2p2ZEZfLWZmREdjNE4tclgtNTBVNE5vRC1QUnFJR196RXNRdXRSd18tVXhZSGpsQW9NSTg5OXpWd0RzSmFQSHdaUU5ERDdnWkhvVTJERjhwREFONGIwbzVnNi04WWs1cXVtckNfeHZ0ZkF3amlrdWpCcWNlblJucUdXX3lNeDJDZml2aGhEVGQxX1p6SFhpb3psWTFEZC1ac2fSAe8BQVVfeXFMTzFZQ2hGbDFkOEQ1RnBCMXB0QW9UTmJzOS1ySFBXM0xVbGxKNnJTNkRWY25pZGlxZVF4eGhZZFplREd5WTVBWXZDQlF1NU1US2ZOUGNvenMxNW5GbURzdVhlYTg5N2FHRXU4Rkt6RDRFcFZKY2trLWNwY1kzM0o5RzZQTDg0ZzZkYVFFY0h1TmFpUHZVUmlJUkxXaktpQWdoSk1WcktpY3htUGVORlA0aUVscjNOZGRCVkNVYk1td01Bc0R0UmtMa1YyZWJ5b0RnTU81ZjdnUWswc0FKYnFfOVZVcC15elJidTdCTWlPZk0?oc=5",
        "publishedAt": "2026-12-04T23:16+05:30"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "hour": "2026-12-05T01:00+05:30",
-   "generatedAt": "2026-12-05T01:40+05:30",
-   "feeds": 16,
-   "headlines": 258,
-   "stories": [
-    {
-     "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
-     "source": "Sacnilk",
-     "sources": [
-      "Baradwaj Rangan",
-      "Deccan Chronicle",
-      "Hindustan Times",
-      "Inshorts",
-      "NDTV",
-      "Sacnilk",
-      "THE WEEK",
-      "Telugu360",
-      "The Times of India"
-     ],
-     "sourceCount": 9,
-     "publishedAt": "2026-12-05T00:39+05:30",
-     "score": 9.86,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Sacnilk",
-       "title": "Aakasamlo Oka Tara Box Office Collection Day 15",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGkyQUtJR296TE5CQnE3YXZuT3Jtd3lLZDZ2R3FsVURvMF9jVzBFVlB4a1dONmpxMW5icTdyekN2cjF6MTd6SXBHY0lRYmhzdzFiZGRpN2ZrYUNaS2Z2UnpUQ0hjdEk1UXJJa2t6cEVVZEt3VXFEYUwzVm9LS3VEbV9mTXdILUI4b0o5NHl2dw?oc=5",
-       "publishedAt": "2026-12-05T00:39+05:30"
-      }
-     ]
-    },
-    {
-     "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-     "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-     "source": "The Hindu",
-     "sources": [
-      "Hindustan Times",
-      "NDTV",
-      "Rediff.com",
-      "The Hindu",
-      "The Times of India",
-      "ThePrint",
-      "Times of India"
-     ],
-     "sourceCount": 7,
-     "publishedAt": "2026-12-05T00:05+05:30",
-     "score": 7.89,
-     "summary": "PMs Modi, Carney to seal India-Canada Comprehensive Economic Partnership Agreement (CEPA), deals on defence and energy, attend Indian diaspora rally in Toronto first; Mr. Modi’s first bilateral visit to Canada since 2015;",
-     "image": "https://th-i.thgim.com/public/incoming/kr35vd/article71778760.ece/alternates/LANDSCAPE_1200/20251123210L.jpg",
-     "articles": [
-      {
-       "source": "The Hindu",
-       "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
-       "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece",
-       "publishedAt": "2026-12-05T00:05+05:30"
-      },
-      {
-       "source": "Hindustan Times",
-       "title": "PM Modi to visit Canada on December 11-12; first bilateral trip since 2015",
-       "link": "https://www.hindustantimes.com/india-news/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-101796401444819.html",
-       "publishedAt": "2026-12-04T22:00+05:30"
-      },
-      {
-       "source": "Times of India",
-       "title": "'New partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      },
-      {
-       "source": "The Times of India",
-       "title": "'Building new partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
-       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONlJ6TDFySVZUeHdwVWJuam1OcWh3bXFHQjBzU1FTc0xKOXhvNGs5OERkYlcwWXN3MVVuZGlxSlRoQ2FsOFBvUUVDVE5HVHZub1J0cnpmT0d5OWZtUFRUOHNUNXlRQ0EwX1dQcjRLWDUxOWd0VUxxSUx5NWVMZC14d0VqNTc5NXJDY25uQUphT3U2VEdhUVZHSkRQdXp1VzBDcUIxWUxLR2d4bE11MlluUGpiM1BRczhPVzdoSnlrdE1BOEZkTUJpbFpaeUZWZXhsdnVEazVMcnJBdlRybEg0LWhVWExacEpUNGh2TFN3?oc=5",
-       "publishedAt": "2026-12-04T21:48+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Play the Deep Freeze on December 8",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nODBZTEh4V0hhbDN4NHpUanFSdVpkdG1TMmVPckc4ZXZKNXlqUUY4dE9ZNXZTZVB1aF9pU2h2alZNM2JyZDFhdHc1V09GNGlubjVfb2h4NU1GSEFWc3hIWTBrVTdienh3dkJqVXRSNTctQzlINkdRdld2eW84Zw?oc=5",
-     "source": "Minecraft",
-     "sources": [
-      "Beebom",
-      "Minecraft",
-      "NeoTeo",
-      "The Times of India",
-      "Wisevoter"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T23:56+05:30",
-     "score": 7.21,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Minecraft",
-       "title": "Play the Deep Freeze on December 8",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nODBZTEh4V0hhbDN4NHpUanFSdVpkdG1TMmVPckc4ZXZKNXlqUUY4dE9ZNXZTZVB1aF9pU2h2alZNM2JyZDFhdHc1V09GNGlubjVfb2h4NU1GSEFWc3hIWTBrVTdienh3dkJqVXRSNTctQzlINkdRdld2eW84Zw?oc=5",
-       "publishedAt": "2026-12-04T23:56+05:30"
-      }
-     ]
-    },
-    {
-     "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-     "source": "Chess.com",
-     "sources": [
-      "Chess.com",
-      "ESPN India",
-      "Hindustan Times",
-      "The Guardian",
-      "The Hindu"
-     ],
-     "sourceCount": 5,
-     "publishedAt": "2026-12-04T23:30+05:30",
-     "score": 7.14,
-     "summary": "",
-     "image": null,
-     "articles": [
-      {
-       "source": "Chess.com",
-       "title": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-       "publishedAt": "2026-12-04T23:30+05:30"
-      }
-     ]
-    },
-    {
-     "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-     "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-     "source": "Al Jazeera",
-     "sources": [
-      "AP News",
-      "Al Jazeera",
-      "BBC",
-      "CNBC",
-      "MarketWatch",
-      "The Economic Times"
-     ],
-     "sourceCount": 6,
-     "publishedAt": "2026-12-04T21:15+05:30",
-     "score": 6.76,
-     "summary": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-     "image": null,
-     "articles": [
-      {
-       "source": "Al Jazeera",
-       "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-       "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-       "publishedAt": "2026-12-04T21:00+05:30"
-      },
-      {
-       "source": "The Economic Times",
-       "title": "US loses 6K jobs; is it heading for a recession?",
-       "link": "https://economictimes.indiatimes.com/world/us/us-jobs-report-economy-loses-6000-jobs-despite-shrinking-workforce-as-unemployment-falls-to-4-what-it-signals-about-the-us-economy/articleshow/136456427.cms",
-       "publishedAt": "2026-12-04T19:47+05:30"
       }
      ]
     }
